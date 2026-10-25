@@ -372,6 +372,10 @@ main.site-main {
   font-size: 0.82rem;
 }
 
+.site-footer__credit {
+  margin: 0.7rem 0 0;
+}
+
 .kicker {
   color: var(--td-blue);
   font-size: 0.78rem;

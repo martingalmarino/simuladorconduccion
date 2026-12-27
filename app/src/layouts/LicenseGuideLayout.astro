@@ -1,0 +1,86 @@
+---
+import Layout from '../components/Layout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import IndependenceNote from '../components/IndependenceNote.astro';
+import {
+  getLicenseGuideByPath,
+  licenseGuideJsonLd,
+  type LicenseFaq,
+} from '../lib/licenseGuides';
+
+interface Frontmatter {
+  title: string;
+  description: string;
+  h1: string;
+  url: string;
+  fecha_actualizacion?: string;
+  faq?: LicenseFaq[];
+}
+
+const fm = Astro.props.frontmatter as Frontmatter;
+const pathname = fm.url.endsWith('/') ? fm.url : `${fm.url}/`;
+const guide = getLicenseGuideByPath(pathname);
+const faq = fm.faq ?? guide.faq;
+const dateModified = fm.fecha_actualizacion ?? guide.dateModified;
+const title = fm.title;
+const description = fm.description;
+const h1 = fm.h1;
+const updatedLabel = dateModified.split('-').reverse().join('/');
+
+const jsonLd = licenseGuideJsonLd({
+  ...guide,
+  title,
+  description,
+  dateModified,
+  faq,
+});
+---
+
+<Layout
+  title={title}
+  description={description}
+  pathname={pathname}
+  exactTitle={true}
+  jsonLd={jsonLd}
+>
+  <article class="license-guide">
+    <Breadcrumbs items={guide.breadcrumbs} />
+
+    <header class="license-guide__header">
+      <p class="kicker">Guía del trámite</p>
+      <h1>{h1}</h1>
+      <IndependenceNote />
+      <p class="muted license-guide__updated">Actualizado: {updatedLabel}</p>
+    </header>
+
+    {
+      guide.practice.length > 0 && (
+        <nav class="license-guide__practice" aria-label="Práctica relacionada">
+          <p class="license-guide__practice-title">Practicá el teórico</p>
+          <ul>
+            {guide.practice.map((item) => (
+              <li>
+                {item.soon || !item.href ? (
+                  <span>
+                    {item.label} <em>(próximamente)</em>
+                  </span>
+                ) : (
+                  <a href={item.href}>{item.label}</a>
+                )}
+                {item.notice && <span class="license-guide__practice-notice"> — {item.notice}</span>}
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )
+    }
+
+    <div class="license-guide__body">
+      <slot />
+    </div>
+
+    <p class="license-guide__back">
+      <a href="/licencia/">← Todas las guías de licencia</a>
+    </p>
+  </article>
+</Layout>

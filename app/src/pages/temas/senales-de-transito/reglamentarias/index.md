@@ -344,10 +344,10 @@ Sí. El límite de velocidad máxima (R.15) es una señal de restricción, dentr
 
 - [Señales de tránsito argentinas (guía general)](/temas/senales-de-transito/)
 - [Señales preventivas](/temas/senales-de-transito/preventivas/)
-- Señales informativas (próximamente)
-- Demarcación horizontal (próximamente)
-- Semáforos y señales luminosas (próximamente)
-- Señales transitorias (próximamente)
+- [Señales informativas](/temas/senales-de-transito/informativas/)
+- [Demarcación horizontal](/temas/senales-de-transito/demarcacion-horizontal/)
+- [Semáforos y señales luminosas](/temas/senales-de-transito/semaforos/)
+- [Señales transitorias](/temas/senales-de-transito/transitorias/)
 
 <!--
 Imágenes (reglamentarias): SVG del repo (data/assets.json, commit d023230), referenciados por id con la ruta /images/questions/<id>.svg.

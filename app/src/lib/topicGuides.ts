@@ -172,6 +172,66 @@ export const TOPIC_GUIDES: TopicGuideMeta[] = [
       },
     ],
   },
+  {
+    id: 'senales-informativas',
+    pathname: '/temas/senales-de-transito/informativas/',
+    title: 'Señales informativas: nomenclatura, destinos y servicios',
+    description:
+      'Señales informativas según el Anexo L vigente: nomenclatura, destinos y distancias, características de la vía, servicios, turismo y señales educativas.',
+    h1: 'Señales informativas: nomenclatura, destinos, servicios y turismo',
+    dateModified: '2026-12-27',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Señales de tránsito', href: '/temas/senales-de-transito/' },
+      { label: 'Informativas' },
+    ],
+    faq: [],
+  },
+  {
+    id: 'senales-demarcacion-horizontal',
+    pathname: '/temas/senales-de-transito/demarcacion-horizontal/',
+    title: 'Demarcación horizontal: líneas, sendas y marcas viales',
+    description:
+      'Demarcación horizontal según el Anexo L vigente: línea continua, doble línea, línea de detención, senda peatonal, flechas y cordones pintados.',
+    h1: 'Demarcación horizontal: líneas, sendas peatonales y marcas en la calzada',
+    dateModified: '2026-12-27',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Señales de tránsito', href: '/temas/senales-de-transito/' },
+      { label: 'Demarcación horizontal' },
+    ],
+    faq: [],
+  },
+  {
+    id: 'senales-semaforos',
+    pathname: '/temas/senales-de-transito/semaforos/',
+    title: 'Semáforos y señales luminosas: qué significa cada luz',
+    description:
+      'Semáforos según el Anexo L vigente y la Ley 24.449: luz verde, roja, amarilla e intermitentes, flechas, semáforos peatonales y ferroviarios.',
+    h1: 'Semáforos y señales luminosas: qué significa cada luz',
+    dateModified: '2026-12-27',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Señales de tránsito', href: '/temas/senales-de-transito/' },
+      { label: 'Semáforos' },
+    ],
+    faq: [],
+  },
+  {
+    id: 'senales-transitorias',
+    pathname: '/temas/senales-de-transito/transitorias/',
+    title: 'Señales transitorias: obras, desvíos y trabajos en la vía',
+    description:
+      'Señales transitorias según el Anexo L vigente: calle en construcción, desvío, banderillero, hombres trabajando, vallas, conos y tambores.',
+    h1: 'Señales transitorias: obras, desvíos y trabajos en la vía',
+    dateModified: '2026-12-27',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Señales de tránsito', href: '/temas/senales-de-transito/' },
+      { label: 'Transitorias' },
+    ],
+    faq: [],
+  },
 ];
 
 export function getTopicGuide(id: string): TopicGuideMeta {

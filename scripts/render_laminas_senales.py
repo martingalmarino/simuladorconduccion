@@ -189,6 +189,51 @@ def draw_correcciones_zoom(out_path: Path) -> None:
     )
 
 
+def draw_correcciones_lote2(out_path: Path) -> None:
+    """Contact sheet of the 10 lote-2 corrections, large enough for the PR body."""
+    ids = [
+        "i-fin-autopista",
+        "i-mojon-kilometrico",
+        "i-nomenclatura-urbana",
+        "i-velocidades-maximas-permitidas",
+        "h7-lineas-reduccion-velocidad",
+        "h13-cruce-ferroviario",
+        "h14-separador-transito",
+        "semaforo-peatonal-ferroviario",
+        "semaforo-carril-reversible",
+        "i-permitido-girar",
+    ]
+    cols = 5
+    card_w, card_h, img_h = 320, 290, 220
+    pad, gap = 24, 16
+    header_h = 80
+    rows = (len(ids) + cols - 1) // cols
+    width = pad * 2 + cols * card_w + (cols - 1) * gap
+    height = header_h + pad + rows * card_h + (rows - 1) * gap + pad
+    im = Image.new("RGB", (width, height), BG)
+    draw = ImageDraw.Draw(im)
+    draw.text((pad, 24), "Correcciones lote 2 — 10 SVG (Anexo L)", fill=TITLE, font=FONT_TITLE)
+    draw.text(
+        (pad, 56),
+        "Después de la corrección · id debajo de cada celda",
+        fill=MUTED,
+        font=FONT_SUB,
+    )
+    for i, sid in enumerate(ids):
+        col, row = i % cols, i // cols
+        x = pad + col * (card_w + gap)
+        y = header_h + row * (card_h + gap)
+        draw.rectangle((x, y, x + card_w, y + card_h - 28), fill=CARD_BG, outline=BORDER)
+        thumb = render_svg(SVG_DIR / f"{sid}.svg", card_w - 16, img_h)
+        im.paste(thumb, (x + 8, y + 8), thumb)
+        bbox = draw.textbbox((0, 0), sid, font=FONT_ID)
+        tw = bbox[2] - bbox[0]
+        draw.text((x + (card_w - tw) / 2, y + card_h - 22), sid, fill=TITLE, font=FONT_ID)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    im.save(out_path, "PNG", optimize=True)
+    print(f"wrote {out_path} {im.size}")
+
+
 def main() -> None:
     catalog = [a for a in ASSETS if a.get("usageStatus") == "catalog"]
     draw_sheet(
@@ -206,6 +251,7 @@ def main() -> None:
     )
     draw_max_peligro_zoom(OUT / "maximo-peligro-detalle.png")
     draw_correcciones_zoom(OUT / "correcciones-7-svg.png")
+    draw_correcciones_lote2(OUT / "correcciones-lote2-10-svg.png")
 
 
 if __name__ == "__main__":

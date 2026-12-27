@@ -45,10 +45,10 @@ El Anexo L vigente ordena las señales por capítulos. En esta guía usamos las 
 |---|---|---|---|---|
 | R | Reglamentarias o prescriptivas | En general, placa circular (punto 8). Prohibición: círculo blanco con orla roja y banda cruzada (punto 9). Restricción: orla roja con símbolo negro sobre círculo blanco, o símbolo blanco sobre fondo azul (punto 10). Prioridad: formas especiales, como el octógono rojo de PARE (punto 11) | Transmiten órdenes específicas de cumplimiento obligatorio en el lugar donde están (punto 8) | [Señales reglamentarias](/temas/senales-de-transito/reglamentarias/) |
 | P | Preventivas (de advertencia) | Rombo amarillo con línea negra; las de máximo peligro son un triángulo blanco con orla roja y la base hacia abajo; hay señales especiales con otras formas (punto 13) | Advierten la proximidad de una circunstancia o variación de la vía que puede ser sorpresiva o peligrosa; no imparten directivas (punto 13) | [Señales preventivas](/temas/senales-de-transito/preventivas/) |
-| I | Informativas | Rectángulo: fondo verde para destinos o itinerarios, azul para señales institucionales, históricas y de servicios, blanco para anuncios especiales o educativas (punto 19) | Identifican, orientan e informan sobre servicios, lugares u otros datos útiles; no transmiten órdenes, salvo que contengan señales reglamentarias o preventivas (punto 19) | Señales informativas (próximamente) |
-| H | Demarcación horizontal | Marcas blancas o amarillas sobre la calzada; el blanco se usa para marcas transversales, leyendas, flechas y sendas, y el amarillo para separar sentidos opuestos, entre otros casos (punto 26) | Regulan, transmiten órdenes, advierten, encauzan la circulación o indican zonas prohibidas (punto 26) | Demarcación horizontal (próximamente) |
-| S | Luminosas (semáforos) | Dispositivos con luz propia; la cabeza del semáforo es amarilla por fuera, con la luz verde abajo o a la derecha, la amarilla al medio y la roja arriba o a la izquierda (puntos 30 y 31) | Transmiten órdenes o prohibiciones, advierten, encauzan y regulan la circulación con luces, colores, flechas o figuras (punto 30) | Semáforos y señales luminosas (próximamente) |
-| T | Transitorias | Parecidas a las demás, pero con cambios de mensaje, colores, dimensiones y símbolos (punto 37); las de prevención tienen fondo naranja reflectante (punto 39) | Señalizan obras de construcción y mantenimiento en la vía o cerca de ella (punto 37) | Señales transitorias (próximamente) |
+| I | Informativas | Rectángulo: fondo verde para destinos o itinerarios, azul para señales institucionales, históricas y de servicios, blanco para anuncios especiales o educativas (punto 19) | Identifican, orientan e informan sobre servicios, lugares u otros datos útiles; no transmiten órdenes, salvo que contengan señales reglamentarias o preventivas (punto 19) | [Señales informativas](/temas/senales-de-transito/informativas/) |
+| H | Demarcación horizontal | Marcas blancas o amarillas sobre la calzada; el blanco se usa para marcas transversales, leyendas, flechas y sendas, y el amarillo para separar sentidos opuestos, entre otros casos (punto 26) | Regulan, transmiten órdenes, advierten, encauzan la circulación o indican zonas prohibidas (punto 26) | [Demarcación horizontal](/temas/senales-de-transito/demarcacion-horizontal/) |
+| S | Luminosas (semáforos) | Dispositivos con luz propia; la cabeza del semáforo es amarilla por fuera, con la luz verde abajo o a la derecha, la amarilla al medio y la roja arriba o a la izquierda (puntos 30 y 31) | Transmiten órdenes o prohibiciones, advierten, encauzan y regulan la circulación con luces, colores, flechas o figuras (punto 30) | [Semáforos y señales luminosas](/temas/senales-de-transito/semaforos/) |
+| T | Transitorias | Parecidas a las demás, pero con cambios de mensaje, colores, dimensiones y símbolos (punto 37); las de prevención tienen fondo naranja reflectante (punto 39) | Señalizan obras de construcción y mantenimiento en la vía o cerca de ella (punto 37) | [Señales transitorias](/temas/senales-de-transito/transitorias/) |
 | F | Carteles preventivos especiales (ferroviales) | Carteles rectangulares con fondo blanco y leyendas como "RAMAL FERROVIARIO INACTIVO" o "CUIDADO - TRENES" (punto 48) | Advierten sobre cruces ferroviales y pasos peatonales a nivel (capítulo IX, incorporado por el Decreto 196/2025) | [Señales preventivas: carteles ferroviarios](/temas/senales-de-transito/preventivas/#carteles-ferroviarios) |
 
 ### Señales reglamentarias o prescriptivas (R)
@@ -74,28 +74,28 @@ Mirá el detalle en la guía de [señales preventivas](/temas/senales-de-transit
 
 ### Señales informativas (I)
 
-Te orientan: nombres de calles, rutas, destinos, distancias, servicios y lugares turísticos. No transmiten órdenes ni previenen riesgos, salvo que incluyan una señal reglamentaria o preventiva. Encontrás cada una en la guía de señales informativas (próximamente).
+Te orientan: nombres de calles, rutas, destinos, distancias, servicios y lugares turísticos. No transmiten órdenes ni previenen riesgos, salvo que incluyan una señal reglamentaria o preventiva. Encontrás cada una en la guía de [señales informativas](/temas/senales-de-transito/informativas/).
 
 <!-- SVG id: i6-7-orientacion (/images/questions/i6-7-orientacion.svg) -->
 <img src="/images/questions/i6-7-orientacion.svg" alt="Señal de tránsito: Orientación en caminos." width="640" height="400" loading="lazy" />
 
 ### Demarcación horizontal (H)
 
-Son las marcas pintadas sobre la calzada, como la línea que separa los sentidos de circulación, la línea de detención o la senda peatonal. También incluyen tachas, delineadores y cordones pintados. Están explicadas en la guía de demarcación horizontal (próximamente).
+Son las marcas pintadas sobre la calzada, como la línea que separa los sentidos de circulación, la línea de detención o la senda peatonal. También incluyen tachas, delineadores y cordones pintados. Están explicadas en la guía de [demarcación horizontal](/temas/senales-de-transito/demarcacion-horizontal/).
 
 <!-- SVG id: doble-linea-continua (/images/questions/doble-linea-continua.svg) -->
 <img src="/images/questions/doble-linea-continua.svg" alt="Calzada con dos líneas amarillas continuas paralelas en el centro." width="640" height="400" loading="lazy" />
 
 ### Semáforos y señales luminosas (S)
 
-El semáforo asigna por turnos el derecho de paso a los vehículos y peatones que llegan a un mismo punto de la vía, o advierte riesgos. También hay semáforos especiales para peatones, cruces ferroviarios y carriles reversibles. Mirá qué indica cada luz en la guía de semáforos y señales luminosas (próximamente).
+El semáforo asigna por turnos el derecho de paso a los vehículos y peatones que llegan a un mismo punto de la vía, o advierte riesgos. También hay semáforos especiales para peatones, cruces ferroviarios y carriles reversibles. Mirá qué indica cada luz en la guía de [semáforos y señales luminosas](/temas/senales-de-transito/semaforos/).
 
 <!-- SVG id: semaforo-rojo (/images/questions/semaforo-rojo.svg) -->
 <img src="/images/questions/semaforo-rojo.svg" alt="Semáforo de tres luces con la luz superior roja encendida." width="640" height="400" loading="lazy" />
 
 ### Señales transitorias (T)
 
-Aparecen mientras hay obras en la vía o cerca de ella. Su función principal es que vehículos y personas circulen de manera segura, sin riesgos de accidentes ni demoras innecesarias. Las de prevención tienen fondo naranja reflectante. Además de las placas, el grupo incluye dispositivos de canalización como conos, tambores y vallas. Mirá el detalle en la guía de señales transitorias (próximamente).
+Aparecen mientras hay obras en la vía o cerca de ella. Su función principal es que vehículos y personas circulen de manera segura, sin riesgos de accidentes ni demoras innecesarias. Las de prevención tienen fondo naranja reflectante. Además de las placas, el grupo incluye dispositivos de canalización como conos, tambores y vallas. Mirá el detalle en la guía de [señales transitorias](/temas/senales-de-transito/transitorias/).
 
 <!-- SVG id: t6-hombres-trabajando (/images/questions/t6-hombres-trabajando.svg) -->
 <img src="/images/questions/t6-hombres-trabajando.svg" alt="Señal de tránsito: Hombres trabajando." width="640" height="400" loading="lazy" />
@@ -111,7 +111,7 @@ El Decreto 196/2025 incorporó al Anexo L el capítulo IX, con carteles especial
 
 El art. 36 de la Ley 24.449 establece que en la vía pública se debe circular respetando **las indicaciones de la autoridad de comprobación o aplicación, las señales del tránsito y las normas legales, en ese orden de prioridad**.
 
-Es decir: la indicación de la autoridad va antes que la señal, y la señal va antes que la norma general. Encontrás más detalle en la guía de semáforos y señales luminosas (próximamente).
+Es decir: la indicación de la autoridad va antes que la señal, y la señal va antes que la norma general. Encontrás más detalle en la guía de [semáforos y señales luminosas](/temas/senales-de-transito/semaforos/).
 
 ## Cómo reconocer una señal por su forma y color
 
@@ -217,10 +217,10 @@ Podés practicar con las preguntas explicadas del [test de conducir de Argentina
 
 - [Señales reglamentarias](/temas/senales-de-transito/reglamentarias/)
 - [Señales preventivas](/temas/senales-de-transito/preventivas/)
-- Señales informativas (próximamente)
-- Demarcación horizontal (próximamente)
-- Semáforos y señales luminosas (próximamente)
-- Señales transitorias (próximamente)
+- [Señales informativas](/temas/senales-de-transito/informativas/)
+- [Demarcación horizontal](/temas/senales-de-transito/demarcacion-horizontal/)
+- [Semáforos y señales luminosas](/temas/senales-de-transito/semaforos/)
+- [Señales transitorias](/temas/senales-de-transito/transitorias/)
 - Test de señales de tránsito (próximamente)
 - [Test de conducir de Argentina](/test-de-conducir/argentina/)
 

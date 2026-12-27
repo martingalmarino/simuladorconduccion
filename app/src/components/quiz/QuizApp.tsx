@@ -25,7 +25,8 @@ import './quiz.css';
 
 export interface QuizAppProps {
   jurisdiction: JurisdictionConfig;
-  questions: PreparedQuestion[];
+  /** URL estática del banco preparado (evita inlinear ~60 KB en el HTML). */
+  questionsUrl: string;
   practiceModes: SiteConfig['practiceModes'];
   contentVersion: string;
   notice: string;
@@ -51,7 +52,9 @@ function IndependenceNote() {
 }
 
 export default function QuizApp(props: QuizAppProps) {
-  const { jurisdiction, questions, practiceModes, contentVersion, notice } = props;
+  const { jurisdiction, questionsUrl, practiceModes, contentVersion, notice } = props;
+  const [questions, setQuestions] = useState<PreparedQuestion[] | null>(null);
+  const [questionsError, setQuestionsError] = useState<string | null>(null);
   const [phase, setPhase] = useState<Phase>('setup');
   const [mode, setMode] = useState<PracticeModeId>('learn');
   const [count, setCount] = useState(10);
@@ -65,6 +68,32 @@ export default function QuizApp(props: QuizAppProps) {
 
   const modeConfig = practiceModes.find((m) => m.id === mode) ?? practiceModes[0];
   const availableCounts = modeConfig?.questionCounts ?? [10];
+
+  useEffect(() => {
+    let cancelled = false;
+    setQuestions(null);
+    setQuestionsError(null);
+    fetch(questionsUrl)
+      .then((response) => {
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status}`);
+        }
+        return response.json() as Promise<PreparedQuestion[]>;
+      })
+      .then((data) => {
+        if (!cancelled) setQuestions(data);
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setQuestionsError(
+            'No se pudieron cargar las preguntas. Recargá la página o probá de nuevo en unos segundos.',
+          );
+        }
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [questionsUrl]);
 
   useEffect(() => {
     const loaded = loadSession(jurisdiction.slug, contentVersion);
@@ -154,6 +183,7 @@ export default function QuizApp(props: QuizAppProps) {
   }, [phase]);
 
   const startNew = () => {
+    if (!questions?.length) return;
     const next = createPracticeSession({
       questions,
       jurisdiction,
@@ -277,10 +307,20 @@ export default function QuizApp(props: QuizAppProps) {
           </h1>
           <IndependenceNote />
           <p className="muted">{notice}</p>
+          {questionsError && <p className="storage-note">{questionsError}</p>}
+          {!questions && !questionsError && (
+            <p className="muted" role="status">
+              Cargando preguntas…
+            </p>
+          )}
+          {questions && (
           <p className="muted">
             Hay {questions.length} preguntas disponibles. Si elegís {questions.length}, practicás
             todas (no se generan {questions.length} nuevas cada vez).
           </p>
+          )}
+          {questions && (
+          <>
 
           <label id="mode-label">Modalidad</label>
           <div className="mode-grid" role="group" aria-labelledby="mode-label">
@@ -345,6 +385,8 @@ export default function QuizApp(props: QuizAppProps) {
                 Borrar historial local
               </button>
             </div>
+          )}
+          </>
           )}
         </section>
       )}

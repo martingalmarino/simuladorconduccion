@@ -29,6 +29,7 @@ const jsonLdPayload =
         ? jsonLd
         : [jsonLd]
       : null;
+const adsClient = SITE.adsenseClient;
 ---
 
 <meta charset="utf-8" />
@@ -64,12 +65,30 @@ const jsonLdPayload =
 <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 {
   showAds && (
-    <script
-      is:inline
-      async
-      src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseClient}`}
-      crossorigin="anonymous"
-    />
+    <script is:inline define:vars={{ adsClient }}>
+      (function () {
+        var loaded = false;
+        function loadAdSense() {
+          if (loaded) return;
+          loaded = true;
+          var s = document.createElement('script');
+          s.async = true;
+          s.src =
+            'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + adsClient;
+          s.crossOrigin = 'anonymous';
+          document.head.appendChild(s);
+        }
+        // Diferir AdSense (y el mensaje de consentimiento asociado) hasta idle / post-load
+        // para no competir con el LCP; el script sigue cargándose en la misma visita.
+        if ('requestIdleCallback' in window) {
+          requestIdleCallback(loadAdSense, { timeout: 3500 });
+        } else {
+          window.addEventListener('load', function () {
+            setTimeout(loadAdSense, 1);
+          });
+        }
+      })();
+    </script>
   )
 }
 {

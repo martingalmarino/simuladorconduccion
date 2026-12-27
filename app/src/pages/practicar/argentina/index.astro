@@ -5,14 +5,12 @@ import QuizApp from '../../../components/quiz/QuizApp';
 import {
   getContentVersion,
   getPracticeModesForJurisdiction,
-  getQuestionsForSlug,
-  prepareQuestionsForClient,
   requireJurisdiction,
 } from '../../../lib/content';
 
 const slug = 'argentina';
 const jurisdiction = requireJurisdiction(slug);
-const prepared = prepareQuestionsForClient(getQuestionsForSlug(slug));
+const questionsUrl = `/data/practice/${slug}.json`;
 const contentVersion = getContentVersion();
 const practiceModes = getPracticeModesForJurisdiction(jurisdiction);
 const notice =
@@ -35,9 +33,9 @@ const notice =
   />
 
   <QuizApp
-    client:load
+    client:idle
     jurisdiction={jurisdiction}
-    questions={prepared}
+    questionsUrl={questionsUrl}
     practiceModes={practiceModes}
     contentVersion={contentVersion}
     notice={notice}

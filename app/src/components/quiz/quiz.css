@@ -37,7 +37,7 @@
 }
 
 .quiz-card h2 {
-  font-family: Nunito, Inter, system-ui, sans-serif;
+  font-family: var(--td-font);
   font-size: 22px;
   max-width: none;
 }

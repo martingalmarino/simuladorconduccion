@@ -41,10 +41,10 @@ body.site-internal {
   --td-max: var(--max);
   --td-read: var(--read);
   --td-focus: 0 0 0 3px rgba(30, 79, 216, 0.35);
-  --td-font: Inter, system-ui, sans-serif;
+  --td-font: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
   background: var(--crema);
   color: var(--tinta);
-  font-family: Inter, system-ui, sans-serif;
+  font-family: var(--td-font);
   font-size: 16px;
   line-height: 1.6;
 }
@@ -53,7 +53,7 @@ body.site-internal h1,
 body.site-internal h2,
 body.site-internal h3,
 body.site-internal .quiz-card h2 {
-  font-family: Nunito, Inter, system-ui, sans-serif;
+  font-family: var(--td-font);
   color: var(--tinta);
   letter-spacing: -0.03em;
 }
@@ -87,7 +87,7 @@ body.site-internal .kicker {
   align-items: center;
   gap: 8px;
   color: var(--naranja-osc);
-  font-family: Inter, system-ui, sans-serif;
+  font-family: var(--td-font);
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -118,7 +118,7 @@ body.site-internal .internal-logo--footer {
 
 body.site-internal .nav a:not(.btn) {
   color: var(--gris);
-  font-family: Inter, system-ui, sans-serif;
+  font-family: var(--td-font);
   font-size: 15px;
   font-weight: 600;
   letter-spacing: 0;
@@ -295,7 +295,7 @@ body.site-internal .jurisdiction-card__coverage {
 
 body.site-internal .jurisdiction-card strong {
   color: var(--azul);
-  font-family: Nunito, Inter, system-ui, sans-serif;
+  font-family: var(--td-font);
   font-size: 32px;
   font-weight: 800;
   line-height: 1.1;
@@ -482,7 +482,7 @@ body.site-internal .faq summary::after {
   border: 0;
   transform: none;
   color: var(--naranja);
-  font-family: Nunito, Inter, system-ui, sans-serif;
+  font-family: var(--td-font);
   font-size: 28px;
   font-weight: 800;
   line-height: 1;
@@ -531,7 +531,7 @@ body.site-internal .subclass-table tbody tr:nth-child(even) {
 
 body.site-internal .subclass-table td:first-child {
   color: var(--azul);
-  font-family: Nunito, Inter, system-ui, sans-serif;
+  font-family: var(--td-font);
   font-weight: 800;
 }
 

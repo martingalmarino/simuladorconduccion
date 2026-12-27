@@ -73,9 +73,14 @@ El estándar nacional no se aplica igual en todos lados. Esta tabla compara las 
 | Jurisdicción | Examen teórico | Base del arancel local | Guía |
 |---|---|---|---|
 | CABA | 40 preguntas con 3 opciones; se aprueba con el 85 % (34 de 40); 45 minutos | Ley 7021, art. 21, vigente desde el 01/01/2027: 36 UF para otorgamiento, renovación, ampliación y canje | [Licencia en CABA](/licencia/caba/) |
-| Provincia de Buenos Aires | Al menos 40 preguntas; se aprueba con el 75 % y las 5 preguntas eliminatorias correctas; máximo 2 horas | Tasa provincial más CEPAT, más la tasa municipal que fija cada municipio | [Licencia en la Provincia de Buenos Aires](/licencia/buenos-aires/) |
+| Provincia de Buenos Aires | Al menos 40 preguntas; se aprueba con el 75 % y las 5 preguntas eliminatorias correctas; máximo 2 horas | Tasa provincial y CEPAT según la [Ley 15.558](https://normas.gba.gob.ar/documentos/Bd5moXfD.html), art. 61, más la tasa municipal que fija cada municipio | [Licencia en la Provincia de Buenos Aires](/licencia/buenos-aires/) |
 | Santa Fe | 20 preguntas y hasta 2 errores en Rosario, Rafaela y Funes; la cantidad puede depender de la clase | Tasa municipal: la fija cada centro de habilitación | [Licencia en Santa Fe](/licencia/santa-fe/) |
 | Rosario | 20 preguntas; se aprueba con hasta 2 errores | Ordenanza 10.722/2024, en módulos tributarios | [Licencia en Rosario](/licencia/santa-fe/rosario/) |
+| Mendoza | Formato no publicado por una fuente oficial | Tasa municipal de la Ciudad de Mendoza, más el CENAT | [Licencia en Mendoza](/licencia/mendoza/) |
+| Salta | Formato no publicado por una fuente oficial | Tasa municipal de la Ciudad de Salta, por año de vigencia, más el CENAT | [Licencia en Salta](/licencia/salta/) |
+| Neuquén | En Neuquén Capital: 50 preguntas para A y B y 55 para C, D y E; 90 % para aprobar; 35 minutos | Tarifaria municipal 2027 de Neuquén Capital, más el CENAT | [Licencia en Neuquén](/licencia/neuquen/) |
+| Tucumán | Formato no publicado por la Municipalidad de San Miguel de Tucumán al 27/12/2026 | Arancel municipal "Año de Licencia" de San Miguel de Tucumán, más el CENAT | [Licencia en Tucumán](/licencia/tucuman/) |
+| Corrientes | Formato no publicado por una fuente oficial | Tasas municipales de la Ciudad de Corrientes, vigentes a diciembre de 2026, más el CENAT | [Licencia en Corrientes](/licencia/corrientes/) |
 
 Algunas particularidades de cada una:
 
@@ -83,3 +88,8 @@ Algunas particularidades de cada una:
 - **Provincia de Buenos Aires:** tramitás en el centro emisor del municipio de tu domicilio; el otorgamiento está delegado en los 135 municipios. El costo provincial total (tasa provincial más CEPAT) es de $5.747,50, monto publicado por Seguridad Vial PBA al 27/12/2026, más el CENAT y la tasa municipal.
 - **Santa Fe:** la otorgan los municipios y comunas autorizados por la Agencia Provincial de Seguridad Vial, en el centro que corresponde a tu domicilio real. No hay una tarifa provincial única.
 - **Rosario:** sacás turno con tu Perfil Digital. Para las licencias particulares, el curso es online y sin turno. El sellado municipal no incluye el CENAT.
+- **Mendoza:** la emisión está a cargo de los municipios. En la Ciudad de Mendoza, el turno se pide por teléfono, en un Centro de Atención Municipal o por chatbot, y la primera licencia exige un curso presencial de Educación Vial.
+- **Salta:** en la Ciudad de Salta, el trámite de principiante empieza online y hay licencia desde los 17 años. Rige alcohol cero por la Ley provincial 7846.
+- **Neuquén:** en Neuquén Capital, el turno se pide por MUNI EXPRESS y el examen teórico tiene un formato propio. Rige alcohol cero por la Ley provincial 3384.
+- **Tucumán:** en San Miguel de Tucumán, el turno se pide online con registro como Ciudadano Digital. Rige alcohol cero por la Ley provincial 8.848.
+- **Corrientes:** en la Ciudad de Corrientes, el curso de Seguridad Vial es obligatorio y gratuito, y el trámite se puede iniciar online o con turno en el CEL.

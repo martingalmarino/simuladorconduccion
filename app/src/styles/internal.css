@@ -252,6 +252,11 @@ body.site-internal .jurisdiction-card--buenos-aires-quilmes::before,
 body.site-internal .jurisdiction-card--buenos-aires-lomas-de-zamora::before,
 body.site-internal .jurisdiction-card--buenos-aires-lanus::before { background: var(--naranja); }
 body.site-internal .jurisdiction-card--categoria-a::before { background: var(--naranja); }
+body.site-internal .jurisdiction-card--mendoza::before { background: var(--verde); }
+body.site-internal .jurisdiction-card--salta::before { background: var(--amarillo); }
+body.site-internal .jurisdiction-card--neuquen::before { background: var(--azul); }
+body.site-internal .jurisdiction-card--tucuman::before { background: var(--naranja); }
+body.site-internal .jurisdiction-card--corrientes::before { background: var(--azul-osc); }
 
 body.site-internal .jurisdiction-card .topic-chips {
   display: grid;
@@ -738,6 +743,15 @@ body.site-internal .license-guide__practice ul {
 body.site-internal .license-guide__practice-notice {
   color: var(--gris);
   font-size: 14px;
+}
+
+body.site-internal .license-guide__scope {
+  margin: 0 0 20px;
+  padding: 12px 16px;
+  border-left: 3px solid var(--azul, #234fe4);
+  background: #fff;
+  font-size: 15px;
+  line-height: 1.45;
 }
 
 body.site-internal .license-guide__body {

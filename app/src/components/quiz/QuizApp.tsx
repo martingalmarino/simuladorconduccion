@@ -4,10 +4,10 @@ import type {
   PracticeHistoryEntry,
   PracticeModeId,
   PracticeSession,
-  ScoreSummary,
   SiteConfig,
 } from '../../types/content';
-import { computeScore, gradeAnswer } from '../../lib/engine';
+import type { ResolvedSimulacroConfig } from '../../types/exam';
+import { formatTimer, gradeAnswer } from '../../lib/engine';
 import {
   createPracticeSession,
   type PreparedQuestion,
@@ -20,7 +20,14 @@ import {
   loadSession,
   saveSession,
 } from '../../lib/session';
+import {
+  loadErrorQueue,
+  saveErrorQueue,
+  upsertMissedQuestions,
+} from '../../lib/errorQueue';
+import { buildAttemptResult, type AttemptResult } from '../../lib/scoring';
 import { topicLabel } from '../../lib/topics';
+import { topicSlug } from '../../lib/topicSlug';
 import './quiz.css';
 
 export interface QuizAppProps {
@@ -30,16 +37,36 @@ export interface QuizAppProps {
   practiceModes: SiteConfig['practiceModes'];
   contentVersion: string;
   notice: string;
+  /** Arranca directo en una modalidad (p. ej. página /simulacro/). */
+  initialMode?: PracticeModeId;
+  /** Filtra el banco a un tema (práctica por tema). */
+  initialTopic?: string | null;
+  /** Config resuelta del simulacro (oficial o práctica cronometrada). */
+  simulacroConfig?: ResolvedSimulacroConfig | null;
+  /** Si true, salta el setup e inicia al montar. */
+  autostart?: boolean;
 }
 
 type Phase = 'setup' | 'active' | 'results';
 
-function scoreFromSession(session: PracticeSession): ScoreSummary {
+function resultFromSession(session: PracticeSession): AttemptResult {
   const correctById = new Map(
     session.questions.map((q) => [q.id, q.correctOptionId]),
   );
   const topicsById = new Map(session.questions.map((q) => [q.id, q.topic]));
-  return computeScore(session.questionIds, session.answers, correctById, topicsById);
+  const eliminatoryQuestionIds = session.questions
+    .filter((q) => q.eliminatoria === true)
+    .map((q) => q.id);
+  return buildAttemptResult({
+    questionIds: session.questionIds,
+    answers: session.answers,
+    correctById,
+    topicsById,
+    passMark: session.passMark,
+    usesOfficialThreshold: session.usesOfficialThreshold,
+    eliminatoriaRule: session.eliminatoriaRule,
+    eliminatoryQuestionIds,
+  });
 }
 
 function IndependenceNote() {
@@ -51,33 +78,92 @@ function IndependenceNote() {
   );
 }
 
+function modeHelp(
+  mode: PracticeModeId,
+  simulacroConfig: ResolvedSimulacroConfig | null | undefined,
+): string {
+  if (mode === 'learn') {
+    return 'Sin tiempo. Corrección y explicación después de cada respuesta.';
+  }
+  if (mode === 'practice') {
+    return 'Sin tiempo. Corrección al final. Es práctica, no un examen oficial.';
+  }
+  if (simulacroConfig?.usesOfficialThreshold) {
+    const timeBit = simulacroConfig.timerIsOfficial
+      ? `Tiempo oficial: ${Math.round((simulacroConfig.timeLimitSeconds ?? 0) / 60)} min.`
+      : 'Sin tiempo límite oficial publicado: el intento corre sin cronómetro obligatorio.';
+    return `No se revela si acertaste hasta el final. Umbral verificado: ${simulacroConfig.passMark} correctas de ${simulacroConfig.questionCount}${simulacroConfig.passPercent ? ` (${simulacroConfig.passPercent}%)` : ''}. ${timeBit}`;
+  }
+  return (
+    simulacroConfig?.rationale ??
+    'Práctica cronometrada. No es el examen oficial: no mostramos umbral de aprobado porque el formato aún no está verificado en nuestros datos.'
+  );
+}
+
 export default function QuizApp(props: QuizAppProps) {
-  const { jurisdiction, questionsUrl, practiceModes, contentVersion, notice } = props;
+  const {
+    jurisdiction,
+    questionsUrl,
+    practiceModes,
+    contentVersion,
+    notice,
+    initialMode = 'learn',
+    initialTopic = null,
+    simulacroConfig = null,
+    autostart = false,
+  } = props;
+
   const [questions, setQuestions] = useState<PreparedQuestion[] | null>(null);
   const [questionsError, setQuestionsError] = useState<string | null>(null);
-  const [phase, setPhase] = useState<Phase>('setup');
-  const [mode, setMode] = useState<PracticeModeId>('learn');
-  const [count, setCount] = useState(10);
+
+  const topicOptions = useMemo(() => {
+    if (!questions) return [];
+    const set = new Set(questions.map((q) => q.topic));
+    return [...set].sort((a, b) => topicLabel(a).localeCompare(topicLabel(b), 'es'));
+  }, [questions]);
+
+  const [phase, setPhase] = useState<Phase>(autostart ? 'active' : 'setup');
+  const [mode, setMode] = useState<PracticeModeId>(initialMode);
+  const [topic, setTopic] = useState<string | null>(initialTopic);
+  const [count, setCount] = useState(() => {
+    if (initialMode === 'simulacro' && simulacroConfig) return simulacroConfig.questionCount;
+    return 10;
+  });
   const [session, setSession] = useState<PracticeSession | null>(null);
   const [selected, setSelected] = useState<string | null>(null);
   const [storageMessage, setStorageMessage] = useState<string | null>(null);
   const [history, setHistory] = useState<PracticeHistoryEntry[]>([]);
   const [announce, setAnnounce] = useState('');
+  const [timerAnnounce, setTimerAnnounce] = useState('');
+  const [remainingSeconds, setRemainingSeconds] = useState<number | null>(null);
+  const [errorQueueCount, setErrorQueueCount] = useState(0);
   const questionHeadingRef = useRef<HTMLHeadingElement>(null);
   const headingId = useId();
+  const finishingRef = useRef(false);
+  const didAutostart = useRef(false);
 
-  const modeConfig = practiceModes.find((m) => m.id === mode) ?? practiceModes[0];
-  const availableCounts = modeConfig?.questionCounts ?? [10];
+  const modesForUi = practiceModes;
+  const modeConfig = modesForUi.find((m) => m.id === mode) ?? modesForUi[0];
+  const availableCounts =
+    mode === 'simulacro' && simulacroConfig
+      ? [simulacroConfig.questionCount]
+      : topic && questions
+        ? [questions.filter((q) => q.topic === topic).length]
+        : (modeConfig?.questionCounts ?? [10]);
+
+  const refreshErrorCount = () => {
+    const queue = loadErrorQueue();
+    if (queue.ok) setErrorQueueCount(queue.value.items.length);
+  };
 
   useEffect(() => {
     let cancelled = false;
     setQuestions(null);
     setQuestionsError(null);
+    didAutostart.current = false;
     fetch(questionsUrl)
       .then((response) => {
-        if (!response.ok) {
-          throw new Error(`HTTP ${response.status}`);
-        }
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
         return response.json() as Promise<PreparedQuestion[]>;
       })
       .then((data) => {
@@ -96,6 +182,7 @@ export default function QuizApp(props: QuizAppProps) {
   }, [questionsUrl]);
 
   useEffect(() => {
+    if (autostart) return;
     const loaded = loadSession(jurisdiction.slug, contentVersion);
     if (!loaded.ok) {
       if (loaded.reason === 'incompatible') {
@@ -112,18 +199,28 @@ export default function QuizApp(props: QuizAppProps) {
         );
       }
     } else if (loaded.value && loaded.value.status === 'active') {
-      setSession(loaded.value);
-      setPhase('active');
-      const current = loaded.value.questions[loaded.value.currentIndex];
-      setSelected(current ? loaded.value.answers[current.id] : null);
+      if (initialTopic && loaded.value.topicFilter !== initialTopic) {
+        clearSession(jurisdiction.slug);
+      } else if (initialMode === 'simulacro' && loaded.value.mode !== 'simulacro') {
+        clearSession(jurisdiction.slug);
+      } else {
+        setSession(loaded.value);
+        setPhase('active');
+        setMode(loaded.value.mode);
+        setTopic(loaded.value.topicFilter);
+        const current = loaded.value.questions[loaded.value.currentIndex];
+        setSelected(current ? loaded.value.answers[current.id] : null);
+      }
     } else if (loaded.value && loaded.value.status === 'finished') {
       setSession(loaded.value);
       setPhase('results');
+      setMode(loaded.value.mode);
     }
 
     const hist = loadHistory();
     if (hist.ok) setHistory(hist.value);
-  }, [jurisdiction.slug, contentVersion]);
+    refreshErrorCount();
+  }, [jurisdiction.slug, contentVersion, autostart, initialTopic, initialMode]);
 
   useEffect(() => {
     if (!availableCounts.includes(count)) {
@@ -134,12 +231,6 @@ export default function QuizApp(props: QuizAppProps) {
   const sessionRef = useRef(session);
   sessionRef.current = session;
 
-  useEffect(() => {
-    if (phase === 'active' && questionHeadingRef.current) {
-      questionHeadingRef.current.focus();
-    }
-  }, [phase, session?.currentIndex]);
-
   const persist = (next: PracticeSession) => {
     setSession(next);
     const saved = saveSession(next);
@@ -149,6 +240,141 @@ export default function QuizApp(props: QuizAppProps) {
       );
     }
   };
+
+  const persistMisses = (finished: PracticeSession, summary: AttemptResult) => {
+    const missedIds = [...summary.missedQuestionIds, ...summary.unansweredQuestionIds];
+    if (missedIds.length === 0) {
+      refreshErrorCount();
+      return;
+    }
+    const queue = loadErrorQueue();
+    if (!queue.ok) return;
+    const misses = missedIds.map((questionId) => {
+      const q = finished.questions.find((item) => item.id === questionId);
+      return {
+        questionId,
+        bankId: finished.bankId,
+        jurisdictionId: finished.jurisdictionId,
+        jurisdictionSlug: finished.jurisdictionSlug,
+        topic: q?.topic ?? 'sin-tema',
+      };
+    });
+    const next = upsertMissedQuestions(queue.value, misses);
+    saveErrorQueue(next);
+    setErrorQueueCount(next.items.length);
+  };
+
+  const finish = (force = false, timedOut = false) => {
+    const currentSession = sessionRef.current;
+    if (!currentSession || finishingRef.current) return;
+    const unanswered = currentSession.questionIds.filter(
+      (id) => currentSession.answers[id] == null,
+    );
+    if (!force && !timedOut && unanswered.length > 0) {
+      const ok = window.confirm(
+        `Tenés ${unanswered.length} pregunta${unanswered.length === 1 ? '' : 's'} sin responder. ¿Terminás igual? Las sin responder cuentan como no acertadas.`,
+      );
+      if (!ok) return;
+    }
+    finishingRef.current = true;
+    const finished: PracticeSession = {
+      ...currentSession,
+      status: 'finished',
+      finishedAt: new Date().toISOString(),
+      timedOut,
+    };
+    persist(finished);
+    const summary = resultFromSession(finished);
+    persistMisses(finished, summary);
+    appendHistory({
+      attemptId: finished.attemptId,
+      bankId: finished.bankId,
+      jurisdictionLabel: finished.jurisdictionLabel,
+      mode: finished.mode,
+      questionCount: finished.questionCount,
+      correctCount: summary.correct,
+      unansweredCount: summary.unanswered,
+      percentage: summary.percentage,
+      finishedAt: finished.finishedAt!,
+    });
+    const hist = loadHistory();
+    if (hist.ok) setHistory(hist.value);
+    setPhase('results');
+    setRemainingSeconds(null);
+    const outcomeText =
+      summary.outcome === 'pass'
+        ? 'Resultado: alcanzaste el umbral verificado.'
+        : summary.outcome === 'fail'
+          ? 'Resultado: no alcanzaste el umbral verificado.'
+          : '';
+    setAnnounce(
+      `${timedOut ? 'Se acabó el tiempo. ' : ''}Finalizado. ${summary.correct} de ${summary.total} correctas (${summary.percentage}%). ${outcomeText}`,
+    );
+    finishingRef.current = false;
+  };
+
+  const startNew = (override?: {
+    mode?: PracticeModeId;
+    count?: number;
+    topic?: string | null;
+  }) => {
+    if (!questions?.length) return;
+    const nextMode = override?.mode ?? mode;
+    const nextTopic = override?.topic !== undefined ? override.topic : topic;
+    const nextCount =
+      override?.count ??
+      (nextMode === 'simulacro' && simulacroConfig
+        ? simulacroConfig.questionCount
+        : nextTopic
+          ? questions.filter((q) => q.topic === nextTopic).length
+          : count);
+
+    const next = createPracticeSession({
+      questions,
+      jurisdiction,
+      mode: nextMode,
+      questionCount: nextCount,
+      contentVersion,
+      practiceModes,
+      topicFilter: nextTopic,
+      simulacro: nextMode === 'simulacro' ? simulacroConfig : null,
+    });
+    clearSession(jurisdiction.slug);
+    finishingRef.current = false;
+    persist(next);
+    setSelected(null);
+    setPhase('active');
+    setMode(nextMode);
+    setTopic(nextTopic);
+    setCount(next.questionCount);
+    setAnnounce(
+      nextMode === 'simulacro'
+        ? 'Simulacro iniciado. Las respuestas no se corrigen hasta el final.'
+        : 'Práctica iniciada.',
+    );
+  };
+
+  useEffect(() => {
+    if (!autostart || didAutostart.current || !questions?.length) return;
+    didAutostart.current = true;
+    startNew({
+      mode: initialMode,
+      topic: initialTopic,
+      count:
+        initialMode === 'simulacro' && simulacroConfig
+          ? simulacroConfig.questionCount
+          : initialTopic
+            ? questions.filter((q) => q.topic === initialTopic).length
+            : count,
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- autostart once questions are ready
+  }, [autostart, questions]);
+
+  useEffect(() => {
+    if (phase === 'active' && questionHeadingRef.current) {
+      questionHeadingRef.current.focus();
+    }
+  }, [phase, session?.currentIndex]);
 
   const goTo = (index: number) => {
     const currentSession = sessionRef.current;
@@ -182,25 +408,36 @@ export default function QuizApp(props: QuizAppProps) {
     return () => window.removeEventListener('keydown', onKey);
   }, [phase]);
 
-  const startNew = () => {
-    if (!questions?.length) return;
-    const next = createPracticeSession({
-      questions,
-      jurisdiction,
-      mode,
-      questionCount: count,
-      contentVersion,
-      practiceModes,
-    });
-    clearSession(jurisdiction.slug);
-    persist(next);
-    setSelected(null);
-    setPhase('active');
-    setAnnounce('Práctica iniciada.');
-  };
+  useEffect(() => {
+    if (phase !== 'active' || !session?.deadlineAt) {
+      setRemainingSeconds(null);
+      return;
+    }
+    const tick = () => {
+      const left = Math.max(
+        0,
+        Math.ceil((Date.parse(session.deadlineAt!) - Date.now()) / 1000),
+      );
+      setRemainingSeconds(left);
+      if (left === 0) {
+        finish(true, true);
+      }
+    };
+    tick();
+    const id = window.setInterval(tick, 1000);
+    return () => window.clearInterval(id);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- finish closes over latest via refs
+  }, [phase, session?.deadlineAt, session?.attemptId]);
+
+  useEffect(() => {
+    if (remainingSeconds == null) return;
+    if (remainingSeconds === 60) setTimerAnnounce('Queda 1 minuto.');
+    if (remainingSeconds === 10) setTimerAnnounce('Quedan 10 segundos.');
+  }, [remainingSeconds]);
 
   const current = session?.questions[session.currentIndex];
   const isLearn = session?.feedback === 'immediate';
+  const isSimulacro = session?.mode === 'simulacro';
   const learnSubmitted = current
     ? Boolean(session?.submittedLearn[current.id])
     : false;
@@ -227,45 +464,18 @@ export default function QuizApp(props: QuizAppProps) {
     persist(next);
   };
 
-  const finish = (force = false) => {
-    if (!session) return;
-    const unanswered = session.questionIds.filter((id) => session.answers[id] == null);
-    if (!force && unanswered.length > 0) {
-      const ok = window.confirm(
-        `Tenés ${unanswered.length} pregunta${unanswered.length === 1 ? '' : 's'} sin responder. ¿Terminás igual? Las sin responder cuentan como no acertadas.`,
-      );
-      if (!ok) return;
-    }
-    const finished: PracticeSession = {
-      ...session,
-      status: 'finished',
-      finishedAt: new Date().toISOString(),
-    };
-    persist(finished);
-    const summary = scoreFromSession(finished);
-    appendHistory({
-      attemptId: finished.attemptId,
-      bankId: finished.bankId,
-      jurisdictionLabel: finished.jurisdictionLabel,
-      mode: finished.mode,
-      questionCount: finished.questionCount,
-      correctCount: summary.correct,
-      unansweredCount: summary.unanswered,
-      percentage: summary.percentage,
-      finishedAt: finished.finishedAt!,
-    });
-    const hist = loadHistory();
-    if (hist.ok) setHistory(hist.value);
-    setPhase('results');
-    setAnnounce(
-      `Práctica finalizada. ${summary.correct} de ${summary.total} correctas (${summary.percentage}%).`,
-    );
-  };
-
   const resetAttempt = () => {
     clearSession(jurisdiction.slug);
     setSession(null);
     setSelected(null);
+    finishingRef.current = false;
+    if (autostart) {
+      startNew({
+        mode: initialMode,
+        topic: initialTopic,
+      });
+      return;
+    }
     setPhase('setup');
     setAnnounce('Listo para un nuevo intento.');
   };
@@ -276,9 +486,16 @@ export default function QuizApp(props: QuizAppProps) {
   };
 
   const summary = useMemo(
-    () => (session && phase === 'results' ? scoreFromSession(session) : null),
+    () => (session && phase === 'results' ? resultFromSession(session) : null),
     [session, phase],
   );
+
+  const confirmFinishEarly = () => {
+    const ok = window.confirm(
+      '¿Terminás el simulacro ahora? Las preguntas sin responder cuentan como no acertadas.',
+    );
+    if (ok) finish(true, false);
+  };
 
   return (
     <div className="quiz-app">
@@ -288,9 +505,20 @@ export default function QuizApp(props: QuizAppProps) {
         {jurisdiction.contextLabel ? <span>{jurisdiction.contextLabel}</span> : null}
         {session && (
           <span>
-            {(practiceModes.find((m) => m.id === session.mode)?.label ??
-              (session.mode === 'learn' ? 'Aprender' : 'Práctica'))}{' '}
+            {(session.simulacroLabel ??
+              practiceModes.find((m) => m.id === session.mode)?.label ??
+              (session.mode === 'learn'
+                ? 'Aprender'
+                : session.mode === 'simulacro'
+                  ? 'Simulacro'
+                  : 'Práctica'))}{' '}
             · {session.questionCount} preguntas
+            {session.topicFilter ? ` · ${topicLabel(session.topicFilter)}` : ''}
+          </span>
+        )}
+        {remainingSeconds != null && (
+          <span className="quiz-timer" aria-hidden="true">
+            Tiempo {formatTimer(remainingSeconds)}
           </span>
         )}
       </div>
@@ -298,6 +526,9 @@ export default function QuizApp(props: QuizAppProps) {
       {storageMessage && <p className="storage-note">{storageMessage}</p>}
       <p className="sr-only" aria-live="polite">
         {announce}
+      </p>
+      <p className="sr-only" aria-live="polite">
+        {timerAnnounce}
       </p>
 
       {phase === 'setup' && (
@@ -318,52 +549,131 @@ export default function QuizApp(props: QuizAppProps) {
 
           <label id="mode-label">Modalidad</label>
           <div className="mode-grid" role="group" aria-labelledby="mode-label">
-            {practiceModes.map((item) => (
+            {modesForUi.map((item) => (
               <button
                 key={item.id}
                 type="button"
                 className="quiz-choice"
                 aria-pressed={mode === item.id}
-                onClick={() => setMode(item.id)}
+                onClick={() => {
+                  setMode(item.id);
+                  if (item.id === 'simulacro') setTopic(null);
+                }}
               >
                 {item.label}
               </button>
             ))}
           </div>
           <p className="muted" style={{ marginTop: '-0.35rem', marginBottom: '1rem' }}>
-            {mode === 'learn'
-              ? 'Sin tiempo. Corrección y explicación después de cada respuesta.'
-              : 'Sin tiempo. Corrección al final. Es práctica, no un examen oficial.'}
+            {modeHelp(mode, simulacroConfig)}
           </p>
 
-          <label id="count-label">Cantidad</label>
-          <div className="count-grid" role="group" aria-labelledby="count-label">
-            {availableCounts.map((n) => (
-              <button
-                key={n}
-                type="button"
-                className="quiz-choice"
-                aria-pressed={count === n}
-                onClick={() => setCount(n)}
-              >
-                {n} preguntas
-                {questions && n === questions.length ? ' (todas)' : ''}
-              </button>
-            ))}
-          </div>
+          {mode !== 'simulacro' && (
+            <>
+              <label id="topic-label">Tema (opcional)</label>
+              <div className="count-grid" role="group" aria-labelledby="topic-label">
+                <button
+                  type="button"
+                  className="quiz-choice"
+                  aria-pressed={topic == null}
+                  onClick={() => setTopic(null)}
+                >
+                  Todos los temas
+                </button>
+                {topicOptions.map((item) => (
+                  <button
+                    key={item}
+                    type="button"
+                    className="quiz-choice"
+                    aria-pressed={topic === item}
+                    onClick={() => setTopic(item)}
+                  >
+                    {topicLabel(item)}
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
+
+          {mode !== 'simulacro' && !topic && (
+            <>
+              <label id="count-label">Cantidad</label>
+              <div className="count-grid" role="group" aria-labelledby="count-label">
+                {availableCounts.map((n) => (
+                  <button
+                    key={n}
+                    type="button"
+                    className="quiz-choice"
+                    aria-pressed={count === n}
+                    onClick={() => setCount(n)}
+                  >
+                    {n} preguntas
+                    {questions && n === questions.length ? ' (todas)' : ''}
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
+
+          {mode === 'simulacro' && simulacroConfig && (
+            <div className="simulacro-brief">
+              <p className="muted" style={{ marginBottom: '0.5rem' }}>
+                {simulacroConfig.questionCount} preguntas
+                {simulacroConfig.timeLimitSeconds != null
+                  ? ` · ${Math.round(simulacroConfig.timeLimitSeconds / 60)} min${simulacroConfig.timerIsOfficial ? '' : ' (timer de práctica, no oficial)'}`
+                  : ' · sin cronómetro (no hay tiempo oficial publicado)'}
+                {simulacroConfig.usesOfficialThreshold
+                  ? ` · umbral ${simulacroConfig.passMark}/${simulacroConfig.questionCount}`
+                  : ' · sin umbral oficial'}
+              </p>
+              {simulacroConfig.passMarkText && (
+                <p className="muted" style={{ fontSize: '0.92rem' }}>
+                  {simulacroConfig.passMarkText}
+                </p>
+              )}
+              {simulacroConfig.eliminatoryNote && (
+                <p className="storage-note" style={{ marginTop: '0.75rem' }}>
+                  {simulacroConfig.eliminatoryNote}
+                </p>
+              )}
+              {simulacroConfig.sources.length > 0 && (
+                <ul className="source-list" style={{ marginTop: '0.75rem' }}>
+                  {simulacroConfig.sources.map((source) => (
+                    <li key={`${source.url}-${source.title}`}>
+                      <a href={source.url} rel="noopener noreferrer" target="_blank">
+                        {source.title}
+                      </a>
+                      {source.locator ? (
+                        <span className="muted"> ({source.locator})</span>
+                      ) : null}
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          )}
 
           <div className="btn-row">
             <button
               type="button"
               className="btn btn--primary"
-              onClick={startNew}
+              onClick={() => startNew()}
               disabled={!questions?.length}
             >
-              {questions ? 'Empezar a practicar' : 'Cargando…'}
+              {!questions
+                ? 'Cargando…'
+                : mode === 'simulacro'
+                  ? 'Empezar simulacro'
+                  : 'Empezar a practicar'}
             </button>
             <a className="btn btn--secondary" href={`/test-de-conducir/${jurisdiction.slug}/`}>
               Estudiar las preguntas
             </a>
+            {errorQueueCount > 0 && (
+              <a className="btn btn--secondary" href="/repaso/">
+                Repasar mis errores ({errorQueueCount})
+              </a>
+            )}
           </div>
 
           {history.length > 0 && (
@@ -388,13 +698,38 @@ export default function QuizApp(props: QuizAppProps) {
         </section>
       )}
 
+      {phase === 'active' && !session && (
+        <section className="card quiz-setup" aria-labelledby={headingId}>
+          <h1 id={headingId} style={{ maxWidth: 'none', fontSize: '1.6rem' }}>
+            {questionsError ? 'No se pudo iniciar' : 'Preparando práctica…'}
+          </h1>
+          {questionsError ? (
+            <p className="storage-note">{questionsError}</p>
+          ) : (
+            <p className="muted" role="status">
+              Cargando preguntas…
+            </p>
+          )}
+        </section>
+      )}
+
       {phase === 'active' && session && current && (
         <section className="card quiz-card" aria-labelledby={headingId}>
           <div className="quiz-progress">
-            <p className="muted" style={{ margin: '0 0 0.4rem' }}>
-              Pregunta {session.currentIndex + 1} de {session.questionCount} ·{' '}
-              {topicLabel(current.topic)}
-            </p>
+            <div className="quiz-progress__row">
+              <p className="muted" style={{ margin: '0 0 0.4rem' }}>
+                Pregunta {session.currentIndex + 1} de {session.questionCount} ·{' '}
+                {topicLabel(current.topic)}
+              </p>
+              {remainingSeconds != null && (
+                <p
+                  className={`quiz-timer-badge${remainingSeconds <= 60 ? ' quiz-timer-badge--warn' : ''}`}
+                  aria-hidden="true"
+                >
+                  {formatTimer(remainingSeconds)}
+                </p>
+              )}
+            </div>
             <div
               className="quiz-progress__bar"
               role="progressbar"
@@ -411,6 +746,31 @@ export default function QuizApp(props: QuizAppProps) {
               />
             </div>
           </div>
+
+          {isSimulacro && (
+            <div style={{ marginBottom: '0.75rem' }}>
+              <p className="muted" style={{ fontSize: '0.92rem', margin: '0 0 0.35rem' }}>
+                Durante el simulacro no mostramos si acertaste. Podés terminar antes cuando quieras.
+                {session.usesOfficialThreshold
+                  ? ` Umbral: ${session.passMark}/${session.questionCount}${session.passPercent ? ` (${session.passPercent}%)` : ''}.`
+                  : ' Sin umbral oficial.'}
+                {session.timeLimitSeconds == null
+                  ? ' Sin cronómetro oficial.'
+                  : session.timerIsOfficial
+                    ? ''
+                    : ' El timer es de práctica (no oficial).'}
+              </p>
+              {session.examSources[0] && (
+                <p className="muted" style={{ fontSize: '0.85rem', margin: 0 }}>
+                  Formato según{' '}
+                  <a href={session.examSources[0].url} rel="noopener noreferrer" target="_blank">
+                    {session.examSources[0].title}
+                  </a>
+                  .
+                </p>
+              )}
+            </div>
+          )}
 
           <h2 id={headingId} tabIndex={-1} ref={questionHeadingRef}>
             {current.prompt}
@@ -547,8 +907,12 @@ export default function QuizApp(props: QuizAppProps) {
             )}
 
             {!isLearn && (
-              <button type="button" className="btn btn--secondary" onClick={() => finish(false)}>
-                Terminar práctica
+              <button
+                type="button"
+                className="btn btn--secondary"
+                onClick={() => (isSimulacro ? confirmFinishEarly() : finish(false))}
+              >
+                {isSimulacro ? 'Terminar simulacro' : 'Terminar práctica'}
               </button>
             )}
           </div>
@@ -565,13 +929,66 @@ export default function QuizApp(props: QuizAppProps) {
       {phase === 'results' && session && summary && (
         <section className="card results-summary" aria-labelledby={headingId}>
           <h1 id={headingId} style={{ maxWidth: 'none', fontSize: '1.6rem' }}>
-            Resultado de la práctica
+            {isSimulacro ? 'Resultado del simulacro' : 'Resultado de la práctica'}
           </h1>
           <IndependenceNote />
-          <p className="muted">
-            Esto es un ejercicio de repaso, no un veredicto de examen oficial. No usamos un umbral de
-            “aprobado”.
-          </p>
+
+          {summary.outcome === 'pass' && (
+            <p className="result-banner result-banner--pass" role="status">
+              Alcanzaste el umbral verificado ({summary.correct} ≥ {summary.passMark}
+              {session.passPercent ? ` · ${session.passPercent}%` : ''}).
+              {!session.claimsFullOfficialEquivalence
+                ? ' Ojo: no equivale al veredicto oficial completo.'
+                : ''}
+            </p>
+          )}
+          {summary.outcome === 'fail' && (
+            <p className="result-banner result-banner--fail" role="status">
+              No alcanzaste el umbral verificado ({summary.correct} de {summary.passMark}{' '}
+              necesarias
+              {session.passPercent ? `, ${session.passPercent}%` : ''}).
+            </p>
+          )}
+          {summary.outcome === 'none' && (
+            <p className="muted">
+              {session.timedOut ? 'Se acabó el tiempo. ' : ''}
+              Esto es un ejercicio de repaso
+              {isSimulacro ? ' cronometrado' : ''}. No usamos un umbral de “aprobado” porque el
+              formato oficial aún no está verificado para este banco.
+            </p>
+          )}
+          {session.passMarkText && summary.outcome !== 'none' && (
+            <p className="muted" style={{ fontSize: '0.92rem' }}>
+              {session.passMarkText}
+            </p>
+          )}
+          {summary.failedEliminatoryIds.length > 0 && (
+            <p className="result-banner result-banner--fail" role="status">
+              Fallaste {summary.failedEliminatoryIds.length} pregunta
+              {summary.failedEliminatoryIds.length === 1 ? '' : 's'} eliminatoria
+              {summary.failedEliminatoryIds.length === 1 ? '' : 's'}. Con la regla
+              oficial, eso alcanza para desaprobar aunque el puntaje numérico sea alto.
+            </p>
+          )}
+          {session.eliminatoryNote && (
+            <p className="storage-note">{session.eliminatoryNote}</p>
+          )}
+          {session.examSources.length > 0 && (
+            <div style={{ marginTop: '0.75rem' }}>
+              <h2 style={{ fontSize: '1.05rem' }}>Fuente del formato</h2>
+              <ul className="source-list">
+                {session.examSources.map((source) => (
+                  <li key={`${source.url}-${source.title}`}>
+                    <a href={source.url} rel="noopener noreferrer" target="_blank">
+                      {source.title}
+                    </a>
+                    {source.locator ? <span className="muted"> ({source.locator})</span> : null}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
           <dl>
             <dt>Aciertos</dt>
             <dd>
@@ -589,50 +1006,90 @@ export default function QuizApp(props: QuizAppProps) {
             )}
           </dl>
 
-          {(summary.missedQuestionIds.length > 0 ||
-            summary.unansweredQuestionIds.length > 0) && (
+          {summary.topicPerformance.length > 0 && (
             <div style={{ marginTop: '1.25rem' }}>
-              <h2 style={{ fontSize: '1.1rem' }}>Repaso</h2>
-              <ul className="review-list">
-                {[...summary.missedQuestionIds, ...summary.unansweredQuestionIds].map((id) => {
-                  const q = session.questions.find((item) => item.id === id);
-                  if (!q) return null;
-                  const answered = session.answers[id];
-                  const unanswered = answered == null;
-                  return (
-                    <li key={id} className="card" style={{ boxShadow: 'none' }}>
-                      <p className="muted" style={{ margin: '0 0 0.35rem', fontSize: '0.85rem' }}>
-                        {unanswered ? 'Sin responder' : 'Incorrecta'} · {topicLabel(q.topic)}
-                      </p>
-                      <p style={{ margin: '0 0 0.5rem', fontWeight: 600 }}>{q.prompt}</p>
-                      <p>
-                        <strong>Correcta:</strong>{' '}
-                        {q.options.find((o) => o.id === q.correctOptionId)?.text}
-                      </p>
-                      <p>{q.explanation}</p>
-                      <ul className="source-list">
-                        {q.sources.map((source) => (
-                          <li key={`${source.sourceId}-${source.locator}`}>
-                            <a href={source.url} rel="noopener noreferrer" target="_blank">
-                              {source.title}
-                            </a>{' '}
-                            <span className="muted">({source.locator})</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </li>
-                  );
-                })}
+              <h2 style={{ fontSize: '1.1rem' }}>Desempeño por tema</h2>
+              <ul className="topic-perf-list">
+                {summary.topicPerformance.map((row) => (
+                  <li key={row.topic}>
+                    <strong>{topicLabel(row.topic)}</strong>:{' '}
+                    {row.correct}/{row.total} correctas
+                    {row.unanswered > 0 ? ` · ${row.unanswered} sin responder` : ''}
+                  </li>
+                ))}
               </ul>
             </div>
           )}
+
+          <div style={{ marginTop: '1.25rem' }}>
+            <h2 style={{ fontSize: '1.1rem' }}>Detalle por pregunta</h2>
+            <ul className="review-list">
+              {session.questionIds.map((id, index) => {
+                const q = session.questions.find((item) => item.id === id);
+                if (!q) return null;
+                const answered = session.answers[id];
+                const unanswered = answered == null;
+                const correct = !unanswered && gradeAnswer(answered, q.correctOptionId);
+                return (
+                  <li key={id} className="card" style={{ boxShadow: 'none' }}>
+                    <p className="muted" style={{ margin: '0 0 0.35rem', fontSize: '0.85rem' }}>
+                      #{index + 1} ·{' '}
+                      {unanswered ? 'Sin responder' : correct ? 'Correcta' : 'Incorrecta'} ·{' '}
+                      {topicLabel(q.topic)}
+                    </p>
+                    <p style={{ margin: '0 0 0.5rem', fontWeight: 600 }}>{q.prompt}</p>
+                    {!correct && (
+                      <>
+                        <p>
+                          <strong>Correcta:</strong>{' '}
+                          {q.options.find((o) => o.id === q.correctOptionId)?.text}
+                        </p>
+                        <p>{q.explanation}</p>
+                        <ul className="source-list">
+                          {q.sources.map((source) => (
+                            <li key={`${source.sourceId}-${source.locator}`}>
+                              <a href={source.url} rel="noopener noreferrer" target="_blank">
+                                {source.title}
+                              </a>{' '}
+                              <span className="muted">({source.locator})</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </>
+                    )}
+                    {correct && (
+                      <p className="muted" style={{ margin: 0 }}>
+                        Respuesta correcta.
+                      </p>
+                    )}
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
 
           <div className="btn-row" style={{ marginTop: '1.25rem' }}>
             <button type="button" className="btn btn--primary" onClick={resetAttempt}>
               Nuevo intento
             </button>
+            {errorQueueCount > 0 && (
+              <a className="btn btn--secondary" href="/repaso/">
+                Repasar mis errores ({errorQueueCount})
+              </a>
+            )}
+            {session.topicFilter && (
+              <a
+                className="btn btn--secondary"
+                href={`/practicar/${jurisdiction.slug}/tema/${topicSlug(session.topicFilter)}/`}
+              >
+                Seguir con este tema
+              </a>
+            )}
             <a className="btn btn--secondary" href={`/test-de-conducir/${jurisdiction.slug}/`}>
               Estudiar las preguntas
+            </a>
+            <a className="btn btn--ghost" href={`/simulacro/${jurisdiction.slug}/`}>
+              Ir al simulacro
             </a>
           </div>
         </section>

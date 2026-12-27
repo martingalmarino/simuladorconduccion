@@ -62,5 +62,15 @@
     "type": "legislation",
     "jurisdictionId": "ar-nacional",
     "accessedAt": "2026-10-21"
+  },
+  {
+    "id": "ar-anexo-l-decreto-196-2025",
+    "title": "Decreto 779/1995: Anexo L, texto actualizado según Decreto 196/2025",
+    "publisher": "InfoLEG / Argentina.gob.ar: Normativa",
+    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/30000-34999/30389/texactdto779-1995-anexoL.htm",
+    "type": "legislation",
+    "jurisdictionId": "ar-nacional",
+    "accessedAt": "2026-12-27",
+    "usage": "Anexo L vigente sustituido por el Decreto 196/2025. Decreto: https://www.argentina.gob.ar/normativa/nacional/decreto-196-2025-410682/texto"
   }
 ]

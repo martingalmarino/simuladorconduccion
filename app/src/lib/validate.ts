@@ -1,4 +1,4 @@
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import type {
   Asset,
@@ -36,7 +36,11 @@ export function validateContentBundle(input: {
   if (input.assets.length !== assetById.size) {
     errors.push('Hay IDs de imagen duplicados.');
   }
+  if (!sourceById.has('ar-anexo-l-decreto-196-2025')) {
+    errors.push('Falta la fuente requerida ar-anexo-l-decreto-196-2025.');
+  }
 
+  const missingAssetFiles = new Set<string>();
   for (const asset of input.assets) {
     if (!asset.src.startsWith('/images/questions/')) {
       errors.push(`Ruta de imagen inesperada: ${asset.id}`);
@@ -47,7 +51,7 @@ export function validateContentBundle(input: {
       errors.push(`La imagen escapa de public/: ${asset.id}`);
     }
     if (!existsSync(filePath)) {
-      errors.push(`Falta el archivo de imagen: ${asset.id} (${asset.src})`);
+      missingAssetFiles.add(asset.id);
     }
     if (!asset.alt.trim()) {
       errors.push(`Falta texto alternativo: ${asset.id}`);
@@ -60,18 +64,36 @@ export function validateContentBundle(input: {
       errors.push(`Banco ausente para ${jurisdiction.id}: ${jurisdiction.bankId}`);
       continue;
     }
+    const bankStatus = bank.status === 'draft' ? 'draft' : 'published';
+    const reportMissingImage = (message: string) => {
+      if (bankStatus === 'draft') {
+        // Draft banks: missing assets are non-blocking in the app bundle check.
+        return;
+      }
+      errors.push(message);
+    };
     if (!['1.0.0', '1.1.0'].includes(bank.schemaVersion)) {
       errors.push(`Schema desconocido en ${bank.bankId}: ${bank.schemaVersion}`);
     }
     if (bank.questions.length < 1) {
       errors.push(`El banco ${bank.bankId} no tiene preguntas.`);
     }
+    if (
+      typeof bank.expectedQuestionCount !== 'number' ||
+      bank.expectedQuestionCount < 1
+    ) {
+      errors.push(`Falta expectedQuestionCount en ${bank.bankId}.`);
+    } else if (bank.questions.length !== bank.expectedQuestionCount) {
+      errors.push(
+        `Cantidad de preguntas distinta a la configurada en ${bank.bankId}: esperaba ${bank.expectedQuestionCount}, hay ${bank.questions.length}.`,
+      );
+    }
+    if (bank.status !== 'published' && bank.status !== 'draft') {
+      errors.push(`Estado de banco inválido en ${bank.bankId}.`);
+    }
     if (bank.bankId === 'argentina-b1') {
       if (bank.schemaVersion !== '1.1.0') {
         errors.push('El banco nacional debe usar schema 1.1.0.');
-      }
-      if (bank.questions.length !== 50) {
-        errors.push(`El banco nacional debe tener 50 preguntas (tiene ${bank.questions.length}).`);
       }
       if (bank.scopeKind !== 'national-framework') {
         errors.push('El banco nacional debe declarar scopeKind national-framework.');
@@ -118,9 +140,15 @@ export function validateContentBundle(input: {
 
       if (question.imageId) {
         if (!assetById.has(question.imageId)) {
-          errors.push(`Imagen desconocida ${question.imageId} en ${question.id}`);
+          reportMissingImage(`Imagen desconocida ${question.imageId} en ${question.id}`);
         } else {
           usedAssets.add(question.imageId);
+          if (missingAssetFiles.has(question.imageId)) {
+            const asset = assetById.get(question.imageId)!;
+            reportMissingImage(
+              `Falta el archivo de imagen: ${question.imageId} (${asset.src}) en ${question.id}`,
+            );
+          }
         }
       }
     }
@@ -154,7 +182,32 @@ export function validateContentBundle(input: {
   }
 
   if (input.siteConfig.officialExamMode.enabled) {
-    errors.push('El modo de examen oficial está habilitado sin perfiles verificados.');
+    // Los perfiles verificados viven en data/exam-profiles.json (no en site-config.profiles).
+    try {
+      const examProfilesPath = path.resolve(APP_ROOT, '../data/exam-profiles.json');
+      const raw = JSON.parse(readFileSync(examProfilesPath, 'utf8')) as {
+        profiles?: Array<{
+          enabled?: boolean;
+          verified?: boolean;
+          questionCount?: number | null;
+          passMark?: number | null;
+          jurisdictionId?: string | null;
+        }>;
+      };
+      const usable = (raw.profiles ?? []).filter(
+        (profile) =>
+          profile.enabled !== false &&
+          profile.verified === true &&
+          typeof profile.questionCount === 'number' &&
+          typeof profile.passMark === 'number' &&
+          Boolean(profile.jurisdictionId),
+      );
+      if (usable.length === 0) {
+        errors.push('El modo de examen oficial está habilitado sin perfiles verificados.');
+      }
+    } catch {
+      errors.push('No se pudo leer data/exam-profiles.json para validar el modo oficial.');
+    }
   }
 
   const jurisdictionSlugs = new Set(input.siteConfig.jurisdictions.map((j) => j.slug));

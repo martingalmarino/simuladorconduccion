@@ -13,6 +13,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "validate:data": "python3 ../scripts/validate_data.py",
+    "validate:data:test": "python3 ../scripts/test_validate_data.py",
     "check:production": "node ./scripts/check-production.mjs"
   },
   "dependencies": {

@@ -4,7 +4,7 @@ export type ScopeKind = 'local' | 'national-framework';
 
 export type LicenseClass = 'B1';
 
-export type PracticeModeId = 'learn' | 'practice';
+export type PracticeModeId = 'learn' | 'practice' | 'simulacro';
 
 export type FeedbackTiming = 'immediate' | 'at-end';
 
@@ -24,6 +24,7 @@ export interface Question {
   licenseClasses: LicenseClass[];
   topic: string;
   prompt: string;
+  /** Cantidad variable por pregunta (CABA/PBA research: 2–4). No asumir un fijo. */
   options: AnswerOption[];
   correctOptionId: string;
   explanation: string;
@@ -37,13 +38,21 @@ export interface Question {
   version: number;
   scopeKind?: ScopeKind;
   scopeNote?: string;
+  /** Solo si el banco lo marca (p. ej. PBA). No inventar. */
+  eliminatoria?: boolean;
+  /** Bloque de composición (p. ej. provincial / municipal-rosario). */
+  blockId?: string | null;
 }
+
+export type BankPublicationStatus = 'published' | 'draft';
 
 export interface QuestionBank {
   schemaVersion: string;
   bankId: string;
   title: string;
   coverage: string;
+  expectedQuestionCount: number;
+  status: BankPublicationStatus;
   questions: Question[];
   scopeKind?: ScopeKind;
   scopeNote?: string;
@@ -161,12 +170,14 @@ export interface SessionQuestion {
   sourceCheckedAt: string;
   version: number;
   scopeNote?: string | null;
+  eliminatoria?: boolean;
+  blockId?: string | null;
 }
 
 export type SessionAnswerMap = Record<string, string | null>;
 
 export interface PracticeSession {
-  schemaVersion: 1;
+  schemaVersion: 2;
   contentVersion: string;
   attemptId: string;
   bankId: string;
@@ -185,6 +196,30 @@ export interface PracticeSession {
   startedAt: string;
   finishedAt: string | null;
   status: 'active' | 'finished';
+  /** Tema fijo cuando la sesión es práctica por tema. */
+  topicFilter: string | null;
+  /** Límite de tiempo en segundos; null = sin cronómetro. */
+  timeLimitSeconds: number | null;
+  /** Instantánea ISO en la que vence el intento (solo si hay timeLimitSeconds). */
+  deadlineAt: string | null;
+  timedOut: boolean;
+  /** Snapshot del perfil de simulacro al iniciar. */
+  examProfileId: string | null;
+  usesOfficialThreshold: boolean;
+  passMark: number | null;
+  passPercent: number | null;
+  passMarkText: string | null;
+  simulacroLabel: string | null;
+  claimsFullOfficialEquivalence: boolean;
+  eliminatoryNote: string | null;
+  eliminatoriaRule: 'all_must_be_correct' | null;
+  timerIsOfficial: boolean;
+  examSources: Array<{
+    title: string;
+    url: string;
+    locator?: string;
+    accessedAt?: string;
+  }>;
 }
 
 export interface PracticeHistoryEntry {

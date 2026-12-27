@@ -83,7 +83,10 @@ export function getSiteConfig(): SiteConfig {
 }
 
 export function getSources(): Source[] {
-  return loadBundle().sources;
+  const { sources, siteConfig } = loadBundle();
+  const activeJurisdictionIds = new Set(siteConfig.jurisdictions.map((j) => j.id));
+  // No publicar fuentes de jurisdicciones archivadas (p. ej. Córdoba → guiadelconductor.ar).
+  return sources.filter((source) => activeJurisdictionIds.has(source.jurisdictionId));
 }
 
 export function getAssets(): Asset[] {
@@ -195,6 +198,8 @@ export function prepareQuestionsForClient(questions: Question[]) {
     sourceCheckedAt: question.sourceCheckedAt,
     version: question.version,
     scopeNote: question.scopeNote ?? null,
+    eliminatoria: question.eliminatoria === true,
+    blockId: question.blockId ?? null,
   }));
 }
 
@@ -213,4 +218,17 @@ export function groupQuestionsByTopic(questions: Question[]): {
     map.set(q.topic, list);
   }
   return [...map.entries()].map(([topic, list]) => ({ topic, questions: list }));
+}
+
+export function getAllPreparedQuestionsForClient() {
+  const config = getSiteConfig();
+  return config.jurisdictions.flatMap((jurisdiction) => {
+    const prepared = prepareQuestionsForClient(getBank(jurisdiction.bankId).questions);
+    return prepared.map((question) => ({
+      ...question,
+      bankId: jurisdiction.bankId,
+      jurisdictionLabel: jurisdiction.label,
+      jurisdictionSlug: jurisdiction.slug,
+    }));
+  });
 }

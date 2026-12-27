@@ -5,14 +5,22 @@ import QuizApp from '../../../components/quiz/QuizApp';
 import {
   getContentVersion,
   getPracticeModesForJurisdiction,
+  getQuestionsForSlug,
+  getSiteConfig,
   requireJurisdiction,
 } from '../../../lib/content';
+import { resolveSimulacroConfig } from '../../../lib/examProfiles';
 
 const slug = 'argentina';
 const jurisdiction = requireJurisdiction(slug);
+const config = getSiteConfig();
 const questionsUrl = `/data/practice/${slug}.json`;
+const bankSize = getQuestionsForSlug(slug).length;
 const contentVersion = getContentVersion();
 const practiceModes = getPracticeModesForJurisdiction(jurisdiction);
+const simulacroConfig = resolveSimulacroConfig(jurisdiction.id, bankSize, {
+  officialExamModeEnabled: config.officialExamMode.enabled,
+});
 const notice =
   jurisdiction.notice ??
   'Práctica independiente sobre el marco nacional. No es un examen oficial ni reemplaza la preparación específica de tu jurisdicción.';
@@ -39,5 +47,6 @@ const notice =
     practiceModes={practiceModes}
     contentVersion={contentVersion}
     notice={notice}
+    simulacroConfig={simulacroConfig}
   />
 </Layout>

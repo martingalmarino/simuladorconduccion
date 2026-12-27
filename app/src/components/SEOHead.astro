@@ -13,7 +13,10 @@ interface Props {
 }
 
 const { title, description, pathname, noindex = false, exactTitle = false, jsonLd } = Astro.props;
-const showAds = !pathname.startsWith('/practicar/');
+const showAds =
+  !pathname.startsWith('/practicar/') &&
+  !pathname.startsWith('/simulacro/') &&
+  !pathname.startsWith('/repaso/');
 const runtime = getSiteRuntime();
 const shouldNoindex = noindex || !runtime.indexable;
 const robots = shouldNoindex ? 'noindex,follow' : 'index,follow';

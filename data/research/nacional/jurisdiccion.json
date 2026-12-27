@@ -1,0 +1,777 @@
+{
+  "jurisdiccion": "Nacional (Argentina)",
+  "nivel": "nacional",
+  "fecha_consulta": "2026-12-27",
+  "alcance": "Marco nacional de la Licencia Nacional de Conducir (LNC): leyes, decretos reglamentarios y disposiciones ANSV. La emisión, los turnos, las sedes y las tasas de emisión son jurisdiccionales (provincias, municipios, CABA) y se relevan por jurisdicción. Córdoba queda fuera del portal.",
+  "resumen_vigencia": "El reglamento operativo vigente del Sistema Nacional de Licencias de Conducir es el Anexo I de la Disposición ANSV 219/2025 (aprobado como texto ordenado de la Disp. 207/09), vigente desde su publicación el 29/10/2025 por la Disposición 220/2025, con la modificación puntual de la Disposición 300/2025 (baremos auditivos y estudios médicos). La Disposición 54/2025 sigue publicada, pero su Anexo I (DI-2025-28603474-APN-ANSV#MEC) fue dejado sin efecto por el art. 2 de la Disp. 219/2025.",
+  "normativa": [
+    {
+      "norma": "Ley 24.449",
+      "titulo": "Ley de Tránsito",
+      "fecha": "Sancionada 23/12/1994; promulgada 06/02/1995",
+      "que_establece": "Marco general. Arts. 11 (edades mínimas: 21 años para C, D y E; 17 para las restantes; 16 para ciclomotores sin pasajero), 13 (características de la LNC: validez de hasta 5 años, examen psicofísico en cada renovación, principiante 6 meses, vigencia reducida desde los 65), 14 (requisitos: saber leer —y escribir para profesionales—, DDJJ de salud, curso teórico-práctico, examen psicofísico, examen teórico, examen teórico-práctico de detección de fallas, examen práctico), 16 (clases A a G), 17 (autorización del representante legal para menores), 20 (conductor profesional).",
+      "vigencia": "Vigente con modificaciones (entre ellas Ley 26.363, Ley 27.714 de alcohol cero, Ley 27.425 de luces).",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Ley 26.363",
+      "titulo": "Tránsito y Seguridad Vial - Creación de la Agencia Nacional de Seguridad Vial",
+      "fecha": "Sancionada 09/04/2008; B.O. 30/04/2008",
+      "que_establece": "Crea la ANSV como autoridad de aplicación de las políticas nacionales de seguridad vial (art. 3). Art. 4: la ANSV crea y establece características y procedimientos de otorgamiento, emisión e impresión de la licencia nacional (inc. e), autoriza a provincias, municipios y CABA a otorgarla (inc. f), diseña el sistema de puntos (inc. h) y entiende en el Registro de Licencias Nacionales y en el ReNAT (inc. j, k). Sustituyó los arts. 13 y 14 de la Ley 24.449.",
+      "vigencia": "Vigente",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/norma-140098/texto",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Decreto 779/1995",
+      "titulo": "Reglamentación de la Ley 24.449",
+      "fecha": "20/11/1995; B.O. 29/11/1995",
+      "que_establece": "Anexo 1: reglamenta arts. 13 (características, formato digital, vigencia), 14 (requisitos y exámenes), 16 (subclases de licencia A.1.1 a G.3), 17, 18, 19 y 20. Anexo L: Sistema de Señalización Vial Uniforme.",
+      "vigencia": "Vigente, texto actualizado (modificado, entre otros, por Decreto 26/2019 y Decreto 196/2025).",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/30389/actualizacion",
+      "anexo1_url": "https://www.argentina.gob.ar/normativa/recurso/30389/texactdto779-1995-anexo1/htm",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Decreto 196/2025",
+      "titulo": "Modificación de la Reglamentación General de la Ley 24.449",
+      "fecha": "17/03/2025; B.O. 18/03/2025",
+      "que_establece": "Sustituye los arts. 13, 14, 18, 19 y 20 del Anexo 1 del Decreto 779/95. LNC en formato digital, replicable en físico, con igual validez; la física no tiene vencimiento propio y vale mientras valga la digital. Vigencia: hasta 21 años y de 21 a 65, el máximo legal (5 años); más de 65, aptitud psicofísica cada 3 años (A, B, G) o cada 2 años (C, D, E); más de 70, anual. Renovación con constancia de aptitud psicofísica de médicos o centros registrados ante la ANSV; con antecedentes por infracciones graves, también examen teórico-práctico. Principiantes: cartel durante 6 meses y prohibición de zonas céntricas, autopistas y semiautopistas. Examen teórico en forma remota o presencial (art. 14 a.5). Cursos y exámenes por prestadores públicos o privados autorizados. Profesional C, D, E: al menos 1 año antes habilitado en clase B.",
+      "vigencia": "Vigente",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/norma-410682/texto",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Disposición ANSV 54/2025",
+      "titulo": "Sistema Nacional de Licencias de Conducir - Nueva reglamentación",
+      "fecha": "19/03/2025; B.O. 20/03/2025",
+      "que_establece": "Aprobó un nuevo Anexo I del Sistema Nacional de Licencias de Conducir (certificación de CELs, proceso de emisión, curso, psicofísico, examen teórico, prestadores C/D/E). Derogó las disposiciones 397/2015, 500/2015, 48/19, 88/19, 83/19 y 78/19. Permitió canjear licencias interjurisdiccionales y C/D/E provinciales por la LNC.",
+      "vigencia": "Parcialmente superada: el art. 2 de la Disposición 219/2025 dejó sin efecto su Anexo I (DI-2025-28603474-APN-ANSV#MEC). No encontré derogación expresa del resto de su articulado. El formato de examen de su anexo (40 preguntas, 90 %, 1 h 15) se mantuvo igual en el anexo de la 219/2025.",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/disposici%C3%B3n-54-2025-410796/texto",
+      "anexo_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/322785/20250320",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Disposición ANSV 55/2025",
+      "titulo": "Licencia nacional de conducir en formato digital",
+      "fecha": "19/03/2025; B.O. 20/03/2025",
+      "que_establece": "Aprueba características y particularidades operativas de la LNC digital: datos del art. 15 de la ley, código QR con 24 h de vigencia desde la descarga, validable solo con aplicaciones autorizadas por la ANSV; descarga por app dispuesta por la ANSV; validación de identidad vía Mi Argentina o ReNaPer. Derogó la Disp. 39/2019.",
+      "vigencia": "Vigente (no encontré normas posteriores que la modifiquen)",
+      "fuente_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/322786/20250320",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Disposición ANSV 219/2025",
+      "titulo": "Modifica la Disp. 207/09 T.O. Disp. 54/2025 y aprueba nuevo Anexo I",
+      "fecha": "22/10/2025; B.O. 24/10/2025",
+      "que_establece": "Aprueba el Anexo I (DI-2025-117746460-APN-ANSV#MEC), nuevo esquema reglamentario del sistema nacional de licencias, y deja sin efecto el anexo de la Disp. 54/2025. Mantiene para clases A, B y G: examen teórico de 40 preguntas, opción múltiple, 90 % (36/40), máximo 1 h 15; examen de detección de fallas de 7 preguntas, 90 %, máximo 13 minutos.",
+      "vigencia": "Vigente (entrada en vigencia desde la publicación, según Disp. 220/2025)",
+      "fuente_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Disposición ANSV 220/2025",
+      "titulo": "Disposición 219/2025 - Modificación",
+      "fecha": "27/10/2025; B.O. 29/10/2025",
+      "que_establece": "Sustituye el art. 1 de la Disp. 219/2025 y aclara que el nuevo Anexo I rige a partir de la publicación de la 220/2025 (29/10/2025).",
+      "vigencia": "Vigente",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/norma-419407/texto",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Disposición ANSV 300/2025",
+      "titulo": "Disposición ANSV 207/2009 - Modificación",
+      "fecha": "15/12/2025; B.O. 17/12/2025",
+      "que_establece": "Modifica baremos del examen psicofísico (capacidad auditiva, clases A, B y G) y corrige apartados del examen clínico de prestadores médicos C, D y E. Ratifica el resto del Anexo I T.O. Disp. 219/2025.",
+      "vigencia": "Vigente",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/norma-421495/texto",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Disposición ANSV 327/2025",
+      "titulo": "Módulos ANSV - Modificación (CENAT)",
+      "fecha": "30/12/2025; B.O. 09/01/2026",
+      "que_establece": "Fijó el CENAT en 1768 módulos = $8.840.",
+      "vigencia": "Superada por la Disp. 202/2026",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/norma-422272/texto",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Disposición ANSV 59/2026",
+      "titulo": "Domicilio electrónico obligatorio en trámites de LNC",
+      "fecha": "18/02/2026; B.O. 20/02/2026",
+      "que_establece": "En todo nuevo trámite relacionado con la LNC se debe denunciar, con carácter de declaración jurada, un domicilio electrónico, requisito indispensable para continuar el trámite; allí se tienen por válidas las notificaciones sobre el trámite y los antecedentes de tránsito.",
+      "vigencia": "Vigente",
+      "fuente_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/338596/20260220",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Disposición ANSV 167/2026",
+      "titulo": "Códigos unívocos de infracciones (Sistema de Puntos)",
+      "fecha": "B.O. 18/06/2026",
+      "que_establece": "Aprueba códigos operativos de infracciones para el Sistema de Puntos de la LNC. No modifica requisitos ni formato de examen.",
+      "vigencia": "Vigente",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/norma-426810/texto",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Disposición ANSV 202/2026",
+      "titulo": "Formulario CENAT - Modificación módulos ANSV",
+      "fecha": "03/07/2026; B.O. 07/07/2026",
+      "que_establece": "Fija el CENAT en 2030 módulos = $10.150, vigente desde su publicación.",
+      "vigencia": "Vigente: la página de normas que la modifican en argentina.gob.ar no registra normas posteriores.",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Disposición ANSV 351/2026",
+      "titulo": "Modelo de boleta de pago electrónica",
+      "fecha": "21/10/2026; B.O. 23/10/2026",
+      "que_establece": "Aprueba la boleta de pago electrónica desdoblada que separa el arancel del CENAT de las infracciones firmes informadas. No cambia el monto.",
+      "vigencia": "Vigente",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/norma-431565/texto",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    }
+  ],
+  "clases": [
+    {
+      "clase": "A.1.1",
+      "descripcion": "Ciclomotores hasta 50 cc o 4 kW (eléctrica)",
+      "edad_minima": 16,
+      "vigencia_maxima": {
+        "16_a_65": "5 años",
+        "66_a_70": "3 años",
+        "71_en_adelante": "1 año"
+      },
+      "requisitos_adicionales": "16 años en tanto no lleve pasajero (Ley 24.449 art. 11 inc. c)",
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A.1.2",
+      "descripcion": "Motocicletas hasta 150 cc u 11 kW. Incluye A.1.1",
+      "edad_minima": 17,
+      "vigencia_maxima": {
+        "17_a_65": "5 años",
+        "66_a_70": "3 años",
+        "71_en_adelante": "1 año"
+      },
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A.1.3",
+      "descripcion": "Motocicletas de más de 150 cc hasta 300 cc o más de 11 kW hasta 20 kW. Incluye A.1.2",
+      "edad_minima": 19,
+      "vigencia_maxima": {
+        "19_a_65": "5 años",
+        "66_a_70": "3 años",
+        "71_en_adelante": "1 año"
+      },
+      "requisitos_adicionales": "2 años previos en A.1.2, excepto mayores de 21",
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A.1.4",
+      "descripcion": "Motocicletas de más de 300 cc o más de 20 kW. Incluye A.1.3",
+      "edad_minima": 21,
+      "vigencia_maxima": {
+        "21_a_65": "5 años",
+        "66_a_70": "3 años",
+        "71_en_adelante": "1 año"
+      },
+      "requisitos_adicionales": "2 años previos en A.1.3; mayores de 21 deben acreditar 1 año en motocicletas de cualquier cilindrada",
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A.2.1",
+      "descripcion": "Triciclos y cuatriciclos sin cabina hasta 300 cc o 20 kW, con manillar",
+      "edad_minima": 17,
+      "vigencia_maxima": {
+        "17_a_65": "5 años",
+        "66_a_70": "3 años",
+        "71_en_adelante": "1 año"
+      },
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A.2.2",
+      "descripcion": "Triciclos y cuatriciclos sin cabina de más de 300 cc o 20 kW, con manillar. Incluye A.2.1",
+      "edad_minima": 19,
+      "vigencia_maxima": {
+        "19_a_65": "5 años",
+        "66_a_70": "3 años",
+        "71_en_adelante": "1 año"
+      },
+      "requisitos_adicionales": "2 años previos en A.2.1; mayores de 21, 1 año en triciclos o cuatriciclos de cualquier cilindrada",
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A.3",
+      "descripcion": "Triciclos y cuatriciclos cabinados con volante",
+      "edad_minima": 17,
+      "vigencia_maxima": {
+        "17_a_65": "5 años",
+        "66_a_70": "3 años",
+        "71_en_adelante": "1 año"
+      },
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "B.1",
+      "descripcion": "Automóviles, utilitarios, camionetas, vans de uso privado y casas rodantes motorizadas hasta 3500 kg. Incluye A.3",
+      "edad_minima": 17,
+      "vigencia_maxima": {
+        "17_a_65": "5 años",
+        "66_a_70": "3 años",
+        "71_en_adelante": "1 año"
+      },
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "B.2",
+      "descripcion": "Vehículos de B.1 con acoplado de hasta 750 kg o casa rodante no motorizada. Incluye B.1",
+      "edad_minima": 18,
+      "vigencia_maxima": {
+        "18_a_65": "5 años",
+        "66_a_70": "3 años",
+        "71_en_adelante": "1 año"
+      },
+      "requisitos_adicionales": "1 año de antigüedad en B.1",
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "C.1",
+      "descripcion": "Camiones sin acoplado ni semiacoplado y vehículos o casas rodantes motorizadas de más de 3500 kg hasta 12.000 kg. Incluye B.1",
+      "edad_minima": 21,
+      "vigencia_maxima": {
+        "21_a_65": "5 años",
+        "66_a_70": "2 años",
+        "71_en_adelante": "1 año"
+      },
+      "tipo": "profesional",
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "C.2",
+      "descripcion": "Ídem C.1 de más de 12.000 kg hasta 24.000 kg. Incluye C.1",
+      "edad_minima": 21,
+      "vigencia_maxima": {
+        "21_a_65": "5 años",
+        "66_a_70": "2 años",
+        "71_en_adelante": "1 año"
+      },
+      "tipo": "profesional",
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "C.3",
+      "descripcion": "Ídem C.1 de más de 24.000 kg. Incluye C.2",
+      "edad_minima": 21,
+      "vigencia_maxima": {
+        "21_a_65": "5 años",
+        "66_a_70": "2 años",
+        "71_en_adelante": "1 año"
+      },
+      "tipo": "profesional",
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "D.1",
+      "descripcion": "Transporte de pasajeros hasta 8 plazas excluido el conductor. Incluye B.1",
+      "edad_minima": 21,
+      "vigencia_maxima": {
+        "21_a_65": "5 años",
+        "66_a_70": "2 años",
+        "71_en_adelante": "1 año"
+      },
+      "tipo": "profesional",
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "D.2",
+      "descripcion": "Transporte de pasajeros de más de 8 y hasta 20 plazas excluido el conductor",
+      "edad_minima": 21,
+      "vigencia_maxima": {
+        "21_a_65": "5 años",
+        "66_a_70": "2 años",
+        "71_en_adelante": "1 año"
+      },
+      "tipo": "profesional",
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "D.3",
+      "descripcion": "Transporte de pasajeros de más de 20 plazas excluido el conductor. Incluye D.2",
+      "edad_minima": 21,
+      "vigencia_maxima": {
+        "21_a_65": "5 años",
+        "66_a_70": "2 años",
+        "71_en_adelante": "1 año"
+      },
+      "tipo": "profesional",
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "D.4",
+      "descripcion": "Vehículos de urgencia, emergencia y similares; debe acompañarse de la subclase A, B, C, D o E correspondiente",
+      "edad_minima": 21,
+      "vigencia_maxima": {
+        "21_a_65": "5 años",
+        "66_a_70": "2 años",
+        "71_en_adelante": "1 año"
+      },
+      "tipo": "profesional",
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "E.1",
+      "descripcion": "Vehículos de clase C y/o D con uno o más remolques y/o articulaciones. Incluye B.2",
+      "edad_minima": 21,
+      "vigencia_maxima": {
+        "21_a_65": "5 años",
+        "66_a_70": "2 años",
+        "71_en_adelante": "1 año"
+      },
+      "tipo": "profesional",
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "E.2",
+      "descripcion": "Maquinaria especial no agrícola",
+      "edad_minima": 21,
+      "vigencia_maxima": {
+        "21_a_65": "5 años",
+        "66_a_70": "2 años",
+        "71_en_adelante": "1 año"
+      },
+      "tipo": "profesional",
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "F",
+      "descripcion": "Vehículo adaptado a la condición física del titular; debe consignar la adaptación y acompañarse de la subclase del vehículo",
+      "edad_minima": null,
+      "vigencia_maxima": null,
+      "nota": "La tabla de la ANSV no indica edad ni vigencia para F; depende de la subclase acompañante.",
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "G.1",
+      "descripcion": "Tractores agrícolas",
+      "edad_minima": 17,
+      "vigencia_maxima": {
+        "17_a_65": "5 años",
+        "66_a_70": "3 años",
+        "71_en_adelante": "1 año"
+      },
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "G.2",
+      "descripcion": "Maquinaria especial agrícola",
+      "edad_minima": 17,
+      "vigencia_maxima": {
+        "17_a_65": "5 años",
+        "66_a_70": "3 años",
+        "71_en_adelante": "1 año"
+      },
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "G.3",
+      "descripcion": "Tren agrícola; acompañada de B.1 o G.1",
+      "edad_minima": 18,
+      "vigencia_maxima": {
+        "18_a_65": "5 años",
+        "66_a_70": "3 años",
+        "71_en_adelante": "1 año"
+      },
+      "requisitos_adicionales": "1 año previo en B.1 o G.1",
+      "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    }
+  ],
+  "clases_fuente": {
+    "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+    "fuente_normativa": "https://www.argentina.gob.ar/normativa/recurso/30389/texactdto779-1995-anexo1/htm (art. 16 Anexo 1, texto según Decreto 26/2019)",
+    "fecha_consulta": "2026-12-27",
+    "verificado": true,
+    "nota_vigencia": "Las vigencias son máximas. Decreto 196/2025 art. 13: la licencia se otorga por única vez; hasta 65 años, por el máximo legal; más de 65, control psicofísico cada 3 años (A, B, G) o 2 años (C, D, E); más de 70, anual. La tabla ANSV expresa esos controles como vigencia de 3/2/1 años."
+  },
+  "requisitos": {
+    "otorgamiento": [
+      {
+        "requisito": "Edad mínima según clase (art. 11 Ley 24.449)",
+        "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "Autorización del representante legal si es menor de edad (art. 17)",
+        "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "Saber leer; los profesionales, también escribir (art. 14 a.1). Idiomas habilitados: inglés, francés, alemán, italiano y portugués",
+        "fuente_url": "https://www.argentina.gob.ar/normativa/recurso/30389/texactdto779-1995-anexo1/htm",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "DNI (original y copia); para clases A, B y G, domicilio en la jurisdicción según el DNI",
+        "fuente_url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "Domicilio electrónico denunciado como declaración jurada (Disp. ANSV 59/2026)",
+        "fuente_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/338596/20260220",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "Boleta de pago del CENAT; consulta al ReNAT y ReNaLiC (inhabilitaciones, infracciones, otra licencia vigente)",
+        "fuente_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "Declaración jurada de afecciones de salud (art. 14 a.2)",
+        "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "Curso teórico-práctico de educación para la seguridad vial, obligatorio para la primera licencia (mínimo 5 horas según Anexo I Disp. 219/2025). El Curso Nacional de Educación Vial Digital es complementario y gratuito",
+        "fuente_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "Examen médico psicofísico: aptitud física, visual, auditiva y psíquica (art. 14 a.4)",
+        "fuente_url": "https://www.argentina.gob.ar/normativa/recurso/30389/texactdto779-1995-anexo1/htm",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "Examen teórico de educación y ética ciudadana, conducción, señalamiento y legislación (art. 14 a.5), remoto o presencial",
+        "fuente_url": "https://www.argentina.gob.ar/normativa/recurso/30389/texactdto779-1995-anexo1/htm",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "Examen teórico-práctico de detección de fallas de los elementos de seguridad del vehículo (art. 14 a.6)",
+        "fuente_url": "https://www.argentina.gob.ar/normativa/recurso/30389/texactdto779-1995-anexo1/htm",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "Examen práctico de idoneidad conductiva (art. 14 a.7)",
+        "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "Profesionales C, D, E: clase B al menos un año antes; certificado de antecedentes penales para clase D; domicilio electrónico e informe del Registro Nacional de Reincidencia",
+        "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/norma-410682/texto",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "Los exámenes son eliminatorios y se rinden en el orden del art. 14",
+        "fuente_url": "https://www.argentina.gob.ar/normativa/recurso/30389/texactdto779-1995-anexo1/htm",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      }
+    ],
+    "renovacion": [
+      {
+        "requisito": "Clases A, B y G: DNI, licencia física o digital y CENAT ante el CEL de la jurisdicción del domicilio del DNI",
+        "fuente_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "Constancia de aptitud psicofísica de médicos o centros registrados ante la ANSV (puede remitirse en forma remota)",
+        "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/norma-410682/texto",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "Con antecedentes por infracciones graves, la revalidación requiere además aprobar el examen teórico-práctico (Decreto 196/2025 art. 13 c.2)",
+        "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/norma-410682/texto",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "Con cinco o más infracciones graves, rendir nuevamente los exámenes teórico y práctico (Anexo I Disp. 219/2025, cap. 2 punto 4.4)",
+        "fuente_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "Curso teórico-práctico: exceptuado en renovaciones dentro del plazo de gracia (Anexo I Disp. 219/2025, cap. 2 título I)",
+        "fuente_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "Vencida la licencia A, B o G, cada jurisdicción informa a la ANSV el plazo local para renovar sin rendir los exámenes de una licencia nueva; vencido ese plazo, se rinden todos. Durante ese lapso no se puede conducir",
+        "fuente_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "Profesionales C, D, E: aplicativo web ANSV, curso de validación de competencias, psicofísico, certificado de antecedentes penales y tasas; pasados 90 días del vencimiento, se hace el trámite como licencia profesional original",
+        "fuente_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "requisito": "Renovación remota disponible en la plataforma con usuario Mi Argentina; la licencia digital se emite al finalizar; la física se pide al CEL",
+        "fuente_url": "https://www.argentina.gob.ar/servicio/renovar-yo-ampliar-la-licencia-nacional-de-conducir",
+        "verificado": true,
+        "fecha_consulta": "2026-12-27"
+      }
+    ]
+  },
+  "examen": {
+    "preguntas": 40,
+    "aprobacion": "90 % (36 de 40), además de responder correctamente las preguntas de carácter eliminatorio",
+    "tiempo_min": 75,
+    "modalidad": "Opción múltiple (multiple choice), con posible inclusión de una pregunta a desarrollar (caso práctico). Digital; en papel si el CEL no tiene infraestructura o el postulante lo pide. Puede rendirse en forma remota o presencial (Decreto 779/95 Anexo 1 art. 14 a.5 según Decreto 196/2025). Aplica a clases A, B y G. Si se desaprueba, nuevo turno después de 15 días. Validez del examen aprobado: 12 meses.",
+    "fuente_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024",
+    "fuente_detalle": "Disposición ANSV 219/2025, Anexo I (DI-2025-117746460-APN-ANSV#MEC), Capítulo 2, Título III, puntos 7 y 8 (págs. 58-59 del anexo)",
+    "verificado": true,
+    "otros_examenes": [
+      {
+        "examen": "Teórico-práctico de detección de fallas (módulo teórico), clases A, B y G",
+        "preguntas": 7,
+        "aprobacion": "90 %",
+        "tiempo_min": 13,
+        "fuente_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024",
+        "verificado": true
+      },
+      {
+        "examen": "Evaluación teórico-práctica de profesionales C, D y E",
+        "preguntas": null,
+        "aprobacion": "70 %",
+        "tiempo_min": null,
+        "fuente_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024",
+        "fuente_detalle": "Anexo I Disp. 219/2025, Capítulo 3, punto 4",
+        "verificado": true,
+        "nota": "No se fija cantidad de preguntas ni tiempo."
+      }
+    ],
+    "nota": "Es el estándar nacional para CELs certificados. Algunas jurisdicciones publican o aplican formatos propios; eso se releva en cada jurisdicción."
+  },
+  "manual": {
+    "titulo": "Manual del Conductor para el Curso de Seguridad Vial (ANSV)",
+    "url": "https://www.argentina.gob.ar/sites/default/files/ansv_licencias_manual_del_conductor.pdf",
+    "edicion": "Sin año de edición impreso. El PDF está alojado en argentina.gob.ar (última modificación del archivo: 13/09/2017). Las autoridades que figuran en los créditos corresponden a la gestión de Florencio Randazzo como Ministro del Interior, por lo que es anterior a 2015. Tiene 122 páginas PDF.",
+    "fecha_consulta": "2026-12-27",
+    "verificado": true,
+    "advertencia": "Está desactualizado en alcohol (menciona 0,5 g/l; rige alcohol cero por Ley 27.714) y en clases/vigencias anteriores al Decreto 196/2025. Contiene además contradicciones con la ley sobre semáforos intermitentes y pasos a nivel.",
+    "otros_materiales": [
+      {
+        "titulo": "Manual del Conductor Profesional - Transporte Público de Pasajeros (ANSV)",
+        "url": "https://www.argentina.gob.ar/sites/default/files/ansv_licencias_manual_del_conductor_profesional.pdf",
+        "edicion": "Sin año identificado (PDF creado en 2010)",
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "titulo": "Anexo L - Sistema de Señalización Vial Uniforme (catálogo gráfico ANSV)",
+        "url": "https://www.argentina.gob.ar/sites/default/files/2022/02/ansv_licencias_manual_senaletica_2.pdf",
+        "edicion": "PDF de 2021, 27 páginas; el Anexo L vigente fue sustituido por el Decreto 196/2025, art. 24",
+        "fecha_consulta": "2026-12-27"
+      },
+      {
+        "titulo": "Curso Nacional de Educación Vial Digital (contenidos en PDF y audiovisual, 10/11 módulos)",
+        "url": "https://curso.seguridadvial.gob.ar/ansv/index.php/home/acerca_del_curso",
+        "nota": "Material descargable dentro de la plataforma, requiere registro; no se descargó.",
+        "fecha_consulta": "2026-12-27"
+      }
+    ]
+  },
+  "costos": [
+    {
+      "concepto": "CENAT (Certificado Nacional de Antecedentes de Tránsito)",
+      "monto_ars": 10150,
+      "vigente_desde": "2026-07-07",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto",
+      "norma": "Disposición ANSV 202/2026",
+      "verificado": true,
+      "fecha_consulta": "2026-12-27"
+    },
+    {
+      "concepto": "CENAT (valor anterior)",
+      "monto_ars": 8840,
+      "vigente_desde": "2026-01-09",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/nacional/norma-422272/texto",
+      "norma": "Disposición ANSV 327/2025",
+      "verificado": true,
+      "fecha_consulta": "2026-12-27"
+    },
+    {
+      "concepto": "Curso Nacional de Educación Vial Digital",
+      "monto_ars": 0,
+      "vigente_desde": null,
+      "fuente_url": "https://www.argentina.gob.ar/servicio/realizar-el-curso-nacional-de-seguridad-vial-para-obtener-la-licencia",
+      "verificado": true,
+      "fecha_consulta": "2026-12-27"
+    },
+    {
+      "concepto": "Tasa de emisión/otorgamiento de la licencia",
+      "monto_ars": null,
+      "vigente_desde": null,
+      "fuente_url": null,
+      "verificado": false,
+      "nota": "No hay una tasa nacional de emisión: la fijan las jurisdicciones emisoras (el Anexo I de la Disp. 219/2025 habla de 'tasas jurisdiccionales'). Se releva por provincia/municipio."
+    }
+  ],
+  "turnos": {
+    "url": "https://lncargentina.seguridadvial.gob.ar/",
+    "descripcion": "La renovación y/o ampliación se inicia en forma remota en la plataforma de LNC con usuario Mi Argentina. Para la primera licencia y los turnos presenciales, cada Centro Emisor de Licencias define su sistema: el Anexo I de la Disp. 219/2025 dice que los CELs pueden establecer solicitud previa de turnos según lo estimen conveniente. Listado de municipios emisores: https://www.argentina.gob.ar/seguridadvial/municipios-licencia-nacional",
+    "fuente_url": "https://www.argentina.gob.ar/servicio/renovar-yo-ampliar-la-licencia-nacional-de-conducir",
+    "fecha_consulta": "2026-12-27",
+    "verificado": true
+  },
+  "sedes": [],
+  "sedes_nota": "No hay sede nacional de emisión: la LNC la otorgan los CELs jurisdiccionales certificados por la ANSV. La sede de la ANSV (Av. Roque Sáenz Peña 832, 1.er piso, CABA) es administrativa, no de emisión.",
+  "normas_locales": [],
+  "contradicciones": [
+    {
+      "tema": "Vigencia de la Disposición 54/2025",
+      "detalle": "El plan de trabajo la menciona como norma de referencia, pero su Anexo I fue dejado sin efecto por la Disp. 219/2025 (art. 2), vigente desde el 29/10/2025 según la Disp. 220/2025. El contenido del examen teórico no cambió.",
+      "fuentes": [
+        "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024",
+        "https://www.argentina.gob.ar/normativa/nacional/norma-419407/texto"
+      ]
+    },
+    {
+      "tema": "Alcohol",
+      "detalle": "El Manual del Conductor ANSV (pág. 70) dice que hay intoxicación alcohólica por encima de 0,5 g/l y tolerancia cero solo para profesionales. La Ley 24.449 art. 48 inc. a), según Ley 27.714 (B.O. 3/5/2023), prohíbe conducir cualquier vehículo con alcoholemia superior a cero.",
+      "fuentes": [
+        "https://www.argentina.gob.ar/sites/default/files/ansv_licencias_manual_del_conductor.pdf",
+        "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+      ]
+    },
+    {
+      "tema": "Luz roja intermitente",
+      "detalle": "Ley 24.449 art. 44 a.5: detener la marcha y reiniciarla solo sin riesgo. Manual ANSV pág. 75: 'indica precaución para realizarlo'.",
+      "fuentes": [
+        "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "https://www.argentina.gob.ar/sites/default/files/ansv_licencias_manual_del_conductor.pdf"
+      ]
+    },
+    {
+      "tema": "Descenso de barrera en paso a nivel",
+      "detalle": "Ley 24.449 art. 44 a.6: equivale a la luz amarilla. Manual ANSV pág. 75: sin señales fonoluminosas, equivale a la luz roja.",
+      "fuentes": [
+        "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "https://www.argentina.gob.ar/sites/default/files/ansv_licencias_manual_del_conductor.pdf"
+      ]
+    },
+    {
+      "tema": "Formato de examen según Trivorio (sitio no oficial)",
+      "detalle": "Trivorio dice que la cantidad de preguntas, el tiempo y el mínimo para aprobar los decide cada centro de emisión, y publica para Buenos Aires 40 preguntas / 30 para aprobar / hasta 2 horas, y para CABA 40 / 34 / 45 minutos. Para profesionales D1 y C publica 40 preguntas y 32 para aprobar (80 %). El estándar nacional vigente (Anexo I Disp. 219/2025) fija para A, B y G 40 preguntas, 90 % (36/40) y máximo 1 h 15; para la evaluación teórico-práctica profesional, 70 %. Los formatos locales pueden diferir si la jurisdicción no aplica el estándar; hay que verificarlo jurisdicción por jurisdicción.",
+      "fuentes": [
+        "https://www.trivorio.com/licencia",
+        "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024"
+      ]
+    },
+    {
+      "tema": "Curso online y curso obligatorio",
+      "detalle": "La página del servicio oficial dice que para sacar la licencia por primera vez 'tenés que aprobar el Curso Nacional de Educación Vial'. El Anexo I de la Disp. 219/2025 dice que el curso virtual emite certificado de asistencia y es 'complementaria y accesoria' al curso teórico-práctico del art. 14. Trivorio afirma que en CABA el curso de la ANSV no vale.",
+      "fuentes": [
+        "https://www.argentina.gob.ar/servicio/realizar-el-curso-nacional-de-seguridad-vial-para-obtener-la-licencia",
+        "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024",
+        "https://www.trivorio.com/licencia"
+      ]
+    }
+  ],
+  "no_verificado": [
+    {
+      "dato": "Tasa nacional de emisión de la licencia",
+      "motivo": "No existe como arancel nacional; es jurisdiccional."
+    },
+    {
+      "dato": "Preguntas oficiales de ejemplo del examen teórico",
+      "motivo": "No se encontró un banco oficial público. El test de validación del Curso Nacional requiere registro y no se accedió."
+    },
+    {
+      "dato": "Si alguna jurisdicción se aparta del estándar de 40 preguntas / 90 % / 75 min",
+      "motivo": "Corresponde al relevamiento por jurisdicción (olas 1 a 4)."
+    },
+    {
+      "dato": "Año de edición del Manual del Conductor ANSV",
+      "motivo": "No figura en el PDF."
+    },
+    {
+      "dato": "Cantidad de preguntas y tiempo de la evaluación teórico-práctica profesional C, D, E",
+      "motivo": "El Anexo I de la Disp. 219/2025 solo fija el 70 % de aprobación."
+    },
+    {
+      "dato": "Derogación expresa del articulado de la Disp. 54/2025 (fuera de su anexo)",
+      "motivo": "La Disp. 219/2025 deja sin efecto el anexo; no se encontró derogación expresa del articulado."
+    }
+  ]
+}

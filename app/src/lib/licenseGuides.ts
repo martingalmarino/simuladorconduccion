@@ -274,6 +274,121 @@ export const LICENSE_GUIDES: LicenseGuideMeta[] = [
     faq: LICENSE_FAQS.corrientes,
   },
   {
+    id: 'catamarca',
+    pathname: '/licencia/catamarca/',
+    title: 'Licencia de conducir Catamarca: requisitos, turnos y costos',
+    description:
+      'Cómo sacar la licencia en San Fernando del Valle de Catamarca: cursos solo presenciales, turnos del CEL, requisitos, costos 2026 y renovación.',
+    h1: 'Licencia de conducir en Catamarca: cómo tramitarla paso a paso',
+    dateModified: '2026-12-27',
+    hubLabel: 'Catamarca',
+    hubSummary:
+      'En San Fernando del Valle de Catamarca, cursos solo presenciales desde el 14/12/2026; por la tarde, el CEL atiende solo con turno digital.',
+    scopeNote:
+      'Marco normativo de la provincia de Catamarca. Los costos, la sede, los turnos y los requisitos municipales son de San Fernando del Valle de Catamarca y no valen para el resto de la provincia.',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: 'Catamarca' },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS.catamarca,
+  },
+  {
+    id: 'chaco',
+    pathname: '/licencia/chaco/',
+    title: 'Licencia de conducir Chaco: requisitos, atención y costos',
+    description:
+      'Cómo sacar la licencia en Resistencia: atención por orden de llegada en Av. Lavalle 750, requisitos por edad, examen práctico, Barranqueras y alcohol cero.',
+    h1: 'Licencia de conducir en Chaco: cómo tramitarla en Resistencia',
+    dateModified: '2026-12-27',
+    hubLabel: 'Chaco',
+    hubSummary:
+      'En Resistencia, la Dirección de Registro de Conductor atiende por orden de llegada, sin turnero web; rige alcohol cero.',
+    scopeNote:
+      'Marco normativo de la provincia del Chaco. Los costos, las sedes, la atención y los requisitos municipales son de Resistencia y no valen para el resto de la provincia. Se incluye además lo que publica Barranqueras.',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: 'Chaco' },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS.chaco,
+  },
+  {
+    id: 'formosa',
+    pathname: '/licencia/formosa/',
+    title: 'Licencia de conducir Formosa: requisitos, costos y examen',
+    description:
+      'Cómo sacar la licencia en Formosa Capital: Dirección de Tránsito en Rivadavia 546, curso vial sin costo, examen audiovisual y costos en módulos.',
+    h1: 'Licencia de conducir en Formosa: cómo tramitarla en Formosa Capital',
+    dateModified: '2026-12-27',
+    hubLabel: 'Formosa',
+    hubSummary:
+      'En Formosa Capital, examen audiovisual teórico y curso vial general para la clase B sin costo.',
+    scopeNote:
+      'Marco normativo de la provincia de Formosa. Los costos, la sede, los turnos y los requisitos municipales son de Formosa Capital y no valen para el resto de la provincia.',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: 'Formosa' },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS.formosa,
+  },
+  {
+    id: 'jujuy',
+    pathname: '/licencia/jujuy/',
+    title: 'Licencia de conducir Jujuy: requisitos, turnos y costos',
+    description:
+      'Cómo sacar la licencia en San Salvador de Jujuy: turno online, curso virtual, charla Responsabilidad al volante, requisitos y costos.',
+    h1: 'Licencia de conducir en Jujuy: cómo tramitarla en San Salvador de Jujuy',
+    dateModified: '2026-12-27',
+    hubLabel: 'Jujuy',
+    hubSummary:
+      'En San Salvador de Jujuy, turno online obligatorio y primera licencia con curso virtual más charla presencial.',
+    scopeNote:
+      'Marco normativo de la provincia de Jujuy. Los costos, los turnos y los requisitos municipales son de San Salvador de Jujuy y no valen para el resto de la provincia. Se incluye además lo que publica Libertador General San Martín.',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: 'Jujuy' },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS.jujuy,
+  },
+  {
+    id: 'santiago-del-estero',
+    pathname: '/licencia/santiago-del-estero/',
+    title: 'Licencia de conducir Santiago del Estero: emisores y costos',
+    description:
+      'Licencia en Santiago del Estero: qué emisor te corresponde, Dirección de Tránsito Municipal o Dirección General de Transporte, turnos y costos.',
+    h1: 'Licencia de conducir en Santiago del Estero: los dos emisores de la capital',
+    dateModified: '2026-12-27',
+    hubLabel: 'Santiago del Estero',
+    hubSummary:
+      'En la capital hay dos emisores: municipal para residentes del ejido y provincial para primeras licencias de 17 a 21 años y zona rural.',
+    scopeNote:
+      'Marco normativo de la provincia de Santiago del Estero. La guía explica los dos emisores de la capital: la Dirección de Tránsito Municipal, para residentes del ejido, y la Dirección General de Transporte de la Provincia, para primeras licencias de 17 a 21 años y zona rural del departamento Capital. Los datos de La Banda no están verificados.',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: 'Santiago del Estero' },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS['santiago-del-estero'],
+  },
+  {
     id: 'buenos-aires-mar-del-plata',
     pathname: '/licencia/buenos-aires/mar-del-plata/',
     title: 'Licencia de conducir Mar del Plata: turnos, sedes y costos',

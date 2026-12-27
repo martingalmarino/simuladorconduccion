@@ -4,14 +4,19 @@ import { describe, expect, it } from 'vitest';
 import { INDEXABLE_PATHS, LASTMOD_BY_PATH } from '../lib/sitemapPaths';
 
 describe('sitemap indexable paths', () => {
-  it('tiene 29 URLs (+5 ola 3) y no incluye simulacros (noindex)', () => {
-    expect(INDEXABLE_PATHS).toHaveLength(29);
+  it('tiene 34 URLs (+5 ola 4) y no incluye simulacros (noindex)', () => {
+    expect(INDEXABLE_PATHS).toHaveLength(34);
     expect(INDEXABLE_PATHS).toContain('/test-de-conducir/buenos-aires/');
     expect(INDEXABLE_PATHS).toContain('/licencia/mendoza/');
     expect(INDEXABLE_PATHS).toContain('/licencia/salta/');
     expect(INDEXABLE_PATHS).toContain('/licencia/neuquen/');
     expect(INDEXABLE_PATHS).toContain('/licencia/tucuman/');
     expect(INDEXABLE_PATHS).toContain('/licencia/corrientes/');
+    expect(INDEXABLE_PATHS).toContain('/licencia/catamarca/');
+    expect(INDEXABLE_PATHS).toContain('/licencia/chaco/');
+    expect(INDEXABLE_PATHS).toContain('/licencia/formosa/');
+    expect(INDEXABLE_PATHS).toContain('/licencia/jujuy/');
+    expect(INDEXABLE_PATHS).toContain('/licencia/santiago-del-estero/');
     expect(INDEXABLE_PATHS).not.toContain('/simulacro/buenos-aires/');
     for (const path of INDEXABLE_PATHS) {
       expect(path.startsWith('/simulacro/'), `${path} no debe ser simulacro`).toBe(

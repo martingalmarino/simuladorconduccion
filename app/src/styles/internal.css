@@ -257,6 +257,11 @@ body.site-internal .jurisdiction-card--salta::before { background: var(--amarill
 body.site-internal .jurisdiction-card--neuquen::before { background: var(--azul); }
 body.site-internal .jurisdiction-card--tucuman::before { background: var(--naranja); }
 body.site-internal .jurisdiction-card--corrientes::before { background: var(--azul-osc); }
+body.site-internal .jurisdiction-card--catamarca::before { background: var(--amarillo); }
+body.site-internal .jurisdiction-card--chaco::before { background: var(--verde); }
+body.site-internal .jurisdiction-card--formosa::before { background: var(--azul); }
+body.site-internal .jurisdiction-card--jujuy::before { background: var(--naranja); }
+body.site-internal .jurisdiction-card--santiago-del-estero::before { background: var(--azul-osc); }
 
 body.site-internal .jurisdiction-card .topic-chips {
   display: grid;

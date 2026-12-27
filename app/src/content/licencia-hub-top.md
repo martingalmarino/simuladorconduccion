@@ -81,6 +81,11 @@ El estándar nacional no se aplica igual en todos lados. Esta tabla compara las 
 | Neuquén | En Neuquén Capital: 50 preguntas para A y B y 55 para C, D y E; 90 % para aprobar; 35 minutos | Tarifaria municipal 2027 de Neuquén Capital, más el CENAT | [Licencia en Neuquén](/licencia/neuquen/) |
 | Tucumán | Formato no publicado por la Municipalidad de San Miguel de Tucumán al 27/12/2026 | Arancel municipal "Año de Licencia" de San Miguel de Tucumán, más el CENAT | [Licencia en Tucumán](/licencia/tucuman/) |
 | Corrientes | Formato no publicado por una fuente oficial | Tasas municipales de la Ciudad de Corrientes, vigentes a diciembre de 2026, más el CENAT | [Licencia en Corrientes](/licencia/corrientes/) |
+| Catamarca | Formato no publicado por la Municipalidad de San Fernando del Valle de Catamarca al 27/12/2026 | Ordenanza 8849/25 de San Fernando del Valle de Catamarca, vigente desde el 01/01/2026, más el CENAT | [Licencia en Catamarca](/licencia/catamarca/) |
+| Chaco | Formato no publicado por la Municipalidad de Resistencia al 27/12/2026 | Tasa municipal de Resistencia; la tarifa 2026 no está publicada al 27/12/2026. El CENAT se paga aparte | [Licencia en Chaco](/licencia/chaco/) |
+| Formosa | Formato no publicado por la Municipalidad de Formosa al 27/12/2026 | Código Tarifario 2026 de Formosa Capital, en módulos; la Municipalidad no publica el valor en pesos del módulo. El CENAT se paga aparte | [Licencia en Formosa](/licencia/formosa/) |
+| Jujuy | Formato no publicado por la Municipalidad de San Salvador de Jujuy al 27/12/2026 | Valores municipales de San Salvador de Jujuy vigentes desde el 01/07/2026, más el CENAT | [Licencia en Jujuy](/licencia/jujuy/) |
+| Santiago del Estero | Formato no publicado por la Municipalidad ni por la Provincia al 27/12/2026 | Dos emisores en la capital: la tasa municipal se fija como porcentaje del CENAT y la provincial, en pesos. El CENAT se paga aparte | [Licencia en Santiago del Estero](/licencia/santiago-del-estero/) |
 
 Algunas particularidades de cada una:
 
@@ -93,3 +98,8 @@ Algunas particularidades de cada una:
 - **Neuquén:** en Neuquén Capital, el turno se pide por MUNI EXPRESS y el examen teórico tiene un formato propio. Rige alcohol cero por la Ley provincial 3384.
 - **Tucumán:** en San Miguel de Tucumán, el turno se pide online con registro como Ciudadano Digital. Rige alcohol cero por la Ley provincial 8.848.
 - **Corrientes:** en la Ciudad de Corrientes, el curso de Seguridad Vial es obligatorio y gratuito, y el trámite se puede iniciar online o con turno en el CEL.
+- **Catamarca:** en San Fernando del Valle de Catamarca, desde el 14/12/2026 los cursos para primera vez y ampliaciones son únicamente presenciales. Por la tarde, el CEL atiende solo con turno digital.
+- **Chaco:** en Resistencia, la Dirección de Registro de Conductor atiende por orden de llegada, sin turnero web. Rige alcohol cero por la Ley provincial 3658-T.
+- **Formosa:** en Formosa Capital, la Municipalidad llama "examen audiovisual" a la evaluación teórica, y el curso vial general para la clase B es sin costo.
+- **Jujuy:** en San Salvador de Jujuy, el turno online es obligatorio, y la primera licencia exige el curso virtual y la charla presencial "Responsabilidad al volante".
+- **Santiago del Estero:** en la capital hay dos emisores: la Dirección de Tránsito Municipal, para residentes del ejido, y la Dirección General de Transporte de la Provincia, para primeras licencias de 17 a 21 años y zona rural del departamento Capital.

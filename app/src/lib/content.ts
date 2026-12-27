@@ -42,14 +42,18 @@ function loadBundle() {
   const banksList = siteConfig.jurisdictions.map((j) =>
     readJson<QuestionBank>(`${j.bankId}.json`),
   );
+  const archivedBanksList = (siteConfig.archivedBanks ?? []).map((entry) =>
+    readJson<QuestionBank>(`${entry.bankId}.json`),
+  );
 
   validateContentBundle({
     siteConfig,
     sources,
     assets,
-    banks: banksList,
+    banks: [...banksList, ...archivedBanksList],
   });
 
+  // Solo los bancos activos se exponen a la app; los archivados solo pasan validación.
   const banks = new Map(banksList.map((b) => [b.bankId, b]));
   const sourceById = new Map(sources.map((s) => [s.id, s]));
   const assetById = new Map(assets.map((a) => [a.id, a]));

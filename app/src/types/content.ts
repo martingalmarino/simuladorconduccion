@@ -39,11 +39,15 @@ export interface Question {
   scopeNote?: string;
 }
 
+export type BankPublicationStatus = 'published' | 'draft';
+
 export interface QuestionBank {
   schemaVersion: string;
   bankId: string;
   title: string;
   coverage: string;
+  expectedQuestionCount: number;
+  status: BankPublicationStatus;
   questions: Question[];
   scopeKind?: ScopeKind;
   scopeNote?: string;

@@ -85,7 +85,7 @@ Neuquén Capital publica un formato propio en su [página del examen teórico](h
 - El **examen práctico** requiere el teórico aprobado, tiene 3 oportunidades y, si reprobás, volvés en 30 días.
 - Las clases B1 y B2 pueden rendirse con caja automática.
 
-**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## Requisitos para la primera licencia
 

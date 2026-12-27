@@ -1121,7 +1121,7 @@
   {
     "id": "p1-1-cruce-ferrovial-en-giro",
     "src": "/images/questions/p1-1-cruce-ferrovial-en-giro.svg",
-    "alt": "Señal de máximo peligro: triángulo blanco con orla roja y locomotora negra, con placa auxiliar EN GIRO.",
+    "alt": "Señal de máximo peligro: triángulo blanco con orla roja y locomotora negra, con placa auxiliar EN GIRO y flecha horizontal a la derecha.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -1183,7 +1183,7 @@
   {
     "id": "p11-1-riesgo-atascamiento",
     "src": "/images/questions/p11-1-riesgo-atascamiento.svg",
-    "alt": "Señal de tránsito: Riesgo de atascamiento.",
+    "alt": "Señal preventiva amarilla: camión largo atascado sobre vías férreas en una rampa, mirando a la izquierda, con placa RIESGO DE ATASCAMIENTO.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -1197,8 +1197,8 @@
     "shape": "diamond",
     "colors": [
       "yellow",
-      "white",
-      "black"
+      "black",
+      "white"
     ]
   },
   {
@@ -1591,7 +1591,7 @@
   {
     "id": "p24-1-encrucijada-paso-a-nivel-en-giro",
     "src": "/images/questions/p24-1-encrucijada-paso-a-nivel-en-giro.svg",
-    "alt": "Señal de tránsito: Encrucijada con paso a nivel en giro.",
+    "alt": "Señal preventiva amarilla: encrucijada con vía férrea vertical y durmientes a la derecha, más un tramo de continuación.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -1956,7 +1956,7 @@
   {
     "id": "p4-curva-cerrada",
     "src": "/images/questions/p4-curva-cerrada.svg",
-    "alt": "Señal de máximo peligro: triángulo blanco con orla roja y flecha de curva cerrada negra.",
+    "alt": "Señal de máximo peligro: triángulo blanco con orla roja y una sola flecha negra de curva cerrada en ángulo cerrado.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -1977,7 +1977,7 @@
   {
     "id": "p5-cruce-peatones",
     "src": "/images/questions/p5-cruce-peatones.svg",
-    "alt": "Señal de máximo peligro: triángulo blanco con orla roja y peatón negro sobre senda peatonal.",
+    "alt": "Señal de máximo peligro: triángulo blanco con orla roja y peatón negro caminando hacia la izquierda sobre senda peatonal.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -2122,7 +2122,7 @@
   {
     "id": "r10-prohibicion-cambiar-carril",
     "src": "/images/questions/r10-prohibicion-cambiar-carril.svg",
-    "alt": "Señal de tránsito: Prohibición de cambiar de carril.",
+    "alt": "Señal circular blanca con orla roja, línea de carril continua, flecha vertical en S y banda de prohibición.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -2604,7 +2604,7 @@
   {
     "id": "r4-no-girar-izquierda",
     "src": "/images/questions/r4-no-girar-izquierda.svg",
-    "alt": "Señal de tránsito: No girar a la izquierda.",
+    "alt": "Señal circular blanca con orla roja, flecha de giro a la izquierda y banda de prohibición de arriba a la derecha hacia abajo a la izquierda.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",

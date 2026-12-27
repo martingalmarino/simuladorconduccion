@@ -130,7 +130,7 @@ Formato del examen teórico: no publicado por la Municipalidad al 27/12/2026. No
 
 No se encontró un manual oficial propio de Tucumán ni de San Miguel de Tucumán. Podés estudiar con el [Manual del Conductor de la ANSV](https://www.argentina.gob.ar/sites/default/files/ansv_licencias_manual_del_conductor.pdf) y tener en cuenta el alcohol cero provincial.
 
-**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## Renovación
 

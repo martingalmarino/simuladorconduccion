@@ -187,7 +187,7 @@ Posadas exige, para la primera licencia, un curso de capacitación presencial y 
 
 **Material de estudio:** material de estudio oficial de Posadas u Oberá: no publicado por esos municipios al 27/12/2026. Podés estudiar con el [Manual del Conductor de la ANSV](https://www.argentina.gob.ar/sites/default/files/ansv_licencias_manual_del_conductor.pdf).
 
-**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## Reglas de Misiones que conviene estudiar
 

@@ -219,7 +219,7 @@ En Trelew ninguna pregunta es eliminatoria, y el tiempo del examen no está publ
 
 **Material de estudio:** Trelew enlaza el Manual del Conductor de la ANSV y tiene un [simulador de práctica](https://trelew.gob.ar/transito/test/) en su sitio.
 
-**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## Renovación
 

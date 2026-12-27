@@ -178,7 +178,7 @@ Lo que sí se sabe: el examen es presencial, porque el examen psicofísico y el 
 
 **Material de estudio:** la sección de descargas de Emicar ([copia archivada del 12/08/2025](http://web.archive.org/web/20250812051744/https://www.emicar.com.ar/descargas.html)) ofrece el [Refuerzo Examen Teórico abril 2022](http://web.archive.org/web/20240731044546/https://www.emicar.com.ar/PDF/anexo_estudio_teorico_abril_2022.pdf), armado con estadísticas de los exámenes teóricos de Emicar y basado en la Ley 24.449, además del Manual del Conductor y el manual profesional de la ANSV, el libro de señales y las Leyes 24.449 y 26.363.
 
-**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## Reglas de San Juan que conviene estudiar
 

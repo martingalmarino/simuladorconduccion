@@ -161,7 +161,7 @@ Formato del examen teórico: no publicado por la Municipalidad de Ushuaia, el Mu
 
 **Material de estudio:** Ushuaia publica material propio: la Ley 24.449, señalización, ordenanzas municipales, un "Manual categoría B2", un "Manual motovehículos", "Conocimientos básicos para conductores" y un manual profesional E2. Algunos de esos materiales mencionan límites de alcohol de 500 y 200 mg/l, anteriores a la Ley provincial 1398, que establece alcohol cero.
 
-**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## Renovación
 

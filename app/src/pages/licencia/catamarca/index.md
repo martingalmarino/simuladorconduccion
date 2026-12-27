@@ -151,7 +151,7 @@ Lo que sí está publicado es que el teórico se rinde **al finalizar el curso d
 
 No se encontró un manual del conductor publicado por la Provincia ni por la Municipalidad. Podés estudiar con el [Manual del Conductor de la ANSV](https://www.argentina.gob.ar/sites/default/files/ansv_licencias_manual_del_conductor.pdf) y tener en cuenta el alcohol cero provincial.
 
-**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente). Para ver qué habilita cada clase, mirá la guía de clases de licencia (próximamente).
+**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/). Para ver qué habilita cada clase, mirá la guía de clases de licencia (próximamente).
 
 ## Renovación
 

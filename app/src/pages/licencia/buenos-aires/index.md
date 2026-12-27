@@ -150,7 +150,7 @@ Los municipios pueden usar modelos distintos, que se renuevan todos los meses, y
 
 **Ojo con el alcohol:** el manual y la batería provinciales son de 2019 y todavía indican 0,5 g/l para particulares. Desde la Ley 15.402 (2023) rige alcohol cero en la Provincia. Algunos municipios tienen material propio: el Manual de Educación Vial de San Isidro (marzo de 2026) ya refleja el alcohol cero.
 
-Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## ¿Cuánto cuesta la licencia en la Provincia?
 

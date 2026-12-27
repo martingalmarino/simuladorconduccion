@@ -153,7 +153,7 @@ Lo que sí está publicado es el orden: primero se aprueba el teórico y, con el
 
 **Material de estudio:** el [Manual de los Conductores de la Municipalidad de Resistencia (marzo 2024)](https://drive.google.com/file/d/19g9k2u-gdcHuJk3cVH9bNYDXiCoIkN6O/view), enlazado como material teórico. Incluye requisitos, alcohol, velocidades locales y elementos de seguridad.
 
-**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente). Para ver qué habilita cada clase, mirá la guía de clases de licencia (próximamente).
+**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/). Para ver qué habilita cada clase, mirá la guía de clases de licencia (próximamente).
 
 ## Reglas de Chaco y Resistencia que conviene estudiar
 

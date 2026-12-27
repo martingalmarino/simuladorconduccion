@@ -142,7 +142,7 @@ El GCBA publica el material en su página de [material de estudio para el examen
 - [Manual de conducción motovehicular (2023)](https://buenosaires.gob.ar/sites/default/files/2026-11/MANUAL%20MOTO%202023%20SA.pdf), para el teórico de motos.
 - [Preguntas de examen de la categoría A4](https://buenosaires.gob.ar/sites/default/files/2026-11/3ec8d027d176fa0bf70543b78f64e8279ad2c980.pdf) (cuatriciclos). Es un banco oficial que no publica la clave de respuestas.
 
-Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## ¿Cuánto cuesta la licencia en CABA?
 

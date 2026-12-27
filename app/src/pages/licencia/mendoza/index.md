@@ -169,7 +169,7 @@ El teórico se exige para la primera licencia y para los trámites que se hacen 
 - [Compendio de consulta de la Ley 9024 (Ciudad de Mendoza, 2020)](https://ciudaddemendoza.gob.ar/wp-content/uploads/2024/11/Compendio_ok_2020_.pdf), material complementario del curso teórico.
 - [Manual del Conductor de la ANSV](https://www.argentina.gob.ar/sites/default/files/ansv_licencias_manual_del_conductor.pdf).
 
-**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## Renovación
 

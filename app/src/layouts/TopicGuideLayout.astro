@@ -1,0 +1,69 @@
+---
+import Layout from '../components/Layout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import IndependenceNote from '../components/IndependenceNote.astro';
+import {
+  getTopicGuideByPath,
+  topicGuideJsonLd,
+  type TopicFaq,
+} from '../lib/topicGuides';
+
+interface Frontmatter {
+  title: string;
+  description: string;
+  h1: string;
+  url: string;
+  fecha_actualizacion?: string;
+  faq?: TopicFaq[];
+}
+
+const fm = Astro.props.frontmatter as Frontmatter;
+const pathname = fm.url.endsWith('/') ? fm.url : `${fm.url}/`;
+const guide = getTopicGuideByPath(pathname);
+const faq = fm.faq ?? guide.faq;
+const dateModified = fm.fecha_actualizacion ?? guide.dateModified;
+const title = fm.title;
+const description = fm.description;
+const h1 = fm.h1;
+const updatedLabel = dateModified.split('-').reverse().join('/');
+const isHub = guide.pathname === '/temas/senales-de-transito/';
+
+const jsonLd = topicGuideJsonLd({
+  ...guide,
+  title,
+  description,
+  dateModified,
+  faq,
+});
+---
+
+<Layout
+  title={title}
+  description={description}
+  pathname={pathname}
+  exactTitle={true}
+  jsonLd={jsonLd}
+>
+  <article class="license-guide">
+    <Breadcrumbs items={guide.breadcrumbs} />
+
+    <header class="license-guide__header">
+      <p class="kicker">Guía de señales</p>
+      <h1>{h1}</h1>
+      <IndependenceNote />
+      <p class="muted license-guide__updated">Actualizado: {updatedLabel}</p>
+    </header>
+
+    <div class="license-guide__body">
+      <slot />
+    </div>
+
+    {
+      !isHub && (
+        <p class="license-guide__back">
+          <a href="/temas/senales-de-transito/">← Señales de tránsito</a>
+        </p>
+      )
+    }
+  </article>
+</Layout>

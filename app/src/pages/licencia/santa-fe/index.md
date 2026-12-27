@@ -145,7 +145,7 @@ Rosario, Rafaela y Funes publican 20 preguntas con hasta 2 errores, y Alcorta in
 - [Manual de Reconquista (2022)](https://reconquista.gob.ar/wp-content/uploads/2022/11/manual2022.pdf), una versión actualizada del material provincial.
 - [Simulador oficial de examen teórico de la APSV](https://www.santafe.gob.ar/examenlicencia/examenETLC/listarCuestionarios.php), con cuestionarios por clase.
 
-Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## Clases y edades en Santa Fe
 

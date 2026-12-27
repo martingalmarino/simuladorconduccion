@@ -13,7 +13,6 @@ import {
   type PreparedQuestion,
 } from '../../lib/createSession';
 import {
-  appendHistory,
   clearHistory,
   clearSession,
   loadHistory,
@@ -25,6 +24,10 @@ import {
   decideSessionResume,
   sessionHasValidQuestionIds,
 } from '../../lib/sessionResume';
+import {
+  markSessionFinished,
+  persistFinishedAttempt,
+} from '../../lib/finishAttempt';
 import {
   formatFinishAnnounce,
   formatUmbralBanner,
@@ -332,6 +335,14 @@ export default function QuizApp(props: QuizAppProps) {
   ) => {
     const currentSession = sessionOverride ?? sessionRef.current;
     if (!currentSession || finishingRef.current) return;
+    // Ya cerrado (p. ej. resultado restaurado): no re-finalizar ni duplicar historial.
+    if (currentSession.status === 'finished') {
+      sessionRef.current = currentSession;
+      setSession(currentSession);
+      setPhase('results');
+      setRemainingSeconds(null);
+      return;
+    }
     const unanswered = currentSession.questionIds.filter(
       (id) => currentSession.answers[id] == null,
     );
@@ -342,28 +353,21 @@ export default function QuizApp(props: QuizAppProps) {
       if (!ok) return;
     }
     finishingRef.current = true;
-    const finished: PracticeSession = {
-      ...currentSession,
-      status: 'finished',
-      finishedAt: new Date().toISOString(),
-      timedOut,
-    };
+    const finished = markSessionFinished(currentSession, timedOut);
     sessionRef.current = finished;
     setSession(finished);
     const summary = resultFromSession(finished);
     persistMisses(finished, summary);
-    appendHistory({
-      attemptId: finished.attemptId,
-      bankId: finished.bankId,
-      jurisdictionLabel: finished.jurisdictionLabel,
-      mode: finished.mode,
-      questionCount: finished.questionCount,
-      correctCount: summary.correct,
-      unansweredCount: summary.unanswered,
+    const committed = persistFinishedAttempt(finished, {
+      correct: summary.correct,
+      unanswered: summary.unanswered,
       percentage: summary.percentage,
-      finishedAt: finished.finishedAt!,
     });
-    clearSession(jurisdiction.slug);
+    if (!committed.save.ok && !storageMessage) {
+      setStorageMessage(
+        'No se pudo guardar el resultado en este dispositivo. Al refrescar puede perderse.',
+      );
+    }
     const hist = loadHistory();
     if (hist.ok) setHistory(hist.value);
     setPhase('results');
@@ -438,6 +442,33 @@ export default function QuizApp(props: QuizAppProps) {
       expectedMode: initialMode,
       topicFilter: initialTopic,
     });
+
+    if (decision.action === 'show-results') {
+      const restored = decision.session;
+      setSession(restored);
+      sessionRef.current = restored;
+      setPhase('results');
+      setMode(restored.mode);
+      setTopic(restored.topicFilter);
+      setCount(restored.questionCount);
+      setSelected(null);
+      setRemainingSeconds(null);
+      const summary = resultFromSession(restored);
+      setAnnounce(
+        formatFinishAnnounce({
+          timedOut: restored.timedOut,
+          correct: summary.correct,
+          total: summary.total,
+          percentage: summary.percentage,
+          outcome: summary.outcome,
+          session: restored,
+        }),
+      );
+      const hist = loadHistory();
+      if (hist.ok) setHistory(hist.value);
+      refreshErrorCount();
+      return;
+    }
 
     if (decision.action === 'resume' || decision.action === 'timeout') {
       const restored = decision.session;

@@ -172,7 +172,7 @@ El 90 % es el umbral que publica Bariloche y vale para Bariloche, no para toda l
 
 **Material de estudio:** no se encontró un manual propio de Río Negro. Bariloche indica la Ley 24.449 y sus modificatorias, las señales viales y Estrellas Amarillas, y su guía pide solicitar el material de estudio a examenbrc@gmail.com.
 
-**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## Renovación
 

@@ -149,7 +149,7 @@ En Río Gallegos, el examen teórico va después del curso teórico y antes de l
 
 **Material de estudio:** no se encontró un manual propio de Santa Cruz. Río Gallegos enlaza el material de apoyo del curso teórico clase B de la ANSV, y El Calafate ofrece un "Apunte teórico de educación vial".
 
-**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## Renovación
 

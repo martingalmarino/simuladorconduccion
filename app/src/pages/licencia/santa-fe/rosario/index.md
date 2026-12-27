@@ -172,7 +172,7 @@ Podés elegir entre dos modalidades:
 - [Manual de Conductores de la Provincia de Santa Fe](http://www.santafe.gov.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf).
 - [Simulador oficial de examen teórico de la APSV](https://www.santafe.gob.ar/examenlicencia/examenETLC/listarCuestionarios.php).
 
-**Para practicar:** hacé el [test de conducir de Santa Fe](/test-de-conducir/santa-fe/). Para el examen con tiempo, está el [simulacro cronometrado de Santa Fe](/simulacro/santa-fe/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de Santa Fe](/test-de-conducir/santa-fe/). Para el examen con tiempo, está el [simulacro cronometrado de Santa Fe](/simulacro/santa-fe/). Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## El examen práctico
 

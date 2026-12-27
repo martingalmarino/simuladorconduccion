@@ -294,6 +294,63 @@ def pic_truck() -> str:
     )
 
 
+def pic_truck_stuck_rail() -> str:
+    """P.11-1: camión largo atascado en cruce ferrovial, lateral, hacia la izquierda."""
+    # Rampa / perfil del cruce (calzada que sube y baja sobre las vías).
+    ramp = (
+        f'<path d="M168 250 '
+        f'L210 250 L248 216 L300 216 L338 250 L472 250" '
+        f'fill="none" stroke="{BLACK}" stroke-width="6" stroke-linejoin="round"/>'
+    )
+    # Vías con durmientes, en el punto alto de la rampa.
+    rails = (
+        f'<path d="M248 238 H338" stroke="{BLACK}" stroke-width="5"/>'
+        f'<path d="M248 254 H338" stroke="{BLACK}" stroke-width="5"/>'
+        + "".join(
+            f'<path d="M{x} 232 V260" stroke="{BLACK}" stroke-width="4"/>'
+            for x in range(256, 336, 14)
+        )
+    )
+    # Camión + acoplado largos, cabina a la izquierda (mirando a la izquierda).
+    truck = (
+        f'<g transform="translate(320,196)">'
+        # cabina / tractor (izquierda)
+        f'<path d="M-118 16 L-100 -8 H-48 L-38 16 Z" fill="{BLACK}"/>'
+        f'<rect x="-110" y="-8" width="70" height="34" rx="3" fill="{BLACK}"/>'
+        f'<rect x="-100" y="-2" width="22" height="12" fill="{WHITE}"/>'
+        f'<circle cx="-96" cy="28" r="9" fill="{BLACK}"/>'
+        f'<circle cx="-62" cy="28" r="9" fill="{BLACK}"/>'
+        # enganche
+        f'<rect x="-42" y="6" width="18" height="8" fill="{BLACK}"/>'
+        # acoplado (derecha, detrás)
+        f'<rect x="-28" y="-16" width="130" height="40" rx="3" fill="{BLACK}"/>'
+        f'<circle cx="-4" cy="28" r="9" fill="{BLACK}"/>'
+        f'<circle cx="36" cy="28" r="9" fill="{BLACK}"/>'
+        f'<circle cx="76" cy="28" r="9" fill="{BLACK}"/>'
+        f"</g>"
+    )
+    return ramp + rails + truck
+
+
+def pic_no_lane_change() -> str:
+    """R.10: línea de carril continua + flecha vertical en S (dos curvas opuestas)."""
+    lane = (
+        f'<path d="M286 112 V268" stroke="{BLACK}" stroke-width="10" '
+        f'stroke-linecap="butt"/>'
+    )
+    # Flecha en S: parte de abajo a la derecha del carril, curva a la izquierda,
+    # vuelve a la derecha y termina hacia arriba (sentido del tránsito).
+    arrow = (
+        f'<path d="M338 262 '
+        f'C308 248 292 228 292 204 '
+        f'C292 178 338 168 338 142 '
+        f'C338 124 320 116 320 116" fill="none" stroke="{BLACK}" '
+        f'stroke-width="16" stroke-linecap="butt" stroke-linejoin="round"/>'
+        f'<polygon points="320,96 300,124 340,124" fill="{BLACK}"/>'
+    )
+    return lane + arrow
+
+
 def pic_bus() -> str:
     """Catálogo R.18: colectivo de costado, mirando a la izquierda."""
     return (
@@ -902,11 +959,23 @@ def pic_y_fork() -> str:
 
 
 def pic_cross_rail() -> str:
-    return (
-        pic_cross()
-        + f'<path d="M360 150 H392 M360 168 H392 M360 186 H392" stroke="{YELLOW}" stroke-width="5"/>'
-        + f'<path d="M368 142 V194 M384 142 V194" stroke="{BLACK}" stroke-width="4"/>'
+    """P.24-1: encrucijada con vías férreas legibles sobre el brazo (hacia la derecha)."""
+    # Cruce de caminos (mismo trazo grueso que P.24).
+    cross = f'<path d="M320 118 V262 M248 190 H392" stroke="{BLACK}" stroke-width="28"/>'
+    # Vías sobre el brazo derecho: rieles negros + durmientes blancos bien visibles.
+    rails = (
+        f'<path d="M334 166 H410" stroke="{BLACK}" stroke-width="6" stroke-linecap="butt"/>'
+        f'<path d="M334 214 H410" stroke="{BLACK}" stroke-width="6" stroke-linecap="butt"/>'
+        + "".join(
+            f'<path d="M{x} 158 V222" stroke="{WHITE}" stroke-width="6" stroke-linecap="butt"/>'
+            for x in range(342, 408, 11)
+        )
+        + "".join(
+            f'<path d="M{x} 162 V218" stroke="{BLACK}" stroke-width="3" stroke-linecap="butt"/>'
+            for x in range(342, 408, 11)
+        )
     )
+    return cross + rails
 
 
 def _zebra_row(y: float, h: float, x0: float, x1: float, n: int = 6) -> str:
@@ -1185,7 +1254,13 @@ def build() -> None:
         "Prohibición de circular (autos)",
         prohib(car_side(268, 168, 1.15)),
     )
-    add("r4-no-girar-izquierda", "No girar a la izquierda", prohib(bent_arrow("left")))
+    # R.4 izquierda: banda de prohibición NE→SO (arriba-derecha a abajo-izquierda),
+    # distinta de la de giro a la derecha (NO→SE). Anexo L, figura R.4.
+    add(
+        "r4-no-girar-izquierda",
+        "No girar a la izquierda",
+        circ_white(bent_arrow("left") + slash(412, 98, 228, 282)),
+    )
     add("r4-no-girar-derecha", "No girar a la derecha", prohib(bent_arrow("right")))
     add("r5-no-girar-en-u", "No girar en U", prohib(bent_arrow("u")))
     add("r6-no-adelantar", "Prohibido adelantar", prohib(pic_two_cars_overtake()))
@@ -1199,10 +1274,7 @@ def build() -> None:
     add(
         "r10-prohibicion-cambiar-carril",
         "Prohibición de cambiar de carril",
-        prohib(
-            f'<path d="M286 248 C286 188 300 150 348 150" fill="none" stroke="{BLACK}" stroke-width="18"/>'
-            f'<polygon points="372,150 340,128 340,172" fill="{BLACK}"/>'
-        ),
+        prohib(pic_no_lane_change()),
     )
 
     # Restrictions
@@ -1418,9 +1490,8 @@ def build() -> None:
         "p11-1-riesgo-atascamiento",
         "Riesgo de atascamiento",
         diamond()
-        + pic_truck()
-        + f'<path d="M250 250 H390" stroke="{BLACK}" stroke-width="6"/>'
-        + f'<rect x="200" y="356" width="240" height="28" fill="{YELLOW}" stroke="{BLACK}" stroke-width="3"/>'
+        + pic_truck_stuck_rail()
+        + f'<rect x="180" y="356" width="280" height="28" fill="{YELLOW}" stroke="{BLACK}" stroke-width="3"/>'
         + text(320, 376, "RIESGO DE ATASCAMIENTO", 13),
     )
     add("p12-calzada-resbaladiza", "Calzada resbaladiza", diamond() + pic_skid())

@@ -151,7 +151,7 @@ Lo que sí está publicado:
 
 **Material de estudio:** el [Manual del Conductor de la Municipalidad (julio 2025)](https://municipalidadsalta.gob.ar/wp-content/uploads/2025/07/Manual-del-conductor-Salta-2025.pdf), que la página de principiantes presenta como material para prepararse para el teórico.
 
-**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## Reglas de Salta que conviene estudiar
 

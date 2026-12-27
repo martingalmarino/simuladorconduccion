@@ -142,7 +142,7 @@ El municipio describe un **examen teórico** escrito (educación y ética ciudad
 
 **Psicofísico:** incluye electroencefalograma, electrocardiograma, aptitud auditiva, aptitud visual y aptitud psicológica, en la Dirección General. El examen psicológico es gratuito.
 
-**Para practicar:** hacé el [test de conducir de la Provincia de Buenos Aires](/test-de-conducir/buenos-aires/). Para el examen con tiempo, está el [simulacro cronometrado de la Provincia de Buenos Aires](/simulacro/buenos-aires/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de la Provincia de Buenos Aires](/test-de-conducir/buenos-aires/). Para el examen con tiempo, está el [simulacro cronometrado de la Provincia de Buenos Aires](/simulacro/buenos-aires/). Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## El examen práctico
 

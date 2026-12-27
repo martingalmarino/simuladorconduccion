@@ -185,7 +185,7 @@ Desde los 70 años hay que rendir examen teórico y práctico.
 
 **Material de estudio:** la Municipalidad de Villa Mercedes publica un [manual de estudio](https://villamercedes.gob.ar/doc/manualdeestudiocarnet.pdf) con cuestionarios por categoría. Ojo: algunas respuestas de alcohol de ese manual están desactualizadas, porque indican 0,5 g/l para autos y 0,20 g/l para motos, y desde la Ley X-1110-2023 rige alcohol cero en la provincia.
 
-**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## Renovación
 

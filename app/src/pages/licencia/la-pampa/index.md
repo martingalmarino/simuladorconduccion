@@ -178,7 +178,7 @@ En General Pico, el teórico se exige a principiantes (primera vez o licencia ve
 - Santa Rosa enlaza guías de educación vial: el [Manual del Conductor de la ANSV](https://drive.google.com/file/d/12xHi8dlM5cv-dtw3IjOrtFqL_SP8DHnN/view), señales de tránsito, mantenimiento del vehículo, maquinaria agrícola, cuatriciclo y la presentación ["Más educación, más seguridad vial"](https://drive.google.com/file/d/1YcHDrIBt7NGNuWpx5yZ-pjfmLPdf_dN1/view).
 - General Pico publica el [Cuestionario General y Señalización 2026](https://www.generalpico.gov.ar/files/material_teorico_licencias/MATERIAL_DE_ESTUDIO_Lectura.pdf), con explicaciones y respuestas, y cuadernillos por categoría (A, B/F, C/E, D, D4 y G). Es el material local más completo.
 
-**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## Reglas de La Pampa que conviene estudiar
 

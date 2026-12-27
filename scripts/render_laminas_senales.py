@@ -130,24 +130,12 @@ def draw_sheet(assets, title: str, subtitle: str, out_path: Path) -> None:
     print(f"wrote {out_path} {im.size}")
 
 
-def draw_max_peligro_zoom(out_path: Path) -> None:
-    ids = [
-        "p1-cruce-ferrovial",
-        "p1-1-cruce-ferrovial-en-giro",
-        "p4-curva-cerrada",
-        "p5-cruce-peatones",
-        "p6-atencion",
-    ]
-    zoom_w = PAD * 2 + 5 * CARD_W + 4 * GAP
+def draw_zoom(ids: list[str], title: str, out_path: Path) -> None:
+    zoom_w = PAD * 2 + len(ids) * CARD_W + (len(ids) - 1) * GAP
     zoom_h = 80 + CARD_H + PAD
     zoom = Image.new("RGB", (zoom_w, zoom_h), BG)
     draw = ImageDraw.Draw(zoom)
-    draw.text(
-        (PAD, 24),
-        "Detalle: 5 señales de máximo peligro corregidas",
-        fill=TITLE,
-        font=FONT_TITLE,
-    )
+    draw.text((PAD, 24), title, fill=TITLE, font=FONT_TITLE)
     for i, sid in enumerate(ids):
         x = PAD + i * (CARD_W + GAP)
         y = 70
@@ -171,6 +159,33 @@ def draw_max_peligro_zoom(out_path: Path) -> None:
     print(f"wrote {out_path} {zoom.size}")
 
 
+def draw_max_peligro_zoom(out_path: Path) -> None:
+    draw_zoom(
+        [
+            "p1-cruce-ferrovial",
+            "p1-1-cruce-ferrovial-en-giro",
+            "p4-curva-cerrada",
+            "p5-cruce-peatones",
+            "p6-atencion",
+        ],
+        "Detalle: 5 señales de máximo peligro corregidas",
+        out_path,
+    )
+
+
+def draw_correcciones_zoom(out_path: Path) -> None:
+    draw_zoom(
+        [
+            "r4-no-girar-izquierda",
+            "r10-prohibicion-cambiar-carril",
+            "p11-1-riesgo-atascamiento",
+            "p24-1-encrucijada-paso-a-nivel-en-giro",
+        ],
+        "Detalle: 4 correcciones Anexo L (R.4 izq, R.10, P.11-1, P.24-1)",
+        out_path,
+    )
+
+
 def main() -> None:
     catalog = [a for a in ASSETS if a.get("usageStatus") == "catalog"]
     draw_sheet(
@@ -187,6 +202,7 @@ def main() -> None:
         OUT / "lamina-preventivas.png",
     )
     draw_max_peligro_zoom(OUT / "maximo-peligro-detalle.png")
+    draw_correcciones_zoom(OUT / "correcciones-r4-r10-p11-1-p24-1.png")
 
 
 if __name__ == "__main__":

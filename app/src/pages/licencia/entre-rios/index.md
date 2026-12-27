@@ -238,7 +238,7 @@ Lo que sí publican:
 
 **Material de estudio:** [Mi Paraná](https://mi.parana.gob.ar/servicio.aspx?ser_id=1253) publica el [Manual del Conductor de la ANSV](https://mi.parana.gob.ar/Archivos/formularios/Manual%20del%20conductor.pdf), el [Cuadernillo clases A y B](https://mi.parana.gob.ar/Archivos/formularios/Cuadernillo%20clases%20A%20y%20B.pdf), que resume la Ley 24.449, y el material de [señales de tránsito](https://mi.parana.gob.ar/Archivos/formularios/Se%C3%B1ales%20de%20tr%C3%A1nsito.pdf). Como material específico ofrece un cuadernillo para adultos mayores y el [Manual del Conductor Profesional](https://mi.parana.gob.ar/Archivos/formularios/Manual%20del%20conductor%20profesional.pdf). No se encontró un manual provincial propio de Entre Ríos.
 
-**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## Reglas de Entre Ríos que conviene estudiar
 

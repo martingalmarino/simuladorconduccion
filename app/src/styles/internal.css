@@ -813,6 +813,13 @@ body.site-internal .license-guide__body table tbody tr:nth-child(even) {
   background: #fffcf7;
 }
 
+body.site-internal .license-guide__body img {
+  display: block;
+  max-width: min(100%, 640px);
+  height: auto;
+  margin: 8px 0 16px;
+}
+
 body.site-internal .license-guide__body blockquote {
   margin: 0;
   padding: 12px 16px;

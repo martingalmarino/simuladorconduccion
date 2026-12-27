@@ -138,7 +138,7 @@ Lo que sí está publicado:
 - El **material de estudio se entrega en el CEL**. La Municipalidad también enlaza el Sistema de Señalización Vial Uniforme de la ANSV.
 - La [Ordenanza 3202/98](https://ciudaddecorrientes.gov.ar/sites/default/files/ord_municipal_n_3202.pdf), en su artículo 20, fija plazos para el aspirante aplazado en el "examen de competencia": no puede presentarse a nuevas pruebas hasta que pasen 15 días desde el primer aplazo y 60 días desde el segundo; si es aplazado por cuarta vez, caduca la solicitud y no puede iniciar otra antes de 90 días corridos. Las páginas actuales no repiten estos plazos y la ordenanza no aclara si se refieren al teórico, al práctico o a ambos.
 
-**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## Renovación
 

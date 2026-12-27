@@ -4,8 +4,12 @@ import { describe, expect, it } from 'vitest';
 import { INDEXABLE_PATHS, LASTMOD_BY_PATH } from '../lib/sitemapPaths';
 
 describe('sitemap indexable paths', () => {
-  it('tiene 44 URLs (+10 ola 4 bloques 2–3) y no incluye simulacros (noindex)', () => {
-    expect(INDEXABLE_PATHS).toHaveLength(44);
+  it('tiene 47 URLs y no incluye simulacros (noindex)', () => {
+    expect(INDEXABLE_PATHS).toHaveLength(47);
+    expect(INDEXABLE_PATHS).toContain('/temas/senales-de-transito/');
+    expect(INDEXABLE_PATHS).toContain('/temas/senales-de-transito/reglamentarias/');
+    expect(INDEXABLE_PATHS).toContain('/temas/senales-de-transito/preventivas/');
+    expect(INDEXABLE_PATHS).not.toContain('/dev/senales/');
     expect(INDEXABLE_PATHS).toContain('/test-de-conducir/buenos-aires/');
     expect(INDEXABLE_PATHS).toContain('/licencia/mendoza/');
     expect(INDEXABLE_PATHS).toContain('/licencia/salta/');

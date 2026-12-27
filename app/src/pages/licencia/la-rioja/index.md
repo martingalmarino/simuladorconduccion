@@ -150,7 +150,7 @@ Para la primera licencia A o B se piden revisión médica, examen teórico y exa
 
 **Material de estudio:** la Municipalidad ofrece para descargar el [Manual de Conducir de la ANSV](https://www.municipiolarioja.gob.ar/instructivos/manualconductor.pdf), el Manual del conductor profesional y el [Manual de señales de tránsito](https://www.municipiolarioja.gob.ar/instructivos/senalesdetransito.pdf). No se encontró un manual propio de La Rioja.
 
-**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de Argentina](/test-de-conducir/argentina/). Para repasar la señalización, mirá la [guía de señales de tránsito argentinas](/temas/senales-de-transito/).
 
 ## Reglas de La Rioja que conviene estudiar
 

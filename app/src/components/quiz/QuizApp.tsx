@@ -26,7 +26,7 @@ import {
   upsertMissedQuestions,
 } from '../../lib/errorQueue';
 import { buildAttemptResult, type AttemptResult } from '../../lib/scoring';
-import { topicLabel } from '../../lib/topics';
+import { origenLabel, topicLabel } from '../../lib/topics';
 import { topicSlug } from '../../lib/topicSlug';
 import './quiz.css';
 
@@ -677,8 +677,9 @@ export default function QuizApp(props: QuizAppProps) {
                 </p>
               )}
               {simulacroConfig.eliminatoryNote && (
-                <p className="storage-note" style={{ marginTop: '0.75rem' }}>
-                  {simulacroConfig.eliminatoryNote}
+                <p className="storage-note" style={{ marginTop: '0.75rem' }} role="note">
+                  {simulacroConfig.eliminatoryNote}{' '}
+                  <a href="/fuentes-y-metodologia/">Fuentes y metodología</a>.
                 </p>
               )}
               {simulacroConfig.sources.length > 0 && (
@@ -825,6 +826,11 @@ export default function QuizApp(props: QuizAppProps) {
           <h2 id={headingId} tabIndex={-1} ref={questionHeadingRef}>
             {current.prompt}
           </h2>
+          {!isSimulacro && origenLabel(current.origen) ? (
+            <p className="muted" style={{ fontSize: '0.9rem', marginTop: '-0.35rem' }}>
+              {origenLabel(current.origen)}
+            </p>
+          ) : null}
 
           {current.image && (
             <figure className="question-image">
@@ -890,6 +896,26 @@ export default function QuizApp(props: QuizAppProps) {
                 <p className="muted" style={{ fontSize: '0.92rem' }}>
                   {current.scopeNote}
                 </p>
+              ) : null}
+              {current.contradiccion_fuente && current.nota_contradiccion ? (
+                <div className="callout callout--warning" role="note">
+                  <p style={{ margin: '0 0 0.75rem' }}>{current.nota_contradiccion}</p>
+                  <ul className="source-list" style={{ margin: 0 }}>
+                    {(current.fuentes_contradiccion ?? []).map((fuente) => (
+                      <li key={`${fuente.url}-${fuente.title}`}>
+                        <a href={fuente.url} rel="noopener noreferrer" target="_blank">
+                          {fuente.title}
+                        </a>
+                        {fuente.locator ? (
+                          <span className="muted"> ({fuente.locator})</span>
+                        ) : null}
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="muted" style={{ margin: '0.75rem 0 0', fontSize: '0.9rem' }}>
+                    Fecha de consulta: 27/12/2026
+                  </p>
+                </div>
               ) : null}
               <p className="muted" style={{ fontSize: '0.9rem' }}>
                 Consulta de fuente: {current.sourceCheckedAt}
@@ -995,13 +1021,37 @@ export default function QuizApp(props: QuizAppProps) {
                 : ''}
             </p>
           )}
-          {summary.outcome === 'fail' && (
+          {summary.outcome === 'fail' && summary.failedEliminatoryIds.length === 0 && (
             <p className="result-banner result-banner--fail" role="status">
               No alcanzaste el umbral verificado ({summary.correct} de {summary.passMark}{' '}
               necesarias
               {session.passPercent ? `, ${session.passPercent}%` : ''}).
             </p>
           )}
+          {summary.outcome === 'fail' &&
+            summary.failedEliminatoryIds.length > 0 &&
+            summary.passMark != null &&
+            summary.correct >= summary.passMark && (
+              <p className="result-banner result-banner--fail" role="status">
+                Llegaste al puntaje numérico ({summary.correct} ≥ {summary.passMark}
+                {session.passPercent ? ` · ${session.passPercent}%` : ''}), pero fallaste{' '}
+                {summary.failedEliminatoryIds.length} pregunta
+                {summary.failedEliminatoryIds.length === 1 ? '' : 's'} eliminatoria
+                {summary.failedEliminatoryIds.length === 1 ? '' : 's'}. Con la regla
+                oficial, eso desaprueba el examen.
+              </p>
+            )}
+          {summary.outcome === 'fail' &&
+            summary.failedEliminatoryIds.length > 0 &&
+            (summary.passMark == null || summary.correct < summary.passMark) && (
+              <p className="result-banner result-banner--fail" role="status">
+                No alcanzaste el umbral verificado ({summary.correct} de {summary.passMark}{' '}
+                necesarias
+                {session.passPercent ? `, ${session.passPercent}%` : ''}) y además fallaste{' '}
+                {summary.failedEliminatoryIds.length} eliminatoria
+                {summary.failedEliminatoryIds.length === 1 ? '' : 's'}.
+              </p>
+            )}
           {summary.outcome === 'none' && (
             <p className="muted">
               {session.timedOut ? 'Se acabó el tiempo. ' : ''}
@@ -1015,16 +1065,11 @@ export default function QuizApp(props: QuizAppProps) {
               {session.passMarkText}
             </p>
           )}
-          {summary.failedEliminatoryIds.length > 0 && (
-            <p className="result-banner result-banner--fail" role="status">
-              Fallaste {summary.failedEliminatoryIds.length} pregunta
-              {summary.failedEliminatoryIds.length === 1 ? '' : 's'} eliminatoria
-              {summary.failedEliminatoryIds.length === 1 ? '' : 's'}. Con la regla
-              oficial, eso alcanza para desaprobar aunque el puntaje numérico sea alto.
-            </p>
-          )}
           {session.eliminatoryNote && (
-            <p className="storage-note">{session.eliminatoryNote}</p>
+            <p className="storage-note" role="note">
+              {session.eliminatoryNote}{' '}
+              <a href="/fuentes-y-metodologia/">Fuentes y metodología</a>.
+            </p>
           )}
           {session.examSources.length > 0 && (
             <div style={{ marginTop: '0.75rem' }}>
@@ -1083,12 +1128,20 @@ export default function QuizApp(props: QuizAppProps) {
                 const answered = session.answers[id];
                 const unanswered = answered == null;
                 const correct = !unanswered && gradeAnswer(answered, q.correctOptionId);
+                const origen = origenLabel(q.origen);
                 return (
                   <li key={id} className="card" style={{ boxShadow: 'none' }}>
                     <p className="muted" style={{ margin: '0 0 0.35rem', fontSize: '0.85rem' }}>
                       #{index + 1} ·{' '}
                       {unanswered ? 'Sin responder' : correct ? 'Correcta' : 'Incorrecta'} ·{' '}
                       {topicLabel(q.topic)}
+                      {q.eliminatoria ? (
+                        <>
+                          {' '}
+                          · <span className="quiz-badge quiz-badge--elim">Eliminatoria</span>
+                        </>
+                      ) : null}
+                      {origen ? ` · ${origen}` : ''}
                     </p>
                     <p style={{ margin: '0 0 0.5rem', fontWeight: 600 }}>{q.prompt}</p>
                     {!correct && (

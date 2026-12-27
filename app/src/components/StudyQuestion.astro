@@ -1,7 +1,7 @@
 ---
 import type { Question } from '../types/content';
 import { getAsset, resolveQuestionSources } from '../lib/content';
-import { topicLabel } from '../lib/topics';
+import { origenLabel, topicLabel } from '../lib/topics';
 import SourceLink from './SourceLink.astro';
 
 interface Props {
@@ -12,11 +12,13 @@ interface Props {
 const { question, index } = Astro.props;
 const image = getAsset(question.imageId);
 const sources = resolveQuestionSources(question);
+const origen = origenLabel(question.origen);
 ---
 
 <article class="card study-question" id={question.id}>
   <p class="muted study-question__kicker">
     Pregunta {index} · {topicLabel(question.topic)}
+    {origen ? ` · ${origen}` : ''}
   </p>
   <h3>{question.prompt}</h3>
 
@@ -61,6 +63,26 @@ const sources = resolveQuestionSources(question);
           <p class="muted" style="font-size:0.92rem; margin:0;">
             {question.scopeNote}
           </p>
+        )
+      }
+      {
+        question.contradiccion_fuente && question.nota_contradiccion && (
+          <div class="callout callout--warning" role="note">
+            <p style="margin:0 0 0.75rem;">{question.nota_contradiccion}</p>
+            <ul class="source-list" style="margin:0;">
+              {(question.fuentes_contradiccion ?? []).map((fuente) => (
+                <li>
+                  <a href={fuente.url} rel="noopener noreferrer" target="_blank">
+                    {fuente.title}
+                  </a>
+                  {fuente.locator ? <span class="muted"> ({fuente.locator})</span> : null}
+                </li>
+              ))}
+            </ul>
+            <p class="muted" style="margin:0.75rem 0 0; font-size:0.9rem;">
+              Fecha de consulta: 27/12/2026
+            </p>
+          </div>
         )
       }
       <p class="muted" style="font-size:0.9rem; margin:0;">

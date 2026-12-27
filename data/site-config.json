@@ -5,11 +5,12 @@
   "indexableProduction": true,
   "officialExamMode": {
     "enabled": true,
-    "reason": "Perfiles B1 verificados para nacional (ANSV), CABA y Santa Fe (umbral 18/20; tiempo y distribución estimados) en data/exam-profiles.json. PBA documentada pero sin banco publicado en el sitio.",
+    "reason": "Perfiles B1 verificados para nacional (ANSV), CABA, Santa Fe (umbral 18/20; tiempo y distribución estimados) y PBA (40/30 + 5 eliminatorias, 120 min) en data/exam-profiles.json.",
     "profiles": [
       "ar-nacional-b1",
       "ar-caba-b1",
-      "ar-santa-fe-b1"
+      "ar-santa-fe-b1",
+      "ar-pba-b1"
     ]
   },
   "practiceModes": [
@@ -166,6 +167,62 @@
           ],
           "feedback": "at-end",
           "timeLimitSeconds": 2400
+        }
+      ]
+    },
+    {
+      "id": "ar-pba",
+      "label": "Buenos Aires (Provincia)",
+      "slug": "buenos-aires",
+      "bankId": "buenos-aires-b1",
+      "geographicScope": "Provincia de Buenos Aires",
+      "licenseClasses": [
+        "B1"
+      ],
+      "fullSyllabus": false,
+      "scopeKind": "local",
+      "notice": "Práctica independiente para la Provincia de Buenos Aires. El simulacro usa umbral y tiempo verificados (75 %, 2 h) con una aproximación no oficial de las 5 eliminatorias. No es el examen oficial.",
+      "contextLabel": "PBA · DPPYSV / batería IF-2019-33101289",
+      "page": {
+        "title": "Test de conducir Buenos Aires (Provincia): práctica del teórico",
+        "h1": "Buenos Aires (Provincia): práctica del teórico",
+        "description": "Practicá el teórico de conducir en la Provincia de Buenos Aires (B1) con preguntas de la batería oficial y elaboradas desde fuentes oficiales. Simulacro con 40 preguntas y 5 eliminatorias (aproximación no oficial).",
+        "intro": "Banco provincial de PBA para autos (B1): 69 preguntas (54 oficiales de IF-2019-33101289 y 15 elaboradas). El simulacro es de 40 preguntas en 120 minutos, con umbral 30/40 y 5 eliminatorias.",
+        "notice": "Las 5 eliminatorias son una aproximación no oficial sorteada de un pool de 10. No es un examen oficial ni garantiza la aprobación.",
+        "scopeLabel": "Provincia de Buenos Aires · Autos",
+        "sourceCheckedAt": "2026-12-27"
+      },
+      "practiceModes": [
+        {
+          "id": "learn",
+          "label": "Aprender",
+          "questionCounts": [
+            10,
+            20,
+            69
+          ],
+          "feedback": "immediate",
+          "timeLimitSeconds": null
+        },
+        {
+          "id": "practice",
+          "label": "Práctica",
+          "questionCounts": [
+            10,
+            20,
+            69
+          ],
+          "feedback": "at-end",
+          "timeLimitSeconds": null
+        },
+        {
+          "id": "simulacro",
+          "label": "Simulacro",
+          "questionCounts": [
+            40
+          ],
+          "feedback": "at-end",
+          "timeLimitSeconds": 7200
         }
       ]
     }

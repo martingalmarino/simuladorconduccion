@@ -194,7 +194,7 @@ describe('threshold gating', () => {
     expect(evaluatePassFail(40, null, true)).toBe('none');
   });
 
-  it('Santa Fe enabled; PBA sigue deshabilitada', () => {
+  it('Santa Fe y PBA habilitadas con formatos verificados', () => {
     const santaFe = getExamProfile('ar-santa-fe', 'B1');
     expect(santaFe?.enabled).toBe(true);
     expect(santaFe?.timeEstimated).toBe(true);
@@ -203,7 +203,13 @@ describe('threshold gating', () => {
     expect(santaFe?.timeLimitSeconds).toBe(2400);
 
     const pba = getExamProfilesConfig().profiles.find((p) => p.id === 'ar-pba-b1');
-    expect(pba?.enabled).toBe(false);
+    expect(pba?.enabled).toBe(true);
+    expect(pba?.jurisdictionId).toBe('ar-pba');
+    expect(pba?.questionCount).toBe(40);
+    expect(pba?.passMark).toBe(30);
+    expect(pba?.timeLimitSeconds).toBe(7200);
+    expect(pba?.composition?.eliminatoryPool).toHaveLength(10);
+    expect(pba?.composition?.excludeFromSimulacro).toContain('pba-018');
   });
 });
 

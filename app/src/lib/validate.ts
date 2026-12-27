@@ -151,6 +151,43 @@ export function validateContentBundle(input: {
           }
         }
       }
+
+      if (question.contradiccion_fuente === true) {
+        if (question.verificado !== false) {
+          errors.push(
+            `contradiccion_fuente solo se admite con verificado=false: ${question.id}`,
+          );
+        }
+        if (!question.nota_contradiccion?.trim()) {
+          errors.push(`Falta nota_contradiccion en ${question.id}`);
+        }
+        if (!question.fuentes_contradiccion?.length) {
+          errors.push(`Faltan fuentes_contradiccion en ${question.id}`);
+        }
+      }
+
+      if (
+        bank.bankId === 'buenos-aires-b1' &&
+        question.origen === 'elaborada' &&
+        question.eliminatoria === true
+      ) {
+        errors.push(`Una elaborada no puede ser eliminatoria: ${question.id}`);
+      }
+    }
+
+    if (bank.bankId === 'buenos-aires-b1') {
+      if (bank.status !== 'published') {
+        errors.push('El banco PBA debe estar published.');
+      }
+      if (bank.expectedQuestionCount !== 69) {
+        errors.push('El banco PBA debe declarar expectedQuestionCount 69.');
+      }
+      const elimCount = bank.questions.filter((q) => q.eliminatoria === true).length;
+      if (elimCount < 5) {
+        errors.push(
+          `El banco PBA necesita al menos 5 eliminatorias marcadas; hay ${elimCount}.`,
+        );
+      }
     }
   }
 

@@ -24,7 +24,8 @@
       "categoria": "licencia",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-002",
@@ -45,7 +46,8 @@
       "categoria": "licencia",
       "origen": "oficial",
       "eliminatoria_en_bateria": true,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-003",
@@ -66,7 +68,8 @@
       "categoria": "licencia",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-004",
@@ -87,7 +90,8 @@
       "categoria": "licencia",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-005",
@@ -108,7 +112,8 @@
       "categoria": "licencia",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-006",
@@ -129,7 +134,8 @@
       "categoria": "licencia",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-007",
@@ -150,7 +156,8 @@
       "categoria": "prioridades",
       "origen": "oficial",
       "eliminatoria_en_bateria": true,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-008",
@@ -171,7 +178,8 @@
       "categoria": "prioridades",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-009",
@@ -192,7 +200,8 @@
       "categoria": "prioridades",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-010",
@@ -213,7 +222,8 @@
       "categoria": "prioridades",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-011",
@@ -235,7 +245,8 @@
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
       "verificado": true,
-      "nota": "La opción correcta está redactada de forma confusa en el original; se transcribe tal cual."
+      "nota": "La opción correcta está redactada de forma confusa en el original; se transcribe tal cual.",
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-012",
@@ -256,7 +267,8 @@
       "categoria": "prioridades",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-013",
@@ -277,7 +289,8 @@
       "categoria": "prioridades",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-014",
@@ -298,7 +311,8 @@
       "categoria": "prioridades",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-015",
@@ -319,7 +333,8 @@
       "categoria": "velocidades",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-016",
@@ -340,7 +355,8 @@
       "categoria": "velocidades",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-017",
@@ -361,7 +377,8 @@
       "categoria": "velocidades",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-018",
@@ -383,7 +400,21 @@
       "origen": "oficial",
       "eliminatoria_en_bateria": true,
       "verificado": false,
-      "nota": "ALERTA: la batería oficial (2019) marca como correcta \"A no más de 10 km/h\", lo que contradice el art. 51 de la Ley 24.449 (30 km/h en cruces sin semáforo). No publicar sin revisión humana."
+      "nota": "ALERTA: la batería oficial (2019) marca como correcta \"A no más de 10 km/h\", lo que contradice el art. 51 de la Ley 24.449 (30 km/h en cruces sin semáforo). No publicar sin revisión humana.",
+      "contradiccion_fuente": true,
+      "nota_contradiccion": "Atención: la batería oficial de la Provincia de Buenos Aires marca como correcta 'a no más de 10 km/h' (pregunta 96, de carácter eliminatorio). Sin embargo, la misma batería indica 30 km/h en la pregunta 134, y la Ley Nacional de Tránsito 24.449 (art. 51, inc. e, punto 1) fija 30 km/h como velocidad máxima en esta situación. Es una contradicción de la fuente oficial: la ley vigente dice 30 km/h. Si te toca en el examen, consultá en tu centro emisor qué respuesta toman como válida.",
+      "fuentes_contradiccion": [
+        {
+          "title": "Cuestionario oficial de PBA",
+          "url": "https://www.gba.gob.ar/static/seguridadvial/docs/cuestionario.pdf",
+          "locator": "preguntas 96 y 134"
+        },
+        {
+          "title": "Ley 24.449, art. 51",
+          "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/818/texact.htm",
+          "locator": "art. 51, inc. e, punto 1"
+        }
+      ]
     },
     {
       "id": "pba-019",
@@ -404,7 +435,8 @@
       "categoria": "velocidades",
       "origen": "oficial",
       "eliminatoria_en_bateria": true,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-020",
@@ -425,7 +457,8 @@
       "categoria": "senales",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-021",
@@ -446,7 +479,8 @@
       "categoria": "senales",
       "origen": "oficial",
       "eliminatoria_en_bateria": true,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-022",
@@ -467,7 +501,8 @@
       "categoria": "senales",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-023",
@@ -488,7 +523,8 @@
       "categoria": "senales",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-024",
@@ -509,7 +545,8 @@
       "categoria": "senales",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-025",
@@ -530,7 +567,8 @@
       "categoria": "senales",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-026",
@@ -551,7 +589,8 @@
       "categoria": "senales",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-027",
@@ -572,7 +611,8 @@
       "categoria": "senales",
       "origen": "oficial",
       "eliminatoria_en_bateria": true,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-028",
@@ -592,7 +632,8 @@
       "categoria": "senales",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-029",
@@ -613,7 +654,8 @@
       "categoria": "documentacion",
       "origen": "oficial",
       "eliminatoria_en_bateria": true,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-030",
@@ -634,7 +676,8 @@
       "categoria": "documentacion",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-031",
@@ -654,7 +697,8 @@
       "categoria": "documentacion",
       "origen": "oficial",
       "eliminatoria_en_bateria": true,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-032",
@@ -676,7 +720,8 @@
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
       "verificado": true,
-      "nota": "La opción oficial menciona \"tarjeta verde\" y \"grabado de autopartes\"; hoy la cédula es única y el grabado de autopartes ya no es exigible. Revisar redacción antes de publicar."
+      "nota": "La opción oficial menciona \"tarjeta verde\" y \"grabado de autopartes\"; hoy la cédula es única y el grabado de autopartes ya no es exigible. Revisar redacción antes de publicar.",
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-033",
@@ -697,7 +742,8 @@
       "categoria": "seguridad",
       "origen": "oficial",
       "eliminatoria_en_bateria": true,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-034",
@@ -718,7 +764,8 @@
       "categoria": "seguridad",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-035",
@@ -739,7 +786,8 @@
       "categoria": "seguridad",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-036",
@@ -760,7 +808,8 @@
       "categoria": "seguridad",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-037",
@@ -781,7 +830,8 @@
       "categoria": "seguridad",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-038",
@@ -802,7 +852,8 @@
       "categoria": "estacionamiento",
       "origen": "oficial",
       "eliminatoria_en_bateria": true,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-039",
@@ -823,7 +874,8 @@
       "categoria": "estacionamiento",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-040",
@@ -845,7 +897,8 @@
       "categoria": "estacionamiento",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-041",
@@ -865,7 +918,8 @@
       "categoria": "circulacion",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-042",
@@ -886,7 +940,8 @@
       "categoria": "luces",
       "origen": "oficial",
       "eliminatoria_en_bateria": true,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-043",
@@ -907,7 +962,8 @@
       "categoria": "luces",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-044",
@@ -927,7 +983,8 @@
       "categoria": "luces",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-045",
@@ -948,7 +1005,8 @@
       "categoria": "adelantamiento",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-046",
@@ -969,7 +1027,8 @@
       "categoria": "adelantamiento",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-047",
@@ -990,7 +1049,8 @@
       "categoria": "siniestros",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-048",
@@ -1011,7 +1071,8 @@
       "categoria": "siniestros",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-049",
@@ -1032,7 +1093,8 @@
       "categoria": "seguridad_vial",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-050",
@@ -1053,7 +1115,8 @@
       "categoria": "seguridad_vial",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-051",
@@ -1074,7 +1137,8 @@
       "categoria": "alcohol",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-052",
@@ -1095,7 +1159,8 @@
       "categoria": "motos",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-053",
@@ -1116,7 +1181,8 @@
       "categoria": "motos",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-054",
@@ -1137,7 +1203,8 @@
       "categoria": "normativa_provincial",
       "origen": "oficial",
       "eliminatoria_en_bateria": false,
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-055",
@@ -1158,7 +1225,8 @@
       "categoria": "alcohol",
       "origen": "elaborada",
       "verificado": true,
-      "nota": "El Manual del Conductor provincial (pág. 82) y parte de la batería oficial de 2019 todavía mencionan 0,5 g/l para particulares y 0,2 g/l para motos: están desactualizados frente a la Ley 15.402."
+      "nota": "El Manual del Conductor provincial (pág. 82) y parte de la batería oficial de 2019 todavía mencionan 0,5 g/l para particulares y 0,2 g/l para motos: están desactualizados frente a la Ley 15.402.",
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-056",
@@ -1178,7 +1246,8 @@
       "fecha_consulta": "2026-12-27",
       "categoria": "alcohol",
       "origen": "elaborada",
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-057",
@@ -1198,7 +1267,8 @@
       "fecha_consulta": "2026-12-27",
       "categoria": "tramite_pba",
       "origen": "elaborada",
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-058",
@@ -1218,7 +1288,8 @@
       "fecha_consulta": "2026-12-27",
       "categoria": "tramite_pba",
       "origen": "elaborada",
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-059",
@@ -1238,7 +1309,8 @@
       "fecha_consulta": "2026-12-27",
       "categoria": "examen",
       "origen": "elaborada",
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-060",
@@ -1258,7 +1330,8 @@
       "fecha_consulta": "2026-12-27",
       "categoria": "examen",
       "origen": "elaborada",
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-061",
@@ -1278,7 +1351,8 @@
       "fecha_consulta": "2026-12-27",
       "categoria": "examen",
       "origen": "elaborada",
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-062",
@@ -1299,7 +1373,8 @@
       "categoria": "examen",
       "origen": "elaborada",
       "verificado": true,
-      "nota": "El Municipio de San Isidro informa en su sitio oficial \"tres intentos, con un intervalo mínimo de 7 días entre cada uno\", lo que contradice el mínimo provincial de 30 días."
+      "nota": "El Municipio de San Isidro informa en su sitio oficial \"tres intentos, con un intervalo mínimo de 7 días entre cada uno\", lo que contradice el mínimo provincial de 30 días.",
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-063",
@@ -1319,7 +1394,8 @@
       "fecha_consulta": "2026-12-27",
       "categoria": "examen",
       "origen": "elaborada",
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-064",
@@ -1339,7 +1415,8 @@
       "fecha_consulta": "2026-12-27",
       "categoria": "tramite_pba",
       "origen": "elaborada",
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-065",
@@ -1359,7 +1436,8 @@
       "fecha_consulta": "2026-12-27",
       "categoria": "licencia",
       "origen": "elaborada",
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-066",
@@ -1379,7 +1457,8 @@
       "fecha_consulta": "2026-12-27",
       "categoria": "prioridades",
       "origen": "elaborada",
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-067",
@@ -1399,7 +1478,8 @@
       "fecha_consulta": "2026-12-27",
       "categoria": "prioridades",
       "origen": "elaborada",
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-068",
@@ -1419,7 +1499,8 @@
       "fecha_consulta": "2026-12-27",
       "categoria": "licencia",
       "origen": "elaborada",
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     },
     {
       "id": "pba-069",
@@ -1439,7 +1520,8 @@
       "fecha_consulta": "2026-12-27",
       "categoria": "licencia",
       "origen": "elaborada",
-      "verificado": true
+      "verificado": true,
+      "contradiccion_fuente": false
     }
   ]
 }

@@ -3,7 +3,8 @@
 - [Test de conducir de Argentina](/test-de-conducir/argentina/), con preguntas explicadas del marco nacional.
 - [Test de conducir de CABA](/test-de-conducir/caba/).
 - [Test de conducir de Santa Fe](/test-de-conducir/santa-fe/), que también sirve si rendís en Rosario.
-- Test de conducir de la Provincia de Buenos Aires (próximamente).
+- [Test de conducir de la Provincia de Buenos Aires](/test-de-conducir/buenos-aires/).
+- [Simulacro cronometrado de la Provincia de Buenos Aires](/simulacro/buenos-aires/).
 - Señales de tránsito argentinas (próximamente).
 
 Cuando quieras practicar con tiempo, usá el [simulacro cronometrado de CABA](/simulacro/caba/) o el [simulacro cronometrado de Santa Fe](/simulacro/santa-fe/).

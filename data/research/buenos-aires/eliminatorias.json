@@ -1,0 +1,1547 @@
+{
+  "jurisdiccion": "Provincia de Buenos Aires",
+  "jurisdiccion_id": "buenos-aires",
+  "fecha_consulta": "2026-12-27",
+  "pregunta": "¿Cuáles son las 5 preguntas eliminatorias del examen teórico de PBA o de qué temas salen?",
+  "se_publica_cuales_son_las_5": false,
+  "respuesta_corta": "No se publica cuáles son las 5 preguntas eliminatorias de cada examen. La normativa solo dice que el examen contiene 5 preguntas de \"contenido básico y fundamental\" de carácter eliminatorio, y que los municipios arman los modelos eligiendo 40 preguntas por clase, incluidas esas 5, de la batería oficial, que se renuevan mensualmente. La batería oficial (IF-2019-33101289) marca 46 preguntas con la leyenda \"(Pregunta de carácter eliminatorio)\", repartidas entre las preguntas generales y las específicas por clase. No hay una lista oficial de eliminatorias por modelo.",
+  "criterio_oficial": {
+    "define_temas": false,
+    "define_criterio": "Solo de forma genérica: \"contenido básico y fundamental\", cuyo desconocimiento implica la no aprobación.",
+    "citas": [
+      {
+        "fuente": "Manual para la Emisión y Tramitación de Licencias de Conducir (IF-2019-33102019-GDEBA-DPPYSVMGGP), Paso 7, punto b) Modalidad, pág. 11 de 15",
+        "cita": "Dicho cuestionario contendrá 5 (cinco) preguntas con contenido básico y fundamental que serán de carácter eliminatorio, cuyo desconocimiento implicará la no aprobación del examen.",
+        "cita_2": "Desde la DPPSV se confeccionó un documento con preguntas, subdivididas por clases, que permitirá a los Municipios seleccionar de ellas las 40 por clase incluyendo 5 cuyo contenido es básico y fundamental que serán de carácter eliminatorio, cuyo desconocimiento implicará la no aprobación del examen de forma automática. Gracias a este compilado de preguntas, el Municipio podrá contar con diferentes preguntas y confeccionar así modelos de examen de modo que los mismos se renueven con una periodicidad mensual.",
+        "url": "https://www.gba.gob.ar/static/seguridadvial/docs/manual_tramitacion.pdf"
+      },
+      {
+        "fuente": "Página oficial Licencias de conducir PBA, \"C) Examen Teórico\"",
+        "cita": "Ademas, el examen contendrá con contenido básico y fundamental que serán de carácter eliminatorio, cuyo desconocimiento implicará la no aprobación del examen.",
+        "nota": "La página omite el número \"5\"; el número surge del Manual para la Emisión y Tramitación.",
+        "url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir"
+      },
+      {
+        "fuente": "Disposición DPPYSV 46/19 (23/09/2019), arts. 1 y 3",
+        "cita": "ARTICULO 3°. Dejar establecido que la documentación que se aprueba mediante la presente Disposición deberá ser utilizada obligatoriamente por los centros emisores de licencias de conducir, para el dictado del curso práctico de educación para la seguridad vial, para el examen teórico y práctico (de idoneidad conductica) correspondientes a la obtención de la Licencia de Conducir, y para el procedimiento de emisión y tramitación de la Licencia de Conducir.",
+        "nota": "Aprueba el Cuestionario de Preguntas y Respuestas (IF-2019-33101289) y el Manual para la Emisión y Tramitación (IF-2019-33102019). No menciona las eliminatorias en su articulado.",
+        "url": "https://www.gba.gob.ar/static/seguridadvial/docs/dispo_manuales.pdf"
+      },
+      {
+        "fuente": "Decreto 532/09, Anexo II, Título I, art. 10",
+        "cita": "Los exámenes establecidos en el presente artículo son de carácter eliminatorio.",
+        "nota": "Se refiere al carácter eliminatorio de los exámenes teórico y práctico en su conjunto, no a preguntas eliminatorias dentro del teórico. No define temas ni criterio de las 5 preguntas.",
+        "url": "https://normas.gba.gob.ar/documentos/B3yPzhj0.html"
+      }
+    ],
+    "marcado_en_bateria": "La batería oficial señala cada pregunta eliminatoria con la leyenda \"(Pregunta de carácter eliminatorio)\", en el enunciado o debajo de las opciones. Es la única identificación oficial de cuáles pueden ser eliminatorias.",
+    "fuente_bateria_url": "https://www.gba.gob.ar/static/seguridadvial/docs/cuestionario.pdf"
+  },
+  "total_en_bateria": 46,
+  "total_preguntas_bateria_extraidas": 899,
+  "metodo_conteo": "Se contaron las leyendas \"eliminatorio\" en el texto de cuestionario.pdf (46 apariciones) y se cruzaron con la extracción estructurada de la batería (fuentes_raw/qs_raw.json), que marca 46 preguntas. Las páginas son las impresas en el pie del PDF (\"página N de 228\").",
+  "por_bloque_clase": [
+    {
+      "bloque": "Todas las clases (preguntas generales)",
+      "cantidad": 26
+    },
+    {
+      "bloque": "Auto y camioneta (clase B)",
+      "cantidad": 1
+    },
+    {
+      "bloque": "Camionetas y vehículos de carga",
+      "cantidad": 5
+    },
+    {
+      "bloque": "Motos (clase A)",
+      "cantidad": 3
+    },
+    {
+      "bloque": "Servicios de urgencia, emergencias y similares (incluye subsección \"Prohibiciones\")",
+      "cantidad": 10
+    },
+    {
+      "bloque": "Camión sin acoplado y casas rodantes motorizadas",
+      "cantidad": 1
+    }
+  ],
+  "nota_por_clase": "La batería se divide en \"PREGUNTAS GENERALES\" (para todas las clases) y \"PREGUNTAS ESPECÍFICAS SEGÚN CLASE\" (auto y camioneta, camionetas y vehículos de carga, motos, servicios de urgencia, camión sin acoplado, camiones con acoplado). Las eliminatorias aparecen en ambos bloques. No hay una lista separada de eliminatorias por modelo de examen.",
+  "por_tema": [
+    {
+      "tema": "Alcohol",
+      "cantidad": 5,
+      "ids_bateria": [
+        277,
+        299,
+        349,
+        351,
+        352
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 277,
+          "enunciado": "277)¿Cuál es el grado máximo de alcoholemia permitido para conducir un automóvil?:",
+          "respuesta_marcada_en_bateria": [
+            "0,5 gramos por litro de sangre"
+          ]
+        },
+        {
+          "numero_bateria": 299,
+          "enunciado": "299)¿ Cual es la tolerancia de alcohol para los conductores?",
+          "respuesta_marcada_en_bateria": [
+            "La tolerancia de alcohol es 0 para conductores de transporte de carga y pasajeros."
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Señales de tránsito",
+      "cantidad": 5,
+      "ids_bateria": [
+        6,
+        197,
+        219,
+        225,
+        236
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 6,
+          "enunciado": "6) ¿A que grupo de señales pertenecen las que son (en su mayoria) de forma redonda, de colores rojas y blancas y figura negra?",
+          "respuesta_marcada_en_bateria": [
+            "De reglamentacion."
+          ]
+        },
+        {
+          "numero_bateria": 197,
+          "enunciado": "197) La siguiente señal indica:",
+          "respuesta_marcada_en_bateria": [
+            "No estacionar ni detenerse"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Conductores profesionales",
+      "cantidad": 3,
+      "ids_bateria": [
+        290,
+        345,
+        464
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 290,
+          "enunciado": "290) Conductores profesionales:",
+          "respuesta_marcada_en_bateria": [
+            "Son los titulares de licencia de conductor de las clases C, D y E."
+          ]
+        },
+        {
+          "numero_bateria": 345,
+          "enunciado": "345) Conductores profesionales:",
+          "respuesta_marcada_en_bateria": [
+            "Son los titulares de licencia de conductor de las clases C, D y E."
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Velocidades permitidas",
+      "cantidad": 3,
+      "ids_bateria": [
+        137,
+        289,
+        314
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 137,
+          "enunciado": "137) Complete con numeros las velocidades permitidas para desarrollar en las siguientes vias circulacion para automóviles y motos: Mínima Máxima Avenida 30 60 Semi-Autopista 40 120 Calle 20 40 Autopista 65 130 138) Al ll",
+          "respuesta_marcada_en_bateria": [
+            "Pregunta para completar: tabla de velocidades mínimas y máximas (Avenida 30/60, Semi-Autopista 40/120, Calle 20/40, Autopista 65/130). La tabla ya viene completada en la batería."
+          ]
+        },
+        {
+          "numero_bateria": 289,
+          "enunciado": "289) ¿Cuál es la velocidad máxima permitida en zona rural o ruta pavimentada para camiones?:",
+          "respuesta_marcada_en_bateria": [
+            "80 km/h"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Estacionamiento",
+      "cantidad": 2,
+      "ids_bateria": [
+        152,
+        156
+      ],
+      "ids_preguntas_json": [
+        "pba-038"
+      ],
+      "ejemplos": [
+        {
+          "numero_bateria": 152,
+          "enunciado": "152) Estacionar en doble fila está permitido únicamente:",
+          "respuesta_marcada_en_bateria": [
+            "No está permitido el estacionamiento en doble fila."
+          ]
+        },
+        {
+          "numero_bateria": 156,
+          "enunciado": "156) ¿Cuándo está permitido el estacionamiento en rotondas?:",
+          "respuesta_marcada_en_bateria": [
+            "No está permitido estacionar en rotondas."
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Seguridad del vehículo",
+      "cantidad": 2,
+      "ids_bateria": [
+        542,
+        548
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 542,
+          "enunciado": "542)La Seguridad Preventiva es:",
+          "respuesta_marcada_en_bateria": null
+        },
+        {
+          "numero_bateria": 548,
+          "enunciado": "548)Cuales de los siguientes elementos comprenden la Seguridad Pasiva de un vehiculo automotor:",
+          "respuesta_marcada_en_bateria": null
+        }
+      ]
+    },
+    {
+      "tema": "Velocidad precautoria en intersecciones",
+      "cantidad": 2,
+      "ids_bateria": [
+        96,
+        134
+      ],
+      "ids_preguntas_json": [
+        "pba-018",
+        "pba-019"
+      ],
+      "ejemplos": [
+        {
+          "numero_bateria": 96,
+          "enunciado": "96) ¿A qué velocidad precautoria se debe cruzar una bocacalle sin semáforo?: ( Pregunta",
+          "respuesta_marcada_en_bateria": [
+            "A no más de 10 km/h."
+          ]
+        },
+        {
+          "numero_bateria": 134,
+          "enunciado": "134) ¿En las intersecciones no controladas no se puede ir mas a?",
+          "respuesta_marcada_en_bateria": [
+            "No se puede ir a más de 30 km/h."
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Carga en motos",
+      "cantidad": 1,
+      "ids_bateria": [
+        320
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 320,
+          "enunciado": "320) ¿Cuanto peso adicional puede transportar una motocicleta (mas de 50 cc)? (Pregunta",
+          "respuesta_marcada_en_bateria": [
+            "Hasta 100 kg"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Cargas",
+      "cantidad": 1,
+      "ids_bateria": [
+        280
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 280,
+          "enunciado": "280) Cuáles de estos elementos se considera “carga liviana”?:",
+          "respuesta_marcada_en_bateria": [
+            "Fardos de pasto"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Condiciones para conducir",
+      "cantidad": 1,
+      "ids_bateria": [
+        35
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 35,
+          "enunciado": "35) Condiciones para conducir",
+          "respuesta_marcada_en_bateria": [
+            "Los automotores serán conducidos con ambas manos sobre el volante de dirección, ex- cepto cuando sea necesario accionar otros comandos."
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Conductores principiantes",
+      "cantidad": 1,
+      "ids_bateria": [
+        82
+      ],
+      "ids_preguntas_json": [
+        "pba-002"
+      ],
+      "ejemplos": [
+        {
+          "numero_bateria": 82,
+          "enunciado": "82) Los conductores principiantes deben conducir con su respectiva identificación:(Pregunta",
+          "respuesta_marcada_en_bateria": [
+            "Durante los primeros seis meses."
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Distancia de seguridad",
+      "cantidad": 1,
+      "ids_bateria": [
+        64
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 64,
+          "enunciado": "64) La distancia de seguridad mínima requerida entre vehículos, de todo tipo, que circulan por un mismo carril, es aquélla que resulte prudente teniendo en cuenta la velocidad de marcha y las condiciones de la calzada y ",
+          "respuesta_marcada_en_bateria": [
+            "Falso."
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Documentación obligatoria",
+      "cantidad": 1,
+      "ids_bateria": [
+        10
+      ],
+      "ids_preguntas_json": [
+        "pba-029"
+      ],
+      "ejemplos": [
+        {
+          "numero_bateria": 10,
+          "enunciado": "10) Comprobante de Seguro:",
+          "respuesta_marcada_en_bateria": [
+            "Es obligatorio circular con el comprobante de seguro."
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Inhabilitaciones y licencia profesional",
+      "cantidad": 1,
+      "ids_bateria": [
+        73
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 73,
+          "enunciado": "73) Inhabilitados. Cumplida la pena:",
+          "respuesta_marcada_en_bateria": [
+            "No podrán acceder a una licencia con categoría profesional aquellos conductores que hayan sido inhabilitados o que tengan o hayan sido condenados por causas referidas a accidentes de tránsito, y no hayan trancurrido diez (10) años desde la fecha de venci- miento de la pena impuesta."
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Luces",
+      "cantidad": 1,
+      "ids_bateria": [
+        160
+      ],
+      "ids_preguntas_json": [
+        "pba-042"
+      ],
+      "ejemplos": [
+        {
+          "numero_bateria": 160,
+          "enunciado": "160) En una ruta nacional ¿que juego de luces es obligatorio llevar?",
+          "respuesta_marcada_en_bateria": [
+            "Luces bajas."
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Luces de acoplados",
+      "cantidad": 1,
+      "ids_bateria": [
+        287
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 287,
+          "enunciado": "287) No es necesario que el acoplado tenga luces de posición, freno y giro en su parte trasera.",
+          "respuesta_marcada_en_bateria": [
+            "Falso"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Maniobras prohibidas en moto",
+      "cantidad": 1,
+      "ids_bateria": [
+        323
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 323,
+          "enunciado": "323) Esta permitido realizar la maniobra conocida como “Willy” sosteniéndose únicamente en la rueda trasera en caso de emergencia y siempre portando casco el conductor.",
+          "respuesta_marcada_en_bateria": [
+            "Falso"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Pesos y dimensiones",
+      "cantidad": 1,
+      "ids_bateria": [
+        385
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 385,
+          "enunciado": "385) ¿Cuál es el límite máximo de peso total transmitido a la calzada para cualquier formación normal de vehículos?:",
+          "respuesta_marcada_en_bateria": [
+            "45 toneladas"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Prioridad de paso",
+      "cantidad": 1,
+      "ids_bateria": [
+        76
+      ],
+      "ids_preguntas_json": [
+        "pba-007"
+      ],
+      "ejemplos": [
+        {
+          "numero_bateria": 76,
+          "enunciado": "76) ¿Qué vehículo tiene prioridad de paso en una intersección de calles de igual jerarquía?:",
+          "respuesta_marcada_en_bateria": [
+            "El que circula desde la derecha."
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Requisitos para circular (vidrios)",
+      "cantidad": 1,
+      "ids_bateria": [
+        62
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 62,
+          "enunciado": "62) Sólo se admitirán en los vidrios los aditamentos que tengan fines de identificación (oficiales o privados)",
+          "respuesta_marcada_en_bateria": [
+            "Verdadero."
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Seguridad: menores a bordo",
+      "cantidad": 1,
+      "ids_bateria": [
+        11
+      ],
+      "ids_preguntas_json": [
+        "pba-033"
+      ],
+      "ejemplos": [
+        {
+          "numero_bateria": 11,
+          "enunciado": "11) Menores de edad:",
+          "respuesta_marcada_en_bateria": [
+            "Los menores de hasta DIEZ (10) años deben viajar sujetos al asiento trasero con el co- rreaje correspondiente."
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Semáforo",
+      "cantidad": 1,
+      "ids_bateria": [
+        88
+      ],
+      "ids_preguntas_json": [
+        "pba-021"
+      ],
+      "ejemplos": [
+        {
+          "numero_bateria": 88,
+          "enunciado": "88) ¿Que indica la luz roja del semáfaro?",
+          "respuesta_marcada_en_bateria": [
+            "Que debe detenerse."
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Senda peatonal",
+      "cantidad": 1,
+      "ids_bateria": [
+        65
+      ],
+      "ids_preguntas_json": [
+        "pba-027"
+      ],
+      "ejemplos": [
+        {
+          "numero_bateria": 65,
+          "enunciado": "65) Senda peatonal: (Bahia Blanca) La “Senda peatonal” está destinada:",
+          "respuesta_marcada_en_bateria": [
+            "Al cruce de peatones."
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Senda peatonal / accesibilidad",
+      "cantidad": 1,
+      "ids_bateria": [
+        41
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 41,
+          "enunciado": "41) Cuando no existiera senda peatonal habilitada exclusivamente para personas con discapacidad se considera tal a la franja imaginaria sobre la calzada, inmediata al cordón, que comunica la rampa con la senda peatonal",
+          "respuesta_marcada_en_bateria": [
+            "Verdadero."
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Señales de tránsito (cargas peligrosas)",
+      "cantidad": 1,
+      "ids_bateria": [
+        405
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 405,
+          "enunciado": "405) La siguiente señal indica:",
+          "respuesta_marcada_en_bateria": [
+            "gases inflamables"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Tracción a sangre",
+      "cantidad": 1,
+      "ids_bateria": [
+        145
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 145,
+          "enunciado": "145) ¿Por donde pueden circular los vehiculos de traccion a sangre?",
+          "respuesta_marcada_en_bateria": [
+            "Los vehículos de tracción a sangre de carácter histórico, folklórico etc, podrán circular por vías públicas pavimentadas de manera excepcional y previa autorización."
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Transporte de pasajeros (taxis y remises)",
+      "cantidad": 1,
+      "ids_bateria": [
+        379
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 379,
+          "enunciado": "379) No se puede bajo ningún concepto subir a un taxi o remiss con animales. Está prohibido por normativa.",
+          "respuesta_marcada_en_bateria": [
+            "Falso"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Trenes agrícolas",
+      "cantidad": 1,
+      "ids_bateria": [
+        411
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 411,
+          "enunciado": "411) ¿Qué se entiende por “unidad tractora “?",
+          "respuesta_marcada_en_bateria": null
+        }
+      ]
+    },
+    {
+      "tema": "Trenes de vehículos (señalización)",
+      "cantidad": 1,
+      "ids_bateria": [
+        435
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 435,
+          "enunciado": "435)¿Con cuántas banderas debe señalizarse el tren de vehículos y dónde deben estar colocadas?:",
+          "respuesta_marcada_en_bateria": null
+        }
+      ]
+    },
+    {
+      "tema": "Vehículos de emergencia",
+      "cantidad": 1,
+      "ids_bateria": [
+        341
+      ],
+      "ids_preguntas_json": [],
+      "ejemplos": [
+        {
+          "numero_bateria": 341,
+          "enunciado": "341) La sirena debe usarse simultáneamente con las balizas distintivas, con la máxima moderación posible y sólo en el caso de una emergencia.",
+          "respuesta_marcada_en_bateria": [
+            "Verdadero"
+          ]
+        }
+      ]
+    },
+    {
+      "tema": "Verificación técnica vehicular",
+      "cantidad": 1,
+      "ids_bateria": [
+        18
+      ],
+      "ids_preguntas_json": [
+        "pba-031"
+      ],
+      "ejemplos": [
+        {
+          "numero_bateria": 18,
+          "enunciado": "18) Vencido el plazo para hacer la VTV se está en infracción pero podemos seguir circulando.",
+          "respuesta_marcada_en_bateria": [
+            "Falso."
+          ]
+        }
+      ]
+    }
+  ],
+  "eliminatorias_bateria": [
+    {
+      "numero_bateria": 6,
+      "pagina": 38,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "4) Preguntas para todas las Clases: varias",
+      "tema": "Señales de tránsito",
+      "enunciado": "6) ¿A que grupo de señales pertenecen las que son (en su mayoria) de forma redonda, de colores rojas y blancas y figura negra?",
+      "respuesta_marcada_en_bateria": [
+        "De reglamentacion."
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 10,
+      "pagina": 39,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "4) Preguntas para todas las Clases: varias",
+      "tema": "Documentación obligatoria",
+      "enunciado": "10) Comprobante de Seguro:",
+      "respuesta_marcada_en_bateria": [
+        "Es obligatorio circular con el comprobante de seguro."
+      ],
+      "id_preguntas_json": "pba-029",
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 11,
+      "pagina": 39,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "4) Preguntas para todas las Clases: varias",
+      "tema": "Seguridad: menores a bordo",
+      "enunciado": "11) Menores de edad:",
+      "respuesta_marcada_en_bateria": [
+        "Los menores de hasta DIEZ (10) años deben viajar sujetos al asiento trasero con el co- rreaje correspondiente."
+      ],
+      "id_preguntas_json": "pba-033",
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 18,
+      "pagina": 41,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "4) Preguntas para todas las Clases: varias",
+      "tema": "Verificación técnica vehicular",
+      "enunciado": "18) Vencido el plazo para hacer la VTV se está en infracción pero podemos seguir circulando.",
+      "respuesta_marcada_en_bateria": [
+        "Falso."
+      ],
+      "id_preguntas_json": "pba-031",
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 35,
+      "pagina": 44,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "4) Preguntas para todas las Clases: varias",
+      "tema": "Condiciones para conducir",
+      "enunciado": "35) Condiciones para conducir",
+      "respuesta_marcada_en_bateria": [
+        "Los automotores serán conducidos con ambas manos sobre el volante de dirección, ex- cepto cuando sea necesario accionar otros comandos."
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 41,
+      "pagina": 45,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "4) Preguntas para todas las Clases: varias",
+      "tema": "Senda peatonal / accesibilidad",
+      "enunciado": "41) Cuando no existiera senda peatonal habilitada exclusivamente para personas con discapacidad se considera tal a la franja imaginaria sobre la calzada, inmediata al cordón, que comunica la rampa con la senda peatonal",
+      "respuesta_marcada_en_bateria": [
+        "Verdadero."
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 62,
+      "pagina": 48,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "4) Preguntas para todas las Clases: varias",
+      "tema": "Requisitos para circular (vidrios)",
+      "enunciado": "62) Sólo se admitirán en los vidrios los aditamentos que tengan fines de identificación (oficiales o privados)",
+      "respuesta_marcada_en_bateria": [
+        "Verdadero."
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 64,
+      "pagina": 48,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "4) Preguntas para todas las Clases: varias",
+      "tema": "Distancia de seguridad",
+      "enunciado": "64) La distancia de seguridad mínima requerida entre vehículos, de todo tipo, que circulan por un mismo carril, es aquélla que resulte prudente teniendo en cuenta la velocidad de marcha y las condiciones de la calzada y del clima, y que resulte de una separación en tiempo de por lo menos 5 (cinco) segundos",
+      "respuesta_marcada_en_bateria": [
+        "Falso."
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 65,
+      "pagina": 49,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "4) Preguntas para todas las Clases: varias",
+      "tema": "Senda peatonal",
+      "enunciado": "65) Senda peatonal: (Bahia Blanca) La “Senda peatonal” está destinada:",
+      "respuesta_marcada_en_bateria": [
+        "Al cruce de peatones."
+      ],
+      "id_preguntas_json": "pba-027",
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 73,
+      "pagina": 50,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "4) Preguntas para todas las Clases: varias",
+      "tema": "Inhabilitaciones y licencia profesional",
+      "enunciado": "73) Inhabilitados. Cumplida la pena:",
+      "respuesta_marcada_en_bateria": [
+        "No podrán acceder a una licencia con categoría profesional aquellos conductores que hayan sido inhabilitados o que tengan o hayan sido condenados por causas referidas a accidentes de tránsito, y no hayan trancurrido diez (10) años desde la fecha de venci- miento de la pena impuesta."
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 76,
+      "pagina": 50,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "4) Preguntas para todas las Clases: varias",
+      "tema": "Prioridad de paso",
+      "enunciado": "76) ¿Qué vehículo tiene prioridad de paso en una intersección de calles de igual jerarquía?:",
+      "respuesta_marcada_en_bateria": [
+        "El que circula desde la derecha."
+      ],
+      "id_preguntas_json": "pba-007",
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 82,
+      "pagina": 52,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "5)  Preguntas para todas las clases: Semáforo",
+      "tema": "Conductores principiantes",
+      "enunciado": "82) Los conductores principiantes deben conducir con su respectiva identificación:(Pregunta",
+      "respuesta_marcada_en_bateria": [
+        "Durante los primeros seis meses."
+      ],
+      "id_preguntas_json": "pba-002",
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 88,
+      "pagina": 53,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "5)  Preguntas para todas las clases: Semáforo",
+      "tema": "Semáforo",
+      "enunciado": "88) ¿Que indica la luz roja del semáfaro?",
+      "respuesta_marcada_en_bateria": [
+        "Que debe detenerse."
+      ],
+      "id_preguntas_json": "pba-021",
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 96,
+      "pagina": 54,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "5)  Preguntas para todas las clases: Semáforo",
+      "tema": "Velocidad precautoria en intersecciones",
+      "enunciado": "96) ¿A qué velocidad precautoria se debe cruzar una bocacalle sin semáforo?: ( Pregunta",
+      "respuesta_marcada_en_bateria": [
+        "A no más de 10 km/h."
+      ],
+      "id_preguntas_json": "pba-018",
+      "observacion": "Marca como correcta \"A no más de 10 km/h\", que contradice la pregunta 134 de la misma batería (30 km/h) y el art. 51 inc. e) punto 1 de la Ley 24.449 (en encrucijadas urbanas sin semáforo, velocidad precautoria nunca superior a 30 km/h). En preguntas.json es pba-018, con verificado false.",
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 134,
+      "pagina": 61,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "8) Preguntas para todas las clases: Autopistas",
+      "tema": "Velocidad precautoria en intersecciones",
+      "enunciado": "134) ¿En las intersecciones no controladas no se puede ir mas a?",
+      "respuesta_marcada_en_bateria": [
+        "No se puede ir a más de 30 km/h."
+      ],
+      "id_preguntas_json": "pba-019",
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 137,
+      "pagina": 61,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "8) Preguntas para todas las clases: Autopistas",
+      "tema": "Velocidades permitidas",
+      "enunciado": "137) Complete con numeros las velocidades permitidas para desarrollar en las siguientes vias circulacion para automóviles y motos: Mínima Máxima Avenida 30 60 Semi-Autopista 40 120 Calle 20 40 Autopista 65 130 138) Al llegar a una interseccion entre una calle y una avenida ¿ a quien se le debe ceder el paso?",
+      "respuesta_marcada_en_bateria": [
+        "Pregunta para completar: tabla de velocidades mínimas y máximas (Avenida 30/60, Semi-Autopista 40/120, Calle 20/40, Autopista 65/130). La tabla ya viene completada en la batería."
+      ],
+      "id_preguntas_json": null,
+      "observacion": "No es de opción múltiple: pide completar una tabla.",
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 145,
+      "pagina": 63,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "Preguntas para Traccion a Sangre",
+      "tema": "Tracción a sangre",
+      "enunciado": "145) ¿Por donde pueden circular los vehiculos de traccion a sangre?",
+      "respuesta_marcada_en_bateria": [
+        "Los vehículos de tracción a sangre de carácter histórico, folklórico etc, podrán circular por vías públicas pavimentadas de manera excepcional y previa autorización."
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 152,
+      "pagina": 65,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "9) Preguntas para todas las clases: Estacionamiento",
+      "tema": "Estacionamiento",
+      "enunciado": "152) Estacionar en doble fila está permitido únicamente:",
+      "respuesta_marcada_en_bateria": [
+        "No está permitido el estacionamiento en doble fila."
+      ],
+      "id_preguntas_json": "pba-038",
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 156,
+      "pagina": 66,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "9) Preguntas para todas las clases: Estacionamiento",
+      "tema": "Estacionamiento",
+      "enunciado": "156) ¿Cuándo está permitido el estacionamiento en rotondas?:",
+      "respuesta_marcada_en_bateria": [
+        "No está permitido estacionar en rotondas."
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 160,
+      "pagina": 66,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "10) Preguntas para todas las clases: Luces",
+      "tema": "Luces",
+      "enunciado": "160) En una ruta nacional ¿que juego de luces es obligatorio llevar?",
+      "respuesta_marcada_en_bateria": [
+        "Luces bajas."
+      ],
+      "id_preguntas_json": "pba-042",
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 197,
+      "pagina": 90,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "SEÑALES DE TRANSITO",
+      "tema": "Señales de tránsito",
+      "enunciado": "197) La siguiente señal indica:",
+      "respuesta_marcada_en_bateria": [
+        "No estacionar ni detenerse"
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 219,
+      "pagina": 96,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "SEÑALES DE TRANSITO",
+      "tema": "Señales de tránsito",
+      "enunciado": "219) La siguiente señal indica:",
+      "respuesta_marcada_en_bateria": [
+        "Escolares"
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 225,
+      "pagina": 98,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "SEÑALES DE TRANSITO",
+      "tema": "Señales de tránsito",
+      "enunciado": "225) La siguiente señal indica:",
+      "respuesta_marcada_en_bateria": [
+        "Ruta nacional"
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 236,
+      "pagina": 101,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "SEÑALES DE TRANSITO",
+      "tema": "Señales de tránsito",
+      "enunciado": "236) Las señales reglamentarias son normas de cumplimiento obligatorio",
+      "respuesta_marcada_en_bateria": [
+        "Verdadero"
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 542,
+      "pagina": 156,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "13) Preguntas para todas las clases: Conducción segura",
+      "tema": "Seguridad del vehículo",
+      "enunciado": "542)La Seguridad Preventiva es:",
+      "respuesta_marcada_en_bateria": null,
+      "id_preguntas_json": null,
+      "observacion": "La batería no marca en verde ninguna opción (sin respuesta identificable automáticamente).",
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 548,
+      "pagina": 157,
+      "bloque": "Todas las clases (preguntas generales)",
+      "seccion": "13) Preguntas para todas las clases: Conducción segura",
+      "tema": "Seguridad del vehículo",
+      "enunciado": "548)Cuales de los siguientes elementos comprenden la Seguridad Pasiva de un vehiculo automotor:",
+      "respuesta_marcada_en_bateria": null,
+      "id_preguntas_json": null,
+      "observacion": "La batería no marca en verde ninguna opción (sin respuesta identificable automáticamente).",
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 277,
+      "pagina": 178,
+      "bloque": "Auto y camioneta (clase B)",
+      "seccion": "Sistema de iluminación",
+      "tema": "Alcohol",
+      "enunciado": "277)¿Cuál es el grado máximo de alcoholemia permitido para conducir un automóvil?:",
+      "respuesta_marcada_en_bateria": [
+        "0,5 gramos por litro de sangre"
+      ],
+      "id_preguntas_json": null,
+      "observacion": "Desactualizada: marca 0,5 g/l para automóviles; la Ley 15.402 (2023) fijó alcohol cero para todos los conductores (Ley 13.927, art. 28 ter).",
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 280,
+      "pagina": 178,
+      "bloque": "Camionetas y vehículos de carga",
+      "seccion": "2) Preguntas para camionetas y vehículos de carga",
+      "tema": "Cargas",
+      "enunciado": "280) Cuáles de estos elementos se considera “carga liviana”?:",
+      "respuesta_marcada_en_bateria": [
+        "Fardos de pasto"
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 287,
+      "pagina": 180,
+      "bloque": "Camionetas y vehículos de carga",
+      "seccion": "2) Preguntas para camionetas y vehículos de carga",
+      "tema": "Luces de acoplados",
+      "enunciado": "287) No es necesario que el acoplado tenga luces de posición, freno y giro en su parte trasera.",
+      "respuesta_marcada_en_bateria": [
+        "Falso"
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 289,
+      "pagina": 180,
+      "bloque": "Camionetas y vehículos de carga",
+      "seccion": "2) Preguntas para camionetas y vehículos de carga",
+      "tema": "Velocidades permitidas",
+      "enunciado": "289) ¿Cuál es la velocidad máxima permitida en zona rural o ruta pavimentada para camiones?:",
+      "respuesta_marcada_en_bateria": [
+        "80 km/h"
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 290,
+      "pagina": 180,
+      "bloque": "Camionetas y vehículos de carga",
+      "seccion": "2) Preguntas para camionetas y vehículos de carga",
+      "tema": "Conductores profesionales",
+      "enunciado": "290) Conductores profesionales:",
+      "respuesta_marcada_en_bateria": [
+        "Son los titulares de licencia de conductor de las clases C, D y E."
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 299,
+      "pagina": 182,
+      "bloque": "Camionetas y vehículos de carga",
+      "seccion": "2) Preguntas para camionetas y vehículos de carga",
+      "tema": "Alcohol",
+      "enunciado": "299)¿ Cual es la tolerancia de alcohol para los conductores?",
+      "respuesta_marcada_en_bateria": [
+        "La tolerancia de alcohol es 0 para conductores de transporte de carga y pasajeros."
+      ],
+      "id_preguntas_json": null,
+      "observacion": "Desactualizada en su alcance: la respuesta marcada dice que la tolerancia 0 es para conductores de transporte de carga y pasajeros; desde la Ley 15.402 es 0 para todos.",
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 314,
+      "pagina": 185,
+      "bloque": "Motos (clase A)",
+      "seccion": "3) Preguntas para la clase de motos:",
+      "tema": "Velocidades permitidas",
+      "enunciado": "314) ¿Cuál es la velocidad máxima permitida en zona rural o ruta pavimentada para motocicletas, automóviles y camionetas?: (Bahia Blanca)",
+      "respuesta_marcada_en_bateria": [
+        "110 km/h"
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 320,
+      "pagina": 186,
+      "bloque": "Motos (clase A)",
+      "seccion": "3) Preguntas para la clase de motos:",
+      "tema": "Carga en motos",
+      "enunciado": "320) ¿Cuanto peso adicional puede transportar una motocicleta (mas de 50 cc)? (Pregunta",
+      "respuesta_marcada_en_bateria": [
+        "Hasta 100 kg"
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 323,
+      "pagina": 186,
+      "bloque": "Motos (clase A)",
+      "seccion": "3) Preguntas para la clase de motos:",
+      "tema": "Maniobras prohibidas en moto",
+      "enunciado": "323) Esta permitido realizar la maniobra conocida como “Willy” sosteniéndose únicamente en la rueda trasera en caso de emergencia y siempre portando casco el conductor.",
+      "respuesta_marcada_en_bateria": [
+        "Falso"
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 341,
+      "pagina": 193,
+      "bloque": "Servicios de urgencia, emergencias y similares (incluye subsección \"Prohibiciones\")",
+      "seccion": "4)  Preguntas para servicios de urgencia, emergencias y similares",
+      "tema": "Vehículos de emergencia",
+      "enunciado": "341) La sirena debe usarse simultáneamente con las balizas distintivas, con la máxima moderación posible y sólo en el caso de una emergencia.",
+      "respuesta_marcada_en_bateria": [
+        "Verdadero"
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 345,
+      "pagina": 193,
+      "bloque": "Servicios de urgencia, emergencias y similares (incluye subsección \"Prohibiciones\")",
+      "seccion": "4)  Preguntas para servicios de urgencia, emergencias y similares",
+      "tema": "Conductores profesionales",
+      "enunciado": "345) Conductores profesionales:",
+      "respuesta_marcada_en_bateria": [
+        "Son los titulares de licencia de conductor de las clases C, D y E."
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 349,
+      "pagina": 194,
+      "bloque": "Servicios de urgencia, emergencias y similares (incluye subsección \"Prohibiciones\")",
+      "seccion": "4)  Preguntas para servicios de urgencia, emergencias y similares",
+      "tema": "Alcohol",
+      "enunciado": "correspondientes dispositivos de emergencias encendidos. 349) El conductor de un vehículo de emergencia tiene una tolerancia de alcohol en sangre de 0,2.",
+      "respuesta_marcada_en_bateria": [
+        "Falso"
+      ],
+      "id_preguntas_json": null,
+      "observacion": "La afirmación (tolerancia de 0,2 para emergencias) es falsa y sigue siéndolo con alcohol cero; no cambia el resultado, pero usa la terminología de tolerancias anterior a la Ley 15.402.",
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 351,
+      "pagina": 194,
+      "bloque": "Servicios de urgencia, emergencias y similares (incluye subsección \"Prohibiciones\")",
+      "seccion": "4)  Preguntas para servicios de urgencia, emergencias y similares",
+      "tema": "Alcohol",
+      "enunciado": "351) Maque con una cruz las disposiciones correctas.",
+      "respuesta_marcada_en_bateria": [
+        "La tolerancia de alcohol es 0,5 gr/l para los conductores de vehículos particulares",
+        "La tolerancia de alcohol es 0 para conductores de transporte de emergencias."
+      ],
+      "id_preguntas_json": null,
+      "observacion": "Desactualizada: marca como correcta \"La tolerancia de alcohol es 0,5 gr/l para los conductores de vehículos particulares\"; desde la Ley 15.402 es 0 para todos.",
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 352,
+      "pagina": 195,
+      "bloque": "Servicios de urgencia, emergencias y similares (incluye subsección \"Prohibiciones\")",
+      "seccion": "4)  Preguntas para servicios de urgencia, emergencias y similares",
+      "tema": "Alcohol",
+      "enunciado": "352) Para vehículos destinados al transporte de pasajeros, menores,carga, y emergencias el grado máximo de alcoholemia permitido es:",
+      "respuesta_marcada_en_bateria": [
+        "0,0 gramos por litro de sangre"
+      ],
+      "id_preguntas_json": null,
+      "observacion": "La respuesta (0,0 g/l para transporte de pasajeros, menores, carga y emergencias) sigue siendo correcta, pero desde la Ley 15.402 el 0 rige para todos.",
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 379,
+      "pagina": 200,
+      "bloque": "Servicios de urgencia, emergencias y similares (incluye subsección \"Prohibiciones\")",
+      "seccion": "4)  Preguntas para servicios de urgencia, emergencias y similares",
+      "tema": "Transporte de pasajeros (taxis y remises)",
+      "enunciado": "379) No se puede bajo ningún concepto subir a un taxi o remiss con animales. Está prohibido por normativa.",
+      "respuesta_marcada_en_bateria": [
+        "Falso"
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 385,
+      "pagina": 201,
+      "bloque": "Servicios de urgencia, emergencias y similares (incluye subsección \"Prohibiciones\")",
+      "seccion": "4)  Preguntas para servicios de urgencia, emergencias y similares",
+      "tema": "Pesos y dimensiones",
+      "enunciado": "385) ¿Cuál es el límite máximo de peso total transmitido a la calzada para cualquier formación normal de vehículos?:",
+      "respuesta_marcada_en_bateria": [
+        "45 toneladas"
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 405,
+      "pagina": 204,
+      "bloque": "Servicios de urgencia, emergencias y similares (incluye subsección \"Prohibiciones\")",
+      "seccion": "4)  Preguntas para servicios de urgencia, emergencias y similares",
+      "tema": "Señales de tránsito (cargas peligrosas)",
+      "enunciado": "405) La siguiente señal indica:",
+      "respuesta_marcada_en_bateria": [
+        "gases inflamables"
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 411,
+      "pagina": 206,
+      "bloque": "Servicios de urgencia, emergencias y similares (incluye subsección \"Prohibiciones\")",
+      "seccion": "4)  Preguntas para servicios de urgencia, emergencias y similares",
+      "tema": "Trenes agrícolas",
+      "enunciado": "411) ¿Qué se entiende por “unidad tractora “?",
+      "respuesta_marcada_en_bateria": null,
+      "id_preguntas_json": null,
+      "observacion": "La batería no marca en verde ninguna opción (sin respuesta identificable automáticamente).",
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 435,
+      "pagina": 209,
+      "bloque": "Servicios de urgencia, emergencias y similares (incluye subsección \"Prohibiciones\")",
+      "seccion": "Prohibiciones",
+      "tema": "Trenes de vehículos (señalización)",
+      "enunciado": "435)¿Con cuántas banderas debe señalizarse el tren de vehículos y dónde deben estar colocadas?:",
+      "respuesta_marcada_en_bateria": null,
+      "id_preguntas_json": null,
+      "observacion": "La batería no marca en verde ninguna opción (sin respuesta identificable automáticamente).",
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    },
+    {
+      "numero_bateria": 464,
+      "pagina": 214,
+      "bloque": "Camión sin acoplado y casas rodantes motorizadas",
+      "seccion": "7) Preguntas para Camion sin Acoplado y Casas Rodantes Motorizadas.",
+      "tema": "Conductores profesionales",
+      "enunciado": "464)Conductores profesionales:",
+      "respuesta_marcada_en_bateria": [
+        "Son los titulares de licencia de conductor de las clases C, D y E."
+      ],
+      "id_preguntas_json": null,
+      "observacion": null,
+      "pagina_nota": "Número de página del PDF (coincide con el pie \"página N de 228\")."
+    }
+  ],
+  "ids_preguntas_json_eliminatorias": [
+    "pba-002",
+    "pba-007",
+    "pba-018",
+    "pba-019",
+    "pba-021",
+    "pba-027",
+    "pba-029",
+    "pba-031",
+    "pba-033",
+    "pba-038",
+    "pba-042"
+  ],
+  "ids_preguntas_json_eliminatorias_cantidad": 11,
+  "correspondencia_ids": [
+    {
+      "id": "pba-002",
+      "numero_bateria": 82
+    },
+    {
+      "id": "pba-007",
+      "numero_bateria": 76
+    },
+    {
+      "id": "pba-018",
+      "numero_bateria": 96
+    },
+    {
+      "id": "pba-019",
+      "numero_bateria": 134
+    },
+    {
+      "id": "pba-021",
+      "numero_bateria": 88
+    },
+    {
+      "id": "pba-027",
+      "numero_bateria": 65
+    },
+    {
+      "id": "pba-029",
+      "numero_bateria": 10
+    },
+    {
+      "id": "pba-031",
+      "numero_bateria": 18
+    },
+    {
+      "id": "pba-033",
+      "numero_bateria": 11
+    },
+    {
+      "id": "pba-038",
+      "numero_bateria": 152
+    },
+    {
+      "id": "pba-042",
+      "numero_bateria": 160
+    }
+  ],
+  "advertencias": [
+    {
+      "tema": "Velocidad precautoria en bocacalle",
+      "ids": [
+        "pba-018"
+      ],
+      "numeros_bateria": [
+        96
+      ],
+      "detalle": "pba-018 (batería 96) es eliminatoria y la batería marca \"A no más de 10 km/h\". La pregunta 134 de la misma batería, también eliminatoria (pba-019), marca 30 km/h, y el art. 51 inc. e) punto 1 de la Ley 24.449 fija en encrucijadas urbanas sin semáforo la velocidad precautoria nunca superior a 30 km/h. No debería usarse como eliminatoria en el simulacro mientras no se revise: si se toma como eliminatoria, un error en ella haría desaprobar.",
+      "fuentes": [
+        "https://www.gba.gob.ar/static/seguridadvial/docs/cuestionario.pdf",
+        "https://www.gba.gob.ar/static/seguridadvial/docs/cuestionario.pdf"
+      ]
+    },
+    {
+      "tema": "Alcohol",
+      "ids": [],
+      "numeros_bateria": [
+        277,
+        299,
+        351
+      ],
+      "detalle": "Tres eliminatorias de la batería, todas en bloques específicos por clase, están desactualizadas por la Ley 15.402 (alcohol cero, 2023): 277 (0,5 g/l para automóvil), 299 (tolerancia 0 solo para carga y pasajeros) y 351 (0,5 g/l para particulares). Ninguna está en preguntas.json. No incorporarlas como eliminatorias sin corregirlas.",
+      "fuente": "https://normas.gba.gob.ar/ar-b/ley/2023/15402/334888"
+    },
+    {
+      "tema": "Alcohol, sin cambio de resultado",
+      "numeros_bateria": [
+        349,
+        352
+      ],
+      "detalle": "También marcadas como eliminatorias y sobre alcohol, pero su respuesta sigue siendo válida con alcohol cero."
+    },
+    {
+      "tema": "Sin respuesta marcada",
+      "numeros_bateria": [
+        542,
+        548,
+        411,
+        435
+      ],
+      "detalle": "Cuatro eliminatorias de la batería no tienen ninguna opción marcada en verde; no se puede saber su respuesta correcta a partir del PDF."
+    },
+    {
+      "tema": "Formato",
+      "numeros_bateria": [
+        137,
+        548,
+        351
+      ],
+      "detalle": "Algunas eliminatorias no son de opción única: la 137 pide completar una tabla y la 548 y la 351 piden marcar varias opciones."
+    },
+    {
+      "tema": "Vigencia de la batería",
+      "detalle": "La batería es de 2019 y sigue publicada en la página oficial de normativa, pero no se encontró una disposición posterior que la actualice."
+    },
+    {
+      "tema": "Etiqueta municipal",
+      "numeros_bateria": [
+        65,
+        314
+      ],
+      "detalle": "Algunas preguntas llevan la aclaración \"(Bahia Blanca)\" en el enunciado, por ejemplo la 65 (pba-027, eliminatoria). No cambia la respuesta."
+    }
+  ],
+  "propuesta_simulacro": {
+    "oficial": false,
+    "etiqueta": "no oficial",
+    "descripcion": "Propuesta para el simulacro: armar 40 preguntas en 2 horas; elegir 5 eliminatorias al azar del pool de preguntas que la batería oficial marca como eliminatorias y que estén en preguntas.json, excluyendo pba-018; las otras 35 salen del resto del banco. Se aprueba con al menos 30/40 (75 %) y las 5 eliminatorias correctas. Ninguna pregunta con origen \"elaborada\" puede ser eliminatoria.",
+    "pool_eliminatorias_recomendado": [
+      "pba-002",
+      "pba-007",
+      "pba-019",
+      "pba-021",
+      "pba-027",
+      "pba-029",
+      "pba-031",
+      "pba-033",
+      "pba-038",
+      "pba-042"
+    ],
+    "pool_eliminatorias_recomendado_cantidad": 10,
+    "excluidas_del_pool": [
+      {
+        "id": "pba-018",
+        "motivo": "Respuesta marcada por la batería (10 km/h) contradice la batería (pregunta 134) y la Ley 24.449, art. 51. Puede seguir apareciendo como pregunta común solo si se corrige o se marca para revisión; recomendado no usarla."
+      }
+    ],
+    "regla_aprobacion": {
+      "minimo_correctas": 30,
+      "total": 40,
+      "porcentaje": 75,
+      "eliminatorias_correctas_requeridas": 5
+    },
+    "tiempo_min": 120,
+    "fundamento_formato": "Página oficial PBA: \"El examen consta de 40 preguntas\"; \"La duración del examen será como máximo de 2 (dos) horas\"; \"Los aspirantes deberán obtener una calificación promedio igual o superior al 75% (setenta y cinco por ciento) para ser considerados aptos para conducir, debiendo haber contestado correctamente las preguntas de carácter eliminatorio.\" Manual para la Emisión y Tramitación, Paso 7: 5 preguntas eliminatorias.",
+    "limitacion": "La selección al azar de 5 eliminatorias dentro del pool es una aproximación del simulacro. En el examen real cada municipio arma sus modelos por clase a partir de la batería, con 5 eliminatorias, y los renueva mensualmente; no se publica qué preguntas eliminatorias entran en cada modelo."
+  },
+  "verificacion_criterio_desarrollador": {
+    "criterio_recibido": {
+      "formato": "40 preguntas en 2 h",
+      "eliminatorias": "5 al azar de las 11 marcadas \"(Pregunta de carácter eliminatorio)\": pba-002, pba-007, pba-018, pba-019, pba-021, pba-027, pba-029, pba-031, pba-033, pba-038, pba-042",
+      "resto": "las otras 35 del resto del banco de 69",
+      "aprobacion": "30/40 y además las 5 eliminatorias bien",
+      "elaboradas": "ninguna de las 15 elaboradas puede ser eliminatoria"
+    },
+    "a_ids": {
+      "resultado": "coinciden",
+      "ids_en_preguntas_json": [
+        "pba-002",
+        "pba-007",
+        "pba-018",
+        "pba-019",
+        "pba-021",
+        "pba-027",
+        "pba-029",
+        "pba-031",
+        "pba-033",
+        "pba-038",
+        "pba-042"
+      ],
+      "faltan_en_lista_desarrollador": [],
+      "sobran_en_lista_desarrollador": [],
+      "verificacion_contra_bateria": "Cada uno de los 11 ids corresponde a una pregunta de la batería marcada \"(Pregunta de carácter eliminatorio)\": pba-002=batería 82, pba-007=batería 76, pba-018=batería 96, pba-019=batería 134, pba-021=batería 88, pba-027=batería 65, pba-029=batería 10, pba-031=batería 18, pba-033=batería 11, pba-038=batería 152, pba-042=batería 160. Ninguna de las otras 43 preguntas oficiales del banco corresponde a una eliminatoria de la batería.",
+      "aclaracion": "Las 11 son las eliminatorias que quedaron dentro del banco de 69, no todas las de la batería: la batería marca 46."
+    },
+    "b_desactualizadas": {
+      "resultado": "Una de las 11 no debería usarse como eliminatoria: pba-018.",
+      "detalle": [
+        {
+          "id": "pba-018",
+          "problema": "La batería marca \"A no más de 10 km/h\"; contradice la pregunta 134 (pba-019, 30 km/h) y la Ley 24.449 art. 51 inc. e) punto 1 (30 km/h). Está con verificado false en preguntas.json."
+        }
+      ],
+      "alcohol": "Ninguna de las 11 es de alcohol. Las eliminatorias de alcohol desactualizadas por la Ley 15.402 (batería 277, 299 y 351) no están en preguntas.json.",
+      "resto": "Las otras 10 (pba-002, 007, 019, 021, 027, 029, 031, 033, 038 y 042) no presentan contradicción detectada con la normativa vigente. pba-007 (prioridad de la derecha) es consistente con el art. 28 quáter de la Ley 13.927 incorporado por la Ley 15.657; pba-033 (menores de hasta 10 años en el asiento trasero) es consistente con la Ley 24.449."
+    },
+    "c_lista_por_modelo_o_clase": {
+      "resultado": "No existe una lista oficial de eliminatorias por modelo. La batería sí clasifica por clase y marca eliminatorias en las preguntas generales y en las específicas por clase.",
+      "detalle": "El Manual para la Emisión y Tramitación dice que los municipios seleccionan de la batería, subdividida por clases, las 40 preguntas por clase, incluidas 5 eliminatorias, y que los modelos se renuevan mensualmente y pueden diferir por municipio. No se publica qué 5 eliminatorias entran en cada modelo."
+    },
+    "d_tiempo_y_umbral": {
+      "resultado": "Correctos.",
+      "tiempo": "2 horas como máximo: página oficial PBA, \"La duración del examen será como máximo de 2 (dos) horas, y una vez cumplido el plazo el postulante no podrá continuar y se evaluaran las preguntas efectivamente contestadas.\" Manual, Paso 7, punto c).",
+      "umbral": "75 % y eliminatorias correctas: \"Los aspirantes deberán obtener una calificación promedio igual o superior al 75% (setenta y cinco por ciento) para ser considerados aptos para conducir, debiendo haber contestado correctamente las preguntas de carácter eliminatorio.\" 75 % de 40 = 30.",
+      "cantidad_eliminatorias": "5, según el Manual para la Emisión y Tramitación (la página oficial dice \"contenido básico y fundamental\" sin el número).",
+      "cantidad_preguntas": "40: la página oficial dice \"El examen consta de 40 preguntas\"; el Manual dice \"al menos de 40 (cuarenta) preguntas\"."
+    },
+    "elaboradas": {
+      "resultado": "Correcto: ninguna de las 15 elaboradas está marcada como eliminatoria, porque no provienen de la batería.",
+      "ids_elaboradas": [
+        "pba-055",
+        "pba-056",
+        "pba-057",
+        "pba-058",
+        "pba-059",
+        "pba-060",
+        "pba-061",
+        "pba-062",
+        "pba-063",
+        "pba-064",
+        "pba-065",
+        "pba-066",
+        "pba-067",
+        "pba-068",
+        "pba-069"
+      ],
+      "elaboradas_marcadas_eliminatorias": []
+    },
+    "veredicto": "APROBADO CON UN AJUSTE. El formato (40 preguntas, 2 h), el umbral (30/40 = 75 % más las 5 eliminatorias correctas), la lista de 11 ids y la exclusión de las elaboradas son correctos. El ajuste: sacar pba-018 del pool de eliminatorias, porque la respuesta que marca la batería (10 km/h) contradice a la propia batería y a la Ley 24.449. El pool recomendado queda con 10 ids: pba-002, pba-007, pba-019, pba-021, pba-027, pba-029, pba-031, pba-033, pba-038, pba-042. Además, elegir 5 al azar de ese pool es una aproximación no oficial: no se publica cuáles son las 5 eliminatorias del examen real ni hay lista por modelo."
+  }
+}

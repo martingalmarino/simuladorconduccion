@@ -2,7 +2,16 @@ export type JurisdictionId =
   | 'ar-caba'
   | 'ar-x-cordoba-capital'
   | 'ar-nacional'
-  | 'ar-santa-fe';
+  | 'ar-santa-fe'
+  | 'ar-pba';
+
+export type QuestionOrigen = 'oficial' | 'elaborada';
+
+export interface ContradictionSource {
+  title: string;
+  url: string;
+  locator?: string;
+}
 
 export type ScopeKind = 'local' | 'national-framework';
 
@@ -46,6 +55,19 @@ export interface Question {
   eliminatoria?: boolean;
   /** Bloque de composición (p. ej. provincial / municipal-rosario). */
   blockId?: string | null;
+  /** Origen editorial (PBA: oficial vs elaborada). */
+  origen?: QuestionOrigen | null;
+  /** Contrastado con la fuente citada. */
+  verificado?: boolean;
+  /**
+   * Contradicción detectada en la fuente oficial.
+   * Solo válido con verificado=false; nunca entra al simulacro ni al pool eliminatorio.
+   */
+  contradiccion_fuente?: boolean;
+  /** Texto de aviso para la UI (práctica por tema). */
+  nota_contradiccion?: string | null;
+  /** Fuentes del aviso de contradicción (no hardcodear en el componente). */
+  fuentes_contradiccion?: ContradictionSource[] | null;
 }
 
 export type BankPublicationStatus = 'published' | 'draft';
@@ -176,6 +198,10 @@ export interface SessionQuestion {
   scopeNote?: string | null;
   eliminatoria?: boolean;
   blockId?: string | null;
+  origen?: QuestionOrigen | null;
+  contradiccion_fuente?: boolean;
+  nota_contradiccion?: string | null;
+  fuentes_contradiccion?: ContradictionSource[] | null;
 }
 
 export type SessionAnswerMap = Record<string, string | null>;

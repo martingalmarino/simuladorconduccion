@@ -65,8 +65,9 @@ describe('eliminatorias all_must_be_correct', () => {
   it('adapta flags eliminatoria_en_bateria sin inventar', () => {
     const adapted = adaptResearchBank(loadResearch('buenos-aires'));
     const elim = adapted.filter((q) => q.eliminatoria);
-    expect(elim.length).toBe(11);
+    expect(elim.length).toBe(11); // incluye pba-018 (excluida del pool de simulacro)
     expect(adapted.some((q) => q.eliminatoria !== true)).toBe(true);
+    expect(adapted.find((q) => q.id === 'pba-018')?.meta?.contradiccion_fuente).toBe(true);
   });
 
   it('desaprueba si falla una eliminatoria aunque el puntaje numérico alcance', () => {

@@ -434,7 +434,52 @@
     "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
     "fuente_adicional": "https://www.gba.gob.ar/static/seguridadvial/docs/manual_tramitacion.pdf (Paso 7, págs. 10-12)",
     "fecha_consulta": "2026-12-27",
-    "verificado": true
+    "verificado": true,
+    "reintentos": {
+      "provincial": {
+        "intentos": "3 (tres) oportunidades al año",
+        "intervalo_dias": 30,
+        "intervalo_tipo": "días corridos",
+        "si_desaprueba_3_veces": "No podrá volver a solicitar la licencia hasta dentro de un año.",
+        "norma": "Decreto 532/09 (reglamentario de la Ley 13.927), Anexo II, Título I 'Sistema Provincial de Licencias de Conducir', artículo 10 'Requisitos'",
+        "cita_norma": "Los exámenes establecidos en el presente artículo son de carácter eliminatorio. Los reprobados en los exámenes teórico y/o práctico, no podrán volver a rendirlos antes de los TREINTA (30) días posteriores a dichos exámenes.",
+        "fuente_norma_url": "https://normas.gba.gob.ar/documentos/B3yPzhj0.html",
+        "nota_norma": "El art. 10 dice '30 días posteriores' sin aclarar si son corridos o hábiles. La aclaración 'días corridos' y el límite de 3 oportunidades al año surgen de los documentos de la DPPYSV.",
+        "cita_pagina_oficial": "Cada ciudadano tendrá 3 (tres) oportunidades al año para aprobar el examen, debiendo transcurrir al menos 30 (treinta) días corridos entre un examen y otro.",
+        "fuente_pagina_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+        "cita_manual_tramitacion": "Cada ciudadano tendrá 3 (tres) oportunidades al año para aprobar el examen, debiendo transcurrir al menos 30 (treinta) días corridos entre un examen y otro. [...] Si desaprobó 3 veces no podrá volver a solicitar la licencia hasta dentro de un año.",
+        "fuente_manual_url": "https://www.gba.gob.ar/static/seguridadvial/docs/manual_tramitacion.pdf (Paso 7, pág. 12; IF-2019-33102019, aprobado por Disposición DPPYSV 46/19)",
+        "obliga_a_los_municipios": true,
+        "fundamento_obligatoriedad": "Los municipios otorgan la licencia en forma delegada (Ley 13.927, art. 8) dentro del Sistema Provincial de Licencias, cuyo organismo rector fija la modalidad de los exámenes y audita los procedimientos municipales (Decreto 532/09, Anexo II, Título I, art. 1, incs. b y d). La Disposición DPPYSV 46/19, art. 3, establece que el Manual para la Emisión y Tramitación 'deberá ser utilizada obligatoriamente por los centros emisores'. No encontré una norma que autorice a un municipio a acortar ese plazo.",
+        "fuente_obligatoriedad_url": [
+          "https://normas.gba.gob.ar/documentos/0YqDnfd0.html",
+          "https://normas.gba.gob.ar/documentos/B3yPzhj0.html",
+          "https://www.gba.gob.ar/static/seguridadvial/docs/dispo_manuales.pdf"
+        ],
+        "alcance": "Toda la Provincia de Buenos Aires; examen teórico y práctico.",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      "municipales": [
+        {
+          "municipio": "San Isidro",
+          "intentos": "tres intentos",
+          "intervalo_dias": 7,
+          "intervalo_tipo": "la página no aclara si son corridos o hábiles",
+          "cita": "Contarás con tres intentos, con un intervalo mínimo de 7 días entre cada uno.",
+          "cita_secundaria": "Cada ciudadano tendrá tres intentos para aprobarlo, con intervalos de 7 días.",
+          "fuente_url": "https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/licencias-conducir-primera-vez",
+          "fuente_adicional_url": "https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/renovacion-licencia-conducir",
+          "tipo_fuente": "Página oficial del trámite del Municipio de San Isidro. No cita ordenanza, decreto municipal ni otra norma que respalde los 7 días.",
+          "es_norma_municipal": false,
+          "dato_relacionado": "La misma página dice: 'El plazo de 30 días para rendir y aprobar todos los exámenes comienza a correr el mismo día que asistís a tu turno.' Ese plazo coincide con la validez de 30 días del examen teórico aprobado que fija la Provincia.",
+          "fecha_consulta": "2026-12-27",
+          "verificado": true,
+          "nota": "Revalidado el 27/12/2026: las páginas de primera vez y de renovación siguen publicando los 7 días. No encontré una norma municipal publicada que lo establezca."
+        }
+      ],
+      "nota_alcance": "La regla provincial es de al menos 30 días corridos entre exámenes, con 3 oportunidades por año, y rige para los centros emisores municipales. San Isidro publica 7 días en la página de su trámite, sin citar una norma que lo respalde, lo que contradice el mínimo provincial. Para la guía provincial conviene mostrar la regla provincial (30 días corridos, 3 oportunidades por año) y, en la ficha de San Isidro, aclarar que el municipio publica 7 días y recomendar confirmarlo en el centro emisor. No encontré ninguna norma que explique la diferencia."
+    }
   },
   "examen_por_municipio": [
     {
@@ -447,7 +492,7 @@
       "fuente_url": "https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/licencias-conducir-primera-vez",
       "fecha_consulta": "2026-12-27",
       "verificado": true,
-      "nota": "El intervalo de 7 días contradice el mínimo provincial de 30 días corridos."
+      "nota": "El intervalo de 7 días contradice el mínimo provincial de 30 días corridos. Ver examen.reintentos."
     },
     {
       "municipio": "General Pueyrredón (Mar del Plata)",
@@ -761,13 +806,6 @@
       "oficial": "La batería oficial marca 'a no más de 10 km/h' en la pregunta 96 (pág. 54), pero 'no más de 30 km/h' en la pregunta 134 (pág. 61).",
       "fuente_oficial": "https://www.gba.gob.ar/static/seguridadvial/docs/cuestionario.pdf",
       "nota": "Inconsistencia interna de la batería. La pregunta 96 quedó marcada como no verificada."
-    },
-    {
-      "tema": "Intervalo entre intentos",
-      "no_oficial": null,
-      "oficial": "La Provincia exige al menos 30 días corridos entre exámenes. San Isidro publica 'intervalo mínimo de 7 días entre cada uno'.",
-      "fuente_oficial": "https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/licencias-conducir-primera-vez",
-      "fuente_provincial": "https://gba.gob.ar/seguridadvial/licencias_de_conducir"
     },
     {
       "tema": "Número de ley de alcohol cero",

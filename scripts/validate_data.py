@@ -186,6 +186,38 @@ def validate(root=None):
             len(positions) >= 2,
             f'Correct answers concentrated in one position: {j["bankId"]}',
         )
+        # PBA: contradicción de fuente + reglas de eliminatorias elaboradas
+        if j['bankId'] == 'buenos-aires-b1':
+            check(bank_status == 'published', 'PBA bank must be published')
+            check(expected == 69, f'PBA expectedQuestionCount must be 69, got {expected}')
+            elaborada_elim = [
+                q['id']
+                for q in questions
+                if q.get('origen') == 'elaborada' and q.get('eliminatoria') is True
+            ]
+            check(
+                not elaborada_elim,
+                f'PBA elaborada questions cannot be eliminatory: {", ".join(elaborada_elim)}',
+            )
+            for q in questions:
+                contradiccion = q.get('contradiccion_fuente') is True
+                if contradiccion:
+                    check(
+                        q.get('verificado') is False,
+                        f'contradiccion_fuente requires verificado=false: {q["id"]}',
+                    )
+                    check(
+                        bool(str(q.get('nota_contradiccion') or '').strip()),
+                        f'contradiccion_fuente requires nota_contradiccion: {q["id"]}',
+                    )
+                    fuentes_c = q.get('fuentes_contradiccion') or []
+                    check(
+                        isinstance(fuentes_c, list) and len(fuentes_c) >= 1,
+                        f'contradiccion_fuente requires fuentes_contradiccion: {q["id"]}',
+                    )
+                elif q.get('contradiccion_fuente') not in (False, None):
+                    check(False, f'Invalid contradiccion_fuente on {q["id"]}')
+
         stats.append({
             'bank': j['bankId'],
             'questions': len(questions),
@@ -195,6 +227,49 @@ def validate(root=None):
             'topics': len(set(q['topic'] for q in questions)),
             'schema': schema,
         })
+
+    # PBA exam profile: pool explícito de 10, sin elaboradas, pba-018 excluida
+    try:
+        exam_profiles = read_json(root, 'data/exam-profiles.json')
+    except (OSError, ValueError, json.JSONDecodeError):
+        exam_profiles = {}
+    pba_profile = next(
+        (p for p in exam_profiles.get('profiles', []) if p.get('id') == 'ar-pba-b1'),
+        None,
+    )
+    if pba_profile and pba_profile.get('enabled') is True:
+        composition = pba_profile.get('composition') or {}
+        pool = composition.get('eliminatoryPool') or []
+        expected_pool = [
+            'pba-002', 'pba-007', 'pba-019', 'pba-021', 'pba-027',
+            'pba-029', 'pba-031', 'pba-033', 'pba-038', 'pba-042',
+        ]
+        check(pool == expected_pool, f'PBA eliminatoryPool must be exactly the 10 approved IDs, got {pool}')
+        check(composition.get('eliminatoryQuota') == 5, 'PBA eliminatoryQuota must be 5')
+        excluded_sim = set(composition.get('excludeFromSimulacro') or [])
+        check('pba-018' in excluded_sim, 'pba-018 must be in excludeFromSimulacro')
+        check(
+            any(
+                item.get('id') == 'pba-018'
+                for item in (composition.get('excludedFromEliminatoryPool') or [])
+            ),
+            'pba-018 must be listed in excludedFromEliminatoryPool with a reason',
+        )
+        pba_bank = read_json(root, 'data/buenos-aires-b1.json')
+        by_id = {q['id']: q for q in pba_bank['questions']}
+        for qid in pool:
+            q = by_id.get(qid)
+            check(q is not None, f'PBA pool id missing from bank: {qid}')
+            if q is not None:
+                check(q.get('origen') == 'oficial', f'PBA pool id must be origen oficial: {qid}')
+                check(q.get('origen') != 'elaborada', f'PBA pool cannot include elaborada: {qid}')
+                check(q.get('contradiccion_fuente') is not True, f'PBA pool cannot include contradiccion_fuente: {qid}')
+        for qid in excluded_sim:
+            q = by_id.get(qid)
+            if q is not None and q.get('contradiccion_fuente') is True:
+                check(q.get('verificado') is False, f'Excluded contradiccion question must be unverified: {qid}')
+        elim_flags = sum(1 for q in pba_bank['questions'] if q.get('eliminatoria') is True)
+        check(elim_flags >= 5, f'PBA bank needs at least 5 eliminatory-flagged questions, got {elim_flags}')
 
     active_bank_ids = {j['bankId'] for j in config['jurisdictions']}
     for archived in config.get('archivedBanks', []):

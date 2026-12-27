@@ -132,7 +132,7 @@ El municipio no publica el formato del examen teórico. Rige el formato provinci
 
 **Plazo:** todas las etapas del trámite tienen que cumplirse dentro de 30 días corridos. Si no, el trámite se anula.
 
-**Para practicar:** hacé el test de conducir de la Provincia de Buenos Aires (próximamente). Para el examen con tiempo, está el simulacro cronometrado de la Provincia de Buenos Aires (próximamente). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de la Provincia de Buenos Aires](/test-de-conducir/buenos-aires/). Para el examen con tiempo, está el [simulacro cronometrado de la Provincia de Buenos Aires](/simulacro/buenos-aires/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
 
 ## El examen práctico
 

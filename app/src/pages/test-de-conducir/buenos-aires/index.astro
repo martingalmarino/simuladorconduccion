@@ -1,0 +1,225 @@
+---
+import Layout from '../../../components/Layout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import FactCards from '../../../components/FactCards.astro';
+import StudyQuestion from '../../../components/StudyQuestion.astro';
+import {
+  getBankForSlug,
+  getSiteConfig,
+  groupQuestionsByTopic,
+  requireJurisdiction,
+  sourcesForJurisdiction,
+} from '../../../lib/content';
+import { formatSourceDate, studyGraph, type FaqItem } from '../../../lib/studyGraph';
+import { topicLabel } from '../../../lib/topics';
+import { topicSlug } from '../../../lib/topicSlug';
+import RoadSigns from '../../../components/ui/RoadSigns.astro';
+import IndependenceNote from '../../../components/IndependenceNote.astro';
+import { resolveSimulacroConfig } from '../../../lib/examProfiles';
+
+const slug = 'buenos-aires';
+const jurisdiction = requireJurisdiction(slug);
+const bank = getBankForSlug(slug);
+const groups = groupQuestionsByTopic(bank.questions);
+const sources = sourcesForJurisdiction(jurisdiction.id);
+const updated = sources.map((source) => source.accessedAt).sort().at(-1) ?? '2026-12-27';
+let questionIndex = 0;
+const bankQuestionCount = bank.questions.length;
+const oficialCount = bank.questions.filter((q) => q.origen === 'oficial').length;
+const elaboradaCount = bank.questions.filter((q) => q.origen === 'elaborada').length;
+const config = getSiteConfig();
+const simulacroConfig = resolveSimulacroConfig(jurisdiction.id, bankQuestionCount, {
+  officialExamModeEnabled: config.officialExamMode.enabled,
+});
+
+const title = 'Test de conducir Buenos Aires (Provincia): práctica del teórico';
+const description =
+  'Practicá el teórico de conducir en la Provincia de Buenos Aires (B1) con preguntas de la batería oficial IF-2019-33101289 y elaboradas desde fuentes oficiales. Simulacro con 40 preguntas y 5 eliminatorias.';
+
+const faq: FaqItem[] = [
+  {
+    question: '¿Cuántas preguntas tiene el examen teórico en la Provincia de Buenos Aires?',
+    answer:
+      'El examen consta de 40 preguntas. Se aprueba con promedio igual o superior al 75 % (30/40) y respondiendo correctamente las 5 preguntas de carácter eliminatorio. La duración máxima es de 2 horas.',
+  },
+  {
+    question: '¿Cuáles son las 5 preguntas eliminatorias?',
+    answer:
+      'No se publica la lista de cada modelo. La batería oficial marca 46 preguntas como de carácter eliminatorio; este banco incluye 10 de ellas y el simulacro sortea 5 al azar de ese pool (aproximación no oficial). Cada municipio arma sus modelos y los renueva mensualmente. Detalle en Fuentes y metodología.',
+  },
+  {
+    question: '¿Este simulacro es el examen oficial de PBA?',
+    answer:
+      'No. Es práctica independiente. El umbral 30/40, las 2 horas y la existencia de 5 eliminatorias están verificados en fuentes oficiales; la selección concreta de las 5 es una aproximación de este sitio.',
+  },
+  {
+    question: '¿De dónde salen estas preguntas?',
+    answer: `Hay ${oficialCount} transcritas del Cuestionario oficial (IF-2019-33101289, Disp. DPPYSV 46/19) y ${elaboradaCount} elaboradas a partir de normas y páginas oficiales citadas. Cada una indica su origen.`,
+  },
+];
+
+const jsonLd = studyGraph({
+  pathname: `/test-de-conducir/${slug}/`,
+  title,
+  description,
+  dateModified: updated,
+  quizName: `${bankQuestionCount} preguntas de práctica del teórico de conducir de la Provincia de Buenos Aires (clase B1)`,
+  legislationName: 'Ley 13.927 y Disposición DPPYSV 46/19 (Provincia de Buenos Aires)',
+  coverageType: 'AdministrativeArea',
+  coverageName: 'Provincia de Buenos Aires',
+  quizAbout: 'Normas de tránsito de la Provincia de Buenos Aires',
+  citations: sources.map((source) => source.url),
+  breadcrumbName: 'Buenos Aires (Provincia)',
+  faq,
+});
+---
+
+<Layout
+  title={title}
+  description={description}
+  pathname={`/test-de-conducir/${slug}/`}
+  exactTitle={true}
+  jsonLd={jsonLd}
+>
+  <div class="guide-hero">
+    <div>
+      <Breadcrumbs
+        items={[
+          { label: 'Inicio', href: '/' },
+          { label: 'Tests', href: '/test-de-conducir/' },
+          { label: 'Buenos Aires (Provincia)' },
+        ]}
+      />
+
+      <h1>Test de conducir Buenos Aires (Provincia): practicá el teórico de auto (B1)</h1>
+      <IndependenceNote />
+      <p class="lede">
+        Banco de práctica para la Provincia de Buenos Aires con {bankQuestionCount} preguntas:
+        {oficialCount} oficiales de la batería IF-2019-33101289 y {elaboradaCount} elaboradas desde
+        fuentes oficiales. Cada respuesta tiene explicación, fuente y origen. No es el examen oficial.
+      </p>
+      <p class="callout" role="note">
+        Las 5 eliminatorias del simulacro son una aproximación no oficial. Detalle en
+        <a href="/fuentes-y-metodologia/">Fuentes y metodología</a>.
+      </p>
+      <p class="muted">
+        Actualizado: <time datetime={updated}>{formatSourceDate(updated)}</time>
+      </p>
+
+      <div class="btn-row">
+        <a class="btn btn--primary" href={`/practicar/${slug}/`}>Empezar a practicar</a>
+        <a class="btn btn--secondary" href={`/simulacro/${slug}/`}>Simulacro cronometrado</a>
+        <a class="btn btn--secondary" href="#banco-completo">Ver las {bankQuestionCount} preguntas</a>
+      </div>
+    </div>
+    <RoadSigns />
+  </div>
+
+  <section class="section" aria-labelledby="respuesta-rapida">
+    <h2 id="respuesta-rapida">¿Cómo armamos el simulacro de PBA?</h2>
+    <FactCards
+      cards={[
+        {
+          title: 'Hechos verificados',
+          icon: 'list',
+          items: [
+            `${simulacroConfig.questionCount} preguntas en el simulacro`,
+            `Umbral ${simulacroConfig.passMark}/${simulacroConfig.questionCount} (75 %)`,
+            'Máximo 2 horas; al vencer se evalúan las contestadas',
+            '5 preguntas de carácter eliminatorio por examen',
+          ],
+          note: 'Fuente: gba.gob.ar/seguridadvial/licencias_de_conducir y Manual de Emisión y Tramitación (Paso 7).',
+        },
+        {
+          title: 'Aproximación del sitio',
+          icon: 'book',
+          items: [
+            '5 eliminatorias sorteadas de un pool de 10',
+            'La batería oficial marca 46 eliminatorias en total',
+            'Los municipios arman modelos y los renuevan mensualmente',
+          ],
+          note: 'No se publica la lista de eliminatorias de cada modelo. Este sitio no es el examen oficial.',
+        },
+      ]}
+    />
+  </section>
+
+  <section class="section" aria-labelledby="temas-pba">
+    <h2 id="temas-pba">Temas del banco de Buenos Aires (Provincia)</h2>
+    <div class="topic-chips">
+      {
+        groups.map((g) => (
+          <a class="chip" href={`/practicar/${slug}/tema/${topicSlug(g.topic)}/`}>
+            {topicLabel(g.topic)} ({g.questions.length})
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <section id="banco-completo" class="section" aria-labelledby="banco-pba-titulo">
+    <h2 id="banco-pba-titulo">{bankQuestionCount} preguntas de práctica de PBA con respuestas</h2>
+    <p class="muted">
+      Cada pregunta indica si es oficial (IF-2019-33101289) o elaborada, con la respuesta correcta,
+      la explicación y la fuente.
+    </p>
+    {
+      groups.map((group) => (
+        <div class="stack" style="margin-top:1.5rem;">
+          <h3 style="font-size:1.15rem;">{topicLabel(group.topic)}</h3>
+          {group.questions.map((question) => {
+            questionIndex += 1;
+            return <StudyQuestion question={question} index={questionIndex} />;
+          })}
+        </div>
+      ))
+    }
+  </section>
+
+  <section class="section" aria-labelledby="faq">
+    <h2 id="faq">Preguntas frecuentes</h2>
+    <div class="faq">
+      {
+        faq.map((item, index) => (
+          <details open={index === 0}>
+            <summary>{item.question}</summary>
+            <p>{item.answer}</p>
+          </details>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="fuentes-pba">
+    <h2 id="fuentes-pba">Fuentes oficiales consultadas</h2>
+    <ul class="source-list">
+      {
+        sources.map((source) => (
+          <li>
+            <a href={source.url} rel="noopener noreferrer" target="_blank">
+              {source.title}
+            </a>
+            <span class="muted">
+              {' '}
+              · consultado {source.accessedAt}
+              {source.usage ? ` · ${source.usage}` : ''}
+            </span>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="section" aria-labelledby="otras-practicas">
+    <h2 id="otras-practicas">Otras prácticas</h2>
+    <ul>
+      <li>
+        <a href="/test-de-conducir/argentina/">Test de conducir Argentina (normativa nacional)</a>
+      </li>
+      <li><a href="/test-de-conducir/caba/">Test de conducir CABA</a></li>
+      <li><a href="/test-de-conducir/santa-fe/">Test de conducir Santa Fe</a></li>
+      <li><a href="/licencia/buenos-aires/">Guía de licencia en la Provincia de Buenos Aires</a></li>
+      <li><a href="/fuentes-y-metodologia/">Fuentes y metodología</a></li>
+    </ul>
+  </section>
+</Layout>

@@ -1,0 +1,49 @@
+---
+import Layout from '../../../components/Layout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import QuizApp from '../../../components/quiz/QuizApp';
+import {
+  getContentVersion,
+  getPracticeModesForJurisdiction,
+  getQuestionsForSlug,
+  getSiteConfig,
+  requireJurisdiction,
+} from '../../../lib/content';
+import { resolveSimulacroConfig } from '../../../lib/examProfiles';
+
+const slug = 'buenos-aires';
+const jurisdiction = requireJurisdiction(slug);
+const config = getSiteConfig();
+const questionsUrl = `/data/practice/${slug}.json`;
+const bankSize = getQuestionsForSlug(slug).length;
+const contentVersion = getContentVersion();
+const practiceModes = getPracticeModesForJurisdiction(jurisdiction);
+const simulacroConfig = resolveSimulacroConfig(jurisdiction.id, bankSize, {
+  officialExamModeEnabled: config.officialExamMode.enabled,
+});
+---
+
+<Layout
+  title={`Practicar test de conducir · ${jurisdiction.label}`}
+  description={`Sesión interactiva de práctica para autos en ${jurisdiction.label}. No indexable.`}
+  pathname={`/practicar/${slug}/`}
+  noindex={true}
+>
+  <Breadcrumbs
+    items={[
+      { label: 'Inicio', href: '/' },
+      { label: 'Buenos Aires (Provincia)', href: `/test-de-conducir/${slug}/` },
+      { label: 'Practicar' },
+    ]}
+  />
+
+  <QuizApp
+    client:idle
+    jurisdiction={jurisdiction}
+    questionsUrl={questionsUrl}
+    practiceModes={practiceModes}
+    contentVersion={contentVersion}
+    notice={jurisdiction.notice ?? config.notice}
+    simulacroConfig={simulacroConfig}
+  />
+</Layout>

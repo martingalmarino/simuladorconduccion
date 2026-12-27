@@ -152,9 +152,9 @@ def bent_arrow(kind: str, fill=BLACK) -> str:
     raise ValueError(kind)
 
 
-def car_side(x, y, s=1.0, fill=BLACK) -> str:
+def car_side(x, y, s=1.0, fill=BLACK, tilt=0) -> str:
     return (
-        f'<g transform="translate({x},{y}) scale({s})">'
+        f'<g transform="translate({x},{y}) rotate({tilt}) scale({s})">'
         f'<path d="M8 28 H78 L70 14 H28 L18 28 Z" fill="{fill}"/>'
         f'<rect x="4" y="26" width="80" height="16" rx="3" fill="{fill}"/>'
         f'<circle cx="22" cy="44" r="8" fill="{fill}"/>'
@@ -286,14 +286,19 @@ def pic_truck() -> str:
 
 
 def pic_bus() -> str:
+    """Catálogo R.18: colectivo de costado, mirando a la izquierda."""
     return (
-        f'<g transform="translate(320,196)">'
-        f'<rect x="-62" y="-32" width="124" height="58" rx="8" fill="{WHITE}"/>'
-        f'<rect x="-52" y="-22" width="28" height="18" fill="{BLUE}"/>'
-        f'<rect x="-18" y="-22" width="28" height="18" fill="{BLUE}"/>'
-        f'<rect x="16" y="-22" width="28" height="18" fill="{BLUE}"/>'
-        f'<circle cx="-36" cy="30" r="10" fill="{WHITE}"/>'
-        f'<circle cx="36" cy="30" r="10" fill="{WHITE}"/>'
+        f'<g transform="translate(320,198) scale(-1,1)">'
+        f'<path d="M-72 -8 Q-74 -34 -48 -36 H52 Q74 -36 74 -8 V18 Q74 28 62 28 H-60 Q-74 28 -72 8 Z" fill="{WHITE}"/>'
+        f'<rect x="-58" y="-26" width="22" height="18" rx="2" fill="{BLUE}"/>'
+        f'<rect x="-30" y="-26" width="22" height="18" rx="2" fill="{BLUE}"/>'
+        f'<rect x="-2" y="-26" width="22" height="18" rx="2" fill="{BLUE}"/>'
+        f'<rect x="26" y="-26" width="22" height="18" rx="2" fill="{BLUE}"/>'
+        f'<rect x="52" y="-22" width="14" height="28" rx="2" fill="{BLUE}"/>'
+        f'<circle cx="-40" cy="30" r="11" fill="{WHITE}"/>'
+        f'<circle cx="38" cy="30" r="11" fill="{WHITE}"/>'
+        f'<circle cx="-40" cy="30" r="5" fill="{BLUE}"/>'
+        f'<circle cx="38" cy="30" r="5" fill="{BLUE}"/>'
         f"</g>"
     )
 
@@ -351,19 +356,27 @@ def pic_two_cars_overtake() -> str:
 
 
 def pic_headlight() -> str:
+    """Catálogo: faro en D a la derecha y haces inclinados hacia la izquierda."""
     return (
-        f'<ellipse cx="300" cy="190" rx="28" ry="36" fill="{BLACK}"/>'
-        f'<path d="M328 160 L400 140 M332 190 H410 M328 220 L400 240" stroke="{BLACK}" '
-        f'stroke-width="8" stroke-linecap="round"/>'
+        f'<path d="M352 146 Q404 190 352 234 H328 Q312 190 328 146 Z" fill="{BLACK}"/>'
+        f'<path d="M326 162 L248 142 M326 180 L238 176 M326 198 L244 210 M326 216 L258 238" '
+        f'stroke="{BLACK}" stroke-width="7" stroke-linecap="round"/>'
     )
 
 
 def pic_chains() -> str:
+    """Catálogo R.19: neumático en tres cuartos, con dibujo de banda."""
+    grooves = "".join(
+        f'<path d="M{-18 + i * 8} -46 Q{-10 + i * 8} 0 {-18 + i * 8} 46" fill="none" '
+        f'stroke="{WHITE}" stroke-width="3"/>'
+        for i in range(6)
+    )
     return (
-        f'<circle cx="320" cy="190" r="52" fill="none" stroke="{BLACK}" stroke-width="16"/>'
-        f'<circle cx="320" cy="190" r="22" fill="{BLACK}"/>'
-        f'<path d="M278 160 L362 220 M278 220 L362 160 M268 190 H372 M320 138 V242" '
-        f'stroke="{BLACK}" stroke-width="6"/>'
+        f'<g transform="translate(328,190) rotate(-16)">'
+        f'<ellipse cx="0" cy="0" rx="40" ry="62" fill="{BLACK}"/>'
+        f'<ellipse cx="0" cy="0" rx="16" ry="30" fill="{WHITE}"/>'
+        f"{grooves}"
+        f"</g>"
     )
 
 
@@ -385,8 +398,9 @@ def pic_horse_rider() -> str:
 
 
 def pic_cow() -> str:
+    """Catálogo P.27: vaca de costado, mirando a la izquierda."""
     return (
-        f'<g transform="translate(318,206)">'
+        f'<g transform="translate(322,206) scale(-1,1)">'
         f'<ellipse cx="0" cy="0" rx="52" ry="24" fill="{BLACK}"/>'
         f'<ellipse cx="48" cy="-10" rx="16" ry="12" fill="{BLACK}"/>'
         f'<path d="M40 -20 L36 -34 M56 -20 L62 -34" stroke="{BLACK}" stroke-width="5"/>'
@@ -460,11 +474,13 @@ def pic_ambulance() -> str:
 
 
 def pic_wind_tree() -> str:
+    """Catálogo P.30: palmera curvada por el viento y dos ráfagas."""
     return (
-        f'<path d="M300 250 V150" stroke="{BLACK}" stroke-width="10"/>'
-        f'<path d="M300 150 Q340 120 368 148 Q340 140 318 168 Q350 150 372 176 Q330 168 300 190" fill="{BLACK}"/>'
-        f'<path d="M250 168 Q270 160 286 172" fill="none" stroke="{BLACK}" stroke-width="5"/>'
-        f'<path d="M246 190 Q268 182 286 194" fill="none" stroke="{BLACK}" stroke-width="5"/>'
+        f'<path d="M292 258 Q286 190 318 148" fill="none" stroke="{BLACK}" stroke-width="10" stroke-linecap="round"/>'
+        f'<path d="M318 148 Q286 128 268 150 Q300 142 318 168 Q300 132 336 118 Q328 146 318 168 '
+        f'Q348 128 372 146 Q340 150 322 172 Q360 158 378 182 Q338 168 318 176 Z" fill="{BLACK}"/>'
+        f'<path d="M248 176 Q268 168 286 180" fill="none" stroke="{BLACK}" stroke-width="5" stroke-linecap="round"/>'
+        f'<path d="M242 198 Q264 190 284 202" fill="none" stroke="{BLACK}" stroke-width="5" stroke-linecap="round"/>'
     )
 
 
@@ -587,14 +603,12 @@ def pic_curve_arrow(kind: str) -> str:
             f'<polygon points="392,132 356,118 362,158" fill="{BLACK}"/>'
         )
     if kind == "closed":
-        # P.4 en rombo: quiebre a la izquierda, centrado en (320, 190).
+        # Catálogo P.4: gancho de curva cerrada. El trazo entra desde abajo a la
+        # derecha, dobla y la punta señala arriba a la derecha.
         return (
-            f'<path d="M392 232 L268 210" fill="none" stroke="{BLACK}" stroke-width="20" '
-            f'stroke-linecap="butt"/>'
-            f'<polygon points="232,204 274,188 276,232" fill="{BLACK}"/>'
-            f'<path d="M272 214 L348 146" fill="none" stroke="{BLACK}" stroke-width="20" '
-            f'stroke-linecap="butt"/>'
-            f'<polygon points="368,128 328,140 356,176" fill="{BLACK}"/>'
+            f'<path d="M392 248 C330 262 268 236 262 196 C258 162 292 138 332 132" '
+            f'fill="none" stroke="{BLACK}" stroke-width="20" stroke-linecap="butt"/>'
+            f'<polygon points="366,112 326,128 348,162" fill="{BLACK}"/>'
         )
     if kind == "counter":
         return (
@@ -617,12 +631,13 @@ def pic_curve_arrow(kind: str) -> str:
 
 
 def pic_slope(desc: bool) -> str:
+    """Catálogo P.9: la cuesta baja hacia la derecha en la descendente y sube en la ascendente."""
     if desc:
-        hill = f'<polygon points="230,250 410,250 410,150" fill="{BLACK}"/>'
-        car = car_side(292, 168, 0.95)
+        hill = f'<polygon points="228,146 228,252 414,252" fill="{BLACK}"/>'
+        car = car_side(262, 118, 0.92, BLACK, 28)
     else:
-        hill = f'<polygon points="230,250 410,250 230,150" fill="{BLACK}"/>'
-        car = car_side(292, 168, 0.95)
+        hill = f'<polygon points="226,252 414,146 414,252" fill="{BLACK}"/>'
+        car = car_side(258, 168, 0.92, BLACK, -28)
     return hill + car
 
 
@@ -647,28 +662,34 @@ def pic_profile(kind: str) -> str:
 
 
 def pic_stones() -> str:
+    """Catálogo P.13: auto de frente y piedras proyectadas hacia la derecha."""
     return (
-        car_side(248, 188, 1.0)
-        + f'<circle cx="372" cy="176" r="7" fill="{BLACK}"/>'
-        + f'<circle cx="392" cy="198" r="6" fill="{BLACK}"/>'
-        + f'<circle cx="368" cy="214" r="5" fill="{BLACK}"/>'
+        car_front_at(286, 196, 1.05)
+        + f'<circle cx="368" cy="176" r="7" fill="{BLACK}"/>'
+        + f'<circle cx="390" cy="198" r="6" fill="{BLACK}"/>'
+        + f'<circle cx="362" cy="214" r="5" fill="{BLACK}"/>'
         + f'<circle cx="404" cy="168" r="4" fill="{BLACK}"/>'
+        + f'<path d="M348 206 L366 214 M350 190 L370 186" stroke="{BLACK}" stroke-width="4"/>'
     )
 
 
 def pic_landslide() -> str:
+    """Catálogo P.14: auto de frente y derrumbe desde el talud derecho."""
     return (
-        f'<polygon points="360,120 410,250 330,250" fill="{BLACK}"/>'
-        f'<circle cx="348" cy="168" r="8" fill="{BLACK}"/>'
-        f'<circle cx="332" cy="196" r="7" fill="{BLACK}"/>'
-        + car_side(236, 198, 0.9)
+        f'<polygon points="368,118 418,252 338,252" fill="{BLACK}"/>'
+        f'<circle cx="352" cy="168" r="8" fill="{BLACK}"/>'
+        f'<circle cx="336" cy="196" r="7" fill="{BLACK}"/>'
+        f'<circle cx="348" cy="220" r="5" fill="{BLACK}"/>'
+        + car_front_at(286, 204, 1.0)
     )
 
 
 def pic_tunnel() -> str:
+    """Catálogo P.15: arco relleno y auto de frente dentro del túnel."""
     return (
-        f'<path d="M250 250 V190 Q250 130 320 130 Q390 130 390 190 V250" fill="none" stroke="{BLACK}" stroke-width="14"/>'
-        + car_side(286, 196, 0.85)
+        f'<path d="M236 256 V196 Q236 118 320 118 Q404 118 404 196 V256 Z" fill="{BLACK}"/>'
+        f'<path d="M262 256 V200 Q262 146 320 146 Q378 146 378 200 V256 Z" fill="{YELLOW}"/>'
+        + car_front_at(320, 214, 1.05)
     )
 
 
@@ -750,7 +771,8 @@ def pic_cross() -> str:
 
 
 def pic_t_join() -> str:
-    return f'<path d="M320 118 V262 M320 190 H392" stroke="{BLACK}" stroke-width="28"/>'
+    # Catálogo P.24 empalme: el ramal sale hacia la izquierda.
+    return f'<path d="M320 118 V262 M320 190 H248" stroke="{BLACK}" stroke-width="28"/>'
 
 
 def pic_y_fork() -> str:
@@ -1006,7 +1028,11 @@ def build() -> None:
         "Contramano",
         circ_red(f'<rect x="214" y="168" width="212" height="44" fill="{WHITE}"/>'),
     )
-    add("r3-no-circular", "Prohibición de circular (autos)", prohib(pic_car_front()))
+    add(
+        "r3-no-circular",
+        "Prohibición de circular (autos)",
+        prohib(car_side(268, 168, 1.15)),
+    )
     add("r4-no-girar-izquierda", "No girar a la izquierda", prohib(bent_arrow("left")))
     add("r4-no-girar-derecha", "No girar a la derecha", prohib(bent_arrow("right")))
     add("r5-no-girar-en-u", "No girar en U", prohib(bent_arrow("u")))
@@ -1050,7 +1076,13 @@ def build() -> None:
     add(
         "r14-limitacion-largo",
         "Limitación de largo",
-        circ_white(pic_truck() + text(320, 268, "20m", 32)),
+        circ_white(
+            f'<g transform="translate(640,0) scale(-1,1)">{pic_truck()}</g>'
+            f'<path d="M248 248 H392" stroke="{BLACK}" stroke-width="4"/>'
+            f'<polygon points="248,248 262,241 262,255" fill="{BLACK}"/>'
+            f'<polygon points="392,248 378,241 378,255" fill="{BLACK}"/>'
+            + text(320, 278, "20m", 28)
+        ),
     )
     add(
         "r16-velocidad-minima",
@@ -1070,18 +1102,29 @@ def build() -> None:
         "r22-paso-obligado",
         "Paso obligado (derecha)",
         circ_white(
-            f'<g transform="rotate(45 320 190)">{arrow_dir(320, 190, "down", 120, 28)}</g>'
+            f'<g transform="rotate(-45 320 190)">{arrow_dir(320, 190, "down", 120, 28)}</g>'
         ),
     )
     add(
         "r23-transito-pesado-derecha",
         "Tránsito pesado a la derecha",
-        circ_white(pic_truck() + f'<polygon points="400,190 372,172 372,208" fill="{BLACK}"/>'),
+        circ_white(
+            f'<polygon points="292,190 264,172 264,208" fill="{BLACK}"/>'
+            f'<rect x="312" y="138" width="78" height="72" rx="6" fill="{BLACK}"/>'
+            f'<rect x="324" y="150" width="54" height="22" rx="2" fill="{WHITE}"/>'
+            f'<rect x="318" y="204" width="16" height="14" rx="2" fill="{BLACK}"/>'
+            f'<rect x="368" y="204" width="16" height="14" rx="2" fill="{BLACK}"/>'
+            f'<circle cx="328" cy="220" r="9" fill="{BLACK}"/>'
+            f'<circle cx="374" cy="220" r="9" fill="{BLACK}"/>'
+        ),
     )
     add(
         "r24-peatones-izquierda",
         "Peatones por la izquierda",
-        circ_white(person_walk(300, 214, 1.3) + f'<polygon points="372,190 348,174 348,206" fill="{BLACK}"/>'),
+        circ_white(
+            person_walk(332, 216, 1.3, BLACK, flip=True)
+            + f'<polygon points="268,190 292,174 292,206" fill="{BLACK}"/>'
+        ),
     )
     add(
         "r25-puesto-control",
@@ -1121,11 +1164,17 @@ def build() -> None:
     add(
         "r31-fin-prohibicion",
         "Fin de prohibición",
+        f'<defs><clipPath id="r31clip"><circle cx="320" cy="190" r="132"/></clipPath></defs>'
         f'<circle cx="320" cy="190" r="140" fill="{WHITE}" stroke="{GRAY}" stroke-width="10"/>'
+        f'<g clip-path="url(#r31clip)">'
+        + car_side(236, 168, 0.78)
+        + car_side(332, 168, 0.78)
         + "".join(
-            f'<line x1="{200 + i * 18}" y1="80" x2="{280 + i * 18}" y2="300" stroke="{GRAY}" stroke-width="8"/>'
-            for i in range(8)
-        ),
+            f'<line x1="{214 + i * 16}" y1="86" x2="{286 + i * 16}" y2="294" '
+            f'stroke="{GRAY}" stroke-width="7"/>'
+            for i in range(7)
+        )
+        + "</g>",
     )
     add(
         "r32-fin-imposicion",
@@ -1374,23 +1423,29 @@ def build() -> None:
         "Nomenclatura de autopista",
         f'<rect x="120" y="110" width="400" height="180" rx="8" fill="{BLUE}"/>'
         + text(230, 220, "AU 1", 48, WHITE)
-        + f'<path d="M400 150 V250 M370 250 H430 M385 180 H415" stroke="{WHITE}" stroke-width="10"/>',
+        + f'<path d="M368 248 L392 158 H428 L452 248 Z" fill="{WHITE}"/>'
+        + f'<rect x="378" y="168" width="64" height="12" fill="{WHITE}"/>'
+        + f'<rect x="404" y="148" width="12" height="22" fill="{WHITE}"/>',
     )
     add(
         "i-comienzo-autopista",
         "Comienzo de autopista",
         f'<rect x="200" y="50" width="240" height="300" rx="10" fill="{BLUE}"/>'
-        f'<path d="M250 300 L290 140 H350 L390 300" fill="{WHITE}"/>'
-        f'<path d="M270 200 H370" stroke="{BLUE}" stroke-width="10"/>'
-        f'<rect x="300" y="120" width="40" height="24" fill="{WHITE}"/>',
+        f'<path d="M236 318 L292 168 H348 L404 318 Z" fill="{WHITE}"/>'
+        f'<path d="M318 188 V310" stroke="{BLUE}" stroke-width="8"/>'
+        f'<rect x="248" y="150" width="144" height="22" fill="{WHITE}"/>'
+        f'<rect x="268" y="172" width="16" height="36" fill="{WHITE}"/>'
+        f'<rect x="356" y="172" width="16" height="36" fill="{WHITE}"/>',
     )
     add(
         "i-fin-autopista",
         "Fin de autopista",
         f'<rect x="200" y="50" width="240" height="300" rx="10" fill="{BLUE}"/>'
-        f'<path d="M250 300 L290 140 H350 L390 300" fill="{WHITE}"/>'
-        f'<path d="M270 200 H370" stroke="{BLUE}" stroke-width="10"/>'
-        f'<rect x="300" y="120" width="40" height="24" fill="{WHITE}"/>'
+        f'<path d="M236 318 L292 168 H348 L404 318 Z" fill="{WHITE}"/>'
+        f'<path d="M318 188 V310" stroke="{BLUE}" stroke-width="8"/>'
+        f'<rect x="248" y="150" width="144" height="22" fill="{WHITE}"/>'
+        f'<rect x="268" y="172" width="16" height="36" fill="{WHITE}"/>'
+        f'<rect x="356" y="172" width="16" height="36" fill="{WHITE}"/>'
         + slash(214, 64, 426, 336, 22),
     )
     add(

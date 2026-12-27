@@ -2548,7 +2548,8 @@
     "shape": "circle",
     "colors": [
       "white",
-      "gray"
+      "gray",
+      "black"
     ]
   },
   {

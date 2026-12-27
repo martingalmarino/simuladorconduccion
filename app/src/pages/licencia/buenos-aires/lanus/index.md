@@ -32,6 +32,9 @@ fuentes:
   - nombre: "Lanús: Código Tributario 2027 (Ord. 14.050)"
     url: "https://www.lanus.gob.ar/documentos-oficiales/1477/codigo-tributario-2027/descargar"
     fecha_consulta: "2026-12-27"
+  - nombre: "Ley 15.558: Ley Impositiva 2026, arts. 53 y 61"
+    url: "https://normas.gba.gob.ar/documentos/Bd5moXfD.html"
+    fecha_consulta: "2026-12-27"
   - nombre: "Seguridad Vial PBA: Licencias de conducir"
     url: "https://gba.gob.ar/seguridadvial/licencias_de_conducir"
     fecha_consulta: "2026-12-27"
@@ -105,6 +108,8 @@ Lanús fija la tasa municipal en **módulos tributarios**. La ficha publica el m
 | CEPAT y tasa provincial | — | $5.747,50 |
 
 **Total de la primera licencia por 5 años al 27/12/2026: $74.658,50.** La [ficha de principiantes](https://tramitesweb.lanus.gob.ar/tramites/183/licencia-de-conducir-principiantes) publica los componentes por separado: tasa municipal de $58.761, CENAT de $10.150 y CEPAT con tasa provincial de $5.747,50. El total es la suma de esos tres montos.
+
+La tasa provincial y el CEPAT surgen de la [Ley 15.558](https://normas.gba.gob.ar/documentos/Bd5moXfD.html), la Ley Impositiva 2026 (art. 61).
 
 **2027:** el [Código Tributario 2027 (Ordenanza 14.050)](https://www.lanus.gob.ar/documentos-oficiales/1477/codigo-tributario-2027/descargar) fija el módulo tributario en $7.051 y mantiene los mismos módulos. Con ese valor, el total **proyectado** de la primera licencia por 5 años es de $79.356,50, si el CENAT y la tasa provincial no cambian.
 
@@ -195,4 +200,5 @@ Tenés 90 días corridos para retirar la licencia. Si no, se anula. Para retirar
 - [Lanús Digital: Renovación, duplicado y reemplazo](https://tramitesweb.lanus.gob.ar/tramites/182/renovacionduplicadoreemplazo-licencia-de-conducir). Consultado el 27/12/2026.
 - [Lanús: Código Tributario 2026 (Ord. 13.938)](https://www.lanus.gob.ar/documentos-oficiales/1378/codigo-tributario-2026/descargar). Consultado el 27/12/2026.
 - [Lanús: Código Tributario 2027 (Ord. 14.050)](https://www.lanus.gob.ar/documentos-oficiales/1477/codigo-tributario-2027/descargar). Consultado el 27/12/2026.
+- [Ley 15.558: Ley Impositiva 2026, arts. 53 y 61](https://normas.gba.gob.ar/documentos/Bd5moXfD.html). Consultado el 27/12/2026.
 - [Seguridad Vial PBA: Licencias de conducir](https://gba.gob.ar/seguridadvial/licencias_de_conducir). Consultado el 27/12/2026.

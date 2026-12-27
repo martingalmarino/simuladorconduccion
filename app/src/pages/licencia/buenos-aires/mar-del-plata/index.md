@@ -41,6 +41,9 @@ fuentes:
   - nombre: "Concejo Deliberante de General Pueyrredon: Ordenanza Impositiva 2026 (Ord. 26.899)"
     url: "https://www.concejomdp.gov.ar/biblioteca/dec/d322-26.pdf"
     fecha_consulta: "2026-12-27"
+  - nombre: "Ley 15.558: Ley Impositiva 2026, arts. 53 y 61"
+    url: "https://normas.gba.gob.ar/documentos/Bd5moXfD.html"
+    fecha_consulta: "2026-12-27"
   - nombre: "Seguridad Vial PBA: Licencias de conducir"
     url: "https://gba.gob.ar/seguridadvial/licencias_de_conducir"
     fecha_consulta: "2026-12-27"
@@ -118,6 +121,8 @@ No hay horarios de atención publicados para 2026. Algunas direcciones cambiaron
 | Duplicado | Monto publicado por la [Municipalidad de General Pueyrredon](https://www.mardelplata.gob.ar/licencias/duplicado) al 27/12/2026: $30.317,50 |
 
 El total de $40.297,50 se compone de la tasa provincial con CEPAT ($5.747,50), el CENAT ($10.150) y la tasa municipal ($24.400).
+
+La tasa provincial y el CEPAT surgen de la [Ley 15.558](https://normas.gba.gob.ar/documentos/Bd5moXfD.html), la Ley Impositiva 2026 (art. 61).
 
 **Dos valores para la tasa municipal:** el [sitio municipal](https://www.mardelplata.gob.ar/licencias/primera) publica $24.400 para original, renovación o ampliación. La [Ordenanza Impositiva 2026 (Ordenanza 26.899)](https://www.concejomdp.gov.ar/biblioteca/dec/d322-26.pdf) fija $19.430,00 para esos mismos trámites. Para duplicado o renovación por hasta un año, el sitio publica $12.000 y la ordenanza, $9.580,00. Antes de pagar, revisá el monto de la boleta que te emite el municipio.
 
@@ -215,5 +220,6 @@ Desde los 16 años para moto de 50 cc y desde los 17 para moto y auto. Los menor
 - [Municipalidad de General Pueyrredon: listado de sedes (19/09/2025)](https://www.mardelplata.gob.ar/Noticias/licencias-de-conducir-el-municipio-agiliza-el-tr%C3%A1mite-para-obtener-renovar-o-ampliar-el). Consultado el 27/12/2026.
 - [Municipalidad de General Pueyrredon: Material de estudio](https://www.mardelplata.gob.ar/licencias/manuales). Consultado el 27/12/2026.
 - [Concejo Deliberante de General Pueyrredon: Ordenanza Impositiva 2026 (Ord. 26.899)](https://www.concejomdp.gov.ar/biblioteca/dec/d322-26.pdf). Consultado el 27/12/2026.
+- [Ley 15.558: Ley Impositiva 2026, arts. 53 y 61](https://normas.gba.gob.ar/documentos/Bd5moXfD.html). Consultado el 27/12/2026.
 - [Seguridad Vial PBA: Licencias de conducir](https://gba.gob.ar/seguridadvial/licencias_de_conducir). Consultado el 27/12/2026.
 - [Ley provincial 15.402: alcohol cero](https://normas.gba.gob.ar/ar-b/ley/2023/15402/334888). Consultado el 27/12/2026.

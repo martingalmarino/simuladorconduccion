@@ -639,8 +639,12 @@ export default function QuizApp(props: QuizAppProps) {
     if (ok) finish(true, false);
   };
 
+  const reserveExamSpace = autostart && initialMode === 'simulacro';
+
   return (
-    <div className="quiz-app">
+    <div
+      className={`quiz-app${reserveExamSpace ? ' quiz-app--simulacro' : ''}`}
+    >
       <div className="quiz-meta" aria-live="polite">
         <span>{jurisdiction.label}</span>
         <span>Autos · {jurisdiction.licenseClasses.join(', ')}</span>
@@ -658,6 +662,12 @@ export default function QuizApp(props: QuizAppProps) {
             {session.topicFilter ? ` · ${topicLabel(session.topicFilter)}` : ''}
           </span>
         )}
+        {!session && reserveExamSpace && simulacroConfig ? (
+          <span>
+            {(simulacroConfig.label ?? 'Simulacro')} · {simulacroConfig.questionCount}{' '}
+            preguntas
+          </span>
+        ) : null}
         {remainingSeconds != null && (
           <span className="quiz-timer" aria-hidden="true">
             Tiempo {formatTimer(remainingSeconds)}
@@ -851,16 +861,53 @@ export default function QuizApp(props: QuizAppProps) {
       )}
 
       {phase === 'active' && !session && (
-        <section className="card quiz-setup" aria-labelledby={headingId}>
-          <h1 id={headingId} style={{ maxWidth: 'none', fontSize: '1.6rem' }}>
-            {questionsError ? 'No se pudo iniciar' : 'Preparando práctica…'}
-          </h1>
-          {questionsError ? (
-            <p className="storage-note">{questionsError}</p>
+        <section
+          className={`card${reserveExamSpace ? ' quiz-card quiz-card--skeleton' : ' quiz-setup'}`}
+          aria-labelledby={headingId}
+          aria-busy={!questionsError}
+        >
+          {reserveExamSpace && !questionsError ? (
+            <>
+              <div className="quiz-progress" aria-hidden="true">
+                <div className="quiz-progress__row">
+                  <p className="muted" style={{ margin: '0 0 0.4rem' }}>
+                    Preparando simulacro…
+                  </p>
+                </div>
+                <div className="quiz-progress__bar">
+                  <div className="quiz-progress__fill" style={{ width: '0%' }} />
+                </div>
+              </div>
+              <h2 id={headingId} className="quiz-skeleton-title">
+                Cargando primera pregunta…
+              </h2>
+              <p className="sr-only" role="status">
+                Cargando preguntas del simulacro…
+              </p>
+              <div className="quiz-options" aria-hidden="true">
+                <div className="quiz-option quiz-option--skeleton" />
+                <div className="quiz-option quiz-option--skeleton" />
+                <div className="quiz-option quiz-option--skeleton" />
+                <div className="quiz-option quiz-option--skeleton" />
+              </div>
+              <div className="btn-row" aria-hidden="true">
+                <span className="quiz-skeleton-btn" />
+                <span className="quiz-skeleton-btn" />
+              </div>
+            </>
           ) : (
-            <p className="muted" role="status">
-              Cargando preguntas…
-            </p>
+            <>
+              <h1 id={headingId} style={{ maxWidth: 'none', fontSize: '1.6rem' }}>
+                {questionsError ? 'No se pudo iniciar' : 'Preparando práctica…'}
+              </h1>
+              {questionsError ? (
+                <p className="storage-note">{questionsError}</p>
+              ) : (
+                <p className="muted" role="status">
+                  Cargando preguntas…
+                </p>
+              )}
+            </>
           )}
         </section>
       )}

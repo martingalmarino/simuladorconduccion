@@ -43,15 +43,31 @@ const simulacroConfig = resolveSimulacroConfig(jurisdiction.id, bankSize, {
     ]}
   />
 
-  <QuizApp
-    client:idle
-    jurisdiction={jurisdiction}
-    questionsUrl={questionsUrl}
-    practiceModes={practiceModes}
-    contentVersion={contentVersion}
-    notice={jurisdiction.notice ?? config.notice}
-    initialMode="simulacro"
-    simulacroConfig={simulacroConfig}
-    autostart={true}
-  />
+  {/* Contenedor con min-height: evita CLS del footer al hidratar la isla. */}
+  <div class="simulacro-exam">
+    <QuizApp
+      client:idle
+      jurisdiction={jurisdiction}
+      questionsUrl={questionsUrl}
+      practiceModes={practiceModes}
+      contentVersion={contentVersion}
+      notice={jurisdiction.notice ?? config.notice}
+      initialMode="simulacro"
+      simulacroConfig={simulacroConfig}
+      autostart={true}
+    />
+  </div>
 </Layout>
+
+<style>
+  .simulacro-exam {
+    /* Reserva espacio del examen antes de hidratar (CLS móvil ~0.65 → <0.1). */
+    min-height: 50rem;
+  }
+
+  @media (min-width: 768px) {
+    .simulacro-exam {
+      min-height: 40rem;
+    }
+  }
+</style>

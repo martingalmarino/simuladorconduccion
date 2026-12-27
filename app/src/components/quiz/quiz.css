@@ -3,6 +3,46 @@
   margin-inline: auto;
 }
 
+/**
+ * Reserva altura del examen antes de hidratar/fetch (mobile CLS).
+ * El SSR chico (~170px) empujaba el footer; el quiz hidratado ronda ~1000px+.
+ */
+.quiz-app--simulacro {
+  /* ≥ fold móvil 390×844: el footer no debe estar en viewport antes de hidratar. */
+  min-height: 52rem;
+}
+
+.quiz-card--skeleton .quiz-skeleton-title {
+  margin: 0.75rem 0 1rem;
+  font-size: 1.25rem;
+  line-height: 1.35;
+  min-height: 2.7em;
+  color: var(--td-muted);
+}
+
+.quiz-option--skeleton {
+  pointer-events: none;
+  min-height: 56px;
+  background: linear-gradient(90deg, #f3eee6 0%, #faf7f2 50%, #f3eee6 100%);
+  background-size: 200% 100%;
+  border-style: dashed;
+  border-color: #e4e8f0;
+}
+
+.quiz-skeleton-btn {
+  display: inline-block;
+  min-height: 48px;
+  min-width: 8.5rem;
+  border-radius: 999px;
+  background: #eef1f6;
+}
+
+@media (max-width: 480px) {
+  .quiz-app--simulacro {
+    min-height: 50rem;
+  }
+}
+
 .quiz-app .card,
 .quiz-setup,
 .quiz-card,

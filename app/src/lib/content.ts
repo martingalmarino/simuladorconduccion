@@ -12,6 +12,7 @@ import type {
   Source,
   UpcomingTest,
 } from '../types/content';
+import { getExamProfile } from './examProfiles';
 import { validateContentBundle } from './validate';
 
 /** Datos del paquete padre; el cwd de npm scripts es siempre `app/`. */
@@ -231,4 +232,28 @@ export function getAllPreparedQuestionsForClient() {
       jurisdictionSlug: jurisdiction.slug,
     }));
   });
+}
+
+/**
+ * Fuentes adicionales para composition multi-bloque (sourceRef → preguntas preparadas).
+ * Incluye bancos activos y el banco nacional cuando el perfil lo pide.
+ */
+export function getCompositionSourcesForSlug(
+  slug: string,
+): Record<string, ReturnType<typeof prepareQuestionsForClient>> {
+  const jurisdiction = requireJurisdiction(slug);
+  const profile = getExamProfile(jurisdiction.id, 'B1');
+  const composition = profile?.composition;
+  if (!composition || composition.strategy !== 'multi-block') {
+    return {};
+  }
+
+  const result: Record<string, ReturnType<typeof prepareQuestionsForClient>> = {};
+  for (const block of composition.blocks) {
+    const ref = block.sourceRef;
+    if (result[ref]) continue;
+    if (ref.startsWith('research:')) continue;
+    result[ref] = prepareQuestionsForClient(getBank(ref).questions);
+  }
+  return result;
 }

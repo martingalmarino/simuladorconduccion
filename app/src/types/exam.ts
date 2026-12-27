@@ -45,6 +45,10 @@ export interface ExamProfile {
   expectedOptionCount?: number | null;
   composition?: ExamCompositionConfig | null;
   claimsFullOfficialEquivalence: boolean;
+  /** Tiempo publicado como estimado (no hay tope oficial). */
+  timeEstimated?: boolean;
+  /** Distribución de bloques estimada / no oficial. */
+  distributionEstimated?: boolean;
   sources: ExamProfileSource[];
   verifiedAt: string | null;
   notes?: string;
@@ -86,6 +90,9 @@ export interface ResolvedSimulacroConfig {
   expectedOptionCount: number | null;
   composition: ExamCompositionConfig | null;
   timerIsOfficial: boolean;
+  timeEstimated: boolean;
+  distributionEstimated: boolean;
+  formatDisclaimer?: string | null;
   rationale?: string;
   notes?: string | null;
 }

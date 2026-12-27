@@ -38,8 +38,11 @@ export function selectQuestionIds(
   count: number,
   random: () => number = Math.random,
 ): string[] {
-  if (count < 1) {
-    throw new Error('La cantidad de preguntas debe ser al menos 1.');
+  if (count < 0) {
+    throw new Error('La cantidad de preguntas no puede ser negativa.');
+  }
+  if (count === 0) {
+    return [];
   }
   if (count > questions.length) {
     throw new Error(

@@ -5,8 +5,12 @@
   "indexableProduction": true,
   "officialExamMode": {
     "enabled": true,
-    "reason": "Perfiles B1 verificados para nacional (ANSV) y CABA en data/exam-profiles.json (fuente: formatos-examen.json). Santa Fe/PBA documentadas pero sin banco publicado en el sitio.",
-    "profiles": ["ar-nacional-b1", "ar-caba-b1"]
+    "reason": "Perfiles B1 verificados para nacional (ANSV), CABA y Santa Fe (umbral 18/20; tiempo y distribución estimados) en data/exam-profiles.json. PBA documentada pero sin banco publicado en el sitio.",
+    "profiles": [
+      "ar-nacional-b1",
+      "ar-caba-b1",
+      "ar-santa-fe-b1"
+    ]
   },
   "practiceModes": [
     {
@@ -108,6 +112,62 @@
       ],
       "fullSyllabus": false,
       "scopeKind": "local"
+    },
+    {
+      "id": "ar-santa-fe",
+      "label": "Santa Fe",
+      "slug": "santa-fe",
+      "bankId": "santa-fe-b1",
+      "geographicScope": "Provincia de Santa Fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "fullSyllabus": false,
+      "scopeKind": "local",
+      "notice": "Práctica independiente para Santa Fe. El simulacro usa un formato estimado (sin distribución ni tiempo oficial publicados) y no es el examen oficial.",
+      "contextLabel": "Santa Fe · APSV / normas provinciales",
+      "page": {
+        "title": "Test de conducir Santa Fe: práctica del teórico",
+        "h1": "Santa Fe: práctica del teórico",
+        "description": "Practicá el examen teórico de conducir en Santa Fe (clase B1) con preguntas elaboradas desde fuentes oficiales. Formato estimado: no es el examen oficial.",
+        "intro": "Banco provincial/local de Santa Fe para autos (B1). El simulacro combina 10 preguntas del marco nacional y 10 provinciales (propuesta no oficial) con umbral 18/20.",
+        "notice": "Formato estimado, sin distribución ni tiempo oficial publicados. No es un examen oficial ni garantiza la aprobación.",
+        "scopeLabel": "Provincia de Santa Fe · Autos",
+        "sourceCheckedAt": "2026-12-27"
+      },
+      "practiceModes": [
+        {
+          "id": "learn",
+          "label": "Aprender",
+          "questionCounts": [
+            10,
+            20,
+            48
+          ],
+          "feedback": "immediate",
+          "timeLimitSeconds": null
+        },
+        {
+          "id": "practice",
+          "label": "Práctica",
+          "questionCounts": [
+            10,
+            20,
+            48
+          ],
+          "feedback": "at-end",
+          "timeLimitSeconds": null
+        },
+        {
+          "id": "simulacro",
+          "label": "Simulacro",
+          "questionCounts": [
+            20
+          ],
+          "feedback": "at-end",
+          "timeLimitSeconds": 2400
+        }
+      ]
     }
   ],
   "plannedClasses": [

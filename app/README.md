@@ -1,6 +1,6 @@
 # Test de conducir — aplicación
 
-Sitio de práctica del examen teórico de conducir (autos, muestra B1 introductoria) para el **marco nacional** y **CABA**. Construido con Astro + TypeScript e isla React solo en las sesiones de práctica. Córdoba Capital se atiende en guiadelconductor.ar.
+Sitio de práctica del examen teórico de conducir (autos, clase B1) para el **marco nacional**, **CABA** y **Santa Fe**. Construido con Astro + TypeScript e isla React solo en las sesiones de práctica. Córdoba Capital se atiende en guiadelconductor.ar.
 
 Los JSON del paquete padre (`../data/`) son la única fuente de verdad del contenido.
 
@@ -43,13 +43,16 @@ INDEXABLE_PRODUCTION=true SITE_URL=https://tu-dominio.com npm run build
 | `/test-de-conducir/` | Sí |
 | `/test-de-conducir/argentina/` | Sí |
 | `/test-de-conducir/caba/` | Sí |
+| `/test-de-conducir/santa-fe/` | Sí |
 | `/test-de-conducir/categoria-a/` | Sí |
 | `/fuentes-y-metodologia/` | Sí |
 | `/practicar/argentina/` | No |
 | `/practicar/caba/` | No |
+| `/practicar/santa-fe/` | No |
+| `/simulacro/santa-fe/` | No |
 
 ## Notas
 
 - No hay autenticación, base de datos, pagos ni analítica instalada.
 - El historial de prácticas vive en `localStorage` del navegador.
-- El modo de examen oficial permanece deshabilitado en `site-config.json`.
+- Santa Fe usa umbral 18/20 verificado; tiempo y distribución de bloques son estimados (`timeEstimated` / `distributionEstimated`).

@@ -102,7 +102,15 @@
       "edad_minima": "18 años",
       "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
       "fecha_consulta": "2026-12-27",
-      "verificado": true
+      "verificado": true,
+      "fuente_anterior_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "edad_minima_alcance": "provincial",
+      "edad_minima_fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "edad_minima_detalle": "Gestiones Ciudadanas (provincia, actualizado 27/11/2025): 'Para las clases A21, B1, B2, G1, G2 y F: ser mayor de 18 años'. Ley 13.133 art. 23 a) 2: 18 años para las restantes clases.",
+      "edad_minima_fuentes_adicionales": [
+        "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion"
+      ],
+      "edad_minima_fecha_consulta": "2026-12-27"
     },
     {
       "clase": "A2.2",
@@ -110,7 +118,15 @@
       "edad_minima": "21 años, o menor de 21 con 2 años de antigüedad en A2.1",
       "fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
       "fecha_consulta": "2026-12-27",
-      "verificado": true
+      "verificado": true,
+      "fuente_anterior_url": null,
+      "edad_minima_alcance": "provincial",
+      "edad_minima_fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "edad_minima_detalle": "Gestiones Ciudadanas: 'Para la clase A22: ser mayor de 21 años o menor de 21 años en tanto acredite 2 años de antigüedad en clase A21'. Decreto 2570/2015: 'Previamente se debe haber tenido habilitación por DOS (2) años para conducir motocicletas de menor potencia o contar con 21 años de edad'.",
+      "edad_minima_fuentes_adicionales": [
+        "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520"
+      ],
+      "edad_minima_fecha_consulta": "2026-12-27"
     },
     {
       "clase": "A3",
@@ -118,16 +134,33 @@
       "edad_minima": "21 años",
       "fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
       "fecha_consulta": "2026-12-27",
-      "verificado": true
+      "verificado": true,
+      "fuente_anterior_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "edad_minima_alcance": "provincial",
+      "edad_minima_fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+      "edad_minima_detalle": "Decreto 2570/2015: 'Debe tener 21 años de edad'. Gestiones Ciudadanas: 'Para la clase A3, ser mayor de 21 años'.",
+      "edad_minima_fuentes_adicionales": [
+        "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74"
+      ],
+      "edad_minima_fecha_consulta": "2026-12-27"
     },
     {
       "clase": "A4",
       "habilita": "Motos de clase A utilizadas para transporte de actividad comercial e industrial",
-      "edad_minima": "18 años, acorde a los requisitos de cada cilindrada (manual Reconquista 2022)",
+      "edad_minima": "18 años, acorde a los requisitos de cada cilindrada",
       "fuente_url": "https://reconquista.gob.ar/wp-content/uploads/2022/11/manual2022.pdf",
       "fecha_consulta": "2026-12-27",
       "verificado": true,
-      "nota": "Santa Fe capital menciona 'A4: No ser mayor de 65 años'."
+      "nota": "Santa Fe capital menciona 'A4: No ser mayor de 65 años'.",
+      "fuente_anterior_url": "https://reconquista.gob.ar/wp-content/uploads/2022/11/manual2022.pdf",
+      "edad_minima_alcance": "provincial",
+      "edad_minima_fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+      "edad_minima_detalle": "El Decreto 2570/2015 (reglamentación del art. 23, punto 5) dice que 'las personas entre los DIECIOCHO (18) a SESENTA Y CINCO (65) años de edad podrán acceder a licencias de conducir de la clase A con el objeto de realizar el transporte de toda actividad comercial'. La edad de 18 'acorde a los requisitos de cada cilindrada' también figura en el manual publicado por Reconquista (2022), que reproduce material provincial. Santa Fe capital agrega 'A4: No ser mayor de 65 años'.",
+      "edad_minima_fuentes_adicionales": [
+        "https://reconquista.gob.ar/wp-content/uploads/2022/11/manual2022.pdf",
+        "https://santafeciudad.gov.ar/licencia-de-conducir/"
+      ],
+      "edad_minima_fecha_consulta": "2026-12-27"
     },
     {
       "clase": "B1",
@@ -135,7 +168,15 @@
       "edad_minima": "18 años",
       "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
       "fecha_consulta": "2026-12-27",
-      "verificado": true
+      "verificado": true,
+      "fuente_anterior_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "edad_minima_alcance": "provincial",
+      "edad_minima_fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "edad_minima_detalle": "Gestiones Ciudadanas: A21, B1, B2, G1, G2 y F, mayor de 18 años. Ley 13.133 art. 23 a) 2.",
+      "edad_minima_fuentes_adicionales": [
+        "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion"
+      ],
+      "edad_minima_fecha_consulta": "2026-12-27"
     },
     {
       "clase": "B2",
@@ -143,7 +184,15 @@
       "edad_minima": "18 años",
       "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
       "fecha_consulta": "2026-12-27",
-      "verificado": true
+      "verificado": true,
+      "fuente_anterior_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "edad_minima_alcance": "provincial",
+      "edad_minima_fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "edad_minima_detalle": "Gestiones Ciudadanas: A21, B1, B2, G1, G2 y F, mayor de 18 años. Ley 13.133 art. 23 a) 2.",
+      "edad_minima_fuentes_adicionales": [
+        "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion"
+      ],
+      "edad_minima_fecha_consulta": "2026-12-27"
     },
     {
       "clase": "C",
@@ -152,62 +201,130 @@
       "profesional": true,
       "fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
       "fecha_consulta": "2026-12-27",
-      "verificado": true
+      "verificado": true,
+      "fuente_anterior_url": null,
+      "edad_minima_alcance": "provincial",
+      "edad_minima_fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "edad_minima_detalle": "Gestiones Ciudadanas: 'Para las clases C, E1 y E2: ser mayor de 21 años y para la primera vez, poseer 1 año de antigüedad en clase inferior (Licencias Clase A no acreditan antigüedad)'. Ley 13.133 art. 23 a) 1: 21 años para C, D y E.",
+      "edad_minima_fuentes_adicionales": [
+        "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion"
+      ],
+      "edad_minima_fecha_consulta": "2026-12-27"
     },
     {
       "clase": "D1",
       "habilita": "Transporte de pasajeros, emergencia y seguridad de hasta 8 plazas, y B1",
-      "edad_minima": "21 años y 1 año de antigüedad en clase inferior",
+      "edad_minima": "21 años y 1 año de antigüedad en clase inferior (clase A no acredita)",
       "profesional": true,
       "extra": "Certificado de Antecedentes Penales (RNR)",
       "fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
       "fecha_consulta": "2026-12-27",
-      "verificado": true
+      "verificado": true,
+      "fuente_anterior_url": null,
+      "edad_minima_alcance": "provincial",
+      "edad_minima_fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "edad_minima_detalle": "Gestiones Ciudadanas: 'Para las clases D1, D2 y D3: ser mayor de 21 años y para la primera vez, poseer 1 año de antigüedad en clase inferior. (Licencias Clase A no acreditan antigüedad)'. Ley 13.133 art. 23 a) 1.",
+      "edad_minima_fuentes_adicionales": [
+        "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion"
+      ],
+      "edad_minima_fecha_consulta": "2026-12-27"
     },
     {
       "clase": "D2",
       "habilita": "Transporte de pasajeros de más de 8 plazas, y B, C y D1",
-      "edad_minima": "21 años y 1 año de antigüedad en clase inferior",
+      "edad_minima": "21 años y 1 año de antigüedad en clase inferior (clase A no acredita)",
       "profesional": true,
       "extra": "Certificado de Antecedentes Penales. Según Alcorta, D2 solo se tramita en Reconquista, Rafaela, Santa Fe, Rosario y Firmat.",
       "fuente_url": "https://www.alcorta.gob.ar/archivos/Instructivo%20Licencia%20De%20Conducir.pdf",
       "fecha_consulta": "2026-12-27",
-      "verificado": true
+      "verificado": true,
+      "fuente_anterior_url": "https://www.alcorta.gob.ar/archivos/Instructivo%20Licencia%20De%20Conducir.pdf",
+      "edad_minima_alcance": "provincial",
+      "edad_minima_fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "edad_minima_detalle": "Gestiones Ciudadanas: D1, D2 y D3, mayor de 21 años y 1 año de antigüedad en clase inferior. Ley 13.133 art. 23 a) 1. Antes la edad estaba citada desde el instructivo de Alcorta, que reproduce el mismo texto provincial.",
+      "edad_minima_fuentes_adicionales": [
+        "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion"
+      ],
+      "edad_minima_fecha_consulta": "2026-12-27"
     },
     {
       "clase": "D3",
       "habilita": "Servicios de urgencia, emergencia o similares",
-      "edad_minima": "21 años y 1 año de antigüedad en clase inferior",
+      "edad_minima": "21 años y 1 año de antigüedad en clase inferior (clase A no acredita)",
       "profesional": true,
       "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
       "fecha_consulta": "2026-12-27",
-      "verificado": true
+      "verificado": true,
+      "fuente_anterior_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "edad_minima_alcance": "provincial",
+      "edad_minima_fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "edad_minima_detalle": "Gestiones Ciudadanas: D1, D2 y D3, mayor de 21 años y 1 año de antigüedad en clase inferior. Ley 13.133 art. 23 a) 1.",
+      "edad_minima_fuentes_adicionales": [
+        "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion"
+      ],
+      "edad_minima_fecha_consulta": "2026-12-27"
     },
     {
       "clase": "E1",
       "habilita": "Camiones articulados y/o con acoplado, y B y C",
-      "edad_minima": "21 años y 1 año de antigüedad en clase inferior",
+      "edad_minima": "21 años y 1 año de antigüedad en clase inferior (clase A no acredita)",
       "profesional": true,
       "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
       "fecha_consulta": "2026-12-27",
-      "verificado": true
+      "verificado": true,
+      "fuente_anterior_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "edad_minima_alcance": "provincial",
+      "edad_minima_fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "edad_minima_detalle": "Gestiones Ciudadanas: C, E1 y E2, mayor de 21 años y 1 año de antigüedad en clase inferior. Ley 13.133 art. 23 a) 1.",
+      "edad_minima_fuentes_adicionales": [
+        "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion"
+      ],
+      "edad_minima_fecha_consulta": "2026-12-27"
     },
     {
       "clase": "E2",
       "habilita": "Maquinaria especial no agrícola",
-      "edad_minima": "21 años y 1 año de antigüedad en clase inferior",
+      "edad_minima": "21 años y 1 año de antigüedad en clase inferior (clase A no acredita)",
       "profesional": true,
       "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
       "fecha_consulta": "2026-12-27",
-      "verificado": true
+      "verificado": true,
+      "fuente_anterior_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "edad_minima_alcance": "provincial",
+      "edad_minima_fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "edad_minima_detalle": "Gestiones Ciudadanas: C, E1 y E2, mayor de 21 años y 1 año de antigüedad en clase inferior. Ley 13.133 art. 23 a) 1.",
+      "edad_minima_fuentes_adicionales": [
+        "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion"
+      ],
+      "edad_minima_fecha_consulta": "2026-12-27"
     },
     {
       "clase": "F",
       "habilita": "Vehículos adaptados para personas con discapacidad (clases B y profesionales según el caso)",
-      "edad_minima": "18 años; si acompaña clase profesional, 2 años de antigüedad en B",
+      "edad_minima": "18 años",
       "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
       "fecha_consulta": "2026-12-27",
-      "verificado": true
+      "verificado": true,
+      "fuente_anterior_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "edad_minima_alcance": "provincial",
+      "edad_minima_fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "edad_minima_detalle": "Gestiones Ciudadanas: A21, B1, B2, G1, G2 y F, mayor de 18 años. Ley 13.133 art. 23 a) 2.",
+      "edad_minima_fuentes_adicionales": [
+        "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion"
+      ],
+      "edad_minima_fecha_consulta": "2026-12-27",
+      "requisitos_municipales_adicionales": [
+        {
+          "requisito": "Si la clase F acompaña una clase profesional, la antigüedad en la clase B debe ser de 2 años.",
+          "alcance": "municipal: Santa Fe capital y Rosario",
+          "fuentes": [
+            "https://santafeciudad.gov.ar/licencia-de-conducir/",
+            "https://www.rosario.gob.ar/inicio/licencia-de-conducir"
+          ],
+          "nota": "No encontrado en la Ley 13.133, el Decreto 2570/2015 ni Gestiones Ciudadanas."
+        }
+      ],
+      "nota": "La condición 'si acompaña clase profesional, 2 años de antigüedad en B' es municipal (Santa Fe capital y Rosario); ver requisitos_municipales_adicionales."
     },
     {
       "clase": "G1",
@@ -215,7 +332,15 @@
       "edad_minima": "18 años",
       "fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
       "fecha_consulta": "2026-12-27",
-      "verificado": true
+      "verificado": true,
+      "fuente_anterior_url": null,
+      "edad_minima_alcance": "provincial",
+      "edad_minima_fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "edad_minima_detalle": "Gestiones Ciudadanas: A21, B1, B2, G1, G2 y F, mayor de 18 años.",
+      "edad_minima_fuentes_adicionales": [
+        "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion"
+      ],
+      "edad_minima_fecha_consulta": "2026-12-27"
     },
     {
       "clase": "G2",
@@ -223,7 +348,15 @@
       "edad_minima": "18 años",
       "fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
       "fecha_consulta": "2026-12-27",
-      "verificado": true
+      "verificado": true,
+      "fuente_anterior_url": null,
+      "edad_minima_alcance": "provincial",
+      "edad_minima_fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "edad_minima_detalle": "Gestiones Ciudadanas: A21, B1, B2, G1, G2 y F, mayor de 18 años.",
+      "edad_minima_fuentes_adicionales": [
+        "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion"
+      ],
+      "edad_minima_fecha_consulta": "2026-12-27"
     }
   ],
   "vigencias": [
@@ -413,7 +546,63 @@
       "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520"
     ],
     "verificado": true,
-    "nota": "Cantidad y umbral confirmados por Rosario (20 preguntas aleatorias, hasta 2 errores), Rafaela (18 correctas sobre 20), Funes (20 preguntas, aprobado hasta con 2 errores) y Alcorta (90% correctas). El tiempo no está publicado en ninguna fuente oficial consultada. El simulador oficial indica que la cantidad de preguntas depende de la clase."
+    "nota": "Cantidad y umbral confirmados por Rosario (20 preguntas aleatorias, hasta 2 errores), Rafaela (18 correctas sobre 20), Funes (20 preguntas, aprobado hasta con 2 errores) y Alcorta (90% correctas). El tiempo no está publicado en ninguna fuente oficial consultada. El simulador oficial indica que la cantidad de preguntas depende de la clase.",
+    "distribucion_bloques": {
+      "oficial": null,
+      "oficial_nota": "Ninguna fuente oficial o municipal consultada publica cómo se reparten las 20 preguntas entre contenidos nacionales, provinciales y locales. El Decreto 2570/2015 (punto 4.2.c) solo dice que la APSV proporciona 'los contenidos unificados, modalidad y aplicativos' del examen teórico. El manual de Rosario 2026 (pág. 6) dice que el examen se hace en la plataforma de la APSV, que 'destina los mismos exámenes para todo el territorio provincial tomando la Ley 13133 como ley base'. El simulador oficial de la APSV dice que 'la cantidad de preguntas dependerá de la clase de examen seleccionado', pero tiene captcha y no se pudo ver. Se buscó en el SIN provincial resoluciones o disposiciones sobre examen teórico o banco de preguntas, sin resultados pertinentes.",
+      "propuesta_no_oficial": {
+        "nacional": 10,
+        "provincial": 10,
+        "local_rosario": 0,
+        "criterio": "NO OFICIAL. (1) local_rosario = 0 porque el manual de Rosario 2026 afirma que la plataforma de la APSV usa los mismos exámenes en toda la provincia con la Ley 13.133 como base; las normas municipales de Rosario (alcohol cero, velocidades de bocacalle, carriles exclusivos) sirven para circular en la ciudad, pero no hay fuente que diga que entren en el examen. (2) nacional/provincial: se clasificaron las 25 referencias normativas ('Ref:') del material de estudio provincial de la APSV (págs. 19 a 79). 8 citan solo normas nacionales (Ley 24.449, Decreto 779/95), 9 citan solo normas provinciales (Leyes 13.133 y 13.169) y 8 citan ambas. Repartiendo las mixtas por mitades: nacional 12/25 (48 %) y provincial 13/25 (52 %). Sobre 20 preguntas: 9,6 y 10,4, redondeado a 10 y 10. Es una aproximación por referencias normativas, no por cantidad de páginas ni por preguntas reales.",
+        "calculo": {
+          "referencias_totales": 25,
+          "solo_nacionales": 8,
+          "solo_provinciales": 9,
+          "mixtas": 8,
+          "peso_nacional": 12,
+          "peso_provincial": 13
+        },
+        "uso_sugerido": "Para el simulador mixto aprobado: usar esta proporción solo como valor por defecto del modo simulacro de Santa Fe y rotularla como no oficial. Para quien rinde en Rosario, conviene sumar preguntas locales de práctica fuera del simulacro o aclarar que no hay confirmación de que se evalúen."
+      },
+      "fuentes": [
+        {
+          "url": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+          "detalle": "Manual de estudio para examen teórico de Rosario (marzo 2026), pág. 6",
+          "fecha_consulta": "2026-12-27"
+        },
+        {
+          "url": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+          "detalle": "Decreto 2570/2015, punto 4.2.c",
+          "fecha_consulta": "2026-12-27"
+        },
+        {
+          "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+          "detalle": "Material de estudio provincial APSV (2012), referencias normativas 'Ref:' págs. 19-79",
+          "fecha_consulta": "2026-12-27"
+        },
+        {
+          "url": "https://www.santafe.gob.ar/examenlicencia/examenETLC/listarCuestionarios.php",
+          "detalle": "Simulador oficial APSV: 'La cantidad de preguntas dependerá de la clase de examen seleccionado'",
+          "fecha_consulta": "2026-12-27"
+        },
+        {
+          "url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+          "detalle": "Rosario: 20 preguntas aleatorias, hasta 2 errores; sin distribución",
+          "fecha_consulta": "2026-12-27"
+        },
+        {
+          "url": "https://www.rafaela.gob.ar/tramitesenlinea/Tramite.aspx?c=89&t=29",
+          "detalle": "Rafaela: 18 correctas sobre 20; sin distribución",
+          "fecha_consulta": "2026-12-27"
+        },
+        {
+          "url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_11_2026.pdf",
+          "detalle": "Funes instructivo 11-2026: 20 preguntas aleatorias, hasta 2 errores; sin distribución",
+          "fecha_consulta": "2026-12-27"
+        }
+      ]
+    }
   },
   "examen_por_municipio": [
     {
@@ -762,42 +951,55 @@
       "concepto": "Funes – hasta 1 año de vigencia",
       "monto_ars": 40000,
       "vigente_desde": null,
-      "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+      "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_11_2026.pdf",
       "fecha_consulta": "2026-12-27",
       "verificado": true,
-      "nota": "Instructivo 02/2026. No aclara si incluye CENAT."
+      "nota": "Instructivo municipal versión 11-2026 (PDF del 12/11/2026), mismos montos que el 02/2026. El CENAT-SIJAI se paga aparte: el instructivo lo pide como requisito, con el comprobante de pago abonado con 72 hs de anticipación."
     },
     {
       "concepto": "Funes – hasta 2 años de vigencia",
       "monto_ars": 45000,
       "vigente_desde": null,
-      "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+      "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_11_2026.pdf",
       "fecha_consulta": "2026-12-27",
-      "verificado": true
+      "verificado": true,
+      "nota": "Instructivo municipal versión 11-2026 (PDF del 12/11/2026), mismos montos que el 02/2026. El CENAT-SIJAI se paga aparte: el instructivo lo pide como requisito, con el comprobante de pago abonado con 72 hs de anticipación."
     },
     {
       "concepto": "Funes – hasta 3 años de vigencia",
       "monto_ars": 50000,
       "vigente_desde": null,
-      "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+      "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_11_2026.pdf",
       "fecha_consulta": "2026-12-27",
-      "verificado": true
+      "verificado": true,
+      "nota": "Instructivo municipal versión 11-2026 (PDF del 12/11/2026), mismos montos que el 02/2026. El CENAT-SIJAI se paga aparte: el instructivo lo pide como requisito, con el comprobante de pago abonado con 72 hs de anticipación."
     },
     {
       "concepto": "Funes – hasta 5 años de vigencia",
       "monto_ars": 50000,
       "vigente_desde": null,
-      "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+      "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_11_2026.pdf",
       "fecha_consulta": "2026-12-27",
-      "verificado": true
+      "verificado": true,
+      "nota": "Instructivo municipal versión 11-2026 (PDF del 12/11/2026), mismos montos que el 02/2026. El CENAT-SIJAI se paga aparte: el instructivo lo pide como requisito, con el comprobante de pago abonado con 72 hs de anticipación."
     },
     {
       "concepto": "Funes – duplicado",
       "monto_ars": 30000,
       "vigente_desde": null,
-      "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+      "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_11_2026.pdf",
       "fecha_consulta": "2026-12-27",
-      "verificado": true
+      "verificado": true,
+      "nota": "Instructivo municipal versión 11-2026 (PDF del 12/11/2026), mismos montos que el 02/2026. El CENAT-SIJAI se paga aparte: el instructivo lo pide como requisito, con el comprobante de pago abonado con 72 hs de anticipación."
+    },
+    {
+      "concepto": "Funes – adicionales",
+      "monto_ars": 30000,
+      "vigente_desde": null,
+      "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_11_2026.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Instructivo 11-2026: 'Adicionales: $30.000', sin aclarar el concepto."
     }
   ],
   "costos_nota": "Según Gestiones Ciudadanas (provincia), 'el valor de la licencia de conducir lo determina cada Centro de Habilitación de Conductores, por tratarse de una Tasa Municipal'. No hay tarifa provincial única. Ninguna fuente publica la fecha desde la que rigen los importes.",
@@ -906,25 +1108,57 @@
     {
       "nombre": "Centro de Emisión de Licencias Venado Tuerto",
       "localidad": "Venado Tuerto",
-      "direccion": "Juan B Justo 282",
-      "horario": "Lunes a viernes de 07:00 a 18:00 (según página municipal, sede indicada allí: Ruta 8 e Hipólito Yrigoyen)",
+      "direccion": "Ruta 8 e Hipólito Yrigoyen",
+      "horario": "Lunes a viernes de 07:00 a 18:00 (página municipal)",
       "telefono": "(3462) 408882",
       "localidades_asociadas": [
         "SAN EDUARDO",
         "VENADO TUERTO"
       ],
       "direccion_segun_listado_cenat": "JUAN B. JUSTO 282",
-      "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+      "fuente_url": "https://venadotuerto.gob.ar/tramites-y-servicios/licencia-de-conducir/",
       "fuente_secundaria_url": "https://www.santafe.gob.ar/cenat/",
       "fecha_consulta": "2026-12-27",
       "verificado": true,
-      "nota": "El mapa provincial y el listado CENAT indican Juan B. Justo 282. La página municipal de licencias indica como contacto 'Ruta 8 e Hipólito Yrigoyen', lunes a viernes de 07:00 a 18:00. Direcciones contradictorias entre fuentes oficiales: confirmar antes de publicar.",
-      "horario_fuente_url": "https://venadotuerto.gob.ar/tramites-y-servicios/licencia-de-conducir/"
+      "nota": "Prioridad 1: página municipal actual del trámite (modificada el 09-06-2026), que indica 'Ruta 8 e Hipólito Yrigoyen' como información de contacto, lunes a viernes de 07:00 a 18:00. Una noticia municipal del 09-01-2023 informa que el centro de emisión dejó el antiguo inmueble de Sarmiento y JB Justo y 'comenzó a funcionar en la esquina de ruta 8 e Hipólito Yrigoyen' el 11 de octubre (de 2022). Una nota municipal de 2021 ubicaba la oficina en 'Sarmiento y JB Justo'. Por eso Juan B. Justo 282 (mapa provincial y listado CENAT) corresponde a la sede anterior. No hay indicios de que una dirección sea la administrativa y otra la de la pista o el examen.",
+      "horario_fuente_url": "https://venadotuerto.gob.ar/tramites-y-servicios/licencia-de-conducir/",
+      "direcciones_variantes": [
+        {
+          "direccion": "Ruta 8 e Hipólito Yrigoyen",
+          "fuente": "Página municipal del trámite (modificada 09-06-2026)",
+          "fuente_url": "https://venadotuerto.gob.ar/tramites-y-servicios/licencia-de-conducir/",
+          "estado": "vigente"
+        },
+        {
+          "direccion": "Ruta 8 e Hipólito Yrigoyen",
+          "fuente": "Noticia municipal 09-01-2023: mudanza desde Sarmiento y JB Justo",
+          "fuente_url": "https://venadotuerto.gob.ar/2023/01/09/ahora-es-mas-facil-y-rapido-tramitar-el-carnet-en-menos-de-tres-meses-la-nueva-oficina-ya-emitio-4000-licencias-de-conducir/",
+          "estado": "confirma la mudanza"
+        },
+        {
+          "direccion": "Juan B. Justo 282",
+          "fuente": "Mapa provincial de centros de emisión",
+          "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+          "estado": "sede anterior (desactualizada)"
+        },
+        {
+          "direccion": "JUAN B. JUSTO 282",
+          "fuente": "Listado del formulario CENAT",
+          "fuente_url": "https://www.santafe.gob.ar/cenat/",
+          "estado": "sede anterior (desactualizada)"
+        },
+        {
+          "direccion": "Sarmiento y JB Justo",
+          "fuente": "Nota municipal 11-01-2021",
+          "fuente_url": "https://venadotuerto.gob.ar/2021/01/11/tramites-para-gestionar-la-licencia-de-conducir/",
+          "estado": "sede anterior"
+        }
+      ]
     },
     {
       "nombre": "Centro de Emisión de Licencias Reconquista",
       "localidad": "Reconquista",
-      "direccion": "San Martin 1078",
+      "direccion": null,
       "horario": "Lunes a viernes de 7:30 a 12:30 (según página municipal)",
       "telefono": "(3482) 472000/2043/471304/300",
       "localidades_asociadas": [
@@ -934,12 +1168,39 @@
         "EL ARAZA"
       ],
       "direccion_segun_listado_cenat": "IRIONDO 467",
-      "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+      "fuente_url": "https://reconquista.gob.ar/secretaria-de-control-publico/licencia-de-conducir/",
       "fuente_secundaria_url": "https://www.santafe.gob.ar/cenat/",
       "fecha_consulta": "2026-12-27",
-      "verificado": true,
-      "nota": "El mapa provincial indica San Martín 1078; el listado CENAT indica Iriondo 467; la página municipal indica atención en San Martín Nº 1060, lunes a viernes de 7:30 a 12:30, tel. 3482-696890. Direcciones contradictorias entre fuentes oficiales.",
-      "horario_fuente_url": "https://reconquista.gob.ar/licencia-de-conducir-servicio/"
+      "verificado": false,
+      "nota": "No se resuelve. La página municipal actual del trámite (licencia-de-conducir-servicio, modificada el 30-11-2026) no publica la dirección del Departamento Licencia de Conducir. La única dirección municipal es 'San Martin Nº 1060', en el bloque Contacto de la página de la Secretaría de Control Público (modificada el 02-09-2025), que es más antigua que esa página del trámite. Variantes oficiales: San Martín Nº 1060 (página municipal de la Secretaría de Control Público, 02-09-2025), San Martín 1078 (mapa provincial) e Iriondo 467 (listado CENAT). El pie de página municipal da San Martín 1077, pero es la dirección de la Municipalidad, no del centro de licencias. No hay fuente que asigne funciones distintas (administrativa vs. pista o examen) a cada dirección. Se deja la dirección sin resolver; como referencia municipal figura San Martín 1060.",
+      "horario_fuente_url": "https://reconquista.gob.ar/licencia-de-conducir-servicio/",
+      "direccion_referencia_municipal": "San Martín Nº 1060",
+      "direcciones_variantes": [
+        {
+          "direccion": "San Martín Nº 1060",
+          "fuente": "Página municipal Secretaría de Control Público – Licencia de conducir, bloque Contacto (modificada 02-09-2025); lunes a viernes 7:30 a 12:30, tel. 3482-696890",
+          "fuente_url": "https://reconquista.gob.ar/secretaria-de-control-publico/licencia-de-conducir/",
+          "estado": "única dirección publicada por el municipio; no confirmada por la página actual del trámite"
+        },
+        {
+          "direccion": "(sin dirección)",
+          "fuente": "Página municipal actual del trámite (modificada 30-11-2026)",
+          "fuente_url": "https://reconquista.gob.ar/licencia-de-conducir-servicio/",
+          "estado": "no publica dirección"
+        },
+        {
+          "direccion": "San Martín 1078",
+          "fuente": "Mapa provincial de centros de emisión",
+          "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+          "estado": "variante"
+        },
+        {
+          "direccion": "IRIONDO 467",
+          "fuente": "Listado del formulario CENAT",
+          "fuente_url": "https://www.santafe.gob.ar/cenat/",
+          "estado": "variante"
+        }
+      ]
     },
     {
       "nombre": "Centro de Emisión de Licencias Esperanza",
@@ -974,7 +1235,7 @@
     {
       "nombre": "Centro de Emisión de Licencias Funes",
       "localidad": "Funes",
-      "direccion": "Moreno 1420 (instructivo municipal 02/2026); mapa provincial: Calvo 2095",
+      "direccion": "Moreno 1420",
       "horario": "Lunes a viernes 7:15 a 12:15 y 13:15 a 18:15 (instructivo municipal 02/2026)",
       "telefono": "(341) 4936008",
       "localidades_asociadas": [
@@ -982,12 +1243,51 @@
         "FUNES"
       ],
       "direccion_segun_listado_cenat": "SANTA FE 2095",
-      "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+      "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_11_2026.pdf",
       "fuente_secundaria_url": "https://www.santafe.gob.ar/cenat/",
       "fecha_consulta": "2026-12-27",
       "verificado": true,
-      "nota": "El instructivo municipal 02/2026 indica Centro de Habilitación de Conductores en Moreno 1420, lunes a viernes 7:15-12:15 y 13:15-18:15, tel./WhatsApp 0341 4936008. El mapa indica Calvo 2095 y el listado CENAT Santa Fe 2095.",
-      "horario_fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf"
+      "nota": "Prioridad 2: instructivo municipal fechado más reciente. La página de instructivos de funes.gob.ar publica el 'Instructivo Licencias de Conducir – Versión 11-2026' (PDF creado el 12-11-2026), que reemplaza a la versión 02/2026 usada antes. Ambos indican 'CENTRO DE HABILITACION DE CONDUCTORES - Moreno 1420'. El instructivo 11-2026 indica además que la capacitación en seguridad vial, previa al turno del trámite, se hace de manera presencial en el Centro de Jubilados (Santa Fe 1969). Esa es otra sede con otra función, pero no coincide con ninguna de las variantes en discusión (Calvo 2095 / Santa Fe 2095). Calvo 2095 (mapa provincial) y Santa Fe 2095 (listado CENAT) no aparecen en ninguna fuente municipal consultada; quedan como variantes de menor prioridad.",
+      "horario_fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_11_2026.pdf",
+      "direcciones_variantes": [
+        {
+          "direccion": "Moreno 1420",
+          "fuente": "Instructivo municipal Licencias de Conducir versión 11-2026",
+          "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_11_2026.pdf",
+          "estado": "vigente"
+        },
+        {
+          "direccion": "Moreno 1420",
+          "fuente": "Instructivo municipal 02/2026",
+          "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+          "estado": "coincide"
+        },
+        {
+          "direccion": "Calvo 2095",
+          "fuente": "Mapa provincial de centros de emisión",
+          "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+          "estado": "variante de menor prioridad"
+        },
+        {
+          "direccion": "SANTA FE 2095",
+          "fuente": "Listado del formulario CENAT",
+          "fuente_url": "https://www.santafe.gob.ar/cenat/",
+          "estado": "variante de menor prioridad"
+        }
+      ],
+      "sedes_por_funcion": [
+        {
+          "funcion": "Centro de Habilitación de Conductores (trámite, psicofísico, exámenes)",
+          "direccion": "Moreno 1420",
+          "horario": "Lunes a viernes 7:15 a 12:15 y 13:15 a 18:15",
+          "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_11_2026.pdf"
+        },
+        {
+          "funcion": "Capacitación en seguridad vial presencial (previa al turno del trámite)",
+          "direccion": "Centro de Jubilados, Santa Fe 1969",
+          "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_11_2026.pdf"
+        }
+      ]
     },
     {
       "nombre": "Centro de Emisión de Licencias Casilda",
@@ -1218,11 +1518,11 @@
     },
     {
       "norma": "Principiante",
-      "detalle": "Toda licencia emitida por primera vez en Santa Fe lleva la leyenda 'Principiante' por 6 meses; en ese período no se puede conducir por rutas, autovías y/o autopistas (Rosario). Decreto 2570/2015: dos letreros verdes 'PRINCIPIANTE' de 10x15 cm; no habilita en zonas céntricas, autopistas ni semiautopistas durante 6 meses.",
-      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
-      "fuente_decreto": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+      "detalle": "Decreto 2570/2015 (punto 6): las licencias de principiantes se otorgan con dos letreros de fondo verde de 10x15 cm con la leyenda 'PRINCIPIANTE'; 'Su otorgamiento no habilitará durante el período de seis (6) meses a conducir en “zonas céntricas” [...], ni en autopistas, ni semiautopistas'. La página de Rosario dice otra cosa: 'Durante el mismo tiempo no podrás conducir por rutas, autovías y/o autopistas'. Ver contradicciones, tema 'Circulación del conductor principiante'.",
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
       "fecha_consulta": "2026-12-27",
-      "verificado": true
+      "verificado": true,
+      "fuente_rosario": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular"
     },
     {
       "norma": "Sistema de puntos",
@@ -1352,33 +1652,39 @@
       "no_oficial": null,
       "oficial": "Mapa provincial y CENAT: Juan B. Justo 282. Página municipal: Ruta 8 e Hipólito Yrigoyen.",
       "fuentes": [
+        "https://venadotuerto.gob.ar/tramites-y-servicios/licencia-de-conducir/",
+        "https://venadotuerto.gob.ar/2023/01/09/ahora-es-mas-facil-y-rapido-tramitar-el-carnet-en-menos-de-tres-meses-la-nueva-oficina-ya-emitio-4000-licencias-de-conducir/",
         "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
-        "https://www.santafe.gob.ar/cenat/",
-        "https://venadotuerto.gob.ar/tramites-y-servicios/licencia-de-conducir/"
+        "https://www.santafe.gob.ar/cenat/"
       ],
-      "conclusion": "Contradicción entre fuentes oficiales."
+      "conclusion": "Resuelta: Ruta 8 e Hipólito Yrigoyen, según la página municipal del trámite (modificada 09-06-2026). La noticia municipal del 09-01-2023 informa la mudanza desde Sarmiento y JB Justo a esa esquina; Juan B. Justo 282 es la sede anterior.",
+      "resuelta": true
     },
     {
       "tema": "Dirección Reconquista",
       "no_oficial": null,
-      "oficial": "Mapa: San Martín 1078. CENAT: Iriondo 467. Web municipal: San Martín Nº 1060.",
+      "oficial": "Página municipal actual del trámite (30-11-2026): no publica dirección. Página municipal de la Secretaría de Control Público (02-09-2025), bloque Contacto: San Martín Nº 1060. Mapa provincial: San Martín 1078. Listado CENAT: Iriondo 467.",
       "fuentes": [
+        "https://reconquista.gob.ar/licencia-de-conducir-servicio/",
+        "https://reconquista.gob.ar/secretaria-de-control-publico/licencia-de-conducir/",
         "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
-        "https://www.santafe.gob.ar/cenat/",
-        "https://reconquista.gob.ar/licencia-de-conducir-servicio/"
+        "https://www.santafe.gob.ar/cenat/"
       ],
-      "conclusion": "Contradicción entre fuentes oficiales."
+      "conclusion": "No resuelta: verificado false. Se registran las tres variantes con sus fuentes.",
+      "resuelta": false
     },
     {
       "tema": "Dirección Funes",
       "no_oficial": null,
-      "oficial": "Instructivo municipal 02/2026: Moreno 1420. Mapa: Calvo 2095. CENAT: Santa Fe 2095.",
+      "oficial": "Instructivo municipal versión 11-2026 (y 02/2026): Centro de Habilitación de Conductores en Moreno 1420; capacitación presencial en el Centro de Jubilados, Santa Fe 1969. Mapa provincial: Calvo 2095. Listado CENAT: Santa Fe 2095.",
       "fuentes": [
+        "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_11_2026.pdf",
         "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
         "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
         "https://www.santafe.gob.ar/cenat/"
       ],
-      "conclusion": "Contradicción entre fuentes oficiales; el instructivo es el más reciente."
+      "conclusion": "Resuelta: Moreno 1420, según el instructivo municipal más reciente (11-2026). La capacitación se dicta en Santa Fe 1969 (Centro de Jubilados).",
+      "resuelta": true
     },
     {
       "tema": "Curso teórico en Rosario",
@@ -1419,6 +1725,33 @@
         "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf"
       ],
       "conclusion": "Norma provincial específica que conviene incluir en el banco de Santa Fe."
+    },
+    {
+      "tema": "Circulación del conductor principiante",
+      "fuentes_en_conflicto": [
+        {
+          "fuente": "Municipalidad de Rosario – Licencia de conducir particular",
+          "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+          "alcance": "municipal (Rosario), informativo",
+          "cita_textual": "Los nuevos conductores, obtendrán su Licencia Nacional de Conducir con la leyenda “Principiante” por un período de seis (6) meses. Durante el mismo tiempo no podrás conducir por rutas, autovías y/o autopistas.",
+          "fecha_consulta": "2026-12-27"
+        },
+        {
+          "fuente": "Decreto provincial 2570/2015, reglamentación del art. 23, punto 6",
+          "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+          "alcance": "provincial (reglamentario)",
+          "cita_textual": "Su otorgamiento no habilitará durante el período de seis (6) meses a conducir en \"zonas céntricas\" conforme lo previsto en el artículo 48 inciso e) del Decreto Nacional N° 779/95, ni en autopistas, ni semiautopistas, restricción que deberá constar en los letreros previstos precedentemente.",
+          "nota_transcripcion": "En el PDF el texto dice 'dei Decreto Nacional'; se transcribe 'del'.",
+          "fecha_consulta": "2026-12-27"
+        }
+      ],
+      "diferencia": "Coinciden en seis meses y en autopistas. El decreto prohíbe zonas céntricas y semiautopistas y no menciona rutas ni autovías. Rosario prohíbe rutas, autovías y autopistas y no menciona zonas céntricas ni semiautopistas.",
+      "nota_alcance_guia": "Para la guía provincial, tomar como regla el Decreto 2570/2015 (norma provincial reglamentaria): durante seis meses no se puede conducir en zonas céntricas, autopistas ni semiautopistas. Presentar el texto de Rosario como información municipal que difiere del decreto, sin afirmar que en Rosario rija una regla distinta, porque no se encontró una norma municipal que la establezca. No usar la formulación de Rosario como respuesta correcta de una pregunta provincial.",
+      "conclusion": "Prevalece el Decreto 2570/2015 como norma provincial. La página de Rosario es informativa y no coincide con el decreto.",
+      "afecta": [
+        "normas_locales[Principiante]",
+        "preguntas santa-fe-014"
+      ]
     }
   ],
   "no_verificado": [
@@ -1473,6 +1806,129 @@
       "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
       "https://www.rosario.gob.ar/normativa/ver/visualExterna.do?accion=verNormativa&idNormativa=171987"
     ],
+    "fecha_consulta": "2026-12-27"
+  },
+  "resolucion_direcciones": {
+    "Venado Tuerto": {
+      "direccion": "Ruta 8 e Hipólito Yrigoyen",
+      "verificado": true,
+      "criterio": "Prioridad 1: página municipal actual del trámite (modificada el 09-06-2026), que indica 'Ruta 8 e Hipólito Yrigoyen' como información de contacto, lunes a viernes de 07:00 a 18:00.",
+      "explicacion": "Una noticia municipal del 09-01-2023 informa que el centro de emisión dejó el antiguo inmueble de Sarmiento y JB Justo y 'comenzó a funcionar en la esquina de ruta 8 e Hipólito Yrigoyen' el 11 de octubre (de 2022). Una nota municipal de 2021 ubicaba la oficina en 'Sarmiento y JB Justo'. Por eso Juan B. Justo 282 (mapa provincial y listado CENAT) corresponde a la sede anterior. No hay indicios de que una dirección sea la administrativa y otra la de la pista o el examen.",
+      "variantes": [
+        {
+          "direccion": "Ruta 8 e Hipólito Yrigoyen",
+          "fuente": "Página municipal del trámite (modificada 09-06-2026)",
+          "fuente_url": "https://venadotuerto.gob.ar/tramites-y-servicios/licencia-de-conducir/",
+          "estado": "vigente"
+        },
+        {
+          "direccion": "Ruta 8 e Hipólito Yrigoyen",
+          "fuente": "Noticia municipal 09-01-2023: mudanza desde Sarmiento y JB Justo",
+          "fuente_url": "https://venadotuerto.gob.ar/2023/01/09/ahora-es-mas-facil-y-rapido-tramitar-el-carnet-en-menos-de-tres-meses-la-nueva-oficina-ya-emitio-4000-licencias-de-conducir/",
+          "estado": "confirma la mudanza"
+        },
+        {
+          "direccion": "Juan B. Justo 282",
+          "fuente": "Mapa provincial de centros de emisión",
+          "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+          "estado": "sede anterior (desactualizada)"
+        },
+        {
+          "direccion": "JUAN B. JUSTO 282",
+          "fuente": "Listado del formulario CENAT",
+          "fuente_url": "https://www.santafe.gob.ar/cenat/",
+          "estado": "sede anterior (desactualizada)"
+        },
+        {
+          "direccion": "Sarmiento y JB Justo",
+          "fuente": "Nota municipal 11-01-2021",
+          "fuente_url": "https://venadotuerto.gob.ar/2021/01/11/tramites-para-gestionar-la-licencia-de-conducir/",
+          "estado": "sede anterior"
+        }
+      ]
+    },
+    "Reconquista": {
+      "direccion": null,
+      "verificado": false,
+      "criterio": "No se resuelve. La página municipal actual del trámite (licencia-de-conducir-servicio, modificada el 30-11-2026) no publica la dirección del Departamento Licencia de Conducir. La única dirección municipal es 'San Martin Nº 1060', en el bloque Contacto de la página de la Secretaría de Control Público (modificada el 02-09-2025), que es más antigua que esa página del trámite.",
+      "explicacion": "Variantes oficiales: San Martín Nº 1060 (página municipal de la Secretaría de Control Público, 02-09-2025), San Martín 1078 (mapa provincial) e Iriondo 467 (listado CENAT). El pie de página municipal da San Martín 1077, pero es la dirección de la Municipalidad, no del centro de licencias. No hay fuente que asigne funciones distintas (administrativa vs. pista o examen) a cada dirección. Se deja la dirección sin resolver; como referencia municipal figura San Martín 1060.",
+      "variantes": [
+        {
+          "direccion": "San Martín Nº 1060",
+          "fuente": "Página municipal Secretaría de Control Público – Licencia de conducir, bloque Contacto (modificada 02-09-2025); lunes a viernes 7:30 a 12:30, tel. 3482-696890",
+          "fuente_url": "https://reconquista.gob.ar/secretaria-de-control-publico/licencia-de-conducir/",
+          "estado": "única dirección publicada por el municipio; no confirmada por la página actual del trámite"
+        },
+        {
+          "direccion": "(sin dirección)",
+          "fuente": "Página municipal actual del trámite (modificada 30-11-2026)",
+          "fuente_url": "https://reconquista.gob.ar/licencia-de-conducir-servicio/",
+          "estado": "no publica dirección"
+        },
+        {
+          "direccion": "San Martín 1078",
+          "fuente": "Mapa provincial de centros de emisión",
+          "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+          "estado": "variante"
+        },
+        {
+          "direccion": "IRIONDO 467",
+          "fuente": "Listado del formulario CENAT",
+          "fuente_url": "https://www.santafe.gob.ar/cenat/",
+          "estado": "variante"
+        }
+      ]
+    },
+    "Funes": {
+      "direccion": "Moreno 1420",
+      "verificado": true,
+      "criterio": "Prioridad 2: instructivo municipal fechado más reciente. La página de instructivos de funes.gob.ar publica el 'Instructivo Licencias de Conducir – Versión 11-2026' (PDF creado el 12-11-2026), que reemplaza a la versión 02/2026 usada antes. Ambos indican 'CENTRO DE HABILITACION DE CONDUCTORES - Moreno 1420'.",
+      "explicacion": "El instructivo 11-2026 indica además que la capacitación en seguridad vial, previa al turno del trámite, se hace de manera presencial en el Centro de Jubilados (Santa Fe 1969). Esa es otra sede con otra función, pero no coincide con ninguna de las variantes en discusión (Calvo 2095 / Santa Fe 2095). Calvo 2095 (mapa provincial) y Santa Fe 2095 (listado CENAT) no aparecen en ninguna fuente municipal consultada; quedan como variantes de menor prioridad.",
+      "sedes_por_funcion": [
+        {
+          "funcion": "Centro de Habilitación de Conductores (trámite, psicofísico, exámenes)",
+          "direccion": "Moreno 1420",
+          "horario": "Lunes a viernes 7:15 a 12:15 y 13:15 a 18:15",
+          "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_11_2026.pdf"
+        },
+        {
+          "funcion": "Capacitación en seguridad vial presencial (previa al turno del trámite)",
+          "direccion": "Centro de Jubilados, Santa Fe 1969",
+          "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_11_2026.pdf"
+        }
+      ],
+      "variantes": [
+        {
+          "direccion": "Moreno 1420",
+          "fuente": "Instructivo municipal Licencias de Conducir versión 11-2026",
+          "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_11_2026.pdf",
+          "estado": "vigente"
+        },
+        {
+          "direccion": "Moreno 1420",
+          "fuente": "Instructivo municipal 02/2026",
+          "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+          "estado": "coincide"
+        },
+        {
+          "direccion": "Calvo 2095",
+          "fuente": "Mapa provincial de centros de emisión",
+          "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+          "estado": "variante de menor prioridad"
+        },
+        {
+          "direccion": "SANTA FE 2095",
+          "fuente": "Listado del formulario CENAT",
+          "fuente_url": "https://www.santafe.gob.ar/cenat/",
+          "estado": "variante de menor prioridad"
+        }
+      ]
+    },
+    "prioridad_aplicada": "página municipal actual del trámite > instructivo municipal fechado > mapa provincial (APSV) > listado del CENAT",
+    "fecha_consulta": "2026-12-27"
+  },
+  "edades_minimas_nota": {
+    "texto": "Todas las edades mínimas por clase tienen ahora fuente provincial: Gestiones Ciudadanas de la provincia (actualizado 27/11/2025), Ley 13.133 art. 23 a) y Decreto 2570/2015 (A2.2, A3 y A4). Ley 13.133 art. 23 a): '1. Veintiún años para las clases de licencias C, D y E. 2. Dieciocho años para las restantes clases. Las autoridades locales no podrán establecer bajo ningún fundamento excepciones a las edades mínimas para conducir cualquier tipo o categorías de vehículos.' El Decreto 2641/2025 solo modifica vigencias, no edades mínimas. La antigüedad de 2 años en B para la clase F con clase profesional solo aparece en páginas municipales (Santa Fe capital y Rosario).",
     "fecha_consulta": "2026-12-27"
   }
 }

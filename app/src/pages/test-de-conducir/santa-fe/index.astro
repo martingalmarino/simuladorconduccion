@@ -1,0 +1,221 @@
+---
+import Layout from '../../../components/Layout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import FactCards from '../../../components/FactCards.astro';
+import StudyQuestion from '../../../components/StudyQuestion.astro';
+import {
+  getBankForSlug,
+  getSiteConfig,
+  groupQuestionsByTopic,
+  requireJurisdiction,
+  sourcesForJurisdiction,
+} from '../../../lib/content';
+import { formatSourceDate, studyGraph, type FaqItem } from '../../../lib/studyGraph';
+import { topicLabel } from '../../../lib/topics';
+import { topicSlug } from '../../../lib/topicSlug';
+import RoadSigns from '../../../components/ui/RoadSigns.astro';
+import IndependenceNote from '../../../components/IndependenceNote.astro';
+import { resolveSimulacroConfig } from '../../../lib/examProfiles';
+
+const slug = 'santa-fe';
+const jurisdiction = requireJurisdiction(slug);
+const bank = getBankForSlug(slug);
+const groups = groupQuestionsByTopic(bank.questions);
+const sources = sourcesForJurisdiction(jurisdiction.id);
+const updated = sources.map((source) => source.accessedAt).sort().at(-1) ?? '2026-12-27';
+let questionIndex = 0;
+const bankQuestionCount = bank.questions.length;
+const config = getSiteConfig();
+const simulacroConfig = resolveSimulacroConfig(jurisdiction.id, bankQuestionCount, {
+  officialExamModeEnabled: config.officialExamMode.enabled,
+});
+
+const title = 'Test de conducir Santa Fe: práctica del teórico';
+const description =
+  'Practicá el teórico de conducir en Santa Fe (B1) con preguntas elaboradas desde fuentes oficiales. Formato estimado: no es el examen oficial.';
+
+const faq: FaqItem[] = [
+  {
+    question: '¿Cuántas preguntas tiene el examen teórico en Santa Fe?',
+    answer:
+      'En Rosario y varios municipios el teórico suele tener 20 preguntas y se aprueba con hasta 2 errores (18/20). La cantidad puede variar según la clase en el simulador APSV.',
+  },
+  {
+    question: '¿Este simulacro es el examen oficial de Santa Fe?',
+    answer:
+      'No. Es práctica independiente. El umbral 18/20 está verificado en fuentes municipales; el tiempo y la distribución de bloques son estimados, sin publicación oficial.',
+  },
+  {
+    question: '¿Cómo está armado el simulacro de Santa Fe en este sitio?',
+    answer:
+      'Toma 10 preguntas del banco nacional y 10 del banco provincial (propuesta no oficial). El tiempo estimado es 40 minutos. Detalle en Fuentes y metodología.',
+  },
+  {
+    question: '¿Incluye normas de Rosario?',
+    answer:
+      'El banco tiene preguntas municipales de Rosario para práctica, pero el simulacro actual no las incluye en el cupo de 20 porque no hay fuente que confirme que entren en el examen provincial unificado.',
+  },
+];
+
+const jsonLd = studyGraph({
+  pathname: `/test-de-conducir/${slug}/`,
+  title,
+  description,
+  dateModified: updated,
+  quizName: `${bankQuestionCount} preguntas de práctica del teórico de conducir de Santa Fe (clase B1)`,
+  legislationName: 'Ley 13.133 y Decreto 2570/2015 (Santa Fe)',
+  coverageType: 'AdministrativeArea',
+  coverageName: 'Provincia de Santa Fe',
+  quizAbout: 'Normas de tránsito de Santa Fe',
+  citations: sources.map((source) => source.url),
+  breadcrumbName: 'Santa Fe',
+  faq,
+});
+---
+
+<Layout
+  title={title}
+  description={description}
+  pathname={`/test-de-conducir/${slug}/`}
+  exactTitle={true}
+  jsonLd={jsonLd}
+>
+  <div class="guide-hero">
+    <div>
+      <Breadcrumbs
+        items={[
+          { label: 'Inicio', href: '/' },
+          { label: 'Tests', href: '/test-de-conducir/' },
+          { label: 'Santa Fe' },
+        ]}
+      />
+
+      <h1>Test de conducir Santa Fe: practicá el teórico de auto (B1)</h1>
+      <IndependenceNote />
+      <p class="lede">
+        Banco de práctica para la provincia de Santa Fe con {bankQuestionCount} preguntas elaboradas
+        desde fuentes oficiales (APSV, Decreto 2570/2015, municipios). Cada respuesta tiene
+        explicación y fuente. No es el examen oficial ni el temario completo.
+      </p>
+      <p class="callout" role="note">
+        Formato estimado, sin distribución ni tiempo oficial publicados. Detalle en
+        <a href="/fuentes-y-metodologia/">Fuentes y metodología</a>.
+      </p>
+      <p class="muted">
+        Actualizado: <time datetime={updated}>{formatSourceDate(updated)}</time>
+      </p>
+
+      <div class="btn-row">
+        <a class="btn btn--primary" href={`/practicar/${slug}/`}>Empezar a practicar</a>
+        <a class="btn btn--secondary" href={`/simulacro/${slug}/`}>Simulacro cronometrado</a>
+        <a class="btn btn--secondary" href="#banco-completo">Ver las {bankQuestionCount} preguntas</a>
+      </div>
+    </div>
+    <RoadSigns />
+  </div>
+
+  <section class="section" aria-labelledby="respuesta-rapida">
+    <h2 id="respuesta-rapida">¿Cómo armamos el simulacro de Santa Fe?</h2>
+    <FactCards
+      cards={[
+        {
+          title: 'Hechos verificados',
+          icon: 'list',
+          items: [
+            `${simulacroConfig.questionCount} preguntas en el simulacro`,
+            `Umbral ${simulacroConfig.passMark}/${simulacroConfig.questionCount} (90 %)`,
+            'Examen teórico informatizado unificado (APSV)',
+          ],
+          note: 'El umbral 18/20 aparece en páginas municipales (p. ej. Rosario). No afirmamos equivalencia completa con el veredicto oficial.',
+        },
+        {
+          title: 'Estimado (no oficial)',
+          icon: 'book',
+          items: [
+            '40 minutos de tiempo estimado',
+            '10 preguntas nacionales + 10 provinciales',
+            '0 preguntas locales de Rosario en el cupo del simulacro',
+          ],
+          note: 'Formato estimado, sin distribución ni tiempo oficial publicados.',
+        },
+      ]}
+    />
+  </section>
+
+  <section class="section" aria-labelledby="temas-sf">
+    <h2 id="temas-sf">Temas del banco de Santa Fe</h2>
+    <div class="topic-chips">
+      {
+        groups.map((g) => (
+          <a class="chip" href={`/practicar/${slug}/tema/${topicSlug(g.topic)}/`}>
+            {topicLabel(g.topic)} ({g.questions.length})
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <section id="banco-completo" class="section" aria-labelledby="banco-sf-titulo">
+    <h2 id="banco-sf-titulo">{bankQuestionCount} preguntas de práctica de Santa Fe con respuestas</h2>
+    <p class="muted">
+      Cada pregunta incluye la respuesta correcta, la explicación y la fuente. El simulacro también
+      usa el banco nacional existente.
+    </p>
+    {
+      groups.map((group) => (
+        <div class="stack" style="margin-top:1.5rem;">
+          <h3 style="font-size:1.15rem;">{topicLabel(group.topic)}</h3>
+          {group.questions.map((question) => {
+            questionIndex += 1;
+            return <StudyQuestion question={question} index={questionIndex} />;
+          })}
+        </div>
+      ))
+    }
+  </section>
+
+  <section class="section" aria-labelledby="faq">
+    <h2 id="faq">Preguntas frecuentes</h2>
+    <div class="faq">
+      {
+        faq.map((item, index) => (
+          <details open={index === 0}>
+            <summary>{item.question}</summary>
+            <p>{item.answer}</p>
+          </details>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="fuentes-sf">
+    <h2 id="fuentes-sf">Fuentes oficiales consultadas</h2>
+    <ul class="source-list">
+      {
+        sources.map((source) => (
+          <li>
+            <a href={source.url} rel="noopener noreferrer" target="_blank">
+              {source.title}
+            </a>
+            <span class="muted">
+              {' '}
+              · consultado {source.accessedAt}
+              {source.usage ? ` · ${source.usage}` : ''}
+            </span>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="section" aria-labelledby="otras-practicas">
+    <h2 id="otras-practicas">Otras prácticas</h2>
+    <ul>
+      <li>
+        <a href="/test-de-conducir/argentina/">Test de conducir Argentina (normativa nacional)</a>
+      </li>
+      <li><a href="/test-de-conducir/caba/">Test de conducir CABA</a></li>
+      <li><a href="/fuentes-y-metodologia/">Fuentes y metodología</a></li>
+    </ul>
+  </section>
+</Layout>

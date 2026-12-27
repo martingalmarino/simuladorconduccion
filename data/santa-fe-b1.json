@@ -1,0 +1,2122 @@
+{
+  "schemaVersion": "1.0.0",
+  "bankId": "santa-fe-b1",
+  "title": "Santa Fe — práctica B1 (banco provincial/local)",
+  "coverage": "Preguntas elaboradas desde fuentes oficiales de Santa Fe y municipios. El simulacro combina este banco con el nacional; la distribución de bloques no es oficial.",
+  "expectedQuestionCount": 48,
+  "status": "published",
+  "questions": [
+    {
+      "id": "santa-fe-001",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "normativa-provincial",
+      "prompt": "En la provincia de Santa Fe, ¿qué norma provincial adhiere a la Ley Nacional de Tránsito 24.449?",
+      "options": [
+        {
+          "id": "santa-fe-001-o1",
+          "text": "La Ley Provincial 11.583"
+        },
+        {
+          "id": "santa-fe-001-o2",
+          "text": "La Ley Provincial 13.169"
+        },
+        {
+          "id": "santa-fe-001-o3",
+          "text": "La Ordenanza 6.543"
+        },
+        {
+          "id": "santa-fe-001-o4",
+          "text": "La Ley Provincial 13.133"
+        }
+      ],
+      "correctOptionId": "santa-fe-001-o4",
+      "explanation": "La Ley Provincial 13.133/2010 dispone la adhesión de Santa Fe a la Ley Nacional 24.449, con las modificaciones de leyes nacionales posteriores y el Capítulo II de la Ley 26.363. La Ley 13.169 es el Código de Faltas del Tránsito provincial.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-ley-13133",
+          "locator": "Ley 13.133, artículo 1"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-002",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "normativa-provincial",
+      "prompt": "¿Qué organismo provincial es la autoridad de aplicación de la normativa de tránsito y seguridad vial en Santa Fe?",
+      "options": [
+        {
+          "id": "santa-fe-002-o1",
+          "text": "El Registro Nacional de Antecedentes de Tránsito"
+        },
+        {
+          "id": "santa-fe-002-o2",
+          "text": "La Dirección Provincial de Vialidad"
+        },
+        {
+          "id": "santa-fe-002-o3",
+          "text": "La Policía Federal"
+        },
+        {
+          "id": "santa-fe-002-o4",
+          "text": "La Agencia Provincial de Seguridad Vial (APSV)"
+        }
+      ],
+      "correctOptionId": "santa-fe-002-o4",
+      "explanation": "La Ley 13.133 crea la Agencia Provincial de Seguridad Vial. El material de estudio provincial la describe como autoridad de aplicación provincial de la normativa de tránsito y seguridad vial.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-material-apsv",
+          "locator": "Material de estudio provincial APSV 'Formación de Conductores', Capítulo 2, pág. 13"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-003",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "licencia",
+      "prompt": "¿Quién otorga la Licencia de Conducir Provincial en Santa Fe?",
+      "options": [
+        {
+          "id": "santa-fe-003-o1",
+          "text": "La Agencia Nacional de Seguridad Vial"
+        },
+        {
+          "id": "santa-fe-003-o2",
+          "text": "Los municipios y comunas autorizados por la APSV como Centros de Habilitación de Conductores"
+        },
+        {
+          "id": "santa-fe-003-o3",
+          "text": "Directamente la APSV en su sede central"
+        },
+        {
+          "id": "santa-fe-003-o4",
+          "text": "Cualquier escuela de conductores habilitada"
+        }
+      ],
+      "correctOptionId": "santa-fe-003-o2",
+      "explanation": "El artículo 22 de la Ley 13.133 establece que la licencia la otorgan los municipios y comunas autorizados por la APSV para funcionar como Centros de Habilitación de Conductores, mediante convenios de delegación.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-ley-13133",
+          "locator": "Ley 13.133, artículo 22"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-004",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "licencia",
+      "prompt": "Si una licencia es otorgada por un Centro de Habilitación de Conductores distinto al que corresponde al domicilio real del solicitante, ¿qué ocurre?",
+      "options": [
+        {
+          "id": "santa-fe-004-o1",
+          "text": "Es nula de nulidad absoluta"
+        },
+        {
+          "id": "santa-fe-004-o2",
+          "text": "Debe revalidarse con un examen práctico"
+        },
+        {
+          "id": "santa-fe-004-o3",
+          "text": "Es válida por 90 días"
+        },
+        {
+          "id": "santa-fe-004-o4",
+          "text": "Es válida solo dentro de ese municipio"
+        }
+      ],
+      "correctOptionId": "santa-fe-004-o1",
+      "explanation": "El artículo 25 de la Ley 13.133 establece que la licencia otorgada por un Centro distinto al correspondiente al domicilio real del solicitante es nula de nulidad absoluta.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-ley-13133",
+          "locator": "Ley 13.133, artículo 25"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-005",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "licencia",
+      "prompt": "Según la Ley 13.133 (texto modificado por la Ley 14.484/2026), ¿qué debe incluir el curso teórico-práctico obligatorio de formación vial?",
+      "options": [
+        {
+          "id": "santa-fe-005-o1",
+          "text": "Una práctica en autopista"
+        },
+        {
+          "id": "santa-fe-005-o2",
+          "text": "Un curso de mecánica ligera"
+        },
+        {
+          "id": "santa-fe-005-o3",
+          "text": "Módulos de primeros auxilios y respuesta inicial ante emergencias"
+        },
+        {
+          "id": "santa-fe-005-o4",
+          "text": "Un examen psicotécnico adicional"
+        }
+      ],
+      "correctOptionId": "santa-fe-005-o3",
+      "explanation": "La Ley 14.484/2026 modificó el inciso d) del artículo 23 de la Ley 13.133: el curso teórico-práctico de formación vial incluye módulos de primeros auxilios y respuesta inicial ante emergencias.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-d0de477974",
+          "locator": "Ley 14.484/2026, artículo 1 (art. 23 inc. d Ley 13.133)"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-006",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "licencia",
+      "prompt": "Según la Ley 13.133, ¿qué deben hacer los aspirantes que reprueban los exámenes teóricos y/o prácticos por segunda vez?",
+      "options": [
+        {
+          "id": "santa-fe-006-o1",
+          "text": "Rendir solo el examen práctico"
+        },
+        {
+          "id": "santa-fe-006-o2",
+          "text": "Cambiar de Centro emisor"
+        },
+        {
+          "id": "santa-fe-006-o3",
+          "text": "Esperar un año para volver a tramitar"
+        },
+        {
+          "id": "santa-fe-006-o4",
+          "text": "Realizar un curso de recuperación"
+        }
+      ],
+      "correctOptionId": "santa-fe-006-o4",
+      "explanation": "El artículo 23 inciso e) de la Ley 13.133 dispone que los aspirantes reprobados en los exámenes teóricos y/o prácticos por segunda vez realizarán un curso de recuperación.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-d0de477974",
+          "locator": "Ley 13.133, artículo 23 inciso e) (texto reproducido en Ley 14.484/2026)"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-007",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "licencia",
+      "prompt": "Según la reglamentación provincial (Decreto 2570/2015), si reprobás un examen, ¿cuánto tiempo mínimo debés esperar para volver a rendirlo?",
+      "options": [
+        {
+          "id": "santa-fe-007-o1",
+          "text": "10 días"
+        },
+        {
+          "id": "santa-fe-007-o2",
+          "text": "30 días"
+        },
+        {
+          "id": "santa-fe-007-o3",
+          "text": "48 horas"
+        },
+        {
+          "id": "santa-fe-007-o4",
+          "text": "90 días"
+        }
+      ],
+      "correctOptionId": "santa-fe-007-o1",
+      "explanation": "El Decreto 2570/2015 establece que los reprobados no podrán volver a rendir antes de los diez (10) días, y que quienes reprueben tres veces no pueden iniciar nueva solicitud de igual o superior clase hasta pasados 90 días.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-decreto-2570-2015",
+          "locator": "Decreto 2570/2015, reglamentación del art. 23 inc. e)"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-008",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "clases",
+      "prompt": "¿Cuál es la edad mínima para obtener por primera vez una licencia profesional de clase C, D o E en Santa Fe?",
+      "options": [
+        {
+          "id": "santa-fe-008-o1",
+          "text": "18 años"
+        },
+        {
+          "id": "santa-fe-008-o2",
+          "text": "25 años"
+        },
+        {
+          "id": "santa-fe-008-o3",
+          "text": "21 años"
+        },
+        {
+          "id": "santa-fe-008-o4",
+          "text": "20 años"
+        }
+      ],
+      "correctOptionId": "santa-fe-008-o3",
+      "explanation": "El artículo 23 inciso a) de la Ley 13.133 fija 21 años para las clases C, D y E, y 18 años para las restantes clases.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-ley-13133",
+          "locator": "Ley 13.133, artículo 23 inciso a)"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-009",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "clases",
+      "prompt": "¿Qué clase de licencia corresponde para conducir una motocicleta de más de 150 cc y hasta 300 cc?",
+      "options": [
+        {
+          "id": "santa-fe-009-o1",
+          "text": "A2.1"
+        },
+        {
+          "id": "santa-fe-009-o2",
+          "text": "A2.2"
+        },
+        {
+          "id": "santa-fe-009-o3",
+          "text": "A3"
+        },
+        {
+          "id": "santa-fe-009-o4",
+          "text": "B1"
+        }
+      ],
+      "correctOptionId": "santa-fe-009-o2",
+      "explanation": "La clase A2.2 comprende motocicletas de más de 150 cc y hasta 300 cc. Para obtenerla hay que tener 21 años, o ser menor de 21 y acreditar 2 años de antigüedad en A2.1.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-gestiones-ciudadanas",
+          "locator": "Gestiones Ciudadanas, trámite Licencia de Conducir, edades mínimas; manual Rosario pág. 26"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-010",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "clases",
+      "prompt": "Para obtener por primera vez una licencia profesional, además de tener 21 años, ¿qué antigüedad se exige?",
+      "options": [
+        {
+          "id": "santa-fe-010-o1",
+          "text": "No se exige antigüedad"
+        },
+        {
+          "id": "santa-fe-010-o2",
+          "text": "1 año de antigüedad en clase inferior (las licencias clase A no acreditan antigüedad)"
+        },
+        {
+          "id": "santa-fe-010-o3",
+          "text": "2 años de antigüedad en cualquier clase"
+        },
+        {
+          "id": "santa-fe-010-o4",
+          "text": "6 meses de antigüedad en clase A"
+        }
+      ],
+      "correctOptionId": "santa-fe-010-o2",
+      "explanation": "Para las clases C, D y E se requiere ser mayor de 21 años y, la primera vez, 1 año de antigüedad en clase inferior; las licencias clase A no acreditan esa antigüedad.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-gestiones-ciudadanas",
+          "locator": "Gestiones Ciudadanas, trámite Licencia de Conducir, edades mínimas"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-011",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "requisitos",
+      "prompt": "¿Qué documento adicional deben presentar quienes solicitan una licencia de clase D?",
+      "options": [
+        {
+          "id": "santa-fe-011-o1",
+          "text": "Certificado de Antecedentes Penales del Registro Nacional de Reincidencia"
+        },
+        {
+          "id": "santa-fe-011-o2",
+          "text": "Licencia de radioaficionado"
+        },
+        {
+          "id": "santa-fe-011-o3",
+          "text": "Título de propiedad del vehículo"
+        },
+        {
+          "id": "santa-fe-011-o4",
+          "text": "Certificado de libre deuda de patente"
+        }
+      ],
+      "correctOptionId": "santa-fe-011-o1",
+      "explanation": "La ficha provincial del trámite indica que para las licencias D se debe agregar el Certificado de Antecedentes Penales otorgado por el Registro Nacional de Reincidencia.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-gestiones-ciudadanas",
+          "locator": "Gestiones Ciudadanas, trámite Licencia de Conducir, más información"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-012",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "licencia",
+      "prompt": "Una persona de 21 a 65 años que obtiene una licencia particular, ¿por cuántos años de vigencia la recibe?",
+      "options": [
+        {
+          "id": "santa-fe-012-o1",
+          "text": "2 años"
+        },
+        {
+          "id": "santa-fe-012-o2",
+          "text": "10 años"
+        },
+        {
+          "id": "santa-fe-012-o3",
+          "text": "5 años"
+        },
+        {
+          "id": "santa-fe-012-o4",
+          "text": "3 años"
+        }
+      ],
+      "correctOptionId": "santa-fe-012-o3",
+      "explanation": "La tabla de vigencias publicada por Rosario indica 5 años para personas de 21 a 65 años.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-6fdbdc8566",
+          "locator": "rosario.gob.ar, Licencia de conducir, tabla de clases y vigencias"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "municipal-rosario",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-013",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "licencia",
+      "prompt": "Desde el Decreto 2641/2025, ¿qué vigencia pueden tener las licencias profesionales C, D y E para personas de 21 a 45 años?",
+      "options": [
+        {
+          "id": "santa-fe-013-o1",
+          "text": "3 años"
+        },
+        {
+          "id": "santa-fe-013-o2",
+          "text": "2 años"
+        },
+        {
+          "id": "santa-fe-013-o3",
+          "text": "5 años"
+        },
+        {
+          "id": "santa-fe-013-o4",
+          "text": "1 año"
+        }
+      ],
+      "correctOptionId": "santa-fe-013-o3",
+      "explanation": "El Decreto 2641/2025 modificó el Decreto 2570/2015: las personas de 21 a 45 años que tramitan clases C, D y E pueden ser habilitadas por cinco años.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-6ecc5735df",
+          "locator": "Decreto 2641/2025, artículo 1"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-014",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "licencia",
+      "prompt": "Toda licencia emitida por primera vez en la provincia de Santa Fe lleva la leyenda \"Principiante\". ¿Qué restricción implica durante ese período?",
+      "options": [
+        {
+          "id": "santa-fe-014-o1",
+          "text": "No se puede conducir de noche"
+        },
+        {
+          "id": "santa-fe-014-o2",
+          "text": "Durante seis meses no se puede conducir en zonas céntricas, autopistas ni semiautopistas"
+        },
+        {
+          "id": "santa-fe-014-o3",
+          "text": "Solo se puede circular los fines de semana"
+        },
+        {
+          "id": "santa-fe-014-o4",
+          "text": "No se puede llevar acompañantes durante un año"
+        }
+      ],
+      "correctOptionId": "santa-fe-014-o2",
+      "explanation": "El Decreto provincial 2570/2015 (punto 6) establece que la licencia de principiante no habilita durante seis meses a conducir en zonas céntricas (art. 48 inc. e del Decreto Nacional 779/95), ni en autopistas, ni semiautopistas. Rosario informa en su página una restricción distinta (rutas, autovías y/o autopistas), sin norma municipal que la respalde.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-decreto-2570-2015",
+          "locator": "Decreto 2570/2015, punto 6"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-015",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "licencia",
+      "prompt": "¿Qué deben exhibir los conductores principiantes en el vehículo durante el período que establece la ley?",
+      "options": [
+        {
+          "id": "santa-fe-015-o1",
+          "text": "Una luz amarilla en el techo"
+        },
+        {
+          "id": "santa-fe-015-o2",
+          "text": "Nada, la leyenda solo figura en la licencia"
+        },
+        {
+          "id": "santa-fe-015-o3",
+          "text": "Dos letreros de fondo verde con la leyenda PRINCIPIANTE, en el parabrisas y en la luneta"
+        },
+        {
+          "id": "santa-fe-015-o4",
+          "text": "Una oblea roja en el paragolpes"
+        }
+      ],
+      "correctOptionId": "santa-fe-015-o3",
+      "explanation": "El Decreto 2570/2015 dispone que las licencias de principiantes se otorgan junto con dos letreros de fondo verde y letras blancas de 10 x 15 cm con la leyenda 'PRINCIPIANTE', exhibidos en la parte inferior del parabrisas y en la luneta.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-decreto-2570-2015",
+          "locator": "Decreto 2570/2015, reglamentación del art. 23, punto 6"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-016",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "sanciones",
+      "prompt": "Según el Decreto 2570/2015, ¿con qué saldo de puntos se otorga la Licencia de Conducir Provincial?",
+      "options": [
+        {
+          "id": "santa-fe-016-o1",
+          "text": "50 puntos"
+        },
+        {
+          "id": "santa-fe-016-o2",
+          "text": "100 puntos"
+        },
+        {
+          "id": "santa-fe-016-o3",
+          "text": "20 puntos"
+        },
+        {
+          "id": "santa-fe-016-o4",
+          "text": "10 puntos"
+        }
+      ],
+      "correctOptionId": "santa-fe-016-o3",
+      "explanation": "El artículo 27 del Decreto 2570/2015 establece que se otorga a la licencia un saldo de veinte (20) puntos, que se restan por infracciones.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-decreto-2570-2015",
+          "locator": "Decreto 2570/2015, artículo 27"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-017",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "licencia",
+      "prompt": "Si cambiás tu domicilio a otra localidad, ¿cuánto tiempo tenés para actualizar la licencia de conducir desde que iniciás el cambio de domicilio en el DNI?",
+      "options": [
+        {
+          "id": "santa-fe-017-o1",
+          "text": "90 días"
+        },
+        {
+          "id": "santa-fe-017-o2",
+          "text": "1 año"
+        },
+        {
+          "id": "santa-fe-017-o3",
+          "text": "30 días"
+        },
+        {
+          "id": "santa-fe-017-o4",
+          "text": "6 meses"
+        }
+      ],
+      "correctOptionId": "santa-fe-017-o1",
+      "explanation": "Rosario y el instructivo de Alcorta indican que hay 90 días para gestionar la modificación en la licencia; pasado ese plazo la licencia caduca.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-6fdbdc8566",
+          "locator": "rosario.gob.ar, Licencia de conducir, 'Qué hacer si cambiaste de domicilio'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-018",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "examen",
+      "prompt": "En Rosario, ¿cómo es el examen teórico para obtener la licencia de conducir?",
+      "options": [
+        {
+          "id": "santa-fe-018-o1",
+          "text": "Presencial, con 20 preguntas aleatorias y un margen de hasta 2 errores"
+        },
+        {
+          "id": "santa-fe-018-o2",
+          "text": "Oral, ante un instructor"
+        },
+        {
+          "id": "santa-fe-018-o3",
+          "text": "Presencial, con 30 preguntas y hasta 5 errores"
+        },
+        {
+          "id": "santa-fe-018-o4",
+          "text": "Online desde casa, con 40 preguntas"
+        }
+      ],
+      "correctOptionId": "santa-fe-018-o1",
+      "explanation": "La página oficial de Rosario indica: 'El examen teórico es presencial y consiste en 20 preguntas aleatorias con un margen de hasta 2 errores'.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-rosario-particular",
+          "locator": "rosario.gob.ar, Licencia de conducir particular, sección Examen Teórico"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "municipal-rosario",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-019",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "examen",
+      "prompt": "En Rafaela, ¿cuántas respuestas correctas se necesitan para aprobar el examen teórico electrónico?",
+      "options": [
+        {
+          "id": "santa-fe-019-o1",
+          "text": "18 sobre un total de 20"
+        },
+        {
+          "id": "santa-fe-019-o2",
+          "text": "16 sobre un total de 20"
+        },
+        {
+          "id": "santa-fe-019-o3",
+          "text": "14 sobre un total de 20"
+        },
+        {
+          "id": "santa-fe-019-o4",
+          "text": "20 sobre un total de 20"
+        }
+      ],
+      "correctOptionId": "santa-fe-019-o1",
+      "explanation": "La Municipalidad de Rafaela exige la 'aprobación del examen teórico electrónico con 18 preguntas correctas sobre un total de 20'.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-ebaf9f8e15",
+          "locator": "rafaela.gob.ar, Trámites en línea, Otorgamiento Licencia de Conducir, requisitos"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "municipal-rafaela",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-020",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "alcohol",
+      "prompt": "Según la normativa provincial de Santa Fe (Ley 13.169, art. 98), ¿a partir de qué alcoholemia se sanciona al conductor de un auto particular?",
+      "options": [
+        {
+          "id": "santa-fe-020-o1",
+          "text": "Más de 500 miligramos por litro de sangre"
+        },
+        {
+          "id": "santa-fe-020-o2",
+          "text": "Más de 200 miligramos por litro"
+        },
+        {
+          "id": "santa-fe-020-o3",
+          "text": "Más de 800 miligramos por litro"
+        },
+        {
+          "id": "santa-fe-020-o4",
+          "text": "Más de 0 miligramos por litro"
+        }
+      ],
+      "correctOptionId": "santa-fe-020-o1",
+      "explanation": "El artículo 98 de la Ley 13.169 sanciona al conductor que circula con una alcoholemia superior a 500 miligramos por litro de sangre. Santa Fe no adhirió al alcohol cero provincial; en Rosario rige una ordenanza local de alcohol cero.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-647c9a8dde",
+          "locator": "Ley 13.169, artículo 98"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-021",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "alcohol",
+      "prompt": "Según la Ley provincial 13.169, ¿qué límite de alcoholemia rige para conductores de motovehículos y ciclomotores?",
+      "options": [
+        {
+          "id": "santa-fe-021-o1",
+          "text": "Cualquier concentración"
+        },
+        {
+          "id": "santa-fe-021-o2",
+          "text": "Más de 500 miligramos por litro"
+        },
+        {
+          "id": "santa-fe-021-o3",
+          "text": "Más de 300 miligramos por litro"
+        },
+        {
+          "id": "santa-fe-021-o4",
+          "text": "Más de 200 miligramos por litro de sangre"
+        }
+      ],
+      "correctOptionId": "santa-fe-021-o4",
+      "explanation": "El artículo 98 aplica las mismas sanciones a conductores de motovehículos, ciclomotores o cuatriciclos que circulen con alcoholemia superior a 200 miligramos por litro de sangre.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-647c9a8dde",
+          "locator": "Ley 13.169, artículo 98"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-022",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "alcohol",
+      "prompt": "Según la Ley provincial 13.169, ¿qué tolerancia de alcohol tienen los conductores de vehículos de transporte de pasajeros, de menores y de carga?",
+      "options": [
+        {
+          "id": "santa-fe-022-o1",
+          "text": "Hasta 0,8 g/l"
+        },
+        {
+          "id": "santa-fe-022-o2",
+          "text": "Hasta 0,5 g/l"
+        },
+        {
+          "id": "santa-fe-022-o3",
+          "text": "Ninguna: se sanciona cualquier concentración de alcohol"
+        },
+        {
+          "id": "santa-fe-022-o4",
+          "text": "Hasta 0,2 g/l"
+        }
+      ],
+      "correctOptionId": "santa-fe-022-o3",
+      "explanation": "El artículo 98 sanciona a los conductores de vehículos destinados al transporte de pasajeros, de menores y de carga con una alcoholemia cualquiera sea la concentración.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-647c9a8dde",
+          "locator": "Ley 13.169, artículo 98"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-023",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "alcohol",
+      "prompt": "En la ciudad de Rosario, ¿qué establece la Ordenanza 10.182/2021 sobre el alcohol al conducir?",
+      "options": [
+        {
+          "id": "santa-fe-023-o1",
+          "text": "Permite hasta 0,5 g/l"
+        },
+        {
+          "id": "santa-fe-023-o2",
+          "text": "Permite hasta 0,2 g/l"
+        },
+        {
+          "id": "santa-fe-023-o3",
+          "text": "Prohíbe conducir cualquier vehículo a motor con más de 0 gramo de alcohol por litro de sangre"
+        },
+        {
+          "id": "santa-fe-023-o4",
+          "text": "Solo se aplica a motos"
+        }
+      ],
+      "correctOptionId": "santa-fe-023-o3",
+      "explanation": "La Ordenanza 10.182/2021 modificó el Código de Tránsito de Rosario: se prohíbe la concentración de alcohol en sangre de más de 0 gramo por litro para quienes conducen cualquier tipo de vehículo a motor.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-994c495dc8",
+          "locator": "Ordenanza 10.182/2021, artículo 1"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "municipal-rosario",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-024",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "alcohol",
+      "prompt": "Según el manual de estudio de Rosario, ¿qué tolerancias de alcohol toma como base el examen teórico provincial (plataforma de la APSV, Ley 13.133)?",
+      "options": [
+        {
+          "id": "santa-fe-024-o1",
+          "text": "Autos 0,50 g/l; motos 0,20 g/l; profesionales 0,00 g/l"
+        },
+        {
+          "id": "santa-fe-024-o2",
+          "text": "Autos 0,80 g/l; motos 0,50 g/l; profesionales 0,20 g/l"
+        },
+        {
+          "id": "santa-fe-024-o3",
+          "text": "Autos 0,20 g/l; motos 0,50 g/l; profesionales 0,50 g/l"
+        },
+        {
+          "id": "santa-fe-024-o4",
+          "text": "Todos 0,00 g/l"
+        }
+      ],
+      "correctOptionId": "santa-fe-024-o1",
+      "explanation": "El manual de Rosario explica que el examen teórico se realiza en una plataforma de la APSV con los mismos exámenes para toda la provincia, tomando la Ley 13.133 como base: autos 0,50 g/l, motos 0,20 g/l y profesionales 0,00 g/l. Aclara aparte que en Rosario rige alcohol cero por ordenanza.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-rosario-manual-2026",
+          "locator": "Manual de estudio para examen teórico – Municipalidad de Rosario (2026), pág. 6, 'Alcoholemia'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-025",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "alcohol",
+      "prompt": "Según la Ley 13.133, negarse a realizar la prueba de alcoholemia...",
+      "options": [
+        {
+          "id": "santa-fe-025-o1",
+          "text": "Constituye una falta autónoma, con las penalidades de una alcoholemia grave"
+        },
+        {
+          "id": "santa-fe-025-o2",
+          "text": "Solo genera una advertencia"
+        },
+        {
+          "id": "santa-fe-025-o3",
+          "text": "Obliga a pagar el valor del alcoholímetro"
+        },
+        {
+          "id": "santa-fe-025-o4",
+          "text": "No tiene consecuencias"
+        }
+      ],
+      "correctOptionId": "santa-fe-025-o1",
+      "explanation": "El artículo 42 de la Ley 13.133 establece que la negativa a realizar las pruebas constituye falta autónoma y se aplican las penalidades correspondientes a una alcoholemia grave.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-ley-13133",
+          "locator": "Ley 13.133, artículo 42"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-026",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "motos",
+      "prompt": "Según el artículo 46 de la Ley Provincial 13.133, ¿qué deben usar conductores y acompañantes de motovehículos, cuatriciclos y bicicletas?",
+      "options": [
+        {
+          "id": "santa-fe-026-o1",
+          "text": "Casco y guantes obligatorios"
+        },
+        {
+          "id": "santa-fe-026-o2",
+          "text": "Casco reglamentario y chaleco o bandolera reflectante"
+        },
+        {
+          "id": "santa-fe-026-o3",
+          "text": "Solo casco"
+        },
+        {
+          "id": "santa-fe-026-o4",
+          "text": "Solo chaleco reflectante"
+        }
+      ],
+      "correctOptionId": "santa-fe-026-o2",
+      "explanation": "El artículo 46 de la Ley 13.133 exige casco reglamentario y chaleco o bandolera reflectante; su incumplimiento es falta grave. El material provincial agrega que deben llevar impreso el dominio del vehículo.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-892505b602",
+          "locator": "Ley 13.133 (texto actualizado SIN), artículo 46; material provincial pág. 70"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-027",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "motos",
+      "prompt": "Según el manual de Rosario, ¿pueden los ciclomotores transportar acompañantes?",
+      "options": [
+        {
+          "id": "santa-fe-027-o1",
+          "text": "Sí, cualquier acompañante"
+        },
+        {
+          "id": "santa-fe-027-o2",
+          "text": "No, los ciclomotores no pueden transportar acompañantes"
+        },
+        {
+          "id": "santa-fe-027-o3",
+          "text": "Sí, un acompañante mayor de 10 años"
+        },
+        {
+          "id": "santa-fe-027-o4",
+          "text": "Sí, hasta dos acompañantes"
+        }
+      ],
+      "correctOptionId": "santa-fe-027-o2",
+      "explanation": "El manual de Rosario indica que las motos de más de 60 cc pueden transportar un acompañante mayor de 10 años, pero los ciclomotores no pueden transportar acompañantes.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-rosario-manual-2026",
+          "locator": "Manual de estudio para examen teórico – Municipalidad de Rosario (2026), pág. 10, 'Cascos'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "municipal-rosario",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-028",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "velocidades",
+      "prompt": "Según el material de estudio provincial, ¿cuál es la velocidad máxima en calles de zona urbana?",
+      "options": [
+        {
+          "id": "santa-fe-028-o1",
+          "text": "30 km/h"
+        },
+        {
+          "id": "santa-fe-028-o2",
+          "text": "40 km/h"
+        },
+        {
+          "id": "santa-fe-028-o3",
+          "text": "60 km/h"
+        },
+        {
+          "id": "santa-fe-028-o4",
+          "text": "50 km/h"
+        }
+      ],
+      "correctOptionId": "santa-fe-028-o2",
+      "explanation": "El material provincial reproduce el artículo 51 de la Ley 24.449: en zona urbana, 40 km/h en calles y 60 km/h en avenidas.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-material-apsv",
+          "locator": "Material de estudio provincial APSV 'Formación de Conductores', pág. 110, 'Velocidad máxima'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-029",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "velocidades",
+      "prompt": "Según el material de estudio provincial, ¿cuál es la velocidad máxima en avenidas de zona urbana?",
+      "options": [
+        {
+          "id": "santa-fe-029-o1",
+          "text": "40 km/h"
+        },
+        {
+          "id": "santa-fe-029-o2",
+          "text": "60 km/h"
+        },
+        {
+          "id": "santa-fe-029-o3",
+          "text": "70 km/h"
+        },
+        {
+          "id": "santa-fe-029-o4",
+          "text": "80 km/h"
+        }
+      ],
+      "correctOptionId": "santa-fe-029-o2",
+      "explanation": "En zona urbana, la velocidad máxima en avenidas es de 60 km/h.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-material-apsv",
+          "locator": "Material de estudio provincial APSV 'Formación de Conductores', pág. 110, 'Velocidad máxima'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-030",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "velocidades",
+      "prompt": "En rutas de zona rural, ¿cuál es la velocidad máxima para motocicletas, automóviles y camionetas según el material provincial?",
+      "options": [
+        {
+          "id": "santa-fe-030-o1",
+          "text": "90 km/h"
+        },
+        {
+          "id": "santa-fe-030-o2",
+          "text": "100 km/h"
+        },
+        {
+          "id": "santa-fe-030-o3",
+          "text": "110 km/h"
+        },
+        {
+          "id": "santa-fe-030-o4",
+          "text": "130 km/h"
+        }
+      ],
+      "correctOptionId": "santa-fe-030-o3",
+      "explanation": "En zona rural, para motocicletas, automóviles y camionetas el máximo es 110 km/h; en semiautopistas 120 km/h y en autopistas hasta 130 km/h para esos vehículos.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-material-apsv",
+          "locator": "Material de estudio provincial APSV 'Formación de Conductores', pág. 110, 'Velocidad máxima'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-031",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "velocidades",
+      "prompt": "Según el manual de Rosario, ¿cuál es la velocidad máxima al atravesar una bocacalle?",
+      "options": [
+        {
+          "id": "santa-fe-031-o1",
+          "text": "40 km/h"
+        },
+        {
+          "id": "santa-fe-031-o2",
+          "text": "20 km/h"
+        },
+        {
+          "id": "santa-fe-031-o3",
+          "text": "30 km/h"
+        },
+        {
+          "id": "santa-fe-031-o4",
+          "text": "60 km/h"
+        }
+      ],
+      "correctOptionId": "santa-fe-031-o3",
+      "explanation": "La tabla de velocidades del manual de Rosario fija 30 km/h como máxima en bocacalle para vehículos particulares, de carga y de pasajeros.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-rosario-manual-2026",
+          "locator": "Manual de estudio para examen teórico – Municipalidad de Rosario (2026), pág. 16, tabla de velocidades"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "municipal-rosario",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-032",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "velocidades",
+      "prompt": "Según el manual de Rosario, ¿cuál es la velocidad máxima en la proximidad de una escuela ante la señalización correspondiente?",
+      "options": [
+        {
+          "id": "santa-fe-032-o1",
+          "text": "40 km/h"
+        },
+        {
+          "id": "santa-fe-032-o2",
+          "text": "20 km/h"
+        },
+        {
+          "id": "santa-fe-032-o3",
+          "text": "30 km/h"
+        },
+        {
+          "id": "santa-fe-032-o4",
+          "text": "10 km/h"
+        }
+      ],
+      "correctOptionId": "santa-fe-032-o2",
+      "explanation": "El manual de Rosario indica 20 km/h en proximidad de escuela ante la señalización, y 5 km/h en entrada o salida escolar.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-rosario-manual-2026",
+          "locator": "Manual de estudio para examen teórico – Municipalidad de Rosario (2026), pág. 16, tabla de velocidades"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "municipal-rosario",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-033",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "prioridades",
+      "prompt": "En una encrucijada sin señalización, ¿quién tiene prioridad de paso?",
+      "options": [
+        {
+          "id": "santa-fe-033-o1",
+          "text": "El vehículo más grande"
+        },
+        {
+          "id": "santa-fe-033-o2",
+          "text": "El que llega primero"
+        },
+        {
+          "id": "santa-fe-033-o3",
+          "text": "El vehículo que cruza desde la derecha"
+        },
+        {
+          "id": "santa-fe-033-o4",
+          "text": "El que circula por la izquierda"
+        }
+      ],
+      "correctOptionId": "santa-fe-033-o3",
+      "explanation": "El material provincial indica que todo conductor debe ceder siempre el paso en las encrucijadas al que cruza desde su derecha; esa prioridad es absoluta salvo las excepciones del artículo (señalización en contrario, vehículos ferroviarios, etc.).",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-material-apsv",
+          "locator": "Material de estudio provincial APSV 'Formación de Conductores', pág. 39, 'Prioridades de paso'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-034",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "prioridades",
+      "prompt": "En una cuesta estrecha, ¿quién debe retroceder?",
+      "options": [
+        {
+          "id": "santa-fe-034-o1",
+          "text": "El vehículo más liviano"
+        },
+        {
+          "id": "santa-fe-034-o2",
+          "text": "El que desciende, salvo que lleve acoplado y el que asciende no"
+        },
+        {
+          "id": "santa-fe-034-o3",
+          "text": "El que llegó último"
+        },
+        {
+          "id": "santa-fe-034-o4",
+          "text": "Siempre el que asciende"
+        }
+      ],
+      "correctOptionId": "santa-fe-034-o2",
+      "explanation": "El material provincial señala que en las cuestas estrechas debe retroceder el que desciende, salvo que éste lleve acoplado y el que asciende no.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-material-apsv",
+          "locator": "Material de estudio provincial APSV 'Formación de Conductores', pág. 39, 'Prioridades de paso'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-035",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "prioridades",
+      "prompt": "En una rotonda, ¿quién tiene prioridad de paso?",
+      "options": [
+        {
+          "id": "santa-fe-035-o1",
+          "text": "El vehículo más rápido"
+        },
+        {
+          "id": "santa-fe-035-o2",
+          "text": "El vehículo que viene por la derecha siempre"
+        },
+        {
+          "id": "santa-fe-035-o3",
+          "text": "El que intenta ingresar"
+        },
+        {
+          "id": "santa-fe-035-o4",
+          "text": "El que circula por la rotonda sobre el que intenta ingresar, pero debe cederla al que egresa, salvo señalización en contrario"
+        }
+      ],
+      "correctOptionId": "santa-fe-035-o4",
+      "explanation": "En la rotonda la circulación es ininterrumpida y deja la zona central a la izquierda. Tiene prioridad el que circula por ella sobre el que intenta ingresar, y debe cederla al que egresa, salvo señalización en contrario.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-material-apsv",
+          "locator": "Material de estudio provincial APSV 'Formación de Conductores', pág. 40, 'Giros y rotondas'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-036",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "circulacion",
+      "prompt": "Para realizar un giro, ¿desde qué distancia antes debés circular por el costado más próximo al giro?",
+      "options": [
+        {
+          "id": "santa-fe-036-o1",
+          "text": "Desde diez metros antes"
+        },
+        {
+          "id": "santa-fe-036-o2",
+          "text": "Desde cinco metros antes"
+        },
+        {
+          "id": "santa-fe-036-o3",
+          "text": "Desde cien metros antes"
+        },
+        {
+          "id": "santa-fe-036-o4",
+          "text": "Desde treinta metros antes"
+        }
+      ],
+      "correctOptionId": "santa-fe-036-o4",
+      "explanation": "El material provincial indica circular desde treinta metros antes por el costado más próximo al giro a efectuar, advirtiendo la maniobra con la luz de giro.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-material-apsv",
+          "locator": "Material de estudio provincial APSV 'Formación de Conductores', pág. 40, 'Giros y rotondas'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-037",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales",
+      "prompt": "Ante un semáforo con luz amarilla, ¿qué debés hacer?",
+      "options": [
+        {
+          "id": "santa-fe-037-o1",
+          "text": "Tocar bocina y seguir"
+        },
+        {
+          "id": "santa-fe-037-o2",
+          "text": "Detenerte si estimás que no vas a alcanzar a cruzar la encrucijada antes de la luz roja"
+        },
+        {
+          "id": "santa-fe-037-o3",
+          "text": "Acelerar siempre para cruzar"
+        },
+        {
+          "id": "santa-fe-037-o4",
+          "text": "Detenerte siempre, aunque ya estés cruzando"
+        }
+      ],
+      "correctOptionId": "santa-fe-037-o2",
+      "explanation": "Con luz amarilla hay que detenerse si se estima que no se alcanzará a transponer la encrucijada antes de la roja.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-material-apsv",
+          "locator": "Material de estudio provincial APSV 'Formación de Conductores', pág. 40, 'Vías semaforizadas'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-038",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales",
+      "prompt": "En un paso a nivel, ¿a qué equivale el comienzo del descenso de la barrera?",
+      "options": [
+        {
+          "id": "santa-fe-038-o1",
+          "text": "A una señal de pare definitiva"
+        },
+        {
+          "id": "santa-fe-038-o2",
+          "text": "A la luz verde del semáforo"
+        },
+        {
+          "id": "santa-fe-038-o3",
+          "text": "A la luz roja intermitente"
+        },
+        {
+          "id": "santa-fe-038-o4",
+          "text": "A la luz amarilla del semáforo"
+        }
+      ],
+      "correctOptionId": "santa-fe-038-o4",
+      "explanation": "El material provincial indica que en un paso a nivel el comienzo del descenso de la barrera equivale al significado de la luz amarilla del semáforo.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-material-apsv",
+          "locator": "Material de estudio provincial APSV 'Formación de Conductores', pág. 40, 'Vías semaforizadas'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-039",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "circulacion",
+      "prompt": "En vías de doble mano reguladas por semáforo, ¿se puede girar a la izquierda?",
+      "options": [
+        {
+          "id": "santa-fe-039-o1",
+          "text": "Sí, solo de noche"
+        },
+        {
+          "id": "santa-fe-039-o2",
+          "text": "Sí, si no vienen vehículos de frente"
+        },
+        {
+          "id": "santa-fe-039-o3",
+          "text": "No, salvo que una señal lo permita"
+        },
+        {
+          "id": "santa-fe-039-o4",
+          "text": "Sí, siempre"
+        }
+      ],
+      "correctOptionId": "santa-fe-039-o3",
+      "explanation": "El material provincial establece que en vías de doble mano no se debe girar a la izquierda salvo señal que lo permita.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-material-apsv",
+          "locator": "Material de estudio provincial APSV 'Formación de Conductores', pág. 40, 'Vías semaforizadas'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-040",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "circulacion",
+      "prompt": "¿Por qué lado debe realizarse, como regla general, el adelantamiento?",
+      "options": [
+        {
+          "id": "santa-fe-040-o1",
+          "text": "Por cualquier lado"
+        },
+        {
+          "id": "santa-fe-040-o2",
+          "text": "Por la banquina"
+        },
+        {
+          "id": "santa-fe-040-o3",
+          "text": "Por la derecha"
+        },
+        {
+          "id": "santa-fe-040-o4",
+          "text": "Por la izquierda del vehículo a rebasar"
+        }
+      ],
+      "correctOptionId": "santa-fe-040-o4",
+      "explanation": "El adelantamiento debe realizarse por carriles ubicados a la izquierda del vehículo a rebasar. Excepcionalmente se puede adelantar por la derecha cuando el de adelante indica que girará o se detendrá a su izquierda, o en un embotellamiento si la fila izquierda es más lenta.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-material-apsv",
+          "locator": "Material de estudio provincial APSV 'Formación de Conductores', pág. 41, 'Adelantamiento'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-041",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "circulacion",
+      "prompt": "Cuando varios vehículos marchan encolumnados, ¿a quién corresponde la prioridad para adelantarse?",
+      "options": [
+        {
+          "id": "santa-fe-041-o1",
+          "text": "Al que circula inmediatamente detrás del primero"
+        },
+        {
+          "id": "santa-fe-041-o2",
+          "text": "Al vehículo más grande"
+        },
+        {
+          "id": "santa-fe-041-o3",
+          "text": "Al último de la fila"
+        },
+        {
+          "id": "santa-fe-041-o4",
+          "text": "Al más rápido"
+        }
+      ],
+      "correctOptionId": "santa-fe-041-o1",
+      "explanation": "Cuando varios vehículos marchan encolumnados, la prioridad para adelantarse corresponde al que circula inmediatamente detrás del primero; los restantes lo hacen según su orden de marcha.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-material-apsv",
+          "locator": "Material de estudio provincial APSV 'Formación de Conductores', pág. 42, 'Adelantamiento'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-042",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "luces",
+      "prompt": "Mientras circulás por rutas, ¿cómo deben estar las luces bajas?",
+      "options": [
+        {
+          "id": "santa-fe-042-o1",
+          "text": "Apagadas si hay buena visibilidad"
+        },
+        {
+          "id": "santa-fe-042-o2",
+          "text": "Encendidas tanto de día como de noche"
+        },
+        {
+          "id": "santa-fe-042-o3",
+          "text": "Encendidas solo con lluvia"
+        },
+        {
+          "id": "santa-fe-042-o4",
+          "text": "Encendidas solo de noche"
+        }
+      ],
+      "correctOptionId": "santa-fe-042-o2",
+      "explanation": "El material provincial indica que mientras el vehículo transite por rutas, las luces bajas permanecen encendidas tanto de día como de noche, salvo cuando corresponda la luz alta y en cruces ferroviales.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-material-apsv",
+          "locator": "Material de estudio provincial APSV 'Formación de Conductores', pág. 42, 'Uso de las luces'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-043",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "estacionamiento",
+      "prompt": "En zona urbana, ¿cómo debe efectuarse el estacionamiento y qué espacio mínimo debe dejarse entre vehículos?",
+      "options": [
+        {
+          "id": "santa-fe-043-o1",
+          "text": "Sobre la acera"
+        },
+        {
+          "id": "santa-fe-043-o2",
+          "text": "Paralelo al cordón, pegado al vehículo de adelante"
+        },
+        {
+          "id": "santa-fe-043-o3",
+          "text": "En ángulo, dejando 1 metro"
+        },
+        {
+          "id": "santa-fe-043-o4",
+          "text": "Paralelo al cordón, dejando un espacio no inferior a 50 cm entre vehículos"
+        }
+      ],
+      "correctOptionId": "santa-fe-043-o4",
+      "explanation": "En zona urbana el estacionamiento se efectúa paralelamente al cordón dejando entre vehículos un espacio no inferior a 50 cm, salvo que la autoridad local reglamente otras formas.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-material-apsv",
+          "locator": "Material de estudio provincial APSV 'Formación de Conductores', pág. 43, 'Estacionamiento'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-044",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "estacionamiento",
+      "prompt": "¿Está permitido estacionar en los diez metros anteriores y posteriores a una parada de transporte de pasajeros?",
+      "options": [
+        {
+          "id": "santa-fe-044-o1",
+          "text": "Sí, por hasta 5 minutos"
+        },
+        {
+          "id": "santa-fe-044-o2",
+          "text": "Sí, fuera del horario del servicio"
+        },
+        {
+          "id": "santa-fe-044-o3",
+          "text": "Sí, si el conductor queda dentro del vehículo"
+        },
+        {
+          "id": "santa-fe-044-o4",
+          "text": "No, está prohibido estacionar ni detenerse voluntariamente allí"
+        }
+      ],
+      "correctOptionId": "santa-fe-044-o4",
+      "explanation": "El material provincial prohíbe estacionar sobre la senda peatonal, aceras, rieles, sobre la calzada y en los diez metros anteriores y posteriores a la parada del transporte de pasajeros; tampoco se admite la detención voluntaria.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-material-apsv",
+          "locator": "Material de estudio provincial APSV 'Formación de Conductores', pág. 43, 'Estacionamiento'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-045",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "conduccion-preventiva",
+      "prompt": "Mientras circulás, ¿qué distancia de seguridad se recomienda mantener con el vehículo de adelante?",
+      "options": [
+        {
+          "id": "santa-fe-045-o1",
+          "text": "Una distancia que garantice al menos 2 o 3 segundos de reacción"
+        },
+        {
+          "id": "santa-fe-045-o2",
+          "text": "10 segundos siempre"
+        },
+        {
+          "id": "santa-fe-045-o3",
+          "text": "Medio segundo"
+        },
+        {
+          "id": "santa-fe-045-o4",
+          "text": "Exactamente 1 metro"
+        }
+      ],
+      "correctOptionId": "santa-fe-045-o1",
+      "explanation": "El material provincial indica guardar una distancia de seguridad que garantice al menos 2 o 3 segundos de reacción. Trivorio menciona la regla de los 3 segundos como recomendación.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-material-apsv",
+          "locator": "Material de estudio provincial APSV 'Formación de Conductores', pág. 46, 'Espacio delantero'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-046",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "seguridad-pasiva",
+      "prompt": "Según el manual de Rosario, ¿hasta qué edad deben viajar los menores en el asiento trasero, en butacas o amoldadores?",
+      "options": [
+        {
+          "id": "santa-fe-046-o1",
+          "text": "Menores de 8 años"
+        },
+        {
+          "id": "santa-fe-046-o2",
+          "text": "Menores de 5 años"
+        },
+        {
+          "id": "santa-fe-046-o3",
+          "text": "Menores de 10 años"
+        },
+        {
+          "id": "santa-fe-046-o4",
+          "text": "Menores de 12 años"
+        }
+      ],
+      "correctOptionId": "santa-fe-046-o3",
+      "explanation": "El manual de Rosario indica que los menores de 10 años deben viajar en el asiento trasero, en butacas de seguridad o amoldadores, y que los cinturones son obligatorios para todos los ocupantes.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-rosario-manual-2026",
+          "locator": "Manual de estudio para examen teórico – Municipalidad de Rosario (2026), pág. 9, dispositivos de seguridad pasiva"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "municipal-rosario",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-047",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "normas-locales",
+      "prompt": "Según el manual de Rosario, ¿en qué horario funcionan los carriles exclusivos?",
+      "options": [
+        {
+          "id": "santa-fe-047-o1",
+          "text": "De 08 a 20 h"
+        },
+        {
+          "id": "santa-fe-047-o2",
+          "text": "De 07 a 21 h"
+        },
+        {
+          "id": "santa-fe-047-o3",
+          "text": "Solo en hora pico"
+        },
+        {
+          "id": "santa-fe-047-o4",
+          "text": "Las 24 horas"
+        }
+      ],
+      "correctOptionId": "santa-fe-047-o1",
+      "explanation": "El manual de Rosario indica que los carriles exclusivos funcionan de 08 a 20 h y que está prohibido estacionar en ellos de 07 a 21 h.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-rosario-manual-2026",
+          "locator": "Manual de estudio para examen teórico – Municipalidad de Rosario (2026), pág. 22, 'Carriles exclusivos'"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "municipal-rosario",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    },
+    {
+      "id": "santa-fe-048",
+      "jurisdictionId": "ar-santa-fe",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "sanciones",
+      "prompt": "Según la Ley 13.899/2019, ¿a qué equivale una unidad fija (U.F.) para calcular las multas del Código de Faltas de Tránsito provincial?",
+      "options": [
+        {
+          "id": "santa-fe-048-o1",
+          "text": "Al 10% de un salario mínimo"
+        },
+        {
+          "id": "santa-fe-048-o2",
+          "text": "Al precio de un litro de nafta especial"
+        },
+        {
+          "id": "santa-fe-048-o3",
+          "text": "Al 50% del menor precio de venta al público de un litro de nafta especial"
+        },
+        {
+          "id": "santa-fe-048-o4",
+          "text": "A un valor fijo en pesos"
+        }
+      ],
+      "correctOptionId": "santa-fe-048-o3",
+      "explanation": "La Ley 13.899/2019 modificó el artículo 26 de la Ley 13.169: cada U.F. equivale al 50% del menor precio de venta al público de un litro de nafta especial. El material de estudio de 2012 todavía dice que equivale al precio de un litro.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "sf-d840aec4a8",
+          "locator": "Ley 13.899/2019, artículo 1"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "blockId": "provincial",
+      "scopeNote": "Pregunta elaborada desde fuentes oficiales de Santa Fe; no es pregunta oficial del examen."
+    }
+  ]
+}

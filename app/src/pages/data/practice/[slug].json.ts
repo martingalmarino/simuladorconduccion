@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import {
+  getCompositionSourcesForSlug,
   getQuestionsForSlug,
   getSiteConfig,
   prepareQuestionsForClient,
@@ -17,7 +18,12 @@ export const GET: APIRoute = ({ params }) => {
     return new Response('Not found', { status: 404 });
   }
 
-  const body = JSON.stringify(prepareQuestionsForClient(getQuestionsForSlug(slug)));
+  const questions = prepareQuestionsForClient(getQuestionsForSlug(slug));
+  const compositionSources = getCompositionSourcesForSlug(slug);
+  const body = JSON.stringify({
+    questions,
+    compositionSources,
+  });
   return new Response(body, {
     headers: {
       'Content-Type': 'application/json; charset=utf-8',

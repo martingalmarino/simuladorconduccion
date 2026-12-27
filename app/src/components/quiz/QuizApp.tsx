@@ -40,6 +40,10 @@ import {
   upsertMissedQuestions,
 } from '../../lib/errorQueue';
 import { buildAttemptResult, type AttemptResult } from '../../lib/scoring';
+import {
+  defaultQuestionCount,
+  fallbackQuestionCount,
+} from '../../lib/practiceCount';
 import { origenLabel, topicLabel } from '../../lib/topics';
 import { topicSlug } from '../../lib/topicSlug';
 import './quiz.css';
@@ -179,8 +183,7 @@ export default function QuizApp(props: QuizAppProps) {
     if (initialMode === 'simulacro' && simulacroConfig) return simulacroConfig.questionCount;
     const initialModeConfig =
       practiceModes.find((m) => m.id === initialMode) ?? practiceModes[0];
-    const counts = initialModeConfig?.questionCounts ?? [10];
-    return counts[counts.length - 1] ?? 10;
+    return defaultQuestionCount(initialModeConfig?.questionCounts ?? [10]);
   });
   const [session, setSession] = useState<PracticeSession | null>(null);
   const [selected, setSelected] = useState<string | null>(null);
@@ -310,7 +313,8 @@ export default function QuizApp(props: QuizAppProps) {
 
   useEffect(() => {
     if (!availableCounts.includes(count)) {
-      setCount(availableCounts[availableCounts.length - 1] ?? availableCounts[0] ?? 10);
+      // Comportamiento previo al cambiar de modo/tema: última opción válida.
+      setCount(fallbackQuestionCount(availableCounts));
     }
   }, [mode, availableCounts, count]);
 

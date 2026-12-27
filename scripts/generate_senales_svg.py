@@ -350,9 +350,24 @@ def car_front_at(x, y, s=1.0, fill=BLACK) -> str:
     )
 
 
+def car_front_r6(x, y, s=1.0) -> str:
+    """Auto de frente para R.6: techo, parabrisas, capó, faros y ruedas."""
+    return (
+        f'<g transform="translate({x},{y}) scale({s})">'
+        f'<path d="M-26 -32 H26 L34 -6 H-34 Z" fill="{BLACK}"/>'
+        f'<rect x="-20" y="-26" width="40" height="14" rx="2" fill="{WHITE}"/>'
+        f'<rect x="-42" y="-6" width="84" height="26" rx="4" fill="{BLACK}"/>'
+        f'<rect x="-36" y="2" width="16" height="8" rx="1" fill="{WHITE}"/>'
+        f'<rect x="20" y="2" width="16" height="8" rx="1" fill="{WHITE}"/>'
+        f'<rect x="-38" y="18" width="16" height="14" rx="2" fill="{BLACK}"/>'
+        f'<rect x="22" y="18" width="16" height="14" rx="2" fill="{BLACK}"/>'
+        f"</g>"
+    )
+
+
 def pic_two_cars_overtake() -> str:
-    # Catálogo R.6: dos autos de costado; el de la izquierda, en rojo, adelanta.
-    return car_side(236, 158, 0.92, RED) + car_side(318, 196, 0.92, BLACK)
+    # Catálogo R.6: dos autos de frente, ambos negros; el de la izquierda va más adelante.
+    return car_front_r6(286, 186, 1.12) + car_front_r6(364, 196, 0.96)
 
 
 def pic_headlight() -> str:
@@ -1109,21 +1124,30 @@ def build() -> None:
         "r23-transito-pesado-derecha",
         "Tránsito pesado a la derecha",
         circ_white(
-            f'<polygon points="292,190 264,172 264,208" fill="{BLACK}"/>'
-            f'<rect x="312" y="138" width="78" height="72" rx="6" fill="{BLACK}"/>'
-            f'<rect x="324" y="150" width="54" height="22" rx="2" fill="{WHITE}"/>'
-            f'<rect x="318" y="204" width="16" height="14" rx="2" fill="{BLACK}"/>'
-            f'<rect x="368" y="204" width="16" height="14" rx="2" fill="{BLACK}"/>'
-            f'<circle cx="328" cy="220" r="9" fill="{BLACK}"/>'
-            f'<circle cx="374" cy="220" r="9" fill="{BLACK}"/>'
+            # Catálogo R.23: flecha a la izquierda apunta a la derecha; camión visto de atrás.
+            f'<polygon points="286,190 252,168 252,212" fill="{BLACK}"/>'
+            f'<rect x="314" y="112" width="92" height="86" rx="3" fill="{BLACK}"/>'
+            f'<rect x="322" y="122" width="34" height="52" fill="{BLACK}" stroke="{WHITE}" stroke-width="3"/>'
+            f'<rect x="364" y="122" width="34" height="52" fill="{BLACK}" stroke="{WHITE}" stroke-width="3"/>'
+            f'<rect x="322" y="182" width="16" height="8" rx="1" fill="{WHITE}"/>'
+            f'<rect x="382" y="182" width="16" height="8" rx="1" fill="{WHITE}"/>'
+            f'<rect x="318" y="198" width="18" height="22" fill="{BLACK}"/>'
+            f'<rect x="384" y="198" width="18" height="22" fill="{BLACK}"/>'
+            f'<circle cx="334" cy="226" r="10" fill="{BLACK}"/>'
+            f'<circle cx="360" cy="226" r="10" fill="{BLACK}"/>'
+            f'<circle cx="386" cy="226" r="10" fill="{BLACK}"/>'
+            f'<circle cx="334" cy="226" r="4" fill="{WHITE}"/>'
+            f'<circle cx="360" cy="226" r="4" fill="{WHITE}"/>'
+            f'<circle cx="386" cy="226" r="4" fill="{WHITE}"/>'
         ),
     )
     add(
         "r24-peatones-izquierda",
         "Peatones por la izquierda",
         circ_white(
-            person_walk(332, 216, 1.3, BLACK, flip=True)
-            + f'<polygon points="268,190 292,174 292,206" fill="{BLACK}"/>'
+            # Catálogo R.24: peatón a la izquierda camina hacia la izquierda; flecha a la derecha.
+            person_walk(286, 216, 1.35, BLACK, flip=True)
+            + f'<polygon points="348,190 384,168 384,212" fill="{BLACK}"/>'
         ),
     )
     add(
@@ -1167,10 +1191,11 @@ def build() -> None:
         f'<defs><clipPath id="r31clip"><circle cx="320" cy="190" r="132"/></clipPath></defs>'
         f'<circle cx="320" cy="190" r="140" fill="{WHITE}" stroke="{GRAY}" stroke-width="10"/>'
         f'<g clip-path="url(#r31clip)">'
-        + car_side(236, 168, 0.78)
-        + car_side(332, 168, 0.78)
+        + car_rear(286, 188, 0.92)
+        + car_rear(356, 188, 0.92)
+        + f'<path d="M248 214 H394" stroke="{BLACK}" stroke-width="4"/>'
         + "".join(
-            f'<line x1="{214 + i * 16}" y1="86" x2="{286 + i * 16}" y2="294" '
+            f'<line x1="{196 + i * 16}" y1="302" x2="{276 + i * 16}" y2="78" '
             f'stroke="{GRAY}" stroke-width="7"/>'
             for i in range(7)
         )

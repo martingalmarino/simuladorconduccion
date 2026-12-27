@@ -208,5 +208,86 @@
     "url": "https://www.santafe.gob.ar/normativa/item.php?id=213923&cod=84dd3ef4a54e87b9699be6ebd617c9d0",
     "type": "reference",
     "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "pba-cuestionario-if2019",
+    "title": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289) — PBA",
+    "publisher": "DPPYSV / Provincia de Buenos Aires",
+    "jurisdictionId": "ar-pba",
+    "url": "https://www.gba.gob.ar/static/seguridadvial/docs/cuestionario.pdf",
+    "type": "official-exam-battery",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "pba-manual-tramitacion",
+    "title": "Manual para la Emisión y Tramitación de Licencias (IF-2019-33102019)",
+    "publisher": "DPPYSV / Provincia de Buenos Aires",
+    "jurisdictionId": "ar-pba",
+    "url": "https://www.gba.gob.ar/static/seguridadvial/docs/manual_tramitacion.pdf",
+    "type": "official-procedure",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "pba-dispo-46-19",
+    "title": "Disposición DPPYSV 46/19 — Manuales de uso obligatorio",
+    "publisher": "DPPYSV / Provincia de Buenos Aires",
+    "jurisdictionId": "ar-pba",
+    "url": "https://www.gba.gob.ar/static/seguridadvial/docs/dispo_manuales.pdf",
+    "type": "legislation",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "pba-licencias-oficial",
+    "title": "Licencias de conducir — Seguridad Vial PBA",
+    "publisher": "Provincia de Buenos Aires",
+    "jurisdictionId": "ar-pba",
+    "url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+    "type": "official-procedure",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "pba-ley-13927",
+    "title": "Ley 13.927 — Código de Tránsito de la Provincia de Buenos Aires",
+    "publisher": "Provincia de Buenos Aires",
+    "jurisdictionId": "ar-pba",
+    "url": "https://normas.gba.gob.ar/documentos/0YqDnfd0.html",
+    "type": "legislation",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "pba-decreto-532-09",
+    "title": "Decreto 532/09 — Reglamentación de la Ley 13.927",
+    "publisher": "Provincia de Buenos Aires",
+    "jurisdictionId": "ar-pba",
+    "url": "https://normas.gba.gob.ar/documentos/B3yPzhj0.html",
+    "type": "legislation",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "pba-ley-15402",
+    "title": "Ley 15.402 — Alcohol cero (PBA)",
+    "publisher": "Provincia de Buenos Aires",
+    "jurisdictionId": "ar-pba",
+    "url": "https://normas.gba.gob.ar/ar-b/ley/2023/15402/334888",
+    "type": "legislation",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "pba-ley-15657",
+    "title": "Ley 15.657 — Prioridad de paso (PBA)",
+    "publisher": "Provincia de Buenos Aires",
+    "jurisdictionId": "ar-pba",
+    "url": "https://normas.gba.gob.ar/documentos/V92yGqTP.html",
+    "type": "legislation",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "pba-ley-24449",
+    "title": "Ley Nacional de Tránsito 24.449 (texto actualizado)",
+    "publisher": "Infoleg / Nación",
+    "jurisdictionId": "ar-pba",
+    "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/818/texact.htm",
+    "type": "legislation",
+    "accessedAt": "2026-12-27"
   }
 ]

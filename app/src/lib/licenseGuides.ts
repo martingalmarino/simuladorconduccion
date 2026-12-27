@@ -80,8 +80,13 @@ export const LICENSE_GUIDES: LicenseGuideMeta[] = [
       { label: 'Buenos Aires' },
     ],
     practice: [
-      { label: 'Test de conducir de la Provincia', soon: true },
-      { label: 'Simulacro de la Provincia', soon: true },
+      { label: 'Test de conducir de la Provincia', href: '/test-de-conducir/buenos-aires/' },
+      {
+        label: 'Simulacro cronometrado de la Provincia',
+        href: '/simulacro/buenos-aires/',
+        notice:
+          'Aproximación no oficial de las 5 eliminatorias. No es el examen oficial ni garantiza la aprobación.',
+      },
     ],
     faq: LICENSE_FAQS['buenos-aires'],
     childGuideIds: [
@@ -166,8 +171,13 @@ export const LICENSE_GUIDES: LicenseGuideMeta[] = [
       { label: 'Mar del Plata' },
     ],
     practice: [
-      { label: 'Test de conducir de la Provincia', soon: true },
-      { label: 'Simulacro de la Provincia', soon: true },
+      { label: 'Test de conducir de la Provincia', href: '/test-de-conducir/buenos-aires/' },
+      {
+        label: 'Simulacro cronometrado de la Provincia',
+        href: '/simulacro/buenos-aires/',
+        notice:
+          'Aproximación no oficial de las 5 eliminatorias. No es el examen oficial ni garantiza la aprobación.',
+      },
     ],
     faq: LICENSE_FAQS['buenos-aires-mar-del-plata'],
   },
@@ -189,8 +199,13 @@ export const LICENSE_GUIDES: LicenseGuideMeta[] = [
       { label: 'San Isidro' },
     ],
     practice: [
-      { label: 'Test de conducir de la Provincia', soon: true },
-      { label: 'Simulacro de la Provincia', soon: true },
+      { label: 'Test de conducir de la Provincia', href: '/test-de-conducir/buenos-aires/' },
+      {
+        label: 'Simulacro cronometrado de la Provincia',
+        href: '/simulacro/buenos-aires/',
+        notice:
+          'Aproximación no oficial de las 5 eliminatorias. No es el examen oficial ni garantiza la aprobación.',
+      },
     ],
     faq: LICENSE_FAQS['buenos-aires-san-isidro'],
   },
@@ -212,8 +227,13 @@ export const LICENSE_GUIDES: LicenseGuideMeta[] = [
       { label: 'Morón' },
     ],
     practice: [
-      { label: 'Test de conducir de la Provincia', soon: true },
-      { label: 'Simulacro de la Provincia', soon: true },
+      { label: 'Test de conducir de la Provincia', href: '/test-de-conducir/buenos-aires/' },
+      {
+        label: 'Simulacro cronometrado de la Provincia',
+        href: '/simulacro/buenos-aires/',
+        notice:
+          'Aproximación no oficial de las 5 eliminatorias. No es el examen oficial ni garantiza la aprobación.',
+      },
     ],
     faq: LICENSE_FAQS['buenos-aires-moron'],
   },
@@ -235,8 +255,13 @@ export const LICENSE_GUIDES: LicenseGuideMeta[] = [
       { label: 'Quilmes' },
     ],
     practice: [
-      { label: 'Test de conducir de la Provincia', soon: true },
-      { label: 'Simulacro de la Provincia', soon: true },
+      { label: 'Test de conducir de la Provincia', href: '/test-de-conducir/buenos-aires/' },
+      {
+        label: 'Simulacro cronometrado de la Provincia',
+        href: '/simulacro/buenos-aires/',
+        notice:
+          'Aproximación no oficial de las 5 eliminatorias. No es el examen oficial ni garantiza la aprobación.',
+      },
     ],
     faq: LICENSE_FAQS['buenos-aires-quilmes'],
   },
@@ -258,8 +283,13 @@ export const LICENSE_GUIDES: LicenseGuideMeta[] = [
       { label: 'Lomas de Zamora' },
     ],
     practice: [
-      { label: 'Test de conducir de la Provincia', soon: true },
-      { label: 'Simulacro de la Provincia', soon: true },
+      { label: 'Test de conducir de la Provincia', href: '/test-de-conducir/buenos-aires/' },
+      {
+        label: 'Simulacro cronometrado de la Provincia',
+        href: '/simulacro/buenos-aires/',
+        notice:
+          'Aproximación no oficial de las 5 eliminatorias. No es el examen oficial ni garantiza la aprobación.',
+      },
     ],
     faq: LICENSE_FAQS['buenos-aires-lomas-de-zamora'],
   },
@@ -281,8 +311,13 @@ export const LICENSE_GUIDES: LicenseGuideMeta[] = [
       { label: 'Lanús' },
     ],
     practice: [
-      { label: 'Test de conducir de la Provincia', soon: true },
-      { label: 'Simulacro de la Provincia', soon: true },
+      { label: 'Test de conducir de la Provincia', href: '/test-de-conducir/buenos-aires/' },
+      {
+        label: 'Simulacro cronometrado de la Provincia',
+        href: '/simulacro/buenos-aires/',
+        notice:
+          'Aproximación no oficial de las 5 eliminatorias. No es el examen oficial ni garantiza la aprobación.',
+      },
     ],
     faq: LICENSE_FAQS['buenos-aires-lanus'],
   },

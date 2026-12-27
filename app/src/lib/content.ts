@@ -201,6 +201,11 @@ export function prepareQuestionsForClient(questions: Question[]) {
     scopeNote: question.scopeNote ?? null,
     eliminatoria: question.eliminatoria === true,
     blockId: question.blockId ?? null,
+    origen: question.origen ?? null,
+    contradiccion_fuente: question.contradiccion_fuente === true,
+    nota_contradiccion: question.nota_contradiccion ?? null,
+    fuentes_contradiccion: question.fuentes_contradiccion ?? null,
+    fecha_consulta_contradiccion: question.fecha_consulta_contradiccion ?? null,
   }));
 }
 

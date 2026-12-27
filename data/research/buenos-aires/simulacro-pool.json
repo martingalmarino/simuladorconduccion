@@ -1,0 +1,28 @@
+{
+  "jurisdiccion_id": "buenos-aires",
+  "fecha_consulta": "2026-12-27",
+  "eliminatoryPool": [
+    "pba-002",
+    "pba-007",
+    "pba-019",
+    "pba-021",
+    "pba-027",
+    "pba-029",
+    "pba-031",
+    "pba-033",
+    "pba-038",
+    "pba-042"
+  ],
+  "eliminatoryQuota": 5,
+  "excludedFromPool": [
+    {
+      "id": "pba-018",
+      "motivo": "Respuesta marcada por la batería (10 km/h) contradice la batería (pregunta 134) y la Ley 24.449, art. 51. Puede seguir apareciendo como pregunta común solo si se corrige o se marca para revisión; recomendado no usarla."
+    }
+  ],
+  "excludedFromSimulacro": [
+    "pba-018"
+  ],
+  "officialBatteryEliminatoryTotal": 46,
+  "notes": "La selección al azar de 5 eliminatorias dentro del pool es una aproximación del simulacro. En el examen real cada municipio arma sus modelos por clase a partir de la batería, con 5 eliminatorias, y los renueva mensualmente; no se publica qué preguntas eliminatorias entran en cada modelo."
+}

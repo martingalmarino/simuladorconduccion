@@ -137,7 +137,7 @@ Los municipios pueden usar modelos distintos, que se renuevan todos los meses, y
 - **General Pueyrredón (Mar del Plata)** toma un examen de opción múltiple totalmente digitalizado, distinto según el trámite.
 - **Lomas de Zamora** incluye preguntas sobre señales de tránsito y situaciones cotidianas. Para licencias profesionales suma un teórico sobre la ubicación de hospitales, sedes de los tres poderes, terminales, cementerios y arterias principales.
 
-**Para practicar:** hacé el test de conducir de la Provincia de Buenos Aires (próximamente). Para el examen con tiempo, está el simulacro cronometrado de la Provincia (próximamente).
+**Para practicar:** hacé el [test de conducir de la Provincia de Buenos Aires](/test-de-conducir/buenos-aires/). Para el examen con tiempo, está el [simulacro cronometrado de la Provincia](/simulacro/buenos-aires/).
 
 ## Material de estudio oficial
 

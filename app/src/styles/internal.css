@@ -239,6 +239,7 @@ body.site-internal .jurisdiction-card::before {
 
 body.site-internal .jurisdiction-card--caba::before { background: var(--amarillo); }
 body.site-internal .jurisdiction-card--santa-fe::before { background: var(--verde); }
+body.site-internal .jurisdiction-card--buenos-aires::before { background: var(--naranja); }
 body.site-internal .jurisdiction-card--santa-fe-rosario::before { background: var(--azul); }
 body.site-internal .jurisdiction-card--buenos-aires::before,
 body.site-internal .jurisdiction-card--buenos-aires-mar-del-plata::before,
@@ -406,6 +407,11 @@ body.site-internal .notice.callout {
   border: 1px solid var(--amarillo);
   border-radius: 16px;
   padding: 16px 20px;
+}
+
+body.site-internal .callout--warning {
+  background: #fff8eb;
+  border-color: #e0b56a;
 }
 
 body.site-internal .page-shell > .section:nth-child(even) {

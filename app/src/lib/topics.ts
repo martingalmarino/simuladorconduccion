@@ -1,8 +1,10 @@
 const TOPIC_LABELS: Record<string, string> = {
   semaforos: 'Semáforos',
   senalizacion: 'Señalización',
+  senales: 'Señales',
   adelantamiento: 'Adelantamiento',
   seguridad: 'Seguridad',
+  seguridad_vial: 'Seguridad vial',
   circulacion: 'Circulación',
   autopistas: 'Autopistas',
   distancia: 'Distancia',
@@ -28,7 +30,18 @@ const TOPIC_LABELS: Record<string, string> = {
   velocidades: 'Velocidades',
   'riesgos-y-convivencia': 'Riesgos y convivencia',
   siniestros: 'Siniestros',
+  licencia: 'Licencia',
+  examen: 'Examen',
+  tramite_pba: 'Trámite en PBA',
+  motos: 'Motos',
+  normativa_provincial: 'Normativa provincial',
 };
+
+export function origenLabel(origen: string | null | undefined): string | null {
+  if (origen === 'oficial') return 'Pregunta oficial (IF-2019-33101289)';
+  if (origen === 'elaborada') return 'Pregunta elaborada a partir de fuentes oficiales';
+  return null;
+}
 
 export function topicLabel(topic: string): string {
   return TOPIC_LABELS[topic] ?? topic.charAt(0).toUpperCase() + topic.slice(1);

@@ -32,6 +32,11 @@ export interface PreparedQuestion {
   scopeNote?: string | null;
   eliminatoria?: boolean;
   blockId?: string | null;
+  origen?: 'oficial' | 'elaborada' | null;
+  contradiccion_fuente?: boolean;
+  nota_contradiccion?: string | null;
+  fuentes_contradiccion?: Array<{ title: string; url: string; locator?: string }> | null;
+  fecha_consulta_contradiccion?: string | null;
 }
 
 function toSelectable(questions: readonly PreparedQuestion[]): SelectableExamQuestion[] {
@@ -41,6 +46,10 @@ function toSelectable(questions: readonly PreparedQuestion[]): SelectableExamQue
     blockId: q.blockId ?? null,
     eliminatoria: q.eliminatoria === true,
     optionCount: q.options.length,
+    meta: {
+      origen: q.origen ?? null,
+      contradiccion_fuente: q.contradiccion_fuente === true,
+    },
   }));
 }
 
@@ -210,6 +219,11 @@ export function createPracticeSession(input: {
       scopeNote: question.scopeNote ?? null,
       eliminatoria: question.eliminatoria === true,
       blockId: question.blockId ?? null,
+      origen: question.origen ?? null,
+      contradiccion_fuente: question.contradiccion_fuente === true,
+      nota_contradiccion: question.nota_contradiccion ?? null,
+      fuentes_contradiccion: question.fuentes_contradiccion ?? null,
+      fecha_consulta_contradiccion: question.fecha_consulta_contradiccion ?? null,
     };
   });
 

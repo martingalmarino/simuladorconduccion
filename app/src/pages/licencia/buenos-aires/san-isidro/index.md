@@ -136,7 +136,7 @@ La Provincia agrega que 5 de las preguntas son eliminatorias y que la duración 
 
 En la Provincia rige el alcohol cero por la [Ley 15.402](https://normas.gba.gob.ar/ar-b/ley/2023/15402/334888).
 
-**Para practicar:** hacé el test de conducir de la Provincia de Buenos Aires (próximamente). Para el examen con tiempo, está el simulacro cronometrado de la Provincia de Buenos Aires (próximamente). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de la Provincia de Buenos Aires](/test-de-conducir/buenos-aires/). Para el examen con tiempo, está el [simulacro cronometrado de la Provincia de Buenos Aires](/simulacro/buenos-aires/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
 
 ## El examen práctico en el Hipódromo
 

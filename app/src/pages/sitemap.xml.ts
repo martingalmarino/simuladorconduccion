@@ -7,7 +7,9 @@ const INDEXABLE_PATHS = [
   '/test-de-conducir/argentina/',
   '/test-de-conducir/caba/',
   '/test-de-conducir/santa-fe/',
+  '/test-de-conducir/buenos-aires/',
   '/test-de-conducir/categoria-a/',
+  '/simulacro/buenos-aires/',
   '/licencia/',
   '/licencia/caba/',
   '/licencia/buenos-aires/',
@@ -31,6 +33,8 @@ const INDEXABLE_PATHS = [
 const LASTMOD = '2026-10-22';
 const LASTMOD_BY_PATH: Record<string, string> = {
   '/test-de-conducir/santa-fe/': '2026-12-27',
+  '/test-de-conducir/buenos-aires/': '2026-12-27',
+  '/simulacro/buenos-aires/': '2026-12-27',
   '/test-de-conducir/categoria-a/': '2026-10-23',
   '/licencia/': '2026-12-27',
   '/licencia/caba/': '2026-12-27',
@@ -43,6 +47,7 @@ const LASTMOD_BY_PATH: Record<string, string> = {
   '/licencia/buenos-aires/lanus/': '2026-12-27',
   '/licencia/santa-fe/': '2026-12-27',
   '/licencia/santa-fe/rosario/': '2026-12-27',
+  '/fuentes-y-metodologia/': '2026-12-27',
   '/privacidad/': '2026-10-23',
   '/terminos/': '2026-10-23',
   '/acerca/': '2026-10-23',

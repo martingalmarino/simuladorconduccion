@@ -1,0 +1,2974 @@
+{
+  "schemaVersion": "1.0.0",
+  "bankId": "buenos-aires-b1",
+  "title": "Provincia de Buenos Aires — práctica B1 (batería provincial)",
+  "coverage": "69 preguntas: 54 transcritas de la batería oficial IF-2019-33101289 (Disp. DPPYSV 46/19) y 15 elaboradas a partir de fuentes oficiales. El simulacro usa un pool no oficial de 10 eliminatorias (5 por intento).",
+  "expectedQuestionCount": 69,
+  "status": "published",
+  "questions": [
+    {
+      "id": "pba-001",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "licencia",
+      "prompt": "¿Cuánto dura en su totalidad la condición de principiante?",
+      "options": [
+        {
+          "id": "pba-001-o1",
+          "text": "2 años, sólo en el caso de los menores de 21 años de edad."
+        },
+        {
+          "id": "pba-001-o2",
+          "text": "6 meses, sólo para quien la tramita por primera vez."
+        },
+        {
+          "id": "pba-001-o3",
+          "text": "1 año, independientemente de la edad."
+        }
+      ],
+      "correctOptionId": "pba-001-o2",
+      "explanation": "El Decreto 532/09 (art. 14, texto según Decreto 1350/18) establece que quien obtiene la licencia por primera vez es principiante durante los primeros seis meses.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 23 de 228 · 2) Preguntas para todas las clases: Documentación"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-002",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "licencia",
+      "prompt": "Los conductores principiantes deben conducir con su respectiva identificación:",
+      "options": [
+        {
+          "id": "pba-002-o1",
+          "text": "Durante los primeros tres meses."
+        },
+        {
+          "id": "pba-002-o2",
+          "text": "Durante los primeros seis meses."
+        },
+        {
+          "id": "pba-002-o3",
+          "text": "Durante los primeros doce meses."
+        }
+      ],
+      "correctOptionId": "pba-002-o2",
+      "explanation": "Pregunta de carácter eliminatorio en la batería oficial. Coincide con el Decreto 532/09, art. 14: el distintivo de principiante se lleva durante los primeros seis meses.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 52 de 228 · 5)  Preguntas para todas las clases: Semáforo"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": true,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-003",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "licencia",
+      "prompt": "Cuando se vence la licencia de conducir, ¿cuánto tiempo puede transcurrir para su renovación antes de que se necesite tramitarla como si fuese un otorgamiento?",
+      "options": [
+        {
+          "id": "pba-003-o1",
+          "text": "30 días corridos desde su vencimiento."
+        },
+        {
+          "id": "pba-003-o2",
+          "text": "Para que se la pueda renovar, siempre debe hacerse antes de su vencimiento. Una vez vencida se la debe tramitar como licencia nueva."
+        },
+        {
+          "id": "pba-003-o3",
+          "text": "90 días corridos desde su vencimiento."
+        }
+      ],
+      "correctOptionId": "pba-003-o3",
+      "explanation": "El Decreto 532/09, art. 16, da un plazo de gracia de 90 días corridos después del vencimiento para renovar sin rendir más que el psicofísico (salvo excepciones); pasado ese plazo se tramita como original. Ese plazo no habilita a conducir.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 22 de 228 · 2) Preguntas para todas las clases: Documentación"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-004",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "licencia",
+      "prompt": "Al tener la licencia vencida, ¿por cuánto tiempo puede seguir conduciendo sin estar en infracción?",
+      "options": [
+        {
+          "id": "pba-004-o1",
+          "text": "30 días corridos desde su vencimiento."
+        },
+        {
+          "id": "pba-004-o2",
+          "text": "Hasta las 00 horas del día de cumpleaños."
+        },
+        {
+          "id": "pba-004-o3",
+          "text": "No está permitido conducir con la licencia vencida."
+        }
+      ],
+      "correctOptionId": "pba-004-o3",
+      "explanation": "No se puede conducir con la licencia vencida. El plazo de 90 días posteriores al vencimiento es solo para renovar sin perder las clases, no autoriza a manejar (Decreto 532/09, art. 16).",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 22 de 228 · 2) Preguntas para todas las clases: Documentación"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-005",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "licencia",
+      "prompt": "El titular de una licencia de conducir debe informar todo cambio de datos consignados en la misma, en especial si realiza cambio de domicilio, tiene un plazo máximo de:",
+      "options": [
+        {
+          "id": "pba-005-o1",
+          "text": "90 días de producido el cambio"
+        },
+        {
+          "id": "pba-005-o2",
+          "text": "30 días de producido el cambio"
+        },
+        {
+          "id": "pba-005-o3",
+          "text": "60 días de producido el cambio"
+        }
+      ],
+      "correctOptionId": "pba-005-o1",
+      "explanation": "La página oficial de licencias de PBA indica que la licencia caduca a los 90 días del cambio de datos no denunciado.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 25 de 228 · 2) Preguntas para todas las clases: Documentación"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-006",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "licencia",
+      "prompt": "Los menores de edad ¿pueden obtener licencia de conducir?",
+      "options": [
+        {
+          "id": "pba-006-o1",
+          "text": "Los menores de edad no pueden obtener licencias de conducir."
+        },
+        {
+          "id": "pba-006-o2",
+          "text": "Los menores de edad deberán contar para la obtención de la licencia con una autorización expresa de padre y madre y/o tutor."
+        },
+        {
+          "id": "pba-006-o3",
+          "text": "Los menores de edad pueden conducir con autorización expresa de padre o madre."
+        }
+      ],
+      "correctOptionId": "pba-006-o2",
+      "explanation": "El Decreto 532/09, art. 15, exige a los menores de edad autorización expresa, ante Juez de Paz o escribano, de padre y madre o de quien ejerza la responsabilidad parental, o del tutor.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 71 de 228 · 11) Preguntas para todas las clases: Giros y rotondas:"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-007",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "prioridades",
+      "prompt": "¿Qué vehículo tiene prioridad de paso en una intersección de calles de igual jerarquía?:",
+      "options": [
+        {
+          "id": "pba-007-o1",
+          "text": "El que llega primero a la intersección."
+        },
+        {
+          "id": "pba-007-o2",
+          "text": "El vehículo de porte mayor."
+        },
+        {
+          "id": "pba-007-o3",
+          "text": "El que circula desde la derecha."
+        }
+      ],
+      "correctOptionId": "pba-007-o3",
+      "explanation": "Regla general de prioridad de paso: en una encrucijada se cede el paso al vehículo que circula desde la derecha. La Ley 15.657 (2026) incorporó el art. 28 quáter a la Ley 13.927 con esta regla y sus excepciones.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 50 de 228 · 4) Preguntas para todas las Clases: varias"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": true,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-008",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "prioridades",
+      "prompt": "¿Qué conductor tiene prioridad de paso en las encrucijadas?:",
+      "options": [
+        {
+          "id": "pba-008-o1",
+          "text": "El que cruza desde su derecha."
+        },
+        {
+          "id": "pba-008-o2",
+          "text": "El que cruza desde su izquierda."
+        },
+        {
+          "id": "pba-008-o3",
+          "text": "Cualquiera de los dos."
+        }
+      ],
+      "correctOptionId": "pba-008-o1",
+      "explanation": "Misma regla general: tiene prioridad quien cruza desde la derecha, salvo las excepciones legales (señalización en contrario, vía de mayor jerarquía, rotonda, etc.).",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 41 de 228 · 4) Preguntas para todas las Clases: varias"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-009",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "prioridades",
+      "prompt": "Cuando se ingresa a una rotonda, ¿qué vehículo tiene prioridad de paso?:",
+      "options": [
+        {
+          "id": "pba-009-o1",
+          "text": "El que circula desde la derecha"
+        },
+        {
+          "id": "pba-009-o2",
+          "text": "El que circula por la rotonda."
+        },
+        {
+          "id": "pba-009-o3",
+          "text": "Depende del porte del vehículo"
+        }
+      ],
+      "correctOptionId": "pba-009-o2",
+      "explanation": "Al ingresar a una rotonda se debe ceder el paso a los vehículos que ya circulan dentro de ella (Ley 13.927, art. 28 quáter, inc. f, incorporado por Ley 15.657).",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 51 de 228 · 4) Preguntas para todas las Clases: varias"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-010",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "prioridades",
+      "prompt": "En rotonda, ¿tiene prioridad de paso el que circula por ella o el que intenta ingresar?:",
+      "options": [
+        {
+          "id": "pba-010-o1",
+          "text": "El que circula por ella."
+        },
+        {
+          "id": "pba-010-o2",
+          "text": "El que circula desde la derecha."
+        },
+        {
+          "id": "pba-010-o3",
+          "text": "El que intenta ingresar."
+        }
+      ],
+      "correctOptionId": "pba-010-o1",
+      "explanation": "En la rotonda tiene prioridad quien ya circula por ella.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 70 de 228 · 11) Preguntas para todas las clases: Giros y rotondas:"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-011",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "prioridades",
+      "prompt": "En una subida estrecha, ¿quién tiene prioridad de paso?",
+      "options": [
+        {
+          "id": "pba-011-o1",
+          "text": "Quien asciende por la misma."
+        },
+        {
+          "id": "pba-011-o2",
+          "text": "Quien desciende por la misma."
+        },
+        {
+          "id": "pba-011-o3",
+          "text": "Quien desciende salvo que éste lleve acoplado y el que asciende no."
+        }
+      ],
+      "correctOptionId": "pba-011-o3",
+      "explanation": "En cuestas estrechas debe retroceder el que desciende, salvo que lleve acoplado o remolque (Ley 13.927, art. 28 quáter, último párrafo).",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 41 de 228 · 4) Preguntas para todas las Clases: varias"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-012",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "prioridades",
+      "prompt": "En zona urbana, ¿quién tiene prioridad para atravesar la calzada por la senda peatonal, (esté o no marcada)?:",
+      "options": [
+        {
+          "id": "pba-012-o1",
+          "text": "El vehículo."
+        },
+        {
+          "id": "pba-012-o2",
+          "text": "El peatón."
+        },
+        {
+          "id": "pba-012-o3",
+          "text": "El ciclista."
+        }
+      ],
+      "correctOptionId": "pba-012-o2",
+      "explanation": "En zona urbana el peatón tiene prioridad para cruzar la calzada por la senda peatonal, esté o no demarcada.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 43 de 228 · 4) Preguntas para todas las Clases: varias"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-013",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "prioridades",
+      "prompt": "¿Qué vehículos tienen siempre prioridad de paso?:",
+      "options": [
+        {
+          "id": "pba-013-o1",
+          "text": "Ambulancias, policía y bomberos, estén o no en servicio"
+        },
+        {
+          "id": "pba-013-o2",
+          "text": "Ambulancias, policía, bomberos y transporte de personas"
+        },
+        {
+          "id": "pba-013-o3",
+          "text": "Ambulancias, policía y bomberos, con las señales de advertencia reglamentarias activadas."
+        }
+      ],
+      "correctOptionId": "pba-013-o3",
+      "explanation": "Los vehículos de emergencia (ambulancia, policía, bomberos) tienen prioridad cuando circulan en cumplimiento de sus funciones con las señales de advertencia reglamentarias activadas.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 52 de 228 · 5)  Preguntas para todas las clases: Semáforo"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-014",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "prioridades",
+      "prompt": "En el ingreso a una autopista ¿ a quien se debe ceder el paso?",
+      "options": [
+        {
+          "id": "pba-014-o1",
+          "text": "En el ingreso a una autopista debe cederse el paso a quienes circulan por ella."
+        },
+        {
+          "id": "pba-014-o2",
+          "text": "En el ingreso a una autopista debe cederse el paso a quienes circulan por la derecha"
+        },
+        {
+          "id": "pba-014-o3",
+          "text": "En el ingreso a una autopista debe cederse el paso a quienes circulan con mayor velocidad."
+        }
+      ],
+      "correctOptionId": "pba-014-o1",
+      "explanation": "Al ingresar a una autopista se debe ceder el paso a quienes ya circulan por ella.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 70 de 228 · 11) Preguntas para todas las clases: Giros y rotondas:"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-015",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "velocidades",
+      "prompt": "¿Cuál es la velocidad máxima permitida en calles urbanas?:",
+      "options": [
+        {
+          "id": "pba-015-o1",
+          "text": "40 km."
+        },
+        {
+          "id": "pba-015-o2",
+          "text": "60 km."
+        },
+        {
+          "id": "pba-015-o3",
+          "text": "80 km."
+        }
+      ],
+      "correctOptionId": "pba-015-o1",
+      "explanation": "La velocidad máxima en calles urbanas es de 40 km/h (Ley 24.449, art. 51, a la que adhiere la Ley 13.927).",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 53 de 228 · 5)  Preguntas para todas las clases: Semáforo"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-016",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "velocidades",
+      "prompt": "Cuál es la velocidad máxima permitida en avenidas urbanas?:",
+      "options": [
+        {
+          "id": "pba-016-o1",
+          "text": "60 km."
+        },
+        {
+          "id": "pba-016-o2",
+          "text": "80 km."
+        },
+        {
+          "id": "pba-016-o3",
+          "text": "90 km."
+        }
+      ],
+      "correctOptionId": "pba-016-o1",
+      "explanation": "La velocidad máxima en avenidas urbanas es de 60 km/h.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 54 de 228 · 5)  Preguntas para todas las clases: Semáforo"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-017",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "velocidades",
+      "prompt": "¿Cual es la velocidad mínima y máxima para circular por calles en zona urbana?",
+      "options": [
+        {
+          "id": "pba-017-o1",
+          "text": "La mínima 15 km/h y la máxima 60 km/h."
+        },
+        {
+          "id": "pba-017-o2",
+          "text": "La mínima 20 km/h y la máxima 40 km/h."
+        },
+        {
+          "id": "pba-017-o3",
+          "text": "La minima 30 km/h y la máxima 40 Km/h."
+        }
+      ],
+      "correctOptionId": "pba-017-o2",
+      "explanation": "En calles de zona urbana la mínima es la mitad del máximo: 20 km/h mínima y 40 km/h máxima.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 54 de 228 · 5)  Preguntas para todas las clases: Semáforo"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-018",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "velocidades",
+      "prompt": "¿A qué velocidad precautoria se debe cruzar una bocacalle sin semáforo?:",
+      "options": [
+        {
+          "id": "pba-018-o1",
+          "text": "A la misma velocidad que la de la vía por la que circula."
+        },
+        {
+          "id": "pba-018-o2",
+          "text": "A no más de 30 km/h."
+        },
+        {
+          "id": "pba-018-o3",
+          "text": "A no más de 10 km/h."
+        }
+      ],
+      "correctOptionId": "pba-018-o3",
+      "explanation": "Pregunta de carácter eliminatorio. En la bocacalle sin semáforo se debe cruzar a velocidad precautoria, no mayor a 30 km/h según la Ley 24.449, art. 51.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 54 de 228 · 5)  Preguntas para todas las clases: Semáforo"
+        },
+        {
+          "sourceId": "pba-ley-24449",
+          "locator": "art. 51, inc. e, punto 1"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": true,
+      "origen": "oficial",
+      "verificado": false,
+      "contradiccion_fuente": true,
+      "nota_contradiccion": "Atención: la batería oficial de la Provincia de Buenos Aires marca como correcta 'a no más de 10 km/h' (pregunta 96, de carácter eliminatorio). Sin embargo, la misma batería indica 30 km/h en la pregunta 134, y la Ley Nacional de Tránsito 24.449 (art. 51, inc. e, punto 1) fija 30 km/h como velocidad máxima en esta situación. Es una contradicción de la fuente oficial: la ley vigente dice 30 km/h. Si te toca en el examen, consultá en tu centro emisor qué respuesta toman como válida.",
+      "fuentes_contradiccion": [
+        {
+          "title": "Cuestionario oficial de PBA",
+          "url": "https://www.gba.gob.ar/static/seguridadvial/docs/cuestionario.pdf",
+          "locator": "preguntas 96 y 134"
+        },
+        {
+          "title": "Ley 24.449, art. 51",
+          "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/818/texact.htm",
+          "locator": "art. 51, inc. e, punto 1"
+        }
+      ],
+      "fecha_consulta_contradiccion": "27/12/2026"
+    },
+    {
+      "id": "pba-019",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "velocidades",
+      "prompt": "¿En las intersecciones no controladas no se puede ir mas a?",
+      "options": [
+        {
+          "id": "pba-019-o1",
+          "text": "No se puede ir a más de 25 km/h."
+        },
+        {
+          "id": "pba-019-o2",
+          "text": "No se puede ir a más de 30 km/h."
+        },
+        {
+          "id": "pba-019-o3",
+          "text": "No se puede ir a más de 40 km/h"
+        }
+      ],
+      "correctOptionId": "pba-019-o2",
+      "explanation": "Pregunta de carácter eliminatorio. Coincide con la velocidad precautoria de 30 km/h en cruces no controlados.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 61 de 228 · 8) Preguntas para todas las clases: Autopistas"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": true,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-020",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales",
+      "prompt": "¿Cómo debe actuar el conductor ante la señal de “PARE”?:",
+      "options": [
+        {
+          "id": "pba-020-o1",
+          "text": "Debe detener por completo la marcha, reanudarla una vez que sea seguro."
+        },
+        {
+          "id": "pba-020-o2",
+          "text": "Debe aminorar la marcha y continuar sólo si es seguro."
+        },
+        {
+          "id": "pba-020-o3",
+          "text": "Debe detener la marcha sólo si cruzan peatones."
+        }
+      ],
+      "correctOptionId": "pba-020-o1",
+      "explanation": "Ante la señal de PARE hay que detener por completo la marcha y reanudarla solo cuando sea seguro.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 40 de 228 · 4) Preguntas para todas las Clases: varias"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-021",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales",
+      "prompt": "¿Que indica la luz roja del semáfaro?",
+      "options": [
+        {
+          "id": "pba-021-o1",
+          "text": "Que debe detenerse."
+        },
+        {
+          "id": "pba-021-o2",
+          "text": "Que puede avanzar sino circula otro vehículo transversalmente."
+        },
+        {
+          "id": "pba-021-o3",
+          "text": "Que puede avanzar sino cruzan peatones."
+        }
+      ],
+      "correctOptionId": "pba-021-o1",
+      "explanation": "Pregunta de carácter eliminatorio. La luz roja del semáforo obliga a detenerse.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 53 de 228 · 5)  Preguntas para todas las clases: Semáforo"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": true,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-022",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales",
+      "prompt": "¿Cómo debe comportarse con luz amarilla a su frente?:",
+      "options": [
+        {
+          "id": "pba-022-o1",
+          "text": "Avanzar, como si se tratara de luz verde."
+        },
+        {
+          "id": "pba-022-o2",
+          "text": "Avanzar sólo si estima que cruzará la encrucijada antes de encenderse la roja."
+        },
+        {
+          "id": "pba-022-o3",
+          "text": "Sólo si la derecha le otorga prioridad de paso."
+        }
+      ],
+      "correctOptionId": "pba-022-o2",
+      "explanation": "Con luz amarilla se debe avanzar solo si se estima que se cruzará la encrucijada antes de que se encienda la roja; si no, detenerse.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 52 de 228 · 5)  Preguntas para todas las clases: Semáforo"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-023",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales",
+      "prompt": "¿Cómo debe comportarse con luz roja intermitente a su frente?:",
+      "options": [
+        {
+          "id": "pba-023-o1",
+          "text": "Avanzar respetando prioridades."
+        },
+        {
+          "id": "pba-023-o2",
+          "text": "Detener la marcha y reiniciarla sólo si no existe riesgo."
+        },
+        {
+          "id": "pba-023-o3",
+          "text": "Avanzar observando que no exista riesgo"
+        }
+      ],
+      "correctOptionId": "pba-023-o2",
+      "explanation": "La luz roja intermitente indica cruce peligroso: hay que detener la marcha y reiniciarla solo si no existe riesgo.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 53 de 228 · 5)  Preguntas para todas las clases: Semáforo"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-024",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales",
+      "prompt": "Indique el orden correcto de prioridad normativa",
+      "options": [
+        {
+          "id": "pba-024-o1",
+          "text": "Ley vigente, Señales de tránsito, ordenanza."
+        },
+        {
+          "id": "pba-024-o2",
+          "text": "Agente de tránsito, señales de tránsito, ley vigente."
+        },
+        {
+          "id": "pba-024-o3",
+          "text": "Conductor, Señales de tránsito, Ordenanza."
+        }
+      ],
+      "correctOptionId": "pba-024-o2",
+      "explanation": "El orden de prelación normativa es: indicaciones de la autoridad (agente de tránsito), señalización y, luego, las normas legales.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 71 de 228 · SEÑALES DE TRANSITO"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-025",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales",
+      "prompt": "¿Que indica la cruz de San Andrés?",
+      "options": [
+        {
+          "id": "pba-025-o1",
+          "text": "Cruce de Caminos."
+        },
+        {
+          "id": "pba-025-o2",
+          "text": "Cruce de vías férreas."
+        },
+        {
+          "id": "pba-025-o3",
+          "text": "Cruce de Peatones."
+        }
+      ],
+      "correctOptionId": "pba-025-o2",
+      "explanation": "La cruz de San Andrés advierte la proximidad de un cruce con vías férreas.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 60 de 228 · 7) Preguntas para todas las clases. : Adelantamiento"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-026",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales",
+      "prompt": "La doble línea amarilla pintada en el centro de la calzada indica:",
+      "options": [
+        {
+          "id": "pba-026-o1",
+          "text": "prohibición de adelantarse en ambos sentidos."
+        },
+        {
+          "id": "pba-026-o2",
+          "text": "solo división de manos."
+        },
+        {
+          "id": "pba-026-o3",
+          "text": "Puente angosto."
+        }
+      ],
+      "correctOptionId": "pba-026-o1",
+      "explanation": "La doble línea amarilla en el centro de la calzada prohíbe el adelantamiento en ambos sentidos.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 56 de 228 · 5)  Preguntas para todas las clases: Semáforo"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-027",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales",
+      "prompt": "Senda peatonal: La “Senda peatonal” está destinada:",
+      "options": [
+        {
+          "id": "pba-027-o1",
+          "text": "A marcar la línea de frenado de los vehículos."
+        },
+        {
+          "id": "pba-027-o2",
+          "text": "Al cruce de peatones."
+        },
+        {
+          "id": "pba-027-o3",
+          "text": "Al cruce de peatones, ciclomotores y ciclistas."
+        }
+      ],
+      "correctOptionId": "pba-027-o2",
+      "explanation": "Pregunta de carácter eliminatorio. La senda peatonal está destinada al cruce de peatones.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 49 de 228 · 4) Preguntas para todas las Clases: varias"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": true,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-028",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales",
+      "prompt": "Las órdenes de los agentes de tránsito pueden modificar y aún contradecir la señalización, en casos de conflicto, conveniencia o emergencia",
+      "options": [
+        {
+          "id": "pba-028-o1",
+          "text": "Verdadero"
+        },
+        {
+          "id": "pba-028-o2",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "pba-028-o1",
+      "explanation": "Las órdenes de los agentes de tránsito prevalecen sobre la señalización y pueden modificarla en casos de conflicto, conveniencia o emergencia.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 56 de 228 · 5)  Preguntas para todas las clases: Semáforo"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-029",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "documentacion",
+      "prompt": "Comprobante de Seguro:",
+      "options": [
+        {
+          "id": "pba-029-o1",
+          "text": "Es optativo circular con el comprobante de seguro"
+        },
+        {
+          "id": "pba-029-o2",
+          "text": "Es obligatorio circular con el comprobante de seguro."
+        },
+        {
+          "id": "pba-029-o3",
+          "text": "Es obligatorio circular con el comprobante de seguro sólo en caso de conductores profesionales."
+        }
+      ],
+      "correctOptionId": "pba-029-o2",
+      "explanation": "Pregunta de carácter eliminatorio. Es obligatorio circular con el comprobante del seguro.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 39 de 228 · 4) Preguntas para todas las Clases: varias"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": true,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-030",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "documentacion",
+      "prompt": "La Verificación Técnica vehicular:",
+      "options": [
+        {
+          "id": "pba-030-o1",
+          "text": "Es obligatoria para todos los vehículos."
+        },
+        {
+          "id": "pba-030-o2",
+          "text": "Solamente para los destinados a transporte"
+        },
+        {
+          "id": "pba-030-o3",
+          "text": "Para todos los vehículos, excepto las motos, triciclos y cuatriciclos."
+        }
+      ],
+      "correctOptionId": "pba-030-o1",
+      "explanation": "La Verificación Técnica Vehicular es obligatoria para todos los vehículos.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 37 de 228 · 4) Preguntas para todas las Clases: varias"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-031",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "documentacion",
+      "prompt": "Vencido el plazo para hacer la VTV se está en infracción pero podemos seguir circulando.",
+      "options": [
+        {
+          "id": "pba-031-o1",
+          "text": "Verdadero"
+        },
+        {
+          "id": "pba-031-o2",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "pba-031-o2",
+      "explanation": "Pregunta de carácter eliminatorio. Vencido el plazo de la VTV no se puede seguir circulando.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 41 de 228 · 4) Preguntas para todas las Clases: varias"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": true,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-032",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "documentacion",
+      "prompt": "Marque la documentación obligatoria que debe portar el conductor de un vehículo",
+      "options": [
+        {
+          "id": "pba-032-o1",
+          "text": "Título de propiedad del vehículo, D.N.I, comprobante de verificación técnica."
+        },
+        {
+          "id": "pba-032-o2",
+          "text": "Carnet de manejar, botiquín de primeros auxilios, comprobante de patentes pagas."
+        },
+        {
+          "id": "pba-032-o3",
+          "text": "Póliza de seguro vigente, tarjeta verde, licencia de conducir habilitante, DNI, Grabado de autopartes y vtv."
+        }
+      ],
+      "correctOptionId": "pba-032-o3",
+      "explanation": "La documentación obligatoria incluye licencia habilitante, DNI, cédula de identificación del vehículo, comprobante de seguro vigente y VTV.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 25 de 228 · 2) Preguntas para todas las clases: Documentación"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-033",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "seguridad",
+      "prompt": "Menores de edad:",
+      "options": [
+        {
+          "id": "pba-033-o1",
+          "text": "Los menores de hasta DIEZ (10) años deben viajar sujetos al asiento trasero con el correaje correspondiente."
+        },
+        {
+          "id": "pba-033-o2",
+          "text": "Los menores de hasta OCHO (8) años deben viajar sujetos al asiento trasero con el correaje correspondiente."
+        },
+        {
+          "id": "pba-033-o3",
+          "text": "Los menores de hasta SEIS (6) años deben viajar sujetos al asiento trasero con el correaje correspondiente."
+        }
+      ],
+      "correctOptionId": "pba-033-o1",
+      "explanation": "Pregunta de carácter eliminatorio. Los menores de hasta 10 años deben viajar en el asiento trasero con el sistema de retención correspondiente.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 39 de 228 · 4) Preguntas para todas las Clases: varias"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": true,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-034",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "seguridad",
+      "prompt": "¿Cuando hay que usar el cinturon de seguridad?",
+      "options": [
+        {
+          "id": "pba-034-o1",
+          "text": "Hay que circular con el mismo abrochado en todos los casos."
+        },
+        {
+          "id": "pba-034-o2",
+          "text": "Sólo si se circula a gran velocidad."
+        },
+        {
+          "id": "pba-034-o3",
+          "text": "Solo en zonas rurales."
+        }
+      ],
+      "correctOptionId": "pba-034-o1",
+      "explanation": "El cinturón de seguridad debe usarse abrochado en todos los casos.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 57 de 228 · 5)  Preguntas para todas las clases: Semáforo"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-035",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "seguridad",
+      "prompt": "Quienes deben utilizar el cinturón de seguridad?",
+      "options": [
+        {
+          "id": "pba-035-o1",
+          "text": "El conductor."
+        },
+        {
+          "id": "pba-035-o2",
+          "text": "Aquellos que van en la parte delantera del vehículo."
+        },
+        {
+          "id": "pba-035-o3",
+          "text": "Todos los ocupantes."
+        }
+      ],
+      "correctOptionId": "pba-035-o3",
+      "explanation": "Todos los ocupantes del vehículo deben usar el cinturón de seguridad.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 58 de 228 · 5)  Preguntas para todas las clases: Semáforo"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-036",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "seguridad",
+      "prompt": "¿Está permitido conducir en la vía pública con auriculares puestos?",
+      "options": [
+        {
+          "id": "pba-036-o1",
+          "text": "Si, ya que no genera impedimento visual ni físico."
+        },
+        {
+          "id": "pba-036-o2",
+          "text": "No, está expresamente prohibido por la ley."
+        },
+        {
+          "id": "pba-036-o3",
+          "text": "Depende la edad del conductor."
+        }
+      ],
+      "correctOptionId": "pba-036-o2",
+      "explanation": "Está prohibido conducir con auriculares puestos.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 40 de 228 · 4) Preguntas para todas las Clases: varias"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-037",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "seguridad",
+      "prompt": "Qué sistemas de comunicación, operación manual continua pueden utilizarse durante la conducción?",
+      "options": [
+        {
+          "id": "pba-037-o1",
+          "text": "Todos, mientras no se circule en el ejido urbano"
+        },
+        {
+          "id": "pba-037-o2",
+          "text": "Sólo los del tipo “manos libres”."
+        },
+        {
+          "id": "pba-037-o3",
+          "text": "Ninguno."
+        }
+      ],
+      "correctOptionId": "pba-037-o2",
+      "explanation": "Durante la conducción solo pueden usarse sistemas de comunicación del tipo manos libres.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 55 de 228 · 5)  Preguntas para todas las clases: Semáforo"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-038",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "estacionamiento",
+      "prompt": "Estacionar en doble fila está permitido únicamente:",
+      "options": [
+        {
+          "id": "pba-038-o1",
+          "text": "En días de lluvia, frente a establecimientos escolares."
+        },
+        {
+          "id": "pba-038-o2",
+          "text": "En días de lluvia, frente a hospitales."
+        },
+        {
+          "id": "pba-038-o3",
+          "text": "No está permitido el estacionamiento en doble fila."
+        }
+      ],
+      "correctOptionId": "pba-038-o3",
+      "explanation": "Pregunta de carácter eliminatorio. El estacionamiento en doble fila no está permitido.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 65 de 228 · 9) Preguntas para todas las clases: Estacionamiento"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": true,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-039",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "estacionamiento",
+      "prompt": "¿Está permitido estacionar en el acceso de garajes en uso o cocheras?:",
+      "options": [
+        {
+          "id": "pba-039-o1",
+          "text": "Está permitido sólo en horario nocturno."
+        },
+        {
+          "id": "pba-039-o2",
+          "text": "No está permitido."
+        },
+        {
+          "id": "pba-039-o3",
+          "text": "Está permitido, si el estacionamiento es temporario y el garage no cuenta con cartel de prohibición."
+        }
+      ],
+      "correctOptionId": "pba-039-o2",
+      "explanation": "No está permitido estacionar frente al acceso de garajes en uso o cocheras.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 65 de 228 · 9) Preguntas para todas las clases: Estacionamiento"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-040",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "estacionamiento",
+      "prompt": "Estacionamiento en zona urbana ¿de que lado debe realizarse?",
+      "options": [
+        {
+          "id": "pba-040-o1",
+          "text": "Siempre debe realizarse a la derecha de la vía, paralelo a la acera"
+        },
+        {
+          "id": "pba-040-o2",
+          "text": "Puede realizarse en ambos lados"
+        },
+        {
+          "id": "pba-040-o3",
+          "text": "Siempre debe realizarse a la derecha de la vía, paralelo a la acera, salvo señalización en contrario."
+        },
+        {
+          "id": "pba-040-o4",
+          "text": "Siempre debe realizarse a la izquierda de la vía."
+        }
+      ],
+      "correctOptionId": "pba-040-o3",
+      "explanation": "En zona urbana se estaciona a la derecha, paralelo a la acera, salvo señalización en contrario.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 64 de 228 · 9) Preguntas para todas las clases: Estacionamiento"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-041",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "circulacion",
+      "prompt": "Queda prohibido circular marcha atrás, excepto para estacionar, egresar de un garage o de una calle sin salida.",
+      "options": [
+        {
+          "id": "pba-041-o1",
+          "text": "Verdadero"
+        },
+        {
+          "id": "pba-041-o2",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "pba-041-o1",
+      "explanation": "Está prohibido circular marcha atrás, salvo para estacionar, egresar de un garaje o de una calle sin salida.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 46 de 228 · 4) Preguntas para todas las Clases: varias"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-042",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "luces",
+      "prompt": "En una ruta nacional ¿que juego de luces es obligatorio llevar?",
+      "options": [
+        {
+          "id": "pba-042-o1",
+          "text": "Luces altas."
+        },
+        {
+          "id": "pba-042-o2",
+          "text": "Luces bajas."
+        },
+        {
+          "id": "pba-042-o3",
+          "text": "Luces de posicion"
+        }
+      ],
+      "correctOptionId": "pba-042-o2",
+      "explanation": "Pregunta de carácter eliminatorio. En ruta es obligatorio circular con las luces bajas encendidas.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 66 de 228 · 10) Preguntas para todas las clases: Luces"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": true,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-043",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "luces",
+      "prompt": "El uso de luces bajas o alcance medio es obligatorio en zona rural, ruta, carretera autopista o semiautopista:",
+      "options": [
+        {
+          "id": "pba-043-o1",
+          "text": "Desde el crepúsculo hasta el alba."
+        },
+        {
+          "id": "pba-043-o2",
+          "text": "Durante las 24 horas del día sin importar las condiciones climáticas."
+        },
+        {
+          "id": "pba-043-o3",
+          "text": "Durante las 24 horas del día sólo si la visibilidad es escasa."
+        }
+      ],
+      "correctOptionId": "pba-043-o2",
+      "explanation": "En zona rural, ruta, autopista o semiautopista las luces bajas son obligatorias las 24 horas.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 67 de 228 · 10) Preguntas para todas las clases: Luces"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-044",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "luces",
+      "prompt": "El uso de luces durante la noche es optativo",
+      "options": [
+        {
+          "id": "pba-044-o1",
+          "text": "Verdadero"
+        },
+        {
+          "id": "pba-044-o2",
+          "text": "Falso"
+        }
+      ],
+      "correctOptionId": "pba-044-o2",
+      "explanation": "El uso de luces durante la noche no es optativo.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 56 de 228 · 5)  Preguntas para todas las clases: Semáforo"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-045",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "adelantamiento",
+      "prompt": "¿Se puede realizar una maniobra de adelantamiento al atravesar un túnel o puente en la ruta?",
+      "options": [
+        {
+          "id": "pba-045-o1",
+          "text": "Si."
+        },
+        {
+          "id": "pba-045-o2",
+          "text": "No."
+        },
+        {
+          "id": "pba-045-o3",
+          "text": "Depende de las circunstancias."
+        }
+      ],
+      "correctOptionId": "pba-045-o2",
+      "explanation": "No se puede adelantar al atravesar un túnel o puente.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 59 de 228 · 7) Preguntas para todas las clases. : Adelantamiento"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-046",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "adelantamiento",
+      "prompt": "¿Está permitido adelantarse en proximidades de puentes, curvas o cimas?:",
+      "options": [
+        {
+          "id": "pba-046-o1",
+          "text": "Únicamente en caminos no pavimentados."
+        },
+        {
+          "id": "pba-046-o2",
+          "text": "Nunca debe adelantarse en esos sitios."
+        },
+        {
+          "id": "pba-046-o3",
+          "text": "Puede adelantarse si tiene visibilidad suficiente."
+        }
+      ],
+      "correctOptionId": "pba-046-o2",
+      "explanation": "Nunca se debe adelantar en proximidades de puentes, curvas o cimas.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 60 de 228 · 7) Preguntas para todas las clases. : Adelantamiento"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-047",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "siniestros",
+      "prompt": "En caso de siniestro, el orden de actuación recomendado es…",
+      "options": [
+        {
+          "id": "pba-047-o1",
+          "text": "Alertar - Socorrer - Proteger."
+        },
+        {
+          "id": "pba-047-o2",
+          "text": "Proteger - Alertar - Socorrer."
+        },
+        {
+          "id": "pba-047-o3",
+          "text": "Socorrer - Proteger - Alertar."
+        }
+      ],
+      "correctOptionId": "pba-047-o2",
+      "explanation": "Ante un siniestro el orden recomendado es Proteger, Alertar, Socorrer (PAS).",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 21 de 228 · 1) Preguntas para todas las clases: Seguridad"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-048",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "siniestros",
+      "prompt": "En caso de participar de un siniestro vial, ¿de cuánto tiempo se dispone para dar aviso sobre el hecho a la compañía aseguradora del vehículo?",
+      "options": [
+        {
+          "id": "pba-048-o1",
+          "text": "24 horas."
+        },
+        {
+          "id": "pba-048-o2",
+          "text": "48 horas."
+        },
+        {
+          "id": "pba-048-o3",
+          "text": "72 horas."
+        }
+      ],
+      "correctOptionId": "pba-048-o3",
+      "explanation": "Según la batería oficial, el aviso a la aseguradora debe darse dentro de las 72 horas.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 20 de 228 · 1) Preguntas para todas las clases: Seguridad"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-049",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "seguridad_vial",
+      "prompt": "¿A qué factor se deben la mayoría de los siniestros viales?",
+      "options": [
+        {
+          "id": "pba-049-o1",
+          "text": "Al humano."
+        },
+        {
+          "id": "pba-049-o2",
+          "text": "Al vehicular."
+        },
+        {
+          "id": "pba-049-o3",
+          "text": "Al ambiental."
+        }
+      ],
+      "correctOptionId": "pba-049-o1",
+      "explanation": "La mayoría de los siniestros viales se deben al factor humano.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 2 de 228 · Preguntas para todas las clases: actores en la via publica"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-050",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "seguridad_vial",
+      "prompt": "¿Cuál de las siguientes opciones representa a los usuarios de la vía, ordenados de más a menos vulnerable?",
+      "options": [
+        {
+          "id": "pba-050-o1",
+          "text": "Camión - Colectivo - Moto - Ciclista - Peatón - Taxi/Automóvil."
+        },
+        {
+          "id": "pba-050-o2",
+          "text": "Peatón - Ciclista - Moto - Colectivo - Taxi/Automóvil - Camión."
+        },
+        {
+          "id": "pba-050-o3",
+          "text": "Peatón - Ciclista - Colectivo - Moto - Taxi/Automóvil - Camión."
+        }
+      ],
+      "correctOptionId": "pba-050-o2",
+      "explanation": "De más a menos vulnerable: peatón, ciclista, moto, colectivo, taxi/automóvil, camión.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 5 de 228 · Preguntas para todas las clases: actores en la via publica"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-051",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "alcohol",
+      "prompt": "¿cuál es el nivel máximo de alcoholemia admitido para un conductor profesional?",
+      "options": [
+        {
+          "id": "pba-051-o1",
+          "text": "0,5 gramos de alcohol por litro de sangre."
+        },
+        {
+          "id": "pba-051-o2",
+          "text": "0,0 gramos de alcohol por litro de sangre."
+        },
+        {
+          "id": "pba-051-o3",
+          "text": "0,2 gramos de alcohol por litro de sangre."
+        }
+      ],
+      "correctOptionId": "pba-051-o2",
+      "explanation": "Para conductores profesionales la tolerancia es 0,0 g/l. Desde la Ley 15.402 (2023) la tolerancia es 0 para todos los conductores en PBA (art. 28 ter de la Ley 13.927).",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 29 de 228 · 3) Preguntas para todas las clases: intoxicación y"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-052",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "motos",
+      "prompt": "El uso de casco para circular en moto es:",
+      "options": [
+        {
+          "id": "pba-052-o1",
+          "text": "Optativo para el conductor y acompañante."
+        },
+        {
+          "id": "pba-052-o2",
+          "text": "Obligatorio solo para el conductor y optativo para el acompañante."
+        },
+        {
+          "id": "pba-052-o3",
+          "text": "Obligatorio para el conductor y acompañante."
+        }
+      ],
+      "correctOptionId": "pba-052-o3",
+      "explanation": "El casco es obligatorio para el conductor y el acompañante de moto.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 184 de 228 · 3) Preguntas para la clase de motos:"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-053",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "motos",
+      "prompt": "Un ciclomotor es:",
+      "options": [
+        {
+          "id": "pba-053-o1",
+          "text": "Motocicleta hasta 50cm cúbicos, que no puede exceder los 50km/h de velocidad."
+        },
+        {
+          "id": "pba-053-o2",
+          "text": "Motocicleta hasta 80cm cúbicos, que no puede exceder los 50km/h de velocidad."
+        },
+        {
+          "id": "pba-053-o3",
+          "text": "Motocicleta hasta 125cm cúbicos, que no puede exceder los 50km/h de velocidad."
+        }
+      ],
+      "correctOptionId": "pba-053-o1",
+      "explanation": "Un ciclomotor es una motocicleta de hasta 50 cm³ que no puede superar los 50 km/h.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 188 de 228 · 3) Preguntas para la clase de motos:"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-054",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "normativa_provincial",
+      "prompt": "Que ley rige en la provincia de Buenos Aires?",
+      "options": [
+        {
+          "id": "pba-054-o1",
+          "text": "Ley 24.449."
+        },
+        {
+          "id": "pba-054-o2",
+          "text": "Ley 13.927"
+        },
+        {
+          "id": "pba-054-o3",
+          "text": "Ninguna es correcta."
+        }
+      ],
+      "correctOptionId": "pba-054-o2",
+      "explanation": "En la Provincia de Buenos Aires rige la Ley 13.927 (Código de Tránsito provincial), que adhiere a las Leyes nacionales 24.449 y 26.363.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-cuestionario-if2019",
+          "locator": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289-GDEBA-DPPYSVMGGP), aprobado por Disposición DPPYSV 46/19, pág. 191 de 228 · 3) Preguntas para la clase de motos:"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "oficial",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-055",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "alcohol",
+      "prompt": "En la Provincia de Buenos Aires, ¿cuál es el límite de alcohol en sangre permitido para conducir un automóvil particular?",
+      "options": [
+        {
+          "id": "pba-055-o1",
+          "text": "0,5 g/l"
+        },
+        {
+          "id": "pba-055-o2",
+          "text": "0,2 g/l"
+        },
+        {
+          "id": "pba-055-o3",
+          "text": "0,0 g/l (alcohol cero)"
+        },
+        {
+          "id": "pba-055-o4",
+          "text": "0,8 g/l"
+        }
+      ],
+      "correctOptionId": "pba-055-o3",
+      "explanation": "La Ley 15.402 (publicada el 05/01/2023) incorporó el art. 28 ter a la Ley 13.927: queda prohibido conducir cualquier vehículo con motor con una alcoholemia superior a 0 mg/l de sangre.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-ley-13927",
+          "locator": "Ley 13.927, texto actualizado, art. 28 ter (incorporado por Ley 15.402)"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "elaborada",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-056",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "alcohol",
+      "prompt": "¿Qué ley provincial estableció el alcohol cero al volante en la Provincia de Buenos Aires?",
+      "options": [
+        {
+          "id": "pba-056-o1",
+          "text": "Ley 15.002"
+        },
+        {
+          "id": "pba-056-o2",
+          "text": "Ley 15.402"
+        },
+        {
+          "id": "pba-056-o3",
+          "text": "Ley 13.927"
+        },
+        {
+          "id": "pba-056-o4",
+          "text": "Ley 14.246"
+        }
+      ],
+      "correctOptionId": "pba-056-o2",
+      "explanation": "La Ley 15.402, promulgada y publicada el 05/01/2023, modificó la Ley 13.927 e incorporó el título \"Alcohol 0\". La Ley 15.002, en cambio, reguló la circulación de cuatriciclos y triciclos motorizados.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-ley-15402",
+          "locator": "Ley 15.402, ficha normativa (promulgación y publicación 05/01/2023)"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "elaborada",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-057",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "tramite_pba",
+      "prompt": "Según la Ley 13.927, ¿quién tiene a su cargo, en forma delegada, el otorgamiento de la licencia de conducir en la Provincia de Buenos Aires?",
+      "options": [
+        {
+          "id": "pba-057-o1",
+          "text": "La Agencia Nacional de Seguridad Vial"
+        },
+        {
+          "id": "pba-057-o2",
+          "text": "La Municipalidad que corresponda al domicilio real del interesado"
+        },
+        {
+          "id": "pba-057-o3",
+          "text": "La Policía de Seguridad Vial"
+        },
+        {
+          "id": "pba-057-o4",
+          "text": "El Registro Nacional de las Personas"
+        }
+      ],
+      "correctOptionId": "pba-057-o2",
+      "explanation": "El art. 8 de la Ley 13.927 dispone que la licencia la emite la Provincia, pero su otorgamiento, en forma delegada, está a cargo de la Municipalidad correspondiente al domicilio real del interesado, previo informe de antecedentes provincial (DPPYSV) y nacional.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-ley-13927",
+          "locator": "Ley 13.927, art. 8 (texto según Ley 15.002)"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "elaborada",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-058",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "tramite_pba",
+      "prompt": "¿Qué certificados de antecedentes de tránsito hay que tramitar antes de gestionar la licencia en la Provincia de Buenos Aires?",
+      "options": [
+        {
+          "id": "pba-058-o1",
+          "text": "Solo el CENAT"
+        },
+        {
+          "id": "pba-058-o2",
+          "text": "El CEPAT (provincial) y el CENAT (nacional)"
+        },
+        {
+          "id": "pba-058-o3",
+          "text": "Solo el CEPAT"
+        },
+        {
+          "id": "pba-058-o4",
+          "text": "Ninguno, los gestiona el municipio"
+        }
+      ],
+      "correctOptionId": "pba-058-o2",
+      "explanation": "La página oficial de licencias indica que en PBA se tramitan dos certificados: el CEPAT (Certificado Provincial de Antecedentes de Tránsito) y el CENAT (Certificado Nacional de Antecedentes de Tránsito). Las boletas se generan en el sistema Licencias BA.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-licencias-oficial",
+          "locator": "Licencias de conducir | PBA, \"Pasos para realizar el trámite\", paso 2"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "elaborada",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-059",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "examen",
+      "prompt": "¿Cuántas preguntas tiene, como mínimo, el examen teórico de la licencia en la Provincia de Buenos Aires y cuántas de ellas son eliminatorias?",
+      "options": [
+        {
+          "id": "pba-059-o1",
+          "text": "30 preguntas, sin eliminatorias"
+        },
+        {
+          "id": "pba-059-o2",
+          "text": "Al menos 40 preguntas, de las cuales 5 son eliminatorias"
+        },
+        {
+          "id": "pba-059-o3",
+          "text": "40 preguntas, de las cuales 10 son eliminatorias"
+        },
+        {
+          "id": "pba-059-o4",
+          "text": "20 preguntas, de las cuales 5 son eliminatorias"
+        }
+      ],
+      "correctOptionId": "pba-059-o2",
+      "explanation": "El Manual para la Emisión y Tramitación de Licencias (Disposición 46/19), paso 7, establece una batería de al menos 40 preguntas, con 5 preguntas de contenido básico y fundamental de carácter eliminatorio, cuyo desconocimiento implica la no aprobación.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-manual-tramitacion",
+          "locator": "Manual para la Emisión y Tramitación de Licencias de Conducir, Paso 7, punto b) Modalidad, pág. 11"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "elaborada",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-060",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "examen",
+      "prompt": "¿Cuál es el porcentaje mínimo para aprobar el examen teórico en la Provincia de Buenos Aires?",
+      "options": [
+        {
+          "id": "pba-060-o1",
+          "text": "60%"
+        },
+        {
+          "id": "pba-060-o2",
+          "text": "70%"
+        },
+        {
+          "id": "pba-060-o3",
+          "text": "75%"
+        },
+        {
+          "id": "pba-060-o4",
+          "text": "90%"
+        }
+      ],
+      "correctOptionId": "pba-060-o3",
+      "explanation": "Se requiere una calificación igual o superior al 75% y, además, haber contestado correctamente las preguntas eliminatorias.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-licencias-oficial",
+          "locator": "Licencias de conducir | PBA, \"C) Examen Teórico\""
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "elaborada",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-061",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "examen",
+      "prompt": "¿Cuál es la duración máxima del examen teórico en la Provincia de Buenos Aires?",
+      "options": [
+        {
+          "id": "pba-061-o1",
+          "text": "30 minutos"
+        },
+        {
+          "id": "pba-061-o2",
+          "text": "1 hora"
+        },
+        {
+          "id": "pba-061-o3",
+          "text": "2 horas"
+        },
+        {
+          "id": "pba-061-o4",
+          "text": "Sin límite"
+        }
+      ],
+      "correctOptionId": "pba-061-o3",
+      "explanation": "La duración máxima es de 2 horas; cumplido el plazo, se evalúan las preguntas efectivamente contestadas.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-licencias-oficial",
+          "locator": "Licencias de conducir | PBA, \"C) Examen Teórico\""
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "elaborada",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-062",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "examen",
+      "prompt": "Si desaprobás el examen teórico en la Provincia de Buenos Aires, ¿cuánto tiempo debe pasar como mínimo para volver a rendirlo?",
+      "options": [
+        {
+          "id": "pba-062-o1",
+          "text": "7 días"
+        },
+        {
+          "id": "pba-062-o2",
+          "text": "15 días"
+        },
+        {
+          "id": "pba-062-o3",
+          "text": "30 días corridos"
+        },
+        {
+          "id": "pba-062-o4",
+          "text": "90 días"
+        }
+      ],
+      "correctOptionId": "pba-062-o3",
+      "explanation": "La norma provincial otorga 3 oportunidades por año, con al menos 30 días corridos entre un examen y otro. El Decreto 532/09, art. 10, también impide volver a rendir antes de los 30 días.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-licencias-oficial",
+          "locator": "Licencias de conducir | PBA, \"C) Examen Teórico\""
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "elaborada",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-063",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "examen",
+      "prompt": "¿Durante cuánto tiempo es válido el examen teórico aprobado para continuar el trámite de la licencia en la Provincia de Buenos Aires?",
+      "options": [
+        {
+          "id": "pba-063-o1",
+          "text": "7 días corridos"
+        },
+        {
+          "id": "pba-063-o2",
+          "text": "30 días corridos"
+        },
+        {
+          "id": "pba-063-o3",
+          "text": "90 días corridos"
+        },
+        {
+          "id": "pba-063-o4",
+          "text": "1 año"
+        }
+      ],
+      "correctOptionId": "pba-063-o2",
+      "explanation": "El Manual para la Emisión y Tramitación establece que el examen teórico aprobado vale 30 días corridos para seguir con las instancias siguientes del trámite.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-manual-tramitacion",
+          "locator": "Manual para la Emisión y Tramitación de Licencias de Conducir, Paso 7, punto e) Validez, pág. 12"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "elaborada",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-064",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "tramite_pba",
+      "prompt": "¿Cuál es la carga horaria mínima del curso presencial de Educación Vial obligatorio para principiantes en la Provincia de Buenos Aires?",
+      "options": [
+        {
+          "id": "pba-064-o1",
+          "text": "2 horas"
+        },
+        {
+          "id": "pba-064-o2",
+          "text": "5 horas"
+        },
+        {
+          "id": "pba-064-o3",
+          "text": "10 horas"
+        },
+        {
+          "id": "pba-064-o4",
+          "text": "20 horas"
+        }
+      ],
+      "correctOptionId": "pba-064-o2",
+      "explanation": "El curso presencial tiene una carga mínima de 5 horas, a desarrollarse dentro de una semana; se controla la asistencia y se entrega constancia. Según el manual de tramitación, la constancia vale 1 año.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-licencias-oficial",
+          "locator": "Licencias de conducir | PBA, \"A) Curso de Educación Vial\""
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "elaborada",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-065",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "licencia",
+      "prompt": "Durante los primeros seis meses, ¿por dónde no puede circular quien obtuvo la licencia por primera vez en la Provincia de Buenos Aires?",
+      "options": [
+        {
+          "id": "pba-065-o1",
+          "text": "Por calles urbanas"
+        },
+        {
+          "id": "pba-065-o2",
+          "text": "Por rutas, autopistas ni semiautopistas"
+        },
+        {
+          "id": "pba-065-o3",
+          "text": "Por avenidas"
+        },
+        {
+          "id": "pba-065-o4",
+          "text": "Por zonas escolares"
+        }
+      ],
+      "correctOptionId": "pba-065-o2",
+      "explanation": "El Decreto 532/09, art. 14 (texto según Decreto 1350/18), establece que la licencia de principiante no habilita durante esos seis meses a conducir en rutas, autopistas ni semiautopistas, y obliga a llevar dos carteles \"PRINCIPIANTE\" de 30 x 15 cm.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-decreto-532-09",
+          "locator": "Decreto 532/09, texto actualizado, Anexo, art. 14"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "elaborada",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-066",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "prioridades",
+      "prompt": "Según la Ley 13.927 (art. 28 quáter, incorporado por Ley 15.657), ¿quién debe ceder el paso cuando un vehículo circula por una calle de tierra y otro por una vía pavimentada?",
+      "options": [
+        {
+          "id": "pba-066-o1",
+          "text": "El que circula por la vía pavimentada"
+        },
+        {
+          "id": "pba-066-o2",
+          "text": "El que circula por la calle de tierra"
+        },
+        {
+          "id": "pba-066-o3",
+          "text": "El de menor porte"
+        },
+        {
+          "id": "pba-066-o4",
+          "text": "El que llega segundo"
+        }
+      ],
+      "correctOptionId": "pba-066-o2",
+      "explanation": "El art. 28 quáter, inc. g, establece que el conductor que circula por una calle de tierra debe ceder el paso a los vehículos que circulan por una vía pavimentada. La Ley 15.657 fue sancionada el 06/10/2026.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-ley-15657",
+          "locator": "Ley 15.657, art. 1 (incorpora art. 28 quáter, inc. g, a la Ley 13.927)"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "elaborada",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-067",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "prioridades",
+      "prompt": "Según la Ley 13.927 (art. 28 quáter), al llegar a una vía de mayor jerarquía (autopista, semiautopista, ruta, carretera o avenida), ¿qué debe hacer el conductor antes de ingresar o cruzarla?",
+      "options": [
+        {
+          "id": "pba-067-o1",
+          "text": "Ceder el paso solo si viene un vehículo por la derecha"
+        },
+        {
+          "id": "pba-067-o2",
+          "text": "Siempre detenerse"
+        },
+        {
+          "id": "pba-067-o3",
+          "text": "Tocar bocina y avanzar"
+        },
+        {
+          "id": "pba-067-o4",
+          "text": "Mantener la velocidad"
+        }
+      ],
+      "correctOptionId": "pba-067-o2",
+      "explanation": "El inc. d del art. 28 quáter dispone que, ante una vía de mayor jerarquía, se pierde la prioridad y \"antes de ingresar o cruzarla se debe siempre detener\".",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-ley-15657",
+          "locator": "Ley 15.657, art. 1 (art. 28 quáter, inc. d)"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "elaborada",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-068",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "licencia",
+      "prompt": "¿Qué clases de licencia pueden ser jurisdiccionales o interjurisdiccionales en la Provincia de Buenos Aires, según el esquema de licencia profesional posterior al Decreto nacional 196/25?",
+      "options": [
+        {
+          "id": "pba-068-o1",
+          "text": "C1, D1, D2, D3, D4 y E2"
+        },
+        {
+          "id": "pba-068-o2",
+          "text": "C2, C3 y E1"
+        },
+        {
+          "id": "pba-068-o3",
+          "text": "A1 y B1"
+        },
+        {
+          "id": "pba-068-o4",
+          "text": "Todas las clases"
+        }
+      ],
+      "correctOptionId": "pba-068-o1",
+      "explanation": "La página oficial indica que C1, D1, D2, D3, D4 y E2 pueden ser jurisdiccionales o interjurisdiccionales, mientras que C2, C3 y E1 son exclusivamente interjurisdiccionales. Las jurisdiccionales solo habilitan a trabajar dentro de la provincia.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-licencias-oficial",
+          "locator": "Licencias de conducir | PBA, \"Licencia profesional interjurisdiccional\""
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "elaborada",
+      "verificado": true,
+      "contradiccion_fuente": false
+    },
+    {
+      "id": "pba-069",
+      "jurisdictionId": "ar-pba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "licencia",
+      "prompt": "Para acceder a una licencia profesional (clases C, D o E) en la Provincia de Buenos Aires, ¿qué edad mínima y qué antigüedad se requieren?",
+      "options": [
+        {
+          "id": "pba-069-o1",
+          "text": "18 años, sin antigüedad"
+        },
+        {
+          "id": "pba-069-o2",
+          "text": "21 años y al menos un año con clase B"
+        },
+        {
+          "id": "pba-069-o3",
+          "text": "21 años y dos años con clase B"
+        },
+        {
+          "id": "pba-069-o4",
+          "text": "25 años y un año con clase B"
+        }
+      ],
+      "correctOptionId": "pba-069-o2",
+      "explanation": "La página oficial exige ser mayor de 21 años y poseer licencia clase B desde al menos un año antes, además de aprobar el examen práctico y tener conocimientos teóricos de la especialidad.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "pba-licencias-oficial",
+          "locator": "Licencias de conducir | PBA, \"Si querés acceder a una Licencia Profesional...\""
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "eliminatoria": false,
+      "origen": "elaborada",
+      "verificado": true,
+      "contradiccion_fuente": false
+    }
+  ]
+}

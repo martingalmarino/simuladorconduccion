@@ -71,7 +71,8 @@
             "enum": [
               "ar-caba",
               "ar-x-cordoba-capital",
-              "ar-santa-fe"
+              "ar-santa-fe",
+              "ar-pba"
             ]
           },
           "licenseClasses": {
@@ -126,6 +127,57 @@
           },
           "eliminatoria": {
             "type": "boolean"
+          },
+          "origen": {
+            "enum": [
+              "oficial",
+              "elaborada"
+            ]
+          },
+          "verificado": {
+            "type": "boolean"
+          },
+          "contradiccion_fuente": {
+            "type": "boolean"
+          },
+          "nota_contradiccion": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "fuentes_contradiccion": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "title",
+                "url"
+              ],
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "url": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "locator": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "fecha_consulta_contradiccion": {
+            "type": [
+              "string",
+              "null"
+            ]
           },
           "correctOptionId": {
             "type": "string",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "description": "Perfiles de simulacro derivados de data/formatos-examen.json (investigación normativa 2026-12-27). Solo se muestran umbral/tiempo/cantidad oficiales cuando verified=true y el campo no es null, salvo timeEstimated/distributionEstimated (Santa Fe). Mapeo: nacional→ar-nacional (página argentina), caba→ar-caba, santa-fe→ar-santa-fe. Córdoba Capital está fuera de este sitio (guiadelconductor.ar). PBA documentada pero enabled=false.",
+  "description": "Perfiles de simulacro derivados de data/formatos-examen.json (investigación normativa 2026-12-27). Solo se muestran umbral/tiempo/cantidad oficiales cuando verified=true y el campo no es null, salvo timeEstimated/distributionEstimated (Santa Fe). Mapeo: nacional→ar-nacional (página argentina), caba→ar-caba, santa-fe→ar-santa-fe, buenos-aires→ar-pba. Córdoba Capital está fuera de este sitio (guiadelconductor.ar).",
   "sourceFile": "formatos-examen.json",
   "practiceDefaults": {
     "questionCount": 20,
@@ -253,27 +253,40 @@
     },
     {
       "id": "ar-pba-b1",
-      "jurisdictionId": null,
+      "jurisdictionId": "ar-pba",
       "researchJurisdictionId": "buenos-aires",
       "licenseClass": "B1",
-      "enabled": false,
+      "enabled": true,
       "verified": true,
       "questionCount": 40,
       "timeLimitSeconds": 7200,
       "passMark": 30,
       "passPercent": 75,
       "passMarkType": "min_correct",
-      "passMarkText": "75 % (30/40) y, además, las 5 preguntas eliminatorias correctas.",
+      "passMarkText": "Promedio igual o superior al 75 % (30/40) y, además, haber contestado correctamente las 5 preguntas de carácter eliminatorio.",
       "eliminatorias": {
         "existen": true,
         "cantidad": 5,
-        "detalle": "El examen oficial exige 5 eliminatorias correctas. Nuestros bancos no marcan eliminatorias: no se puede simular esa regla; no afirmar equivalencia completa."
+        "detalle": "Las 5 eliminatorias de este simulacro son una aproximación no oficial: se sortean al azar entre 10 preguntas de este banco que la batería oficial (IF-2019-33101289, Disp. DPPYSV 46/19) marca como de carácter eliminatorio (la batería marca 46 en total). El Manual de Emisión y Tramitación (Paso 7) fija 5 eliminatorias por examen; cada municipio arma sus modelos y los renueva mensualmente, y no se publica la lista de cada modelo. Este sitio es práctica, no el examen oficial."
       },
       "claimsFullOfficialEquivalence": false,
       "sources": [
         {
           "title": "PBA — Licencias de conducir (examen teórico)",
           "url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+          "locator": "40 preguntas; máximo 2 horas; 75 % y eliminatorias correctas",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "title": "Manual para la Emisión y Tramitación (IF-2019-33102019) — Paso 7",
+          "url": "https://www.gba.gob.ar/static/seguridadvial/docs/manual_tramitacion.pdf",
+          "locator": "5 preguntas eliminatorias; modelos mensuales por municipio",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "title": "Cuestionario de Preguntas y Respuestas (IF-2019-33101289)",
+          "url": "https://www.gba.gob.ar/static/seguridadvial/docs/cuestionario.pdf",
+          "locator": "46 preguntas marcadas como de carácter eliminatorio",
           "accessedAt": "2026-12-27"
         },
         {
@@ -283,7 +296,7 @@
         }
       ],
       "verifiedAt": "2026-12-27",
-      "notes": "Sin banco en el sitio. Al habilitar: mostrar umbral 30/40 con nota explícita sobre las 5 eliminatorias.",
+      "notes": "Simulacro PBA: 40 preguntas, 120 min, 30/40 + 5 eliminatorias del pool explícito de 10. pba-018 queda fuera del sorteo por contradicción de fuente.",
       "expectedOptionCount": null,
       "eliminatoriaRule": "all_must_be_correct",
       "composition": {
@@ -292,14 +305,35 @@
         "blocks": [
           {
             "id": "pba",
-            "label": "Batería PBA",
-            "sourceRef": "research:buenos-aires",
+            "label": "Banco PBA (sitio)",
+            "sourceRef": "buenos-aires-b1",
             "count": 40,
             "filter": null
           }
         ],
         "eliminatoryQuota": 5,
-        "notes": "Cupo de 5 eliminatorias del formato oficial; flags vienen de eliminatoria_en_bateria en el banco research. Sin página/banco de producción aún."
+        "eliminatoryPool": [
+          "pba-002",
+          "pba-007",
+          "pba-019",
+          "pba-021",
+          "pba-027",
+          "pba-029",
+          "pba-031",
+          "pba-033",
+          "pba-038",
+          "pba-042"
+        ],
+        "excludedFromEliminatoryPool": [
+          {
+            "id": "pba-018",
+            "motivo": "Respuesta marcada por la batería (10 km/h) contradice la batería (pregunta 134 / pba-019, 30 km/h) y la Ley 24.449, art. 51 inc. e) punto 1. verificado=false; contradiccion_fuente=true."
+          }
+        ],
+        "excludeFromSimulacro": [
+          "pba-018"
+        ],
+        "notes": "Pool explícito de 10 eliminatorias oficiales del banco; 5 por intento. Ninguna elaborada. pba-018 fuera del simulacro hasta revisión."
       }
     }
   ]

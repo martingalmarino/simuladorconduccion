@@ -23,6 +23,7 @@ export interface ResearchQuestion {
   origen?: string;
   eliminatoria_en_bateria?: boolean | null;
   verificado?: boolean;
+  contradiccion_fuente?: boolean | null;
 }
 
 export interface ResearchBankFile {
@@ -90,6 +91,8 @@ export function adaptResearchQuestion(raw: ResearchQuestion): AdaptedResearchQue
     meta: {
       alcance: raw.alcance ?? null,
       origen: raw.origen ?? null,
+      contradiccion_fuente: raw.contradiccion_fuente === true,
+      verificado: raw.verificado ?? null,
     },
     prompt: raw.pregunta,
     options,

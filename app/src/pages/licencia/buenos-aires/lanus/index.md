@@ -125,7 +125,7 @@ Para la primera licencia se rinden los exámenes **clínico, visual, psicotécni
 | Duración máxima | 2 horas |
 | Reintentos | 3 oportunidades por año, con al menos 30 días corridos entre exámenes; si desaprobás 3 veces, no podés volver a solicitar la licencia hasta dentro de un año |
 
-**Para practicar:** hacé el test de conducir de la Provincia de Buenos Aires (próximamente). Para el examen con tiempo, está el simulacro cronometrado de la Provincia de Buenos Aires (próximamente). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
+**Para practicar:** hacé el [test de conducir de la Provincia de Buenos Aires](/test-de-conducir/buenos-aires/). Para el examen con tiempo, está el [simulacro cronometrado de la Provincia de Buenos Aires](/simulacro/buenos-aires/). Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
 
 ## La prueba de manejo
 

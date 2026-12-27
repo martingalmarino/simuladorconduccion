@@ -1,9 +1,9 @@
 ---
 import Layout from '../../components/Layout.astro';
-import { SITE, responsibleName } from '../../config/site';
+import { SITE, hasOwnerName, responsibleName } from '../../config/site';
 
 const owner = responsibleName();
-const showOwner = !SITE.ownerName.startsWith('TODO');
+const showOwner = hasOwnerName();
 const title = 'Acerca de Práctica Vial';
 const description =
   'Práctica Vial es un sitio independiente para preparar el examen teórico de la licencia de conducir en Argentina.';

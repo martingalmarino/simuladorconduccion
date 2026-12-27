@@ -179,6 +179,19 @@ export interface UpcomingTest {
   status: UpcomingTestStatus;
 }
 
+/** Banco temático (p. ej. señales): no aparece en el launcher de jurisdicciones. */
+export interface TopicBankConfig {
+  bankId: string;
+  slug: string;
+  label: string;
+  jurisdictionId: JurisdictionId;
+  geographicScope: string;
+  licenseClasses: LicenseClass[];
+  notice?: string;
+  expectedQuestionCount?: number;
+  practiceModes?: PracticeModeConfig[];
+}
+
 export interface SiteConfig {
   siteName: string;
   locale: string;
@@ -191,6 +204,8 @@ export interface SiteConfig {
   };
   practiceModes: PracticeModeConfig[];
   jurisdictions: JurisdictionConfig[];
+  /** Bancos de práctica por tema (señales, etc.), fuera del launcher jurisdiccional. */
+  topicBanks?: TopicBankConfig[];
   plannedClasses: string[];
   upcomingTests: UpcomingTest[];
   /** Bancos que ya no se publican en este sitio (p. ej. Córdoba → guiadelconductor.ar). */

@@ -59,6 +59,16 @@ export interface QuizAppProps {
   simulacroConfig?: ResolvedSimulacroConfig | null;
   /** Si true, salta el setup e inicia al montar. */
   autostart?: boolean;
+  /** Embebido en una landing: el setup usa h2 para no duplicar el H1 de la página. */
+  embedded?: boolean;
+  /** Etiqueta del filtro opcional (p. ej. Familia en el test de señales). */
+  topicFilterLabel?: string;
+  /** CTA de resultados: estudiar. Null oculta el botón. */
+  resultsStudyHref?: string | null;
+  /** CTA de resultados: simulacro. False lo oculta. */
+  showSimulacroLink?: boolean;
+  /** CTA de resultados: seguir con el tema filtrado. */
+  showTopicContinueLink?: boolean;
 }
 
 type Phase = 'setup' | 'active' | 'results';
@@ -139,7 +149,16 @@ export default function QuizApp(props: QuizAppProps) {
     initialTopic = null,
     simulacroConfig = null,
     autostart = false,
+    embedded = false,
+    topicFilterLabel = 'Tema (opcional)',
+    resultsStudyHref,
+    showSimulacroLink = true,
+    showTopicContinueLink = true,
   } = props;
+  const studyHref =
+    resultsStudyHref === undefined
+      ? `/test-de-conducir/${jurisdiction.slug}/`
+      : resultsStudyHref;
 
   const [questions, setQuestions] = useState<PreparedQuestion[] | null>(null);
   const [compositionSources, setCompositionSources] = useState<
@@ -716,10 +735,16 @@ export default function QuizApp(props: QuizAppProps) {
 
       {phase === 'setup' && (
         <section className="card quiz-setup" aria-labelledby={headingId}>
-          <h1 id={headingId} style={{ maxWidth: 'none', fontSize: '1.6rem' }}>
-            Configurá tu práctica
-          </h1>
-          <IndependenceNote />
+          {embedded ? (
+            <h2 id={headingId} style={{ maxWidth: 'none', fontSize: '1.6rem' }}>
+              Configurá tu práctica
+            </h2>
+          ) : (
+            <h1 id={headingId} style={{ maxWidth: 'none', fontSize: '1.6rem' }}>
+              Configurá tu práctica
+            </h1>
+          )}
+          {!embedded && <IndependenceNote />}
           <p className="muted">{notice}</p>
           {questionsError && <p className="storage-note">{questionsError}</p>}
           <p className="muted" role="status">
@@ -753,7 +778,7 @@ export default function QuizApp(props: QuizAppProps) {
 
           {mode !== 'simulacro' && (
             <>
-              <label id="topic-label">Tema (opcional)</label>
+              <label id="topic-label">{topicFilterLabel}</label>
               <div className="count-grid" role="group" aria-labelledby="topic-label">
                 <button
                   type="button"
@@ -761,7 +786,9 @@ export default function QuizApp(props: QuizAppProps) {
                   aria-pressed={topic == null}
                   onClick={() => setTopic(null)}
                 >
-                  Todos los temas
+                  {topicFilterLabel.toLowerCase().includes('familia')
+                    ? 'Todas las familias'
+                    : 'Todos los temas'}
                 </button>
                 {topicOptions.map((item) => (
                   <button
@@ -859,9 +886,11 @@ export default function QuizApp(props: QuizAppProps) {
                   ? 'Empezar simulacro'
                   : 'Empezar a practicar'}
             </button>
-            <a className="btn btn--secondary" href={`/test-de-conducir/${jurisdiction.slug}/`}>
-              Estudiar las preguntas
-            </a>
+            {studyHref ? (
+              <a className="btn btn--secondary" href={studyHref}>
+                {embedded ? 'Volver a la guía de señales' : 'Estudiar las preguntas'}
+              </a>
+            ) : null}
             {errorQueueCount > 0 && (
               <a className="btn btn--secondary" href="/repaso/">
                 Repasar mis errores ({errorQueueCount})
@@ -1030,6 +1059,8 @@ export default function QuizApp(props: QuizAppProps) {
                 width={current.image.width}
                 height={current.image.height}
                 decoding="async"
+                loading={session.currentIndex === 0 ? 'eager' : 'lazy'}
+                fetchPriority={session.currentIndex === 0 ? 'high' : 'auto'}
               />
             </figure>
           )}
@@ -1403,7 +1434,7 @@ export default function QuizApp(props: QuizAppProps) {
                 Repasar mis errores ({errorQueueCount})
               </a>
             )}
-            {session.topicFilter && (
+            {showTopicContinueLink && session.topicFilter && (
               <a
                 className="btn btn--secondary"
                 href={`/practicar/${jurisdiction.slug}/tema/${topicSlug(session.topicFilter)}/`}
@@ -1411,12 +1442,16 @@ export default function QuizApp(props: QuizAppProps) {
                 Seguir con este tema
               </a>
             )}
-            <a className="btn btn--secondary" href={`/test-de-conducir/${jurisdiction.slug}/`}>
-              Estudiar las preguntas
-            </a>
-            <a className="btn btn--ghost" href={`/simulacro/${jurisdiction.slug}/`}>
-              Ir al simulacro
-            </a>
+            {studyHref ? (
+              <a className="btn btn--secondary" href={studyHref}>
+                {embedded ? 'Volver a la guía de señales' : 'Estudiar las preguntas'}
+              </a>
+            ) : null}
+            {showSimulacroLink ? (
+              <a className="btn btn--ghost" href={`/simulacro/${jurisdiction.slug}/`}>
+                Ir al simulacro
+              </a>
+            ) : null}
           </div>
         </section>
       )}

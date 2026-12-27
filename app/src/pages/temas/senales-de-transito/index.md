@@ -19,12 +19,12 @@ faq:
   - pregunta: "¿De qué color son las señales de obra?"
     respuesta: "Las señales transitorias de prevención tienen fondo naranja reflectante, con símbolo o mensaje en negro y un borde negro fino. En general son rombos, aunque la T.1, la T.2, la T.3 y la T.9 son rectangulares según las figuras oficiales del Anexo L."
   - pregunta: "¿Dónde puedo hacer un test de señales de tránsito?"
-    respuesta: "Podés practicar con las preguntas explicadas del [test de conducir de Argentina](/test-de-conducir/argentina/), que incluyen semáforos y prioridades. El test específico de señales está en preparación."
+    respuesta: "Podés hacer el [test de señales de tránsito](/temas/senales-de-transito/test/) con 25 preguntas con imagen y respuestas explicadas. También podés practicar con el [test de conducir de Argentina](/test-de-conducir/argentina/), que incluye semáforos y prioridades."
 ---
 
 Las señales de tránsito argentinas siguen el Sistema de Señalización Vial Uniforme del Anexo L del Decreto 779/95, vigente en el texto que sustituyó el Decreto 196/2025. Se agrupan en reglamentarias o prescriptivas, preventivas, informativas, demarcación horizontal, luminosas (semáforos), transitorias y carteles preventivos especiales ferroviales. Cada grupo tiene su forma, sus colores y su función.
 
-Hacer el test de señales (próximamente) · [Practicar el test de Argentina](/test-de-conducir/argentina/)
+[Hacer el test de señales](/temas/senales-de-transito/test/) · [Practicar el test de Argentina](/test-de-conducir/argentina/)
 
 ## ¿Qué son las señales de tránsito y qué norma las regula?
 
@@ -135,7 +135,7 @@ Las señales prescriptivas o preventivas pueden llevar una leyenda aclaratoria e
 
 ## Señales que aparecen en el test de señales
 
-El test de señales de tránsito (próximamente) de Práctica Vial tiene 25 preguntas con imagen, y cada una muestra una señal distinta. Estas son las señales que aparecen, agrupadas por familia. No es un ranking oficial ni describe qué señales toma el examen oficial: es la selección de nuestro test de práctica, con el texto validado por Investigación Normativa.
+El [test de señales de tránsito](/temas/senales-de-transito/test/) de Práctica Vial tiene 25 preguntas con imagen, y cada una muestra una señal distinta. Estas son las señales que aparecen, agrupadas por familia. No es un ranking oficial ni describe qué señales toma el examen oficial: es la selección de nuestro test de práctica, con el texto validado por Investigación Normativa.
 
 | Familia | Señal | SVG (id) | Qué dice la norma |
 |---|---|---|---|
@@ -171,7 +171,7 @@ En el [test de conducir de Argentina](/test-de-conducir/argentina/) practicás p
 
 ## Practicá señales de tránsito
 
-- Test de señales de tránsito (próximamente): 25 preguntas con imagen sobre cada tipo de señal, con respuestas explicadas.
+- [Test de señales de tránsito](/temas/senales-de-transito/test/): 25 preguntas con imagen sobre cada tipo de señal, con respuestas explicadas.
 - [Test de conducir de Argentina](/test-de-conducir/argentina/): preguntas explicadas del marco nacional, con semáforos y prioridades.
 - [Práctica de Argentina](/practicar/argentina/): sesiones de 10, 20 o 50 preguntas del marco nacional.
 
@@ -203,7 +203,7 @@ Las señales transitorias de prevención tienen fondo naranja reflectante, con s
 
 ### ¿Dónde puedo hacer un test de señales de tránsito?
 
-Podés practicar con las preguntas explicadas del [test de conducir de Argentina](/test-de-conducir/argentina/), que incluyen semáforos y prioridades. El test específico de señales está en preparación.
+Podés hacer el [test de señales de tránsito](/temas/senales-de-transito/test/) con 25 preguntas con imagen y respuestas explicadas. También podés practicar con el [test de conducir de Argentina](/test-de-conducir/argentina/), que incluye semáforos y prioridades.
 
 ## Fuentes oficiales consultadas
 
@@ -221,7 +221,7 @@ Podés practicar con las preguntas explicadas del [test de conducir de Argentina
 - [Demarcación horizontal](/temas/senales-de-transito/demarcacion-horizontal/)
 - [Semáforos y señales luminosas](/temas/senales-de-transito/semaforos/)
 - [Señales transitorias](/temas/senales-de-transito/transitorias/)
-- Test de señales de tránsito (próximamente)
+- [Test de señales de tránsito](/temas/senales-de-transito/test/)
 - [Test de conducir de Argentina](/test-de-conducir/argentina/)
 
 <!--

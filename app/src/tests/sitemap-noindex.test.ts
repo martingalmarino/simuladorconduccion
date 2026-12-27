@@ -5,10 +5,11 @@ import { INDEXABLE_PATHS, LASTMOD_BY_PATH } from '../lib/sitemapPaths';
 
 describe('sitemap indexable paths', () => {
   it('tiene 51 URLs y no incluye simulacros (noindex)', () => {
-    expect(INDEXABLE_PATHS).toHaveLength(51);
+    expect(INDEXABLE_PATHS).toHaveLength(52);
     expect(INDEXABLE_PATHS).toContain('/temas/senales-de-transito/');
     expect(INDEXABLE_PATHS).toContain('/temas/senales-de-transito/reglamentarias/');
     expect(INDEXABLE_PATHS).toContain('/temas/senales-de-transito/preventivas/');
+    expect(INDEXABLE_PATHS).toContain('/temas/senales-de-transito/test/');
     expect(INDEXABLE_PATHS).not.toContain('/dev/senales/');
     expect(INDEXABLE_PATHS).toContain('/test-de-conducir/buenos-aires/');
     expect(INDEXABLE_PATHS).toContain('/licencia/mendoza/');

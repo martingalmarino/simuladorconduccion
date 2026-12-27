@@ -414,7 +414,7 @@ Mirá las órdenes en la guía de [señales reglamentarias](/temas/senales-de-tr
 
 ## Practicá lo que aprendiste
 
-- Test de señales de tránsito (próximamente): preguntas con imagen sobre cada tipo de señal.
+- [Test de señales de tránsito](/temas/senales-de-transito/test/): preguntas con imagen sobre cada tipo de señal.
 - [Test de conducir de Argentina](/test-de-conducir/argentina/): 50 preguntas explicadas del marco nacional.
 - [Práctica de Argentina](/practicar/argentina/): sesiones interactivas de 10, 20 o 50 preguntas.
 - [Test teórico de moto, categoría A](/test-de-conducir/categoria-a/).

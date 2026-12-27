@@ -243,5 +243,41 @@
   "launchReview": {
     "humanContentReviewComplete": false,
     "note": "Cada respuesta se contrastó con la norma o guía citada. El material se sigue ampliando y revisando."
-  }
+  },
+  "topicBanks": [
+    {
+      "bankId": "senales-b1",
+      "slug": "senales",
+      "label": "Señales de tránsito",
+      "jurisdictionId": "ar-nacional",
+      "geographicScope": "Marco nacional · Señales Anexo L",
+      "licenseClasses": [
+        "B1"
+      ],
+      "notice": "Práctica independiente de señales de tránsito. No es un examen oficial ni describe su formato.",
+      "practiceModes": [
+        {
+          "id": "learn",
+          "label": "Aprender",
+          "questionCounts": [
+            10,
+            25
+          ],
+          "feedback": "immediate",
+          "timeLimitSeconds": null
+        },
+        {
+          "id": "practice",
+          "label": "Práctica",
+          "questionCounts": [
+            10,
+            25
+          ],
+          "feedback": "at-end",
+          "timeLimitSeconds": null
+        }
+      ],
+      "expectedQuestionCount": 25
+    }
+  ]
 }

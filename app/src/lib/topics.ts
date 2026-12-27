@@ -35,6 +35,12 @@ const TOPIC_LABELS: Record<string, string> = {
   tramite_pba: 'Trámite en PBA',
   motos: 'Motos',
   normativa_provincial: 'Normativa provincial',
+  'senales-reglamentarias': 'Reglamentarias',
+  'senales-preventivas': 'Preventivas',
+  'senales-informativas': 'Informativas',
+  'senales-horizontal': 'Demarcación horizontal',
+  'senales-semaforos': 'Semáforos',
+  'senales-transitorias': 'Transitorias',
 };
 
 export function origenLabel(origen: string | null | undefined): string | null {

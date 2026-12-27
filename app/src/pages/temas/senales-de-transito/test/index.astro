@@ -1,0 +1,319 @@
+---
+import Layout from '../../../../components/Layout.astro';
+import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
+import IndependenceNote from '../../../../components/IndependenceNote.astro';
+import QuizApp from '../../../../components/quiz/QuizApp';
+import {
+  getContentVersion,
+  getPracticeModesForTopicBank,
+  topicBankAsJurisdiction,
+} from '../../../../lib/content';
+import { faqAnswerPlainText } from '../../../../lib/topicGuides';
+
+const pathname = '/temas/senales-de-transito/test/';
+const title = 'Test de señales de tránsito: 25 preguntas con imagen';
+const description =
+  'Test de señales de tránsito: 25 preguntas con imagen de reglamentarias, preventivas, informativas, demarcación, semáforos y transitorias, con explicación.';
+const h1 = 'Test de señales de tránsito: practicá con 25 preguntas con imagen';
+const dateModified = '2026-12-27';
+
+const faq = [
+  {
+    pregunta: '¿Cuántas preguntas tiene el test de señales de tránsito?',
+    respuesta:
+      'Tiene 25 preguntas con imagen: 6 de señales reglamentarias, 5 de preventivas, 3 de informativas, 4 de demarcación horizontal, 4 de semáforos y 3 de señales transitorias.',
+  },
+  {
+    pregunta: '¿Cómo se usa el test?',
+    respuesta:
+      'Mirá la imagen de cada pregunta y elegí una de las tres opciones. Después de responder, ves si acertaste y una explicación basada en el Anexo L vigente. Al terminar las 25 preguntas, ves tu resultado.',
+  },
+  {
+    pregunta: '¿El test tiene tiempo o nota mínima para aprobar?',
+    respuesta:
+      'No. El test no tiene límite de tiempo ni un umbral para aprobar. Es una práctica para repasar las señales a tu ritmo.',
+  },
+  {
+    pregunta: '¿Es el examen oficial?',
+    respuesta:
+      'No. Es una práctica independiente de Práctica Vial. No es el examen oficial, no reproduce su formato y no indica qué señales toma.',
+  },
+  {
+    pregunta: '¿Dónde puedo repasar las señales antes de hacer el test?',
+    respuesta:
+      'Podés empezar por la guía de [señales de tránsito argentinas](/temas/senales-de-transito/) y seguir con las guías de cada grupo: [reglamentarias](/temas/senales-de-transito/reglamentarias/), [preventivas](/temas/senales-de-transito/preventivas/), [informativas](/temas/senales-de-transito/informativas/), [demarcación horizontal](/temas/senales-de-transito/demarcacion-horizontal/), [semáforos](/temas/senales-de-transito/semaforos/) y [señales transitorias](/temas/senales-de-transito/transitorias/).',
+  },
+  {
+    pregunta: '¿Puedo seguir practicando después del test de señales?',
+    respuesta:
+      'Sí. Podés hacer el [test de conducir de Argentina](/test-de-conducir/argentina/), con 50 preguntas explicadas del marco nacional, o practicar con [sesiones interactivas](/practicar/argentina/) de 10, 20 o 50 preguntas.',
+  },
+];
+
+const origin = 'https://www.practicavial.com.ar';
+const pageUrl = `${origin}${pathname}`;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': `${pageUrl}#webpage`,
+      url: pageUrl,
+      name: title,
+      description,
+      inLanguage: 'es-AR',
+      dateModified,
+      isPartOf: {
+        '@type': 'WebSite',
+        '@id': `${origin}/#website`,
+        name: 'Práctica Vial',
+        url: `${origin}/`,
+      },
+      breadcrumb: { '@id': `${pageUrl}#breadcrumb` },
+      mainEntity: { '@id': `${pageUrl}#faq` },
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': `${pageUrl}#faq`,
+      mainEntity: faq.map((item) => ({
+        '@type': 'Question',
+        name: item.pregunta,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: faqAnswerPlainText(item.respuesta),
+        },
+      })),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${pageUrl}#breadcrumb`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${origin}/` },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Señales de tránsito',
+          item: `${origin}/temas/senales-de-transito/`,
+        },
+        { '@type': 'ListItem', position: 3, name: 'Test', item: pageUrl },
+      ],
+    },
+  ],
+};
+
+const jurisdiction = topicBankAsJurisdiction('senales');
+const practiceModes = getPracticeModesForTopicBank('senales');
+const contentVersion = getContentVersion();
+const questionsUrl = '/data/practice/senales.json';
+const notice =
+  jurisdiction.notice ??
+  'Práctica independiente de señales de tránsito. No es un examen oficial ni describe su formato.';
+---
+
+<Layout
+  title={title}
+  description={description}
+  pathname={pathname}
+  exactTitle={true}
+  jsonLd={jsonLd}
+>
+  <article class="license-guide">
+    <Breadcrumbs
+      items={[
+        { label: 'Inicio', href: '/' },
+        { label: 'Señales de tránsito', href: '/temas/senales-de-transito/' },
+        { label: 'Test' },
+      ]}
+    />
+
+    <header class="license-guide__header">
+      <p class="kicker">Test de señales</p>
+      <h1>{h1}</h1>
+      <IndependenceNote />
+      <p class="lede">
+        Poné a prueba lo que sabés de las señales de tránsito argentinas con preguntas que muestran
+        la imagen de cada señal. Las respuestas y explicaciones se basan en el Anexo L vigente del
+        Decreto 779/95. Es una práctica independiente: no es el examen oficial.
+      </p>
+      <p class="muted license-guide__updated">Actualizado: 27/12/2026</p>
+    </header>
+
+    <p>
+      <strong>
+        El test de señales de tránsito es una práctica con 25 preguntas con imagen sobre señales
+        reglamentarias, preventivas, informativas, demarcación horizontal, semáforos y señales
+        transitorias. En cada pregunta elegís una opción y ves la corrección con su explicación. Al
+        final, ves tu resultado. No tiene tiempo ni nota mínima para aprobar.
+      </strong>
+    </p>
+
+    <section class="section" aria-labelledby="hacer-el-test">
+      <h2 id="hacer-el-test">Hacé el test</h2>
+      <QuizApp
+        client:idle
+        jurisdiction={jurisdiction}
+        questionsUrl={questionsUrl}
+        practiceModes={practiceModes}
+        contentVersion={contentVersion}
+        notice={notice}
+        initialMode="learn"
+        embedded={true}
+        topicFilterLabel="Familia (opcional)"
+        resultsStudyHref="/temas/senales-de-transito/"
+        showSimulacroLink={false}
+        showTopicContinueLink={false}
+        simulacroConfig={null}
+      />
+    </section>
+
+    <section class="section" aria-labelledby="como-funciona">
+      <h2 id="como-funciona">Cómo funciona</h2>
+      <ol>
+        <li>
+          <strong>Mirá la imagen.</strong> Cada pregunta muestra una señal, una marca en la calzada
+          o un semáforo.
+        </li>
+        <li><strong>Elegí una opción.</strong> Cada pregunta tiene tres opciones.</li>
+        <li>
+          <strong>Revisá la corrección.</strong> Después de responder, ves si acertaste y la
+          explicación, con la referencia a la norma.
+        </li>
+        <li>
+          <strong>Mirá tu resultado.</strong> Al terminar las 25 preguntas, ves cuántas respondiste
+          bien.
+        </li>
+      </ol>
+      <p>No hay límite de tiempo ni un puntaje mínimo para aprobar: es una práctica para repasar.</p>
+    </section>
+
+    <section class="section" aria-labelledby="que-senales">
+      <h2 id="que-senales">Qué señales aparecen en el test</h2>
+      <p>Las 25 preguntas se reparten así:</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Grupo</th>
+              <th>Preguntas</th>
+              <th>Guía para repasar</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Señales reglamentarias</td>
+              <td>6</td>
+              <td>
+                <a href="/temas/senales-de-transito/reglamentarias/">Señales reglamentarias</a>
+              </td>
+            </tr>
+            <tr>
+              <td>Señales preventivas</td>
+              <td>5</td>
+              <td>
+                <a href="/temas/senales-de-transito/preventivas/">Señales preventivas</a>
+              </td>
+            </tr>
+            <tr>
+              <td>Señales informativas</td>
+              <td>3</td>
+              <td>
+                <a href="/temas/senales-de-transito/informativas/">Señales informativas</a>
+              </td>
+            </tr>
+            <tr>
+              <td>Demarcación horizontal</td>
+              <td>4</td>
+              <td>
+                <a href="/temas/senales-de-transito/demarcacion-horizontal/"
+                  >Demarcación horizontal</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td>Semáforos y señales luminosas</td>
+              <td>4</td>
+              <td>
+                <a href="/temas/senales-de-transito/semaforos/"
+                  >Semáforos y señales luminosas</a
+                >
+              </td>
+            </tr>
+            <tr>
+              <td>Señales transitorias</td>
+              <td>3</td>
+              <td>
+                <a href="/temas/senales-de-transito/transitorias/">Señales transitorias</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Esta selección sirve para practicar. No indica qué señales toma el examen oficial.</p>
+      <p>
+        Para ver todos los grupos juntos, volvé a la guía de{' '}
+        <a href="/temas/senales-de-transito/">señales de tránsito argentinas</a>.
+      </p>
+    </section>
+
+    <section class="section" aria-labelledby="segui-practicando">
+      <h2 id="segui-practicando">Seguí practicando</h2>
+      <ul>
+        <li>
+          <a href="/test-de-conducir/argentina/">Test de conducir de Argentina</a>: 50 preguntas
+          explicadas del marco nacional.
+        </li>
+        <li>
+          <a href="/practicar/argentina/">Práctica de Argentina</a>: sesiones interactivas de 10, 20
+          o 50 preguntas.
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" aria-labelledby="faq">
+      <h2 id="faq">Preguntas frecuentes</h2>
+      <div class="faq">
+        {
+          faq.map((item, index) => (
+            <details open={index === 0}>
+              <summary>{item.pregunta}</summary>
+              <p set:html={item.respuesta.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>')} />
+            </details>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="fuentes">
+      <h2 id="fuentes">Fuentes oficiales consultadas</h2>
+      <ul class="source-list">
+        <li>
+          <a
+            href="https://servicios.infoleg.gob.ar/infolegInternet/anexos/30000-34999/30389/texactdto779-1995-anexoL.htm"
+            rel="noopener noreferrer"
+            target="_blank"
+            >Decreto 779/95, Anexo L: Sistema de Señalización Vial Uniforme (texto actualizado)</a
+          >. Consultado el 27/12/2026.
+        </li>
+        <li>
+          <a
+            href="https://www.argentina.gob.ar/normativa/nacional/norma-818/actualizacion"
+            rel="noopener noreferrer"
+            target="_blank">Ley 24.449 de Tránsito, texto actualizado</a
+          >, art. 44. Consultado el 27/12/2026.
+        </li>
+        <li>
+          <a
+            href="https://www.argentina.gob.ar/sites/default/files/2022/02/ansv_licencias_manual_senaletica_2.pdf"
+            rel="noopener noreferrer"
+            target="_blank"
+            >ANSV: Anexo L, Sistema de Señalización Vial Uniforme (catálogo gráfico)</a
+          >. Consultado el 27/12/2026. Fuente: Agencia Nacional de Seguridad Vial (ANSV), licencia CC
+          BY 4.0.
+        </li>
+        <li>
+          <a href="/fuentes-y-metodologia/">Metodología de Práctica Vial</a>
+        </li>
+      </ul>
+    </section>
+  </article>
+</Layout>

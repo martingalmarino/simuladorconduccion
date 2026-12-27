@@ -99,6 +99,15 @@ def diamond_orange() -> str:
     return diamond(ORANGE, BLACK, 8)
 
 
+def tri_max(inner: str = "") -> str:
+    """Máximo peligro (Anexo L pts. 13.a.2 y 14): triángulo equilátero blanco, orla roja, base abajo."""
+    return (
+        f'<polygon points="320,34 516,338 124,338" fill="{WHITE}" stroke="{RED}" '
+        f'stroke-width="22" stroke-linejoin="round"/>'
+        + inner
+    )
+
+
 def text(x, y, content, size=42, fill=BLACK, weight="bold", anchor="middle") -> str:
     return (
         f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-family="Arial,sans-serif" '
@@ -675,12 +684,15 @@ def pic_curve_arrow(kind: str, fill: str = BLACK) -> str:
             f'<polygon points="252,118 292,124 268,158" fill="{fill}"/>'
         )
     if kind == "closed":
-        # Catálogo P.4: el asta entra desde abajo a la derecha, quiebra a la
-        # izquierda y la punta señala arriba a la derecha.
+        # Catálogo P.4 (máximo peligro): quiebre a la izquierda; el tramo
+        # inferior apunta a la izquierda y la punta superior a la derecha-arriba.
         return (
-            f'<path d="M372 258 L286 214 L352 162" fill="none" stroke="{fill}" '
-            f'stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter"/>'
-            f'<polygon points="378,138 332,154 360,184" fill="{fill}"/>'
+            f'<path d="M378 258 L252 236" fill="none" stroke="{fill}" stroke-width="22" '
+            f'stroke-linecap="butt"/>'
+            f'<polygon points="214,230 258,212 262,260" fill="{fill}"/>'
+            f'<path d="M256 238 L338 162" fill="none" stroke="{fill}" stroke-width="22" '
+            f'stroke-linecap="butt"/>'
+            f'<polygon points="362,142 318,156 348,196" fill="{fill}"/>'
         )
     if kind == "counter":
         return (
@@ -898,10 +910,10 @@ def pic_cross_rail() -> str:
 
 
 def _zebra_row(y: float, h: float, x0: float, x1: float, n: int = 6) -> str:
-    """Franjas de senda en perspectiva, dentro del rombo."""
+    """Franjas de senda en perspectiva, recortadas al ancho útil del triángulo."""
     gap = (x1 - x0) / n
     bar = gap * 0.52
-    skew = 3.0
+    skew = 4.0
     parts = []
     for i in range(n):
         left = x0 + i * gap
@@ -914,27 +926,27 @@ def _zebra_row(y: float, h: float, x0: float, x1: float, n: int = 6) -> str:
 
 
 def pic_ped_crosswalk() -> str:
-    """P.5: peatón entero sobre la senda, sin recortar la orla del rombo."""
-    # El rombo se estrecha hacia abajo: la última franja queda en y≈268.
+    """P.5: peatón entero sobre la senda, sin pisar la orla roja del triángulo."""
+    # Base interior del triángulo ≈ y=327; las franjas quedan por encima.
     stripes = (
-        _zebra_row(228, 10, 268, 384, 5)
-        + _zebra_row(242, 11, 256, 396, 5)
-        + _zebra_row(257, 11, 246, 406, 5)
+        _zebra_row(268, 12, 248, 400)
+        + _zebra_row(284, 13, 236, 412)
+        + _zebra_row(301, 14, 224, 424)
     )
-    person = person_walk_filled(318, 214, 1.22, BLACK)
+    person = person_walk_filled(318, 252, 1.38, BLACK)
     return stripes + person
 
 
 def pic_bang() -> str:
     return (
-        f'<rect x="308" y="108" width="24" height="108" rx="8" fill="{BLACK}"/>'
-        f'<circle cx="320" cy="246" r="14" fill="{BLACK}"/>'
+        f'<rect x="308" y="148" width="24" height="92" rx="8" fill="{BLACK}"/>'
+        f'<circle cx="320" cy="268" r="14" fill="{BLACK}"/>'
     )
 
 
-def pic_locomotive_diamond() -> str:
-    """Locomotora centrada dentro del rombo de P.1 / P.1-1."""
-    return f'<g transform="translate(22,42) scale(0.86)">{pic_locomotive()}</g>'
+def pic_locomotive_triangle() -> str:
+    """Locomotora centrada dentro del triángulo de máximo peligro (P.1 / P.1-1)."""
+    return f'<g transform="translate(8,48) scale(0.88) translate(22,6)">{pic_locomotive()}</g>'
 
 
 def pic_digger() -> str:
@@ -1118,33 +1130,47 @@ def add(sid: str, title: str, inner: str) -> None:
 
 
 def build() -> None:
-    # Hub
+    # Hub: siete grupos etiquetados, sin solapes (incluye ferroviarias con P.1 triangular).
     add(
         "senales-resumen-grupos",
         "Lámina resumen con una señal de cada grupo",
-        # mini PARE
-        f'<polygon points="78,78 128,78 152,102 152,152 128,176 78,176 54,152 54,102" fill="{RED}"/>'
-        + text(103, 136, "PARE", 16, WHITE)
-        # mini diamond
-        + f'<polygon points="250,70 292,118 250,166 208,118" fill="{YELLOW}" stroke="{BLACK}" stroke-width="4"/>'
-        + f'<path d="M250 96 V140" stroke="{BLACK}" stroke-width="6"/>'
-        + f'<circle cx="250" cy="148" r="4" fill="{BLACK}"/>'
-        # mini blue info
-        + f'<rect x="330" y="78" width="80" height="90" rx="6" fill="{BLUE}"/>'
-        + f'<rect x="362" y="96" width="16" height="54" fill="{WHITE}"/>'
-        + f'<rect x="350" y="88" width="40" height="12" fill="{RED}"/>'
-        # mini asphalt
-        + f'<rect x="448" y="78" width="120" height="90" rx="8" fill="{ASPHALT}"/>'
-        + f'<path d="M508 86 V160" stroke="{YLINE}" stroke-width="5"/>'
-        # mini light
-        + f'<rect x="118" y="220" width="50" height="120" rx="8" fill="{YELLOW}" stroke="{BLACK}" stroke-width="3"/>'
-        + f'<circle cx="143" cy="246" r="12" fill="{RED}"/>'
-        + f'<circle cx="143" cy="280" r="12" fill="{YELLOW}"/>'
-        + f'<circle cx="143" cy="314" r="12" fill="#1f9d4a"/>'
-        # mini orange
-        + f'<polygon points="320,214 372,266 320,318 268,266" fill="{ORANGE}" stroke="{BLACK}" stroke-width="4"/>'
-        + pic_digger().replace("translate(318,214)", "translate(320,278)").replace("scale", "scale")
-        + text(320, 368, "Reglamentarias · Preventivas · Informativas · Horizontal · Semáforos · Transitorias", 14, BLACK, "normal"),
+        # Fila 1 — cuatro grupos
+        # Reglamentarias (PARE)
+        f'<polygon points="56,42 104,42 126,64 126,112 104,134 56,134 34,112 34,64" fill="{RED}"/>'
+        + text(80, 98, "PARE", 14, WHITE)
+        + text(80, 158, "Reglamentarias", 12, BLACK, "normal")
+        # Preventivas (rombo amarillo genérico)
+        + f'<polygon points="214,40 254,84 214,128 174,84" fill="{YELLOW}" stroke="{BLACK}" stroke-width="4"/>'
+        + f'<path d="M214 62 V98" stroke="{BLACK}" stroke-width="6"/>'
+        + f'<circle cx="214" cy="108" r="4" fill="{BLACK}"/>'
+        + text(214, 158, "Preventivas", 12, BLACK, "normal")
+        # Informativas
+        + f'<rect x="300" y="42" width="72" height="82" rx="5" fill="{BLUE}"/>'
+        + f'<rect x="328" y="58" width="16" height="50" fill="{WHITE}"/>'
+        + f'<rect x="318" y="50" width="36" height="12" fill="{RED}"/>'
+        + text(336, 158, "Informativas", 12, BLACK, "normal")
+        # Horizontales
+        + f'<rect x="416" y="42" width="110" height="82" rx="6" fill="{ASPHALT}"/>'
+        + f'<path d="M471 50 V116" stroke="{YLINE}" stroke-width="5"/>'
+        + text(471, 158, "Horizontales", 12, BLACK, "normal")
+        # Fila 2 — tres grupos
+        # Semáforos (carcasa oscura para que se lean las tres luces)
+        + f'<rect x="118" y="196" width="44" height="108" rx="7" fill="{BLACK}"/>'
+        + f'<circle cx="140" cy="220" r="11" fill="{RED}"/>'
+        + f'<circle cx="140" cy="250" r="11" fill="{YELLOW}"/>'
+        + f'<circle cx="140" cy="280" r="11" fill="#1f9d4a"/>'
+        + text(140, 334, "Semáforos", 12, BLACK, "normal")
+        # Transitorias (rombo naranja + pala simplificada)
+        + f'<polygon points="280,196 324,240 280,284 236,240" fill="{ORANGE}" stroke="{BLACK}" stroke-width="4"/>'
+        + f'<circle cx="272" cy="228" r="7" fill="{BLACK}"/>'
+        + f'<rect x="266" y="234" width="14" height="22" rx="2" fill="{BLACK}"/>'
+        + f'<path d="M280 250 L298 268" stroke="{BLACK}" stroke-width="5" stroke-linecap="round"/>'
+        + f'<polygon points="294,264 308,272 300,280" fill="{BLACK}"/>'
+        + text(280, 334, "Transitorias", 12, BLACK, "normal")
+        # Ferroviarias (P.1 triangular de máximo peligro)
+        + f'<polygon points="460,188 510,278 410,278" fill="{WHITE}" stroke="{RED}" stroke-width="8" stroke-linejoin="round"/>'
+        + f'<g transform="translate(460,248) scale(0.22) translate(-320,-190)">{pic_locomotive()}</g>'
+        + text(460, 334, "Ferroviarias", 12, BLACK, "normal"),
     )
 
     # Regulatory prohibitions
@@ -1325,19 +1351,19 @@ def build() -> None:
         circ_white(pic_headlight()),
     )
 
-    # Anexo L: las preventivas de peligro son rombo amarillo con orla negra.
-    # P.2 (paneles), P.3 (cruz), P.31 (flecha) y P.34 (fin) conservan su forma propia.
+    # Máximo peligro (Anexo L, Decreto 196/2025, pts. 13.a.2 y 14):
+    # triángulo blanco con orla roja y símbolo negro. El resto de las
+    # preventivas es rombo amarillo; P.2, P.3, P.31 y P.34 conservan su forma.
     add(
         "p1-cruce-ferrovial",
         "Cruce ferrovial",
-        diamond() + pic_locomotive_diamond(),
+        tri_max(pic_locomotive_triangle()),
     )
     add(
         "p1-1-cruce-ferrovial-en-giro",
         "Cruce ferrovial en giro",
-        f'<g transform="translate(320,6) scale(0.84) translate(-320,-10)">'
-        + diamond()
-        + pic_locomotive_diamond()
+        f'<g transform="translate(320,8) scale(0.86) translate(-320,-8)">'
+        + tri_max(pic_locomotive_triangle())
         + "</g>"
         + f'<rect x="230" y="348" width="180" height="36" fill="{WHITE}" stroke="{BLACK}" stroke-width="3"/>'
         + text(300, 373, "EN GIRO", 16)
@@ -1375,11 +1401,11 @@ def build() -> None:
         f'<rect x="-18" y="-18" width="36" height="36" fill="{WHITE}"/>'
         f"</g>",
     )
-    add("p4-curva-cerrada", "Curva cerrada", diamond() + pic_curve_arrow("closed"))
-    add("p5-cruce-peatones", "Cruce de peatones", diamond() + pic_ped_crosswalk())
-    add("p6-atencion", "Atención", diamond() + pic_bang())
+    add("p4-curva-cerrada", "Curva cerrada", tri_max(pic_curve_arrow("closed")))
+    add("p5-cruce-peatones", "Cruce de peatones", tri_max(pic_ped_crosswalk()))
+    add("p6-atencion", "Atención", tri_max(pic_bang()))
 
-    # Yellow diamonds
+    # Yellow diamonds (preventivas generales)
     add("p7-curva", "Curva", diamond() + pic_curve_arrow("left"))
     add("p8-camino-sinuoso", "Camino sinuoso", diamond() + pic_curve_arrow("winding"))
     add("p9-pendiente-descendente", "Pendiente descendente", diamond() + pic_slope(True))

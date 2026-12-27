@@ -1121,7 +1121,7 @@
   {
     "id": "p1-1-cruce-ferrovial-en-giro",
     "src": "/images/questions/p1-1-cruce-ferrovial-en-giro.svg",
-    "alt": "Señal de tránsito: Cruce ferrovial en giro.",
+    "alt": "Señal de máximo peligro: triángulo blanco con orla roja y locomotora negra, con placa auxiliar EN GIRO.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -1132,17 +1132,17 @@
     "license": "CC-BY-4.0",
     "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
     "signFamily": "P",
-    "shape": "diamond",
+    "shape": "triangle",
     "colors": [
-      "yellow",
       "white",
+      "red",
       "black"
     ]
   },
   {
     "id": "p1-cruce-ferrovial",
     "src": "/images/questions/p1-cruce-ferrovial.svg",
-    "alt": "Señal de tránsito: Cruce ferrovial.",
+    "alt": "Señal de máximo peligro: triángulo blanco con orla roja y locomotora negra (cruce ferrovial).",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -1153,10 +1153,10 @@
     "license": "CC-BY-4.0",
     "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
     "signFamily": "P",
-    "shape": "diamond",
+    "shape": "triangle",
     "colors": [
-      "yellow",
       "white",
+      "red",
       "black"
     ]
   },
@@ -1956,7 +1956,7 @@
   {
     "id": "p4-curva-cerrada",
     "src": "/images/questions/p4-curva-cerrada.svg",
-    "alt": "Señal de tránsito: Curva cerrada.",
+    "alt": "Señal de máximo peligro: triángulo blanco con orla roja y flecha de curva cerrada negra.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -1967,16 +1967,17 @@
     "license": "CC-BY-4.0",
     "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
     "signFamily": "P",
-    "shape": "diamond",
+    "shape": "triangle",
     "colors": [
-      "yellow",
+      "white",
+      "red",
       "black"
     ]
   },
   {
     "id": "p5-cruce-peatones",
     "src": "/images/questions/p5-cruce-peatones.svg",
-    "alt": "Señal de tránsito: Cruce de peatones.",
+    "alt": "Señal de máximo peligro: triángulo blanco con orla roja y peatón negro sobre senda peatonal.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -1987,16 +1988,17 @@
     "license": "CC-BY-4.0",
     "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
     "signFamily": "P",
-    "shape": "diamond",
+    "shape": "triangle",
     "colors": [
-      "yellow",
+      "white",
+      "red",
       "black"
     ]
   },
   {
     "id": "p6-atencion",
     "src": "/images/questions/p6-atencion.svg",
-    "alt": "Señal de tránsito: Atención.",
+    "alt": "Señal de máximo peligro: triángulo blanco con orla roja y signo de exclamación negro.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -2007,9 +2009,10 @@
     "license": "CC-BY-4.0",
     "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
     "signFamily": "P",
-    "shape": "diamond",
+    "shape": "triangle",
     "colors": [
-      "yellow",
+      "white",
+      "red",
       "black"
     ]
   },
@@ -2874,7 +2877,7 @@
   {
     "id": "senales-resumen-grupos",
     "src": "/images/questions/senales-resumen-grupos.svg",
-    "alt": "Lámina resumen con una señal de cada grupo.",
+    "alt": "Lámina resumen con una señal de cada uno de los siete grupos, incluida la ferroviaria triangular.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",

@@ -47,8 +47,17 @@ COLOR_ALIASES = {
     'gray': {'#8b919c', '#7a8190', 'gray', 'grey'},
     'asphalt': {'#3f4654', '#2c313c', '#4b5563'},
 }
-# Preventivas que no son rombo: paneles, cruz, flecha. P.34 sigue siendo rombo (blanco).
+# Máximo peligro (Anexo L, Decreto 196/2025, pts. 13.a.2 y 14): triángulo blanco/rojo/negro.
+P_MAX_PELIGRO_IDS = (
+    'p1-cruce-ferrovial',
+    'p1-1-cruce-ferrovial-en-giro',
+    'p4-curva-cerrada',
+    'p5-cruce-peatones',
+    'p6-atencion',
+)
+# Preventivas que no son rombo: máximo peligro, paneles, cruz, flecha. P.34 sigue rombo (blanco).
 P_SHAPE_EXCEPTIONS = {
+    **{asset_id: 'triangle' for asset_id in P_MAX_PELIGRO_IDS},
     'p2-panel-aproximacion': 'rectangle',
     'p2-panel-obstaculo-rigido': 'rectangle',
     'p2-chevron-curva': 'rectangle',
@@ -248,7 +257,12 @@ def family_shape_errors(asset, svg_root):
             errors.append(
                 f'P family shape must be {expected}: {asset_id} declared {shape}'
             )
-        if asset_id not in P_SHAPE_EXCEPTIONS and asset_id != 'p34-fin-prevencion':
+        if asset_id in P_MAX_PELIGRO_IDS:
+            if not {'white', 'red', 'black'}.issubset(colors):
+                errors.append(
+                    f'P max-danger must declare white, red and black: {asset_id}'
+                )
+        elif asset_id not in P_SHAPE_EXCEPTIONS and asset_id != 'p34-fin-prevencion':
             if 'yellow' not in colors or 'black' not in colors:
                 errors.append(f'P diamond must declare yellow and black: {asset_id}')
     elif family == 'R':

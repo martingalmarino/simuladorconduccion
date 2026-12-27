@@ -4,8 +4,8 @@ import { describe, expect, it } from 'vitest';
 import { INDEXABLE_PATHS, LASTMOD_BY_PATH } from '../lib/sitemapPaths';
 
 describe('sitemap indexable paths', () => {
-  it('tiene 34 URLs (+5 ola 4) y no incluye simulacros (noindex)', () => {
-    expect(INDEXABLE_PATHS).toHaveLength(34);
+  it('tiene 44 URLs (+10 ola 4 bloques 2–3) y no incluye simulacros (noindex)', () => {
+    expect(INDEXABLE_PATHS).toHaveLength(44);
     expect(INDEXABLE_PATHS).toContain('/test-de-conducir/buenos-aires/');
     expect(INDEXABLE_PATHS).toContain('/licencia/mendoza/');
     expect(INDEXABLE_PATHS).toContain('/licencia/salta/');
@@ -17,6 +17,16 @@ describe('sitemap indexable paths', () => {
     expect(INDEXABLE_PATHS).toContain('/licencia/formosa/');
     expect(INDEXABLE_PATHS).toContain('/licencia/jujuy/');
     expect(INDEXABLE_PATHS).toContain('/licencia/santiago-del-estero/');
+    expect(INDEXABLE_PATHS).toContain('/licencia/entre-rios/');
+    expect(INDEXABLE_PATHS).toContain('/licencia/misiones/');
+    expect(INDEXABLE_PATHS).toContain('/licencia/la-pampa/');
+    expect(INDEXABLE_PATHS).toContain('/licencia/la-rioja/');
+    expect(INDEXABLE_PATHS).toContain('/licencia/san-juan/');
+    expect(INDEXABLE_PATHS).toContain('/licencia/san-luis/');
+    expect(INDEXABLE_PATHS).toContain('/licencia/rio-negro/');
+    expect(INDEXABLE_PATHS).toContain('/licencia/chubut/');
+    expect(INDEXABLE_PATHS).toContain('/licencia/santa-cruz/');
+    expect(INDEXABLE_PATHS).toContain('/licencia/tierra-del-fuego/');
     expect(INDEXABLE_PATHS).not.toContain('/simulacro/buenos-aires/');
     for (const path of INDEXABLE_PATHS) {
       expect(path.startsWith('/simulacro/'), `${path} no debe ser simulacro`).toBe(

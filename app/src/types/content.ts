@@ -210,7 +210,7 @@ export interface SessionQuestion {
 export type SessionAnswerMap = Record<string, string | null>;
 
 export interface PracticeSession {
-  schemaVersion: 2;
+  schemaVersion: 3;
   contentVersion: string;
   attemptId: string;
   bankId: string;

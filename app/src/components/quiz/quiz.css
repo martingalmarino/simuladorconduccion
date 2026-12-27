@@ -277,6 +277,12 @@
   border-color: #f3c1bd;
 }
 
+.result-banner--timeout {
+  background: #fff6e8;
+  border-color: #f0d3a3;
+  font-weight: 600;
+}
+
 .quiz-badge {
   display: inline-block;
   font-size: 0.75rem;

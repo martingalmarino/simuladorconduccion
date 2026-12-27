@@ -21,6 +21,17 @@ import {
   saveSession,
 } from '../../lib/session';
 import {
+  collectAvailableQuestionIds,
+  decideSessionResume,
+  sessionHasValidQuestionIds,
+} from '../../lib/sessionResume';
+import {
+  formatFinishAnnounce,
+  formatUmbralBanner,
+  TIMEOUT_RESULT_MESSAGE,
+  usesEstimatedFormat,
+} from '../../lib/resultCopy';
+import {
   loadErrorQueue,
   saveErrorQueue,
   upsertMissedQuestions,
@@ -296,8 +307,12 @@ export default function QuizApp(props: QuizAppProps) {
     setErrorQueueCount(next.items.length);
   };
 
-  const finish = (force = false, timedOut = false) => {
-    const currentSession = sessionRef.current;
+  const finish = (
+    force = false,
+    timedOut = false,
+    sessionOverride?: PracticeSession,
+  ) => {
+    const currentSession = sessionOverride ?? sessionRef.current;
     if (!currentSession || finishingRef.current) return;
     const unanswered = currentSession.questionIds.filter(
       (id) => currentSession.answers[id] == null,
@@ -315,7 +330,8 @@ export default function QuizApp(props: QuizAppProps) {
       finishedAt: new Date().toISOString(),
       timedOut,
     };
-    persist(finished);
+    sessionRef.current = finished;
+    setSession(finished);
     const summary = resultFromSession(finished);
     persistMisses(finished, summary);
     appendHistory({
@@ -329,18 +345,20 @@ export default function QuizApp(props: QuizAppProps) {
       percentage: summary.percentage,
       finishedAt: finished.finishedAt!,
     });
+    clearSession(jurisdiction.slug);
     const hist = loadHistory();
     if (hist.ok) setHistory(hist.value);
     setPhase('results');
     setRemainingSeconds(null);
-    const outcomeText =
-      summary.outcome === 'pass'
-        ? 'Resultado: alcanzaste el umbral verificado.'
-        : summary.outcome === 'fail'
-          ? 'Resultado: no alcanzaste el umbral verificado.'
-          : '';
     setAnnounce(
-      `${timedOut ? 'Se acabó el tiempo. ' : ''}Finalizado. ${summary.correct} de ${summary.total} correctas (${summary.percentage}%). ${outcomeText}`,
+      formatFinishAnnounce({
+        timedOut,
+        correct: summary.correct,
+        total: summary.total,
+        percentage: summary.percentage,
+        outcome: summary.outcome,
+        session: finished,
+      }),
     );
     finishingRef.current = false;
   };
@@ -393,6 +411,37 @@ export default function QuizApp(props: QuizAppProps) {
   useEffect(() => {
     if (!autostart || didAutostart.current || !questions?.length) return;
     didAutostart.current = true;
+
+    const availableIds = collectAvailableQuestionIds(questions, compositionSources);
+    const decision = decideSessionResume({
+      jurisdictionSlug: jurisdiction.slug,
+      contentVersion,
+      availableQuestionIds: availableIds,
+      expectedMode: initialMode,
+      topicFilter: initialTopic,
+    });
+
+    if (decision.action === 'resume' || decision.action === 'timeout') {
+      const restored = decision.session;
+      setSession(restored);
+      sessionRef.current = restored;
+      setPhase('active');
+      setMode(restored.mode);
+      setTopic(restored.topicFilter);
+      setCount(restored.questionCount);
+      const currentQ = restored.questions[restored.currentIndex];
+      setSelected(currentQ ? restored.answers[currentQ.id] : null);
+      setAnnounce(
+        decision.action === 'resume'
+          ? 'Simulacro reanudado. Las respuestas no se corrigen hasta el final.'
+          : '',
+      );
+      if (decision.action === 'timeout') {
+        finish(true, true, restored);
+      }
+      return;
+    }
+
     startNew({
       mode: initialMode,
       topic: initialTopic,
@@ -404,7 +453,30 @@ export default function QuizApp(props: QuizAppProps) {
             : count,
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps -- autostart once questions are ready
-  }, [autostart, questions]);
+  }, [autostart, questions, compositionSources]);
+
+  // Práctica (sin autostart): si el banco cambió y los IDs ya no existen, empezar de cero.
+  useEffect(() => {
+    if (autostart || !questions?.length || !session || session.status !== 'active') {
+      return;
+    }
+    const availableIds = collectAvailableQuestionIds(questions, compositionSources);
+    if (!sessionHasValidQuestionIds(session, availableIds)) {
+      clearSession(jurisdiction.slug);
+      setSession(null);
+      setSelected(null);
+      setPhase('setup');
+      setStorageMessage(
+        'Había una práctica a medias con preguntas que ya no están en el banco. Empezá una nueva.',
+      );
+    }
+  }, [
+    autostart,
+    questions,
+    compositionSources,
+    session,
+    jurisdiction.slug,
+  ]);
 
   useEffect(() => {
     if (phase === 'active' && questionHeadingRef.current) {
@@ -1020,29 +1092,46 @@ export default function QuizApp(props: QuizAppProps) {
             <FormatDisclaimerNote text={session.formatDisclaimer} />
           ) : null}
 
-          {summary.outcome === 'pass' && (
+          {session.timedOut ? (
+            <p className="result-banner result-banner--timeout" role="status">
+              {TIMEOUT_RESULT_MESSAGE}
+            </p>
+          ) : null}
+
+          {summary.outcome === 'pass' && summary.passMark != null && (
             <p className="result-banner result-banner--pass" role="status">
-              Alcanzaste el umbral verificado ({summary.correct} ≥ {summary.passMark}
-              {session.passPercent ? ` · ${session.passPercent}%` : ''}).
-              {!session.claimsFullOfficialEquivalence
-                ? ' Ojo: no equivale al veredicto oficial completo.'
-                : ''}
+              {formatUmbralBanner({
+                outcome: 'pass',
+                correct: summary.correct,
+                passMark: summary.passMark,
+                passPercent: session.passPercent,
+                estimatedFormat: usesEstimatedFormat(session),
+                claimsFullOfficialEquivalence: session.claimsFullOfficialEquivalence,
+              })}
             </p>
           )}
-          {summary.outcome === 'fail' && summary.failedEliminatoryIds.length === 0 && (
-            <p className="result-banner result-banner--fail" role="status">
-              No alcanzaste el umbral verificado ({summary.correct} de {summary.passMark}{' '}
-              necesarias
-              {session.passPercent ? `, ${session.passPercent}%` : ''}).
-            </p>
-          )}
+          {summary.outcome === 'fail' &&
+            summary.failedEliminatoryIds.length === 0 &&
+            summary.passMark != null && (
+              <p className="result-banner result-banner--fail" role="status">
+                {formatUmbralBanner({
+                  outcome: 'fail',
+                  correct: summary.correct,
+                  passMark: summary.passMark,
+                  passPercent: session.passPercent,
+                  estimatedFormat: usesEstimatedFormat(session),
+                  claimsFullOfficialEquivalence: session.claimsFullOfficialEquivalence,
+                })}
+              </p>
+            )}
           {summary.outcome === 'fail' &&
             summary.failedEliminatoryIds.length > 0 &&
             summary.passMark != null &&
             summary.correct >= summary.passMark && (
               <p className="result-banner result-banner--fail" role="status">
                 Llegaste al puntaje numérico ({summary.correct} ≥ {summary.passMark}
-                {session.passPercent ? ` · ${session.passPercent}%` : ''}), pero fallaste{' '}
+                {session.passPercent ? ` · ${session.passPercent}%` : ''}
+                {usesEstimatedFormat(session) ? ', formato estimado' : ''}), pero fallaste{' '}
                 {summary.failedEliminatoryIds.length} pregunta
                 {summary.failedEliminatoryIds.length === 1 ? '' : 's'} eliminatoria
                 {summary.failedEliminatoryIds.length === 1 ? '' : 's'}. Con la regla
@@ -1053,16 +1142,22 @@ export default function QuizApp(props: QuizAppProps) {
             summary.failedEliminatoryIds.length > 0 &&
             (summary.passMark == null || summary.correct < summary.passMark) && (
               <p className="result-banner result-banner--fail" role="status">
-                No alcanzaste el umbral verificado ({summary.correct} de {summary.passMark}{' '}
-                necesarias
-                {session.passPercent ? `, ${session.passPercent}%` : ''}) y además fallaste{' '}
+                {summary.passMark != null
+                  ? `${formatUmbralBanner({
+                      outcome: 'fail',
+                      correct: summary.correct,
+                      passMark: summary.passMark,
+                      passPercent: session.passPercent,
+                      estimatedFormat: usesEstimatedFormat(session),
+                      claimsFullOfficialEquivalence: session.claimsFullOfficialEquivalence,
+                    }).replace(/\.$/, '')} y además fallaste `
+                  : `No alcanzaste el umbral${usesEstimatedFormat(session) ? ' verificado, formato estimado' : ' verificado'} y además fallaste `}
                 {summary.failedEliminatoryIds.length} eliminatoria
                 {summary.failedEliminatoryIds.length === 1 ? '' : 's'}.
               </p>
             )}
           {summary.outcome === 'none' && (
             <p className="muted">
-              {session.timedOut ? 'Se acabó el tiempo. ' : ''}
               Esto es un ejercicio de repaso
               {isSimulacro ? ' cronometrado' : ''}. No usamos un umbral de “aprobado” porque el
               formato oficial aún no está verificado para este banco.

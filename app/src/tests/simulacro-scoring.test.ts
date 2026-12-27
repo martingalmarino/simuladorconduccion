@@ -275,7 +275,7 @@ describe('createPracticeSession simulacro + tema', () => {
       startedAt: '2026-10-21T12:00:00.000Z',
     });
 
-    expect(session.schemaVersion).toBe(2);
+    expect(session.schemaVersion).toBe(3);
     expect(session.mode).toBe('simulacro');
     expect(session.questionCount).toBe(40);
     expect(session.usesOfficialThreshold).toBe(true);

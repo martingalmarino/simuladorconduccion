@@ -9,6 +9,8 @@
     "coverage",
     "scopeKind",
     "scopeNote",
+    "expectedQuestionCount",
+    "status",
     "questions"
   ],
   "additionalProperties": false,
@@ -34,10 +36,19 @@
       "type": "string",
       "minLength": 1
     },
+    "expectedQuestionCount": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "status": {
+      "enum": [
+        "published",
+        "draft"
+      ]
+    },
     "questions": {
       "type": "array",
-      "minItems": 50,
-      "maxItems": 50,
+      "minItems": 1,
       "items": {
         "type": "object",
         "required": [

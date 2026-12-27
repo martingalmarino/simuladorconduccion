@@ -3,6 +3,8 @@
   "bankId": "caba-b1",
   "title": "CABA: práctica B1 para autos",
   "coverage": "Práctica para autos en CABA. No es el temario completo del examen ni un examen oficial.",
+  "expectedQuestionCount": 50,
+  "status": "published",
   "questions": [
     {
       "id": "caba-b1-001",

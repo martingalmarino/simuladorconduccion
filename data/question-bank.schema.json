@@ -8,6 +8,8 @@
     "bankId",
     "title",
     "coverage",
+    "expectedQuestionCount",
+    "status",
     "questions"
   ],
   "properties": {
@@ -25,6 +27,16 @@
     "coverage": {
       "type": "string",
       "minLength": 1
+    },
+    "expectedQuestionCount": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "status": {
+      "enum": [
+        "published",
+        "draft"
+      ]
     },
     "questions": {
       "type": "array",

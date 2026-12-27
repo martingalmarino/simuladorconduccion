@@ -218,7 +218,22 @@ def validate(root=None):
                         f'Missing image file for archived {q.get("id")}: {image_id} ({assets[image_id]["src"]})',
                     )
     check(used_assets == set(assets), 'Unreferenced assets')
-    check(config['officialExamMode']['enabled'] is False, 'Official mode enabled without verification')
+    if config['officialExamMode']['enabled'] is True:
+        try:
+            exam_profiles = read_json(root, 'data/exam-profiles.json')
+        except (OSError, ValueError, json.JSONDecodeError) as exc:
+            check(False, f'Could not read data/exam-profiles.json: {exc}')
+            exam_profiles = {}
+        usable = [
+            profile
+            for profile in exam_profiles.get('profiles', [])
+            if profile.get('enabled') is not False
+            and profile.get('verified') is True
+            and isinstance(profile.get('questionCount'), int)
+            and isinstance(profile.get('passMark'), int)
+            and profile.get('jurisdictionId')
+        ]
+        check(len(usable) > 0, 'Official mode enabled without verification')
     site_url = config.get('siteUrl')
     check(config['indexableProduction'] is True, 'Production indexing is disabled')
     check(isinstance(site_url, str) and site_url.startswith('https://'), 'siteUrl must be HTTPS')

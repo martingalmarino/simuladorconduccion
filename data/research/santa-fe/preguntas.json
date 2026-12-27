@@ -1,0 +1,1162 @@
+{
+  "jurisdiccion": "Santa Fe",
+  "jurisdiccion_id": "ar-s-santa-fe",
+  "fecha_consulta": "2026-12-27",
+  "descripcion": "Banco de práctica elaborado a partir de fuentes oficiales de la Provincia de Santa Fe y municipios emisores. No es un banco oficial ni reproduce preguntas del examen.",
+  "nota_indices": "respuesta_correcta es el índice (base 0) de la opción correcta dentro de 'opciones'.",
+  "total": 48,
+  "preguntas": [
+    {
+      "id": "santa-fe-001",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "En la provincia de Santa Fe, ¿qué norma provincial adhiere a la Ley Nacional de Tránsito 24.449?",
+      "opciones": [
+        "La Ley Provincial 11.583",
+        "La Ley Provincial 13.169",
+        "La Ordenanza 6.543",
+        "La Ley Provincial 13.133"
+      ],
+      "respuesta_correcta": 3,
+      "respuesta_correcta_texto": "La Ley Provincial 13.133",
+      "explicacion": "La Ley Provincial 13.133/2010 dispone la adhesión de Santa Fe a la Ley Nacional 24.449, con las modificaciones de leyes nacionales posteriores y el Capítulo II de la Ley 26.363. La Ley 13.169 es el Código de Faltas del Tránsito provincial.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion",
+        "detalle": "Ley 13.133, artículo 1"
+      },
+      "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "normativa-provincial",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-002",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "¿Qué organismo provincial es la autoridad de aplicación de la normativa de tránsito y seguridad vial en Santa Fe?",
+      "opciones": [
+        "El Registro Nacional de Antecedentes de Tránsito",
+        "La Dirección Provincial de Vialidad",
+        "La Policía Federal",
+        "La Agencia Provincial de Seguridad Vial (APSV)"
+      ],
+      "respuesta_correcta": 3,
+      "respuesta_correcta_texto": "La Agencia Provincial de Seguridad Vial (APSV)",
+      "explicacion": "La Ley 13.133 crea la Agencia Provincial de Seguridad Vial. El material de estudio provincial la describe como autoridad de aplicación provincial de la normativa de tránsito y seguridad vial.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+        "detalle": "Material de estudio provincial APSV 'Formación de Conductores', Capítulo 2, pág. 13"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "normativa-provincial",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-003",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "¿Quién otorga la Licencia de Conducir Provincial en Santa Fe?",
+      "opciones": [
+        "La Agencia Nacional de Seguridad Vial",
+        "Los municipios y comunas autorizados por la APSV como Centros de Habilitación de Conductores",
+        "Directamente la APSV en su sede central",
+        "Cualquier escuela de conductores habilitada"
+      ],
+      "respuesta_correcta": 1,
+      "respuesta_correcta_texto": "Los municipios y comunas autorizados por la APSV como Centros de Habilitación de Conductores",
+      "explicacion": "El artículo 22 de la Ley 13.133 establece que la licencia la otorgan los municipios y comunas autorizados por la APSV para funcionar como Centros de Habilitación de Conductores, mediante convenios de delegación.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion",
+        "detalle": "Ley 13.133, artículo 22"
+      },
+      "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencia",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-004",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Si una licencia es otorgada por un Centro de Habilitación de Conductores distinto al que corresponde al domicilio real del solicitante, ¿qué ocurre?",
+      "opciones": [
+        "Es nula de nulidad absoluta",
+        "Debe revalidarse con un examen práctico",
+        "Es válida por 90 días",
+        "Es válida solo dentro de ese municipio"
+      ],
+      "respuesta_correcta": 0,
+      "respuesta_correcta_texto": "Es nula de nulidad absoluta",
+      "explicacion": "El artículo 25 de la Ley 13.133 establece que la licencia otorgada por un Centro distinto al correspondiente al domicilio real del solicitante es nula de nulidad absoluta.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion",
+        "detalle": "Ley 13.133, artículo 25"
+      },
+      "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencia",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-005",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Según la Ley 13.133 (texto modificado por la Ley 14.484/2026), ¿qué debe incluir el curso teórico-práctico obligatorio de formación vial?",
+      "opciones": [
+        "Una práctica en autopista",
+        "Un curso de mecánica ligera",
+        "Módulos de primeros auxilios y respuesta inicial ante emergencias",
+        "Un examen psicotécnico adicional"
+      ],
+      "respuesta_correcta": 2,
+      "respuesta_correcta_texto": "Módulos de primeros auxilios y respuesta inicial ante emergencias",
+      "explicacion": "La Ley 14.484/2026 modificó el inciso d) del artículo 23 de la Ley 13.133: el curso teórico-práctico de formación vial incluye módulos de primeros auxilios y respuesta inicial ante emergencias.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/normativa/item.php?id=362030&cod=78e93cac049838b5e73ad845630c5762",
+        "detalle": "Ley 14.484/2026, artículo 1 (art. 23 inc. d Ley 13.133)"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=362030&cod=78e93cac049838b5e73ad845630c5762",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencia",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-006",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Según la Ley 13.133, ¿qué deben hacer los aspirantes que reprueban los exámenes teóricos y/o prácticos por segunda vez?",
+      "opciones": [
+        "Rendir solo el examen práctico",
+        "Cambiar de Centro emisor",
+        "Esperar un año para volver a tramitar",
+        "Realizar un curso de recuperación"
+      ],
+      "respuesta_correcta": 3,
+      "respuesta_correcta_texto": "Realizar un curso de recuperación",
+      "explicacion": "El artículo 23 inciso e) de la Ley 13.133 dispone que los aspirantes reprobados en los exámenes teóricos y/o prácticos por segunda vez realizarán un curso de recuperación.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/normativa/item.php?id=362030&cod=78e93cac049838b5e73ad845630c5762",
+        "detalle": "Ley 13.133, artículo 23 inciso e) (texto reproducido en Ley 14.484/2026)"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=362030&cod=78e93cac049838b5e73ad845630c5762",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencia",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-007",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Según la reglamentación provincial (Decreto 2570/2015), si reprobás un examen, ¿cuánto tiempo mínimo debés esperar para volver a rendirlo?",
+      "opciones": [
+        "10 días",
+        "30 días",
+        "48 horas",
+        "90 días"
+      ],
+      "respuesta_correcta": 0,
+      "respuesta_correcta_texto": "10 días",
+      "explicacion": "El Decreto 2570/2015 establece que los reprobados no podrán volver a rendir antes de los diez (10) días, y que quienes reprueben tres veces no pueden iniciar nueva solicitud de igual o superior clase hasta pasados 90 días.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+        "detalle": "Decreto 2570/2015, reglamentación del art. 23 inc. e)"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencia",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-008",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "¿Cuál es la edad mínima para obtener por primera vez una licencia profesional de clase C, D o E en Santa Fe?",
+      "opciones": [
+        "18 años",
+        "25 años",
+        "21 años",
+        "20 años"
+      ],
+      "respuesta_correcta": 2,
+      "respuesta_correcta_texto": "21 años",
+      "explicacion": "El artículo 23 inciso a) de la Ley 13.133 fija 21 años para las clases C, D y E, y 18 años para las restantes clases.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion",
+        "detalle": "Ley 13.133, artículo 23 inciso a)"
+      },
+      "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "clases",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-009",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "¿Qué clase de licencia corresponde para conducir una motocicleta de más de 150 cc y hasta 300 cc?",
+      "opciones": [
+        "A2.1",
+        "A2.2",
+        "A3",
+        "B1"
+      ],
+      "respuesta_correcta": 1,
+      "respuesta_correcta_texto": "A2.2",
+      "explicacion": "La clase A2.2 comprende motocicletas de más de 150 cc y hasta 300 cc. Para obtenerla hay que tener 21 años, o ser menor de 21 y acreditar 2 años de antigüedad en A2.1.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+        "detalle": "Gestiones Ciudadanas, trámite Licencia de Conducir, edades mínimas; manual Rosario pág. 26"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "clases",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-010",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Para obtener por primera vez una licencia profesional, además de tener 21 años, ¿qué antigüedad se exige?",
+      "opciones": [
+        "No se exige antigüedad",
+        "1 año de antigüedad en clase inferior (las licencias clase A no acreditan antigüedad)",
+        "2 años de antigüedad en cualquier clase",
+        "6 meses de antigüedad en clase A"
+      ],
+      "respuesta_correcta": 1,
+      "respuesta_correcta_texto": "1 año de antigüedad en clase inferior (las licencias clase A no acreditan antigüedad)",
+      "explicacion": "Para las clases C, D y E se requiere ser mayor de 21 años y, la primera vez, 1 año de antigüedad en clase inferior; las licencias clase A no acreditan esa antigüedad.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+        "detalle": "Gestiones Ciudadanas, trámite Licencia de Conducir, edades mínimas"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "clases",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-011",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "¿Qué documento adicional deben presentar quienes solicitan una licencia de clase D?",
+      "opciones": [
+        "Certificado de Antecedentes Penales del Registro Nacional de Reincidencia",
+        "Licencia de radioaficionado",
+        "Título de propiedad del vehículo",
+        "Certificado de libre deuda de patente"
+      ],
+      "respuesta_correcta": 0,
+      "respuesta_correcta_texto": "Certificado de Antecedentes Penales del Registro Nacional de Reincidencia",
+      "explicacion": "La ficha provincial del trámite indica que para las licencias D se debe agregar el Certificado de Antecedentes Penales otorgado por el Registro Nacional de Reincidencia.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+        "detalle": "Gestiones Ciudadanas, trámite Licencia de Conducir, más información"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "requisitos",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-012",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Una persona de 21 a 65 años que obtiene una licencia particular, ¿por cuántos años de vigencia la recibe?",
+      "opciones": [
+        "2 años",
+        "10 años",
+        "5 años",
+        "3 años"
+      ],
+      "respuesta_correcta": 2,
+      "respuesta_correcta_texto": "5 años",
+      "explicacion": "La tabla de vigencias publicada por Rosario indica 5 años para personas de 21 a 65 años.",
+      "fuente": {
+        "url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+        "detalle": "rosario.gob.ar, Licencia de conducir, tabla de clases y vigencias"
+      },
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencia",
+      "alcance": "municipal-rosario",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-013",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Desde el Decreto 2641/2025, ¿qué vigencia pueden tener las licencias profesionales C, D y E para personas de 21 a 45 años?",
+      "opciones": [
+        "3 años",
+        "2 años",
+        "5 años",
+        "1 año"
+      ],
+      "respuesta_correcta": 2,
+      "respuesta_correcta_texto": "5 años",
+      "explicacion": "El Decreto 2641/2025 modificó el Decreto 2570/2015: las personas de 21 a 45 años que tramitan clases C, D y E pueden ser habilitadas por cinco años.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/normativa/item.php?id=315728&cod=424189d2f0fc74914c35c164da3afa28",
+        "detalle": "Decreto 2641/2025, artículo 1"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=315728&cod=424189d2f0fc74914c35c164da3afa28",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencia",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-014",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Toda licencia emitida por primera vez en la provincia de Santa Fe lleva la leyenda \"Principiante\". ¿Qué restricción implica durante ese período?",
+      "opciones": [
+        "No se puede conducir de noche",
+        "Durante seis meses no se puede conducir por rutas, autovías y/o autopistas",
+        "Solo se puede circular los fines de semana",
+        "No se puede llevar acompañantes durante un año"
+      ],
+      "respuesta_correcta": 1,
+      "respuesta_correcta_texto": "Durante seis meses no se puede conducir por rutas, autovías y/o autopistas",
+      "explicacion": "Rosario informa que los nuevos conductores obtienen la licencia con la leyenda 'Principiante' por seis meses y durante ese tiempo no pueden conducir por rutas, autovías y/o autopistas. El Decreto 2570/2015 agrega zonas céntricas y semiautopistas.",
+      "fuente": {
+        "url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+        "detalle": "rosario.gob.ar, Licencia de conducir particular, 'Leyenda Principiante'"
+      },
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencia",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-015",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "¿Qué deben exhibir los conductores principiantes en el vehículo durante el período que establece la ley?",
+      "opciones": [
+        "Una luz amarilla en el techo",
+        "Nada, la leyenda solo figura en la licencia",
+        "Dos letreros de fondo verde con la leyenda PRINCIPIANTE, en el parabrisas y en la luneta",
+        "Una oblea roja en el paragolpes"
+      ],
+      "respuesta_correcta": 2,
+      "respuesta_correcta_texto": "Dos letreros de fondo verde con la leyenda PRINCIPIANTE, en el parabrisas y en la luneta",
+      "explicacion": "El Decreto 2570/2015 dispone que las licencias de principiantes se otorgan junto con dos letreros de fondo verde y letras blancas de 10 x 15 cm con la leyenda 'PRINCIPIANTE', exhibidos en la parte inferior del parabrisas y en la luneta.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+        "detalle": "Decreto 2570/2015, reglamentación del art. 23, punto 6"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencia",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-016",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Según el Decreto 2570/2015, ¿con qué saldo de puntos se otorga la Licencia de Conducir Provincial?",
+      "opciones": [
+        "50 puntos",
+        "100 puntos",
+        "20 puntos",
+        "10 puntos"
+      ],
+      "respuesta_correcta": 2,
+      "respuesta_correcta_texto": "20 puntos",
+      "explicacion": "El artículo 27 del Decreto 2570/2015 establece que se otorga a la licencia un saldo de veinte (20) puntos, que se restan por infracciones.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+        "detalle": "Decreto 2570/2015, artículo 27"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "sanciones",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-017",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Si cambiás tu domicilio a otra localidad, ¿cuánto tiempo tenés para actualizar la licencia de conducir desde que iniciás el cambio de domicilio en el DNI?",
+      "opciones": [
+        "90 días",
+        "1 año",
+        "30 días",
+        "6 meses"
+      ],
+      "respuesta_correcta": 0,
+      "respuesta_correcta_texto": "90 días",
+      "explicacion": "Rosario y el instructivo de Alcorta indican que hay 90 días para gestionar la modificación en la licencia; pasado ese plazo la licencia caduca.",
+      "fuente": {
+        "url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+        "detalle": "rosario.gob.ar, Licencia de conducir, 'Qué hacer si cambiaste de domicilio'"
+      },
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencia",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-018",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "En Rosario, ¿cómo es el examen teórico para obtener la licencia de conducir?",
+      "opciones": [
+        "Presencial, con 20 preguntas aleatorias y un margen de hasta 2 errores",
+        "Oral, ante un instructor",
+        "Presencial, con 30 preguntas y hasta 5 errores",
+        "Online desde casa, con 40 preguntas"
+      ],
+      "respuesta_correcta": 0,
+      "respuesta_correcta_texto": "Presencial, con 20 preguntas aleatorias y un margen de hasta 2 errores",
+      "explicacion": "La página oficial de Rosario indica: 'El examen teórico es presencial y consiste en 20 preguntas aleatorias con un margen de hasta 2 errores'.",
+      "fuente": {
+        "url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+        "detalle": "rosario.gob.ar, Licencia de conducir particular, sección Examen Teórico"
+      },
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "examen",
+      "alcance": "municipal-rosario",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-019",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "En Rafaela, ¿cuántas respuestas correctas se necesitan para aprobar el examen teórico electrónico?",
+      "opciones": [
+        "18 sobre un total de 20",
+        "16 sobre un total de 20",
+        "14 sobre un total de 20",
+        "20 sobre un total de 20"
+      ],
+      "respuesta_correcta": 0,
+      "respuesta_correcta_texto": "18 sobre un total de 20",
+      "explicacion": "La Municipalidad de Rafaela exige la 'aprobación del examen teórico electrónico con 18 preguntas correctas sobre un total de 20'.",
+      "fuente": {
+        "url": "https://www.rafaela.gob.ar/tramitesenlinea/Tramite.aspx?c=89&t=29",
+        "detalle": "rafaela.gob.ar, Trámites en línea, Otorgamiento Licencia de Conducir, requisitos"
+      },
+      "fuente_url": "https://www.rafaela.gob.ar/tramitesenlinea/Tramite.aspx?c=89&t=29",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "examen",
+      "alcance": "municipal-rafaela",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-020",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Según la normativa provincial de Santa Fe (Ley 13.169, art. 98), ¿a partir de qué alcoholemia se sanciona al conductor de un auto particular?",
+      "opciones": [
+        "Más de 500 miligramos por litro de sangre",
+        "Más de 200 miligramos por litro",
+        "Más de 800 miligramos por litro",
+        "Más de 0 miligramos por litro"
+      ],
+      "respuesta_correcta": 0,
+      "respuesta_correcta_texto": "Más de 500 miligramos por litro de sangre",
+      "explicacion": "El artículo 98 de la Ley 13.169 sanciona al conductor que circula con una alcoholemia superior a 500 miligramos por litro de sangre. Santa Fe no adhirió al alcohol cero provincial; en Rosario rige una ordenanza local de alcohol cero.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/normativa/item.php?id=109638&cod=e9314a2a6562668a660e4d965d7d9e57",
+        "detalle": "Ley 13.169, artículo 98"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=109638&cod=e9314a2a6562668a660e4d965d7d9e57",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "alcohol",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-021",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Según la Ley provincial 13.169, ¿qué límite de alcoholemia rige para conductores de motovehículos y ciclomotores?",
+      "opciones": [
+        "Cualquier concentración",
+        "Más de 500 miligramos por litro",
+        "Más de 300 miligramos por litro",
+        "Más de 200 miligramos por litro de sangre"
+      ],
+      "respuesta_correcta": 3,
+      "respuesta_correcta_texto": "Más de 200 miligramos por litro de sangre",
+      "explicacion": "El artículo 98 aplica las mismas sanciones a conductores de motovehículos, ciclomotores o cuatriciclos que circulen con alcoholemia superior a 200 miligramos por litro de sangre.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/normativa/item.php?id=109638&cod=e9314a2a6562668a660e4d965d7d9e57",
+        "detalle": "Ley 13.169, artículo 98"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=109638&cod=e9314a2a6562668a660e4d965d7d9e57",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "alcohol",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-022",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Según la Ley provincial 13.169, ¿qué tolerancia de alcohol tienen los conductores de vehículos de transporte de pasajeros, de menores y de carga?",
+      "opciones": [
+        "Hasta 0,8 g/l",
+        "Hasta 0,5 g/l",
+        "Ninguna: se sanciona cualquier concentración de alcohol",
+        "Hasta 0,2 g/l"
+      ],
+      "respuesta_correcta": 2,
+      "respuesta_correcta_texto": "Ninguna: se sanciona cualquier concentración de alcohol",
+      "explicacion": "El artículo 98 sanciona a los conductores de vehículos destinados al transporte de pasajeros, de menores y de carga con una alcoholemia cualquiera sea la concentración.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/normativa/item.php?id=109638&cod=e9314a2a6562668a660e4d965d7d9e57",
+        "detalle": "Ley 13.169, artículo 98"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=109638&cod=e9314a2a6562668a660e4d965d7d9e57",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "alcohol",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-023",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "En la ciudad de Rosario, ¿qué establece la Ordenanza 10.182/2021 sobre el alcohol al conducir?",
+      "opciones": [
+        "Permite hasta 0,5 g/l",
+        "Permite hasta 0,2 g/l",
+        "Prohíbe conducir cualquier vehículo a motor con más de 0 gramo de alcohol por litro de sangre",
+        "Solo se aplica a motos"
+      ],
+      "respuesta_correcta": 2,
+      "respuesta_correcta_texto": "Prohíbe conducir cualquier vehículo a motor con más de 0 gramo de alcohol por litro de sangre",
+      "explicacion": "La Ordenanza 10.182/2021 modificó el Código de Tránsito de Rosario: se prohíbe la concentración de alcohol en sangre de más de 0 gramo por litro para quienes conducen cualquier tipo de vehículo a motor.",
+      "fuente": {
+        "url": "https://www.rosario.gob.ar/normativa/ver/visualExterna.do?accion=verNormativa&idNormativa=171987",
+        "detalle": "Ordenanza 10.182/2021, artículo 1"
+      },
+      "fuente_url": "https://www.rosario.gob.ar/normativa/ver/visualExterna.do?accion=verNormativa&idNormativa=171987",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "alcohol",
+      "alcance": "municipal-rosario",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-024",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Según el manual de estudio de Rosario, ¿qué tolerancias de alcohol toma como base el examen teórico provincial (plataforma de la APSV, Ley 13.133)?",
+      "opciones": [
+        "Autos 0,50 g/l; motos 0,20 g/l; profesionales 0,00 g/l",
+        "Autos 0,80 g/l; motos 0,50 g/l; profesionales 0,20 g/l",
+        "Autos 0,20 g/l; motos 0,50 g/l; profesionales 0,50 g/l",
+        "Todos 0,00 g/l"
+      ],
+      "respuesta_correcta": 0,
+      "respuesta_correcta_texto": "Autos 0,50 g/l; motos 0,20 g/l; profesionales 0,00 g/l",
+      "explicacion": "El manual de Rosario explica que el examen teórico se realiza en una plataforma de la APSV con los mismos exámenes para toda la provincia, tomando la Ley 13.133 como base: autos 0,50 g/l, motos 0,20 g/l y profesionales 0,00 g/l. Aclara aparte que en Rosario rige alcohol cero por ordenanza.",
+      "fuente": {
+        "url": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+        "detalle": "Manual de estudio para examen teórico – Municipalidad de Rosario (2026), pág. 6, 'Alcoholemia'"
+      },
+      "fuente_url": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "alcohol",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-025",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Según la Ley 13.133, negarse a realizar la prueba de alcoholemia...",
+      "opciones": [
+        "Constituye una falta autónoma, con las penalidades de una alcoholemia grave",
+        "Solo genera una advertencia",
+        "Obliga a pagar el valor del alcoholímetro",
+        "No tiene consecuencias"
+      ],
+      "respuesta_correcta": 0,
+      "respuesta_correcta_texto": "Constituye una falta autónoma, con las penalidades de una alcoholemia grave",
+      "explicacion": "El artículo 42 de la Ley 13.133 establece que la negativa a realizar las pruebas constituye falta autónoma y se aplican las penalidades correspondientes a una alcoholemia grave.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion",
+        "detalle": "Ley 13.133, artículo 42"
+      },
+      "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "alcohol",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-026",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Según el artículo 46 de la Ley Provincial 13.133, ¿qué deben usar conductores y acompañantes de motovehículos, cuatriciclos y bicicletas?",
+      "opciones": [
+        "Casco y guantes obligatorios",
+        "Casco reglamentario y chaleco o bandolera reflectante",
+        "Solo casco",
+        "Solo chaleco reflectante"
+      ],
+      "respuesta_correcta": 1,
+      "respuesta_correcta_texto": "Casco reglamentario y chaleco o bandolera reflectante",
+      "explicacion": "El artículo 46 de la Ley 13.133 exige casco reglamentario y chaleco o bandolera reflectante; su incumplimiento es falta grave. El material provincial agrega que deben llevar impreso el dominio del vehículo.",
+      "fuente": {
+        "url": "https://santafe.gob.ar/normativa/item.php?id=109602&cod=d89e2c5ccf15ec993cc48afc886e13c4",
+        "detalle": "Ley 13.133 (texto actualizado SIN), artículo 46; material provincial pág. 70"
+      },
+      "fuente_url": "https://santafe.gob.ar/normativa/item.php?id=109602&cod=d89e2c5ccf15ec993cc48afc886e13c4",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "motos",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-027",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Según el manual de Rosario, ¿pueden los ciclomotores transportar acompañantes?",
+      "opciones": [
+        "Sí, cualquier acompañante",
+        "No, los ciclomotores no pueden transportar acompañantes",
+        "Sí, un acompañante mayor de 10 años",
+        "Sí, hasta dos acompañantes"
+      ],
+      "respuesta_correcta": 1,
+      "respuesta_correcta_texto": "No, los ciclomotores no pueden transportar acompañantes",
+      "explicacion": "El manual de Rosario indica que las motos de más de 60 cc pueden transportar un acompañante mayor de 10 años, pero los ciclomotores no pueden transportar acompañantes.",
+      "fuente": {
+        "url": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+        "detalle": "Manual de estudio para examen teórico – Municipalidad de Rosario (2026), pág. 10, 'Cascos'"
+      },
+      "fuente_url": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "motos",
+      "alcance": "municipal-rosario",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-028",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Según el material de estudio provincial, ¿cuál es la velocidad máxima en calles de zona urbana?",
+      "opciones": [
+        "30 km/h",
+        "40 km/h",
+        "60 km/h",
+        "50 km/h"
+      ],
+      "respuesta_correcta": 1,
+      "respuesta_correcta_texto": "40 km/h",
+      "explicacion": "El material provincial reproduce el artículo 51 de la Ley 24.449: en zona urbana, 40 km/h en calles y 60 km/h en avenidas.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+        "detalle": "Material de estudio provincial APSV 'Formación de Conductores', pág. 110, 'Velocidad máxima'"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidades",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-029",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Según el material de estudio provincial, ¿cuál es la velocidad máxima en avenidas de zona urbana?",
+      "opciones": [
+        "40 km/h",
+        "60 km/h",
+        "70 km/h",
+        "80 km/h"
+      ],
+      "respuesta_correcta": 1,
+      "respuesta_correcta_texto": "60 km/h",
+      "explicacion": "En zona urbana, la velocidad máxima en avenidas es de 60 km/h.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+        "detalle": "Material de estudio provincial APSV 'Formación de Conductores', pág. 110, 'Velocidad máxima'"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidades",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-030",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "En rutas de zona rural, ¿cuál es la velocidad máxima para motocicletas, automóviles y camionetas según el material provincial?",
+      "opciones": [
+        "90 km/h",
+        "100 km/h",
+        "110 km/h",
+        "130 km/h"
+      ],
+      "respuesta_correcta": 2,
+      "respuesta_correcta_texto": "110 km/h",
+      "explicacion": "En zona rural, para motocicletas, automóviles y camionetas el máximo es 110 km/h; en semiautopistas 120 km/h y en autopistas hasta 130 km/h para esos vehículos.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+        "detalle": "Material de estudio provincial APSV 'Formación de Conductores', pág. 110, 'Velocidad máxima'"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidades",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-031",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Según el manual de Rosario, ¿cuál es la velocidad máxima al atravesar una bocacalle?",
+      "opciones": [
+        "40 km/h",
+        "20 km/h",
+        "30 km/h",
+        "60 km/h"
+      ],
+      "respuesta_correcta": 2,
+      "respuesta_correcta_texto": "30 km/h",
+      "explicacion": "La tabla de velocidades del manual de Rosario fija 30 km/h como máxima en bocacalle para vehículos particulares, de carga y de pasajeros.",
+      "fuente": {
+        "url": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+        "detalle": "Manual de estudio para examen teórico – Municipalidad de Rosario (2026), pág. 16, tabla de velocidades"
+      },
+      "fuente_url": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidades",
+      "alcance": "municipal-rosario",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-032",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Según el manual de Rosario, ¿cuál es la velocidad máxima en la proximidad de una escuela ante la señalización correspondiente?",
+      "opciones": [
+        "40 km/h",
+        "20 km/h",
+        "30 km/h",
+        "10 km/h"
+      ],
+      "respuesta_correcta": 1,
+      "respuesta_correcta_texto": "20 km/h",
+      "explicacion": "El manual de Rosario indica 20 km/h en proximidad de escuela ante la señalización, y 5 km/h en entrada o salida escolar.",
+      "fuente": {
+        "url": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+        "detalle": "Manual de estudio para examen teórico – Municipalidad de Rosario (2026), pág. 16, tabla de velocidades"
+      },
+      "fuente_url": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidades",
+      "alcance": "municipal-rosario",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-033",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "En una encrucijada sin señalización, ¿quién tiene prioridad de paso?",
+      "opciones": [
+        "El vehículo más grande",
+        "El que llega primero",
+        "El vehículo que cruza desde la derecha",
+        "El que circula por la izquierda"
+      ],
+      "respuesta_correcta": 2,
+      "respuesta_correcta_texto": "El vehículo que cruza desde la derecha",
+      "explicacion": "El material provincial indica que todo conductor debe ceder siempre el paso en las encrucijadas al que cruza desde su derecha; esa prioridad es absoluta salvo las excepciones del artículo (señalización en contrario, vehículos ferroviarios, etc.).",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+        "detalle": "Material de estudio provincial APSV 'Formación de Conductores', pág. 39, 'Prioridades de paso'"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "prioridades",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-034",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "En una cuesta estrecha, ¿quién debe retroceder?",
+      "opciones": [
+        "El vehículo más liviano",
+        "El que desciende, salvo que lleve acoplado y el que asciende no",
+        "El que llegó último",
+        "Siempre el que asciende"
+      ],
+      "respuesta_correcta": 1,
+      "respuesta_correcta_texto": "El que desciende, salvo que lleve acoplado y el que asciende no",
+      "explicacion": "El material provincial señala que en las cuestas estrechas debe retroceder el que desciende, salvo que éste lleve acoplado y el que asciende no.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+        "detalle": "Material de estudio provincial APSV 'Formación de Conductores', pág. 39, 'Prioridades de paso'"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "prioridades",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-035",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "En una rotonda, ¿quién tiene prioridad de paso?",
+      "opciones": [
+        "El vehículo más rápido",
+        "El vehículo que viene por la derecha siempre",
+        "El que intenta ingresar",
+        "El que circula por la rotonda sobre el que intenta ingresar, pero debe cederla al que egresa, salvo señalización en contrario"
+      ],
+      "respuesta_correcta": 3,
+      "respuesta_correcta_texto": "El que circula por la rotonda sobre el que intenta ingresar, pero debe cederla al que egresa, salvo señalización en contrario",
+      "explicacion": "En la rotonda la circulación es ininterrumpida y deja la zona central a la izquierda. Tiene prioridad el que circula por ella sobre el que intenta ingresar, y debe cederla al que egresa, salvo señalización en contrario.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+        "detalle": "Material de estudio provincial APSV 'Formación de Conductores', pág. 40, 'Giros y rotondas'"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "prioridades",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-036",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Para realizar un giro, ¿desde qué distancia antes debés circular por el costado más próximo al giro?",
+      "opciones": [
+        "Desde diez metros antes",
+        "Desde cinco metros antes",
+        "Desde cien metros antes",
+        "Desde treinta metros antes"
+      ],
+      "respuesta_correcta": 3,
+      "respuesta_correcta_texto": "Desde treinta metros antes",
+      "explicacion": "El material provincial indica circular desde treinta metros antes por el costado más próximo al giro a efectuar, advirtiendo la maniobra con la luz de giro.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+        "detalle": "Material de estudio provincial APSV 'Formación de Conductores', pág. 40, 'Giros y rotondas'"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "circulacion",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-037",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Ante un semáforo con luz amarilla, ¿qué debés hacer?",
+      "opciones": [
+        "Tocar bocina y seguir",
+        "Detenerte si estimás que no vas a alcanzar a cruzar la encrucijada antes de la luz roja",
+        "Acelerar siempre para cruzar",
+        "Detenerte siempre, aunque ya estés cruzando"
+      ],
+      "respuesta_correcta": 1,
+      "respuesta_correcta_texto": "Detenerte si estimás que no vas a alcanzar a cruzar la encrucijada antes de la luz roja",
+      "explicacion": "Con luz amarilla hay que detenerse si se estima que no se alcanzará a transponer la encrucijada antes de la roja.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+        "detalle": "Material de estudio provincial APSV 'Formación de Conductores', pág. 40, 'Vías semaforizadas'"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "senales",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-038",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "En un paso a nivel, ¿a qué equivale el comienzo del descenso de la barrera?",
+      "opciones": [
+        "A una señal de pare definitiva",
+        "A la luz verde del semáforo",
+        "A la luz roja intermitente",
+        "A la luz amarilla del semáforo"
+      ],
+      "respuesta_correcta": 3,
+      "respuesta_correcta_texto": "A la luz amarilla del semáforo",
+      "explicacion": "El material provincial indica que en un paso a nivel el comienzo del descenso de la barrera equivale al significado de la luz amarilla del semáforo.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+        "detalle": "Material de estudio provincial APSV 'Formación de Conductores', pág. 40, 'Vías semaforizadas'"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "senales",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-039",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "En vías de doble mano reguladas por semáforo, ¿se puede girar a la izquierda?",
+      "opciones": [
+        "Sí, solo de noche",
+        "Sí, si no vienen vehículos de frente",
+        "No, salvo que una señal lo permita",
+        "Sí, siempre"
+      ],
+      "respuesta_correcta": 2,
+      "respuesta_correcta_texto": "No, salvo que una señal lo permita",
+      "explicacion": "El material provincial establece que en vías de doble mano no se debe girar a la izquierda salvo señal que lo permita.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+        "detalle": "Material de estudio provincial APSV 'Formación de Conductores', pág. 40, 'Vías semaforizadas'"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "circulacion",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-040",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "¿Por qué lado debe realizarse, como regla general, el adelantamiento?",
+      "opciones": [
+        "Por cualquier lado",
+        "Por la banquina",
+        "Por la derecha",
+        "Por la izquierda del vehículo a rebasar"
+      ],
+      "respuesta_correcta": 3,
+      "respuesta_correcta_texto": "Por la izquierda del vehículo a rebasar",
+      "explicacion": "El adelantamiento debe realizarse por carriles ubicados a la izquierda del vehículo a rebasar. Excepcionalmente se puede adelantar por la derecha cuando el de adelante indica que girará o se detendrá a su izquierda, o en un embotellamiento si la fila izquierda es más lenta.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+        "detalle": "Material de estudio provincial APSV 'Formación de Conductores', pág. 41, 'Adelantamiento'"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "circulacion",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-041",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Cuando varios vehículos marchan encolumnados, ¿a quién corresponde la prioridad para adelantarse?",
+      "opciones": [
+        "Al que circula inmediatamente detrás del primero",
+        "Al vehículo más grande",
+        "Al último de la fila",
+        "Al más rápido"
+      ],
+      "respuesta_correcta": 0,
+      "respuesta_correcta_texto": "Al que circula inmediatamente detrás del primero",
+      "explicacion": "Cuando varios vehículos marchan encolumnados, la prioridad para adelantarse corresponde al que circula inmediatamente detrás del primero; los restantes lo hacen según su orden de marcha.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+        "detalle": "Material de estudio provincial APSV 'Formación de Conductores', pág. 42, 'Adelantamiento'"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "circulacion",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-042",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Mientras circulás por rutas, ¿cómo deben estar las luces bajas?",
+      "opciones": [
+        "Apagadas si hay buena visibilidad",
+        "Encendidas tanto de día como de noche",
+        "Encendidas solo con lluvia",
+        "Encendidas solo de noche"
+      ],
+      "respuesta_correcta": 1,
+      "respuesta_correcta_texto": "Encendidas tanto de día como de noche",
+      "explicacion": "El material provincial indica que mientras el vehículo transite por rutas, las luces bajas permanecen encendidas tanto de día como de noche, salvo cuando corresponda la luz alta y en cruces ferroviales.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+        "detalle": "Material de estudio provincial APSV 'Formación de Conductores', pág. 42, 'Uso de las luces'"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "luces",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-043",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "En zona urbana, ¿cómo debe efectuarse el estacionamiento y qué espacio mínimo debe dejarse entre vehículos?",
+      "opciones": [
+        "Sobre la acera",
+        "Paralelo al cordón, pegado al vehículo de adelante",
+        "En ángulo, dejando 1 metro",
+        "Paralelo al cordón, dejando un espacio no inferior a 50 cm entre vehículos"
+      ],
+      "respuesta_correcta": 3,
+      "respuesta_correcta_texto": "Paralelo al cordón, dejando un espacio no inferior a 50 cm entre vehículos",
+      "explicacion": "En zona urbana el estacionamiento se efectúa paralelamente al cordón dejando entre vehículos un espacio no inferior a 50 cm, salvo que la autoridad local reglamente otras formas.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+        "detalle": "Material de estudio provincial APSV 'Formación de Conductores', pág. 43, 'Estacionamiento'"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "estacionamiento",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-044",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "¿Está permitido estacionar en los diez metros anteriores y posteriores a una parada de transporte de pasajeros?",
+      "opciones": [
+        "Sí, por hasta 5 minutos",
+        "Sí, fuera del horario del servicio",
+        "Sí, si el conductor queda dentro del vehículo",
+        "No, está prohibido estacionar ni detenerse voluntariamente allí"
+      ],
+      "respuesta_correcta": 3,
+      "respuesta_correcta_texto": "No, está prohibido estacionar ni detenerse voluntariamente allí",
+      "explicacion": "El material provincial prohíbe estacionar sobre la senda peatonal, aceras, rieles, sobre la calzada y en los diez metros anteriores y posteriores a la parada del transporte de pasajeros; tampoco se admite la detención voluntaria.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+        "detalle": "Material de estudio provincial APSV 'Formación de Conductores', pág. 43, 'Estacionamiento'"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "estacionamiento",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-045",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Mientras circulás, ¿qué distancia de seguridad se recomienda mantener con el vehículo de adelante?",
+      "opciones": [
+        "Una distancia que garantice al menos 2 o 3 segundos de reacción",
+        "10 segundos siempre",
+        "Medio segundo",
+        "Exactamente 1 metro"
+      ],
+      "respuesta_correcta": 0,
+      "respuesta_correcta_texto": "Una distancia que garantice al menos 2 o 3 segundos de reacción",
+      "explicacion": "El material provincial indica guardar una distancia de seguridad que garantice al menos 2 o 3 segundos de reacción. Trivorio menciona la regla de los 3 segundos como recomendación.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+        "detalle": "Material de estudio provincial APSV 'Formación de Conductores', pág. 46, 'Espacio delantero'"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "conduccion-preventiva",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-046",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Según el manual de Rosario, ¿hasta qué edad deben viajar los menores en el asiento trasero, en butacas o amoldadores?",
+      "opciones": [
+        "Menores de 8 años",
+        "Menores de 5 años",
+        "Menores de 10 años",
+        "Menores de 12 años"
+      ],
+      "respuesta_correcta": 2,
+      "respuesta_correcta_texto": "Menores de 10 años",
+      "explicacion": "El manual de Rosario indica que los menores de 10 años deben viajar en el asiento trasero, en butacas de seguridad o amoldadores, y que los cinturones son obligatorios para todos los ocupantes.",
+      "fuente": {
+        "url": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+        "detalle": "Manual de estudio para examen teórico – Municipalidad de Rosario (2026), pág. 9, dispositivos de seguridad pasiva"
+      },
+      "fuente_url": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "seguridad-pasiva",
+      "alcance": "municipal-rosario",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-047",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Según el manual de Rosario, ¿en qué horario funcionan los carriles exclusivos?",
+      "opciones": [
+        "De 08 a 20 h",
+        "De 07 a 21 h",
+        "Solo en hora pico",
+        "Las 24 horas"
+      ],
+      "respuesta_correcta": 0,
+      "respuesta_correcta_texto": "De 08 a 20 h",
+      "explicacion": "El manual de Rosario indica que los carriles exclusivos funcionan de 08 a 20 h y que está prohibido estacionar en ellos de 07 a 21 h.",
+      "fuente": {
+        "url": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+        "detalle": "Manual de estudio para examen teórico – Municipalidad de Rosario (2026), pág. 22, 'Carriles exclusivos'"
+      },
+      "fuente_url": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "normas-locales",
+      "alcance": "municipal-rosario",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "santa-fe-048",
+      "jurisdiccion": "Santa Fe",
+      "pregunta": "Según la Ley 13.899/2019, ¿a qué equivale una unidad fija (U.F.) para calcular las multas del Código de Faltas de Tránsito provincial?",
+      "opciones": [
+        "Al 10% de un salario mínimo",
+        "Al precio de un litro de nafta especial",
+        "Al 50% del menor precio de venta al público de un litro de nafta especial",
+        "A un valor fijo en pesos"
+      ],
+      "respuesta_correcta": 2,
+      "respuesta_correcta_texto": "Al 50% del menor precio de venta al público de un litro de nafta especial",
+      "explicacion": "La Ley 13.899/2019 modificó el artículo 26 de la Ley 13.169: cada U.F. equivale al 50% del menor precio de venta al público de un litro de nafta especial. El material de estudio de 2012 todavía dice que equivale al precio de un litro.",
+      "fuente": {
+        "url": "https://www.santafe.gob.ar/normativa/item.php?id=213923&cod=84dd3ef4a54e87b9699be6ebd617c9d0",
+        "detalle": "Ley 13.899/2019, artículo 1"
+      },
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=213923&cod=84dd3ef4a54e87b9699be6ebd617c9d0",
+      "fecha_consulta": "2026-12-27",
+      "categoria": "sanciones",
+      "alcance": "provincial",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    }
+  ]
+}

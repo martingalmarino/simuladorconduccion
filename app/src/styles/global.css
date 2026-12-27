@@ -638,6 +638,14 @@ a.btn--ghost {
   font-size: 0.84rem;
   font-weight: 600;
   color: var(--td-ink);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+}
+
+a.chip:hover {
+  border-color: var(--td-blue);
+  color: var(--td-blue);
 }
 
 .section {

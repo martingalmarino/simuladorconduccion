@@ -1,0 +1,1478 @@
+{
+  "jurisdiccion": "Santa Fe",
+  "jurisdiccion_id": "ar-s-santa-fe",
+  "nivel": "provincial",
+  "alcance": "Provincia de Santa Fe y sus municipios/comunas emisores (Centros de Habilitación/Emisión de Conductores). Córdoba fuera de alcance.",
+  "fecha_consulta": "2026-12-27",
+  "normativa": [
+    {
+      "norma": "Ley Provincial 13.133/2010",
+      "descripcion": "Adhesión de la Provincia a la Ley Nacional de Tránsito 24.449 (Títulos I a VII y art. 77 del Título VIII), con las modificaciones de las leyes nacionales 24.788, 25.456, 25.857, 25.965 y el Capítulo II de la Ley 26.363, en cuanto no se oponga a la ley provincial. Crea la Agencia Provincial de Seguridad Vial (APSV) y el Registro Provincial de Antecedentes de Tránsito. Art. 22: la licencia la otorgan municipios y comunas autorizados por la APSV como Centros de Habilitación de Conductores.",
+      "sancion": "2010-10-07",
+      "fuente_url": "https://santafe.gob.ar/normativa/item.php?id=109602&cod=d89e2c5ccf15ec993cc48afc886e13c4",
+      "fuente_texto_actualizado": "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Ley Provincial 14.484/2026",
+      "descripcion": "Modifica el inciso d) del art. 23 de la Ley 13.133: el curso teórico-práctico obligatorio de formación vial debe incluir módulos de primeros auxilios y respuesta inicial ante emergencias; ámbitos, modalidades, duración y contenidos los determina la APSV. Promulgada por Decreto 1861/2026 (10-09-2026), publicada en BO el 10-09-2026.",
+      "sancion": "2026-08-27",
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=362030&cod=78e93cac049838b5e73ad845630c5762",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "No se encontró reglamentación de la APSV que detalle cómo se incorporan estos módulos."
+    },
+    {
+      "norma": "Decreto Provincial 2570/2015",
+      "descripcion": "Reglamenta la Ley 13.133 (licencias de conducir). Examen teórico informatizado de corrección automática con contenidos unificados, modalidad y aplicativos provistos por la APSV (Anexo, punto 4.2). Vigencias por edad, principiantes, sistema de puntos (20 puntos iniciales), plazos ante reprobación.",
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Decreto Provincial 2641/2025",
+      "descripcion": "Modifica el Decreto 2570/2015 en la vigencia de licencias profesionales C, D y E: 21 a 45 años, 5 años; 46 a 65, 3 años; 66 a 70, 2 años; más de 70, 1 año.",
+      "fecha": "2025-10-23",
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=315728&cod=424189d2f0fc74914c35c164da3afa28",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Decreto Provincial 1857/2022",
+      "descripcion": "Reglamenta el art. 45 último párrafo de la Ley 13.133 (incorporado por Ley 13.973) sobre Revisión Técnica Vehicular. No relevado en detalle.",
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=251949&cod=74b3aec955aea5ff9f405acb9aaaaf10",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Ley Provincial 13.169/2010",
+      "descripcion": "Código de Faltas del Tránsito de la Provincia. Art. 98: alcoholemia superior a 500 mg/l (autos), 200 mg/l (motos) y cualquier concentración para transporte de pasajeros, menores y carga. Modificada por Ley 13.899/2019 (UF = 50% del precio de 1 litro de nafta especial) y Ley 14.295/2024.",
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=109638&cod=e9314a2a6562668a660e4d965d7d9e57",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Texto original; no se revisó un texto ordenado posterior a 2024."
+    },
+    {
+      "norma": "Ley Provincial 13.899/2019",
+      "descripcion": "Modifica artículos del Código de Faltas 13.169 (multas en UF, velocidad) y el art. 2 de la Ley 13.133.",
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=213923&cod=84dd3ef4a54e87b9699be6ebd617c9d0",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Ordenanza Municipal de Rosario 6.543/1998",
+      "descripcion": "Código de Tránsito de la Ciudad de Rosario, con modificatorias.",
+      "fuente_url": "https://www.rosario.gob.ar/normativa/ver/visualExterna.do?accion=verNormativa&idNormativa=32666",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Ordenanza Municipal de Rosario 10.182/2021",
+      "descripcion": "Alcohol cero en Rosario: modifica el art. 44 inc. a.1.2.1 del Código de Tránsito: se prohíbe conducir cualquier vehículo a motor con más de 0 gramo de alcohol por litro de sangre. Sancionada 08-04-2021, promulgada 22-04-2021, vigente desde el 08-05-2021. Estado: vigente.",
+      "fuente_url": "https://www.rosario.gob.ar/normativa/ver/visualExterna.do?accion=verNormativa&idNormativa=171987",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Ordenanza Municipal de Santa Fe 10.017",
+      "descripcion": "Aprueba el Reglamento General de Tránsito de la ciudad de Santa Fe (anexo). El PDF publicado solo contiene la ordenanza aprobatoria, no el anexo.",
+      "fuente_url": "https://santafeciudad.gov.ar/wp-content/uploads/2026/10/Ordenanza-10017-Transito.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Anexo no disponible en el PDF enlazado desde santafeciudad.gov.ar/educacion-vial/."
+    }
+  ],
+  "quien_emite": {
+    "descripcion": "La Licencia de Conducir Provincial (Licencia Nacional de Conducir) la otorgan los municipios y comunas autorizados por la APSV como Centros de Habilitación de Conductores (Ley 13.133 art. 22). La APSV informa 105 Centros de Emisión de Licencias (CEL) en la provincia.",
+    "cantidad_centros": 105,
+    "fuentes": [
+      "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion",
+      "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+      "https://www.santafe.gob.ar/noticias/noticia/imprimir/286014/",
+      "https://www.santafe.gob.ar/cenat/"
+    ],
+    "listado_completo": "centros_emisores.csv",
+    "fecha_consulta": "2026-12-27"
+  },
+  "clases": [
+    {
+      "clase": "A2.1",
+      "habilita": "Motocicletas (incluidos ciclomotores, triciclos y cuatriciclos habilitados) de hasta 150 cc",
+      "edad_minima": "18 años",
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A2.2",
+      "habilita": "Motocicletas de más de 150 cc hasta 300 cc (incluye A2.1)",
+      "edad_minima": "21 años, o menor de 21 con 2 años de antigüedad en A2.1",
+      "fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A3",
+      "habilita": "Motocicletas de más de 300 cc (incluye A2.2)",
+      "edad_minima": "21 años",
+      "fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A4",
+      "habilita": "Motos de clase A utilizadas para transporte de actividad comercial e industrial",
+      "edad_minima": "18 años, acorde a los requisitos de cada cilindrada (manual Reconquista 2022)",
+      "fuente_url": "https://reconquista.gob.ar/wp-content/uploads/2022/11/manual2022.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Santa Fe capital menciona 'A4: No ser mayor de 65 años'."
+    },
+    {
+      "clase": "B1",
+      "habilita": "Automóviles, utilitarios, camionetas y casas rodantes motorizadas hasta 3.500 kg",
+      "edad_minima": "18 años",
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "B2",
+      "habilita": "B1 con acoplado de hasta 750 kg o casa rodante no motorizada",
+      "edad_minima": "18 años",
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "C",
+      "habilita": "Camiones sin acoplado ni semiacoplado y casas rodantes motorizadas de más de 3.500 kg, y B1",
+      "edad_minima": "21 años y 1 año de antigüedad en clase inferior (clase A no acredita)",
+      "profesional": true,
+      "fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "D1",
+      "habilita": "Transporte de pasajeros, emergencia y seguridad de hasta 8 plazas, y B1",
+      "edad_minima": "21 años y 1 año de antigüedad en clase inferior",
+      "profesional": true,
+      "extra": "Certificado de Antecedentes Penales (RNR)",
+      "fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "D2",
+      "habilita": "Transporte de pasajeros de más de 8 plazas, y B, C y D1",
+      "edad_minima": "21 años y 1 año de antigüedad en clase inferior",
+      "profesional": true,
+      "extra": "Certificado de Antecedentes Penales. Según Alcorta, D2 solo se tramita en Reconquista, Rafaela, Santa Fe, Rosario y Firmat.",
+      "fuente_url": "https://www.alcorta.gob.ar/archivos/Instructivo%20Licencia%20De%20Conducir.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "D3",
+      "habilita": "Servicios de urgencia, emergencia o similares",
+      "edad_minima": "21 años y 1 año de antigüedad en clase inferior",
+      "profesional": true,
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "E1",
+      "habilita": "Camiones articulados y/o con acoplado, y B y C",
+      "edad_minima": "21 años y 1 año de antigüedad en clase inferior",
+      "profesional": true,
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "E2",
+      "habilita": "Maquinaria especial no agrícola",
+      "edad_minima": "21 años y 1 año de antigüedad en clase inferior",
+      "profesional": true,
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "F",
+      "habilita": "Vehículos adaptados para personas con discapacidad (clases B y profesionales según el caso)",
+      "edad_minima": "18 años; si acompaña clase profesional, 2 años de antigüedad en B",
+      "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "G1",
+      "habilita": "Tractores agrícolas",
+      "edad_minima": "18 años",
+      "fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "G2",
+      "habilita": "Maquinaria especial agrícola",
+      "edad_minima": "18 años",
+      "fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    }
+  ],
+  "vigencias": [
+    {
+      "rango": "18 a 20 años (primera vez)",
+      "vigencia": "1 año; renovación siguiente 3 años",
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "rango": "21 a 65 años (particulares)",
+      "vigencia": "5 años",
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "rango": "66 a 70 años",
+      "vigencia": "3 años",
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "rango": "71 años o más",
+      "vigencia": "1 año",
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "rango": "Profesionales 21 a 45 años",
+      "vigencia": "5 años",
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=315728&cod=424189d2f0fc74914c35c164da3afa28",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "rango": "Profesionales 46 a 65 años",
+      "vigencia": "3 años",
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=315728&cod=424189d2f0fc74914c35c164da3afa28",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "rango": "Profesionales 66 a 70 años",
+      "vigencia": "2 años",
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=315728&cod=424189d2f0fc74914c35c164da3afa28",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "rango": "Profesionales más de 70 años",
+      "vigencia": "1 año, solo renovación (no altas); obligatorio rendir psicofísico, teórico y práctico",
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "rango": "Clase A4, 18 a 65 años",
+      "vigencia": "2 años",
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    }
+  ],
+  "requisitos": {
+    "otorgamiento": [
+      {
+        "requisito": "Edad mínima según clase (18 años clases restantes; 21 años C, D y E) y saber leer (profesionales también escribir).",
+        "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Declaración jurada de padecimientos/afecciones.",
+        "fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Asistir obligatoriamente a un curso teórico-práctico de formación vial, que desde la Ley 14.484/2026 incluye módulos de primeros auxilios y respuesta inicial ante emergencias.",
+        "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=362030&cod=78e93cac049838b5e73ad845630c5762",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Aprobar examen psicofísico, exámenes teóricos (ética ciudadana; conducción, riesgos y normativa; teórico-práctico de elementos de seguridad del vehículo) y examen práctico de idoneidad conductiva.",
+        "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "CENAT (Certificado Nacional de Antecedentes de Tránsito) pago: 72 h antes según provincia, Santa Fe capital, Venado Tuerto, Funes y Reconquista; Rosario pide boletas abonadas al momento del turno del psicofísico; Rafaela pide pago con 5 días hábiles de anticipación.",
+        "fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "DNI original con último domicilio actualizado; la licencia debe emitirse en el Centro correspondiente al domicilio real (si no, es nula, art. 25).",
+        "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Formulario de Solicitud de Licencia de Conducir (frente) y Declaración Jurada (dorso).",
+        "fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "No tener sanciones firmes pendientes de cumplimiento por infracciones de tránsito.",
+        "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Entre 18 y 21 años: curso nacional 'Mi Primera Licencia' (ANSV).",
+        "fuente_url": "https://venadotuerto.gob.ar/tramites-y-servicios/licencia-de-conducir/original/",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Grupo sanguíneo: pedido por Santa Fe capital (si no tiene otra licencia en la jurisdicción), Rafaela, Venado Tuerto (primera vez) y Alcorta.",
+        "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Clases D: Certificado de Antecedentes Penales del Registro Nacional de Reincidencia.",
+        "fuente_url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      }
+    ],
+    "renovacion": [
+      {
+        "requisito": "Rosario: renovación si la licencia está vigente o vencida hace menos de un año y fue emitida en Santa Fe; si venció hace más de un año o fue emitida en otra provincia, se tramita como nueva.",
+        "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Rosario: en la renovación común se rinde psicofísico; teórico y práctico si la licencia fue emitida por otra localidad de Santa Fe, o si hubo inhabilitaciones en el año anterior o por más de 15 días desde la última emisión.",
+        "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Santa Fe capital: teórico, práctico y charlas obligatorias al renovar D2, o cualquier clase con infracciones graves/gravísimas en el año previo, datos no comunicados dentro de 90 días, o más de 365 días desde el vencimiento.",
+        "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Decreto 2570/2015: toda renovación exige psicofísico; si registra dos o más infracciones graves en el año anterior al vencimiento, debe rendir nuevamente todos los exámenes del art. 23 inc. e).",
+        "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Ley 13.133 art. 23 inc. i): la renovación exige aprobar los exámenes psicofísicos, teóricos y prácticos en la forma que determine la reglamentación.",
+        "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Mayores de 70 años: renovación anual y deben rendir nuevamente los exámenes (Decreto 2570/2015, punto 7.3).",
+        "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      }
+    ]
+  },
+  "examen": {
+    "preguntas": 20,
+    "aprobacion": "90% (hasta 2 errores; 18/20 correctas)",
+    "aprobacion_porcentaje": 90,
+    "tiempo_min": null,
+    "modalidad": "Presencial, informatizado (PC provista por el Centro), opción múltiple, corrección automática; contenidos unificados provistos por la APSV. Curso de formación vial previo obligatorio.",
+    "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+    "fuentes_adicionales": [
+      "https://www.rafaela.gob.ar/tramitesenlinea/Tramite.aspx?c=89&t=29",
+      "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+      "https://www.alcorta.gob.ar/archivos/Instructivo%20Licencia%20De%20Conducir.pdf",
+      "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520"
+    ],
+    "verificado": true,
+    "nota": "Cantidad y umbral confirmados por Rosario (20 preguntas aleatorias, hasta 2 errores), Rafaela (18 correctas sobre 20), Funes (20 preguntas, aprobado hasta con 2 errores) y Alcorta (90% correctas). El tiempo no está publicado en ninguna fuente oficial consultada. El simulador oficial indica que la cantidad de preguntas depende de la clase."
+  },
+  "examen_por_municipio": [
+    {
+      "municipio": "Rosario",
+      "preguntas": 20,
+      "aprobacion": "hasta 2 errores (18/20)",
+      "tiempo_min": null,
+      "modalidad": "Presencial. Plataforma de la APSV con los mismos exámenes para todo el territorio provincial (manual de Rosario 2026). Curso de Educación y Seguridad Vial previo, asincrónico online. Se puede rendir por etapas o teórico y práctico el mismo día.",
+      "curso_previo": true,
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+      "fuente_plataforma": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "municipio": "Santa Fe capital",
+      "preguntas": null,
+      "aprobacion": null,
+      "tiempo_min": null,
+      "modalidad": "Primera vez: charlas obligatorias presenciales en el Centro Municipal de Educación Vial (mayores de 21; de 18 a 21 curso teórico online), luego trámite, control médico, foto y examen teórico-práctico. Enlaza el simulador provincial de la APSV.",
+      "curso_previo": true,
+      "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": false,
+      "nota": "La página municipal no publica cantidad de preguntas ni porcentaje."
+    },
+    {
+      "municipio": "Rafaela",
+      "preguntas": 20,
+      "aprobacion": "18 correctas sobre 20",
+      "tiempo_min": null,
+      "modalidad": "Examen teórico electrónico.",
+      "fuente_url": "https://www.rafaela.gob.ar/tramitesenlinea/Tramite.aspx?c=89&t=29",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "municipio": "Funes",
+      "preguntas": 20,
+      "aprobacion": "margen de error 10%, aprobado hasta con 2 errores",
+      "tiempo_min": null,
+      "modalidad": "Presencial bajo modalidad digital, luego del psicofísico. Capacitación presencial previa en el Centro de Jubilados (Santa Fe 1969).",
+      "curso_previo": true,
+      "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "municipio": "Alcorta",
+      "preguntas": null,
+      "aprobacion": "90% de las preguntas correctas",
+      "tiempo_min": null,
+      "modalidad": "Examen teórico informatizado en PC del Centro, opción múltiple.",
+      "fuente_url": "https://www.alcorta.gob.ar/archivos/Instructivo%20Licencia%20De%20Conducir.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "municipio": "Venado Tuerto",
+      "preguntas": null,
+      "aprobacion": null,
+      "tiempo_min": null,
+      "modalidad": "Charla teórica obligatoria antes del turno para licencia original; incluye examen teórico y práctico; enlaza el simulador provincial.",
+      "curso_previo": true,
+      "fuente_url": "https://venadotuerto.gob.ar/tramites-y-servicios/licencia-de-conducir/original/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": false,
+      "nota": "No publica cantidad de preguntas ni porcentaje."
+    },
+    {
+      "municipio": "Reconquista",
+      "preguntas": null,
+      "aprobacion": null,
+      "tiempo_min": null,
+      "modalidad": "Charla obligatoria presencial u online para primera vez o ampliación; enlaza el simulador provincial y un manual 2022.",
+      "curso_previo": true,
+      "fuente_url": "https://reconquista.gob.ar/licencia-de-conducir-servicio/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": false,
+      "nota": "No publica cantidad de preguntas ni porcentaje."
+    }
+  ],
+  "manual": {
+    "titulo": "Formación de Conductores – Material de estudio para la obtención de la licencia de conducir (Agencia Provincial de Seguridad Vial)",
+    "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+    "edicion": "PDF creado el 13-12-2012 (metadatos); sin número de edición. Rosario lo enlaza como 'Manual de Conductores la Provincia de Santa Fe'.",
+    "fecha_consulta": "2026-12-27",
+    "verificado": true,
+    "nota": "Anterior a varias reformas (p. ej., define la UF como el precio de 1 litro de nafta especial; la Ley 13.899/2019 la fijó en el 50%).",
+    "otros_materiales": [
+      {
+        "titulo": "Manual de estudio para examen teórico – Del individualismo a la convivencia: repensar nuestra movilidad (Municipalidad de Rosario, Secretaría de Control y Convivencia, DGT)",
+        "url": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+        "edicion": "PDF creado el 30-03-2026 (metadatos), 28 páginas",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "titulo": "Formación de Conductores – Material de estudio (publicado por Municipalidad de Reconquista, manual2022.pdf)",
+        "url": "https://reconquista.gob.ar/wp-content/uploads/2022/11/manual2022.pdf",
+        "edicion": "Archivo de noviembre 2022; versión actualizada del material provincial con detalle de clases y edades",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "titulo": "Simulador oficial de Examen Teórico para la obtención de la Licencia de Conducir (APSV), cuestionarios por clase A21 a G2",
+        "url": "https://www.santafe.gob.ar/examenlicencia/examenETLC/listarCuestionarios.php",
+        "edicion": null,
+        "fecha_consulta": "2026-12-27",
+        "verificado": true,
+        "nota": "Protegido con captcha; no se extrajeron preguntas."
+      },
+      {
+        "titulo": "Curso de Educación y Seguridad Vial online de Rosario (asincrónico)",
+        "url": "https://capacitaciones.rosario.gob.ar/course/view.php?id=2",
+        "edicion": null,
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      }
+    ]
+  },
+  "costos": [
+    {
+      "concepto": "CENAT – Certificado Nacional de Antecedentes de Tránsito",
+      "monto_ars": 10150.0,
+      "vigente_desde": null,
+      "fuente_url": "https://www.rafaela.gob.ar/tramitesenlinea/Tramite.aspx?c=89&t=29",
+      "fuentes_adicionales": [
+        "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular"
+      ],
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Mismo importe publicado por Rafaela y Rosario. Fecha de vigencia no publicada."
+    },
+    {
+      "concepto": "Rosario – licencia particular 21 a 64 años (5 años): sellado municipal incl. Colegio de Médicos",
+      "monto_ars": 78742.6,
+      "total_con_cenat_ars": 88892.6,
+      "vigente_desde": null,
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "La página muestra '$78.742,6' (sic)."
+    },
+    {
+      "concepto": "Rosario – licencia particular 18 a 20 años (1 año): sellado municipal",
+      "monto_ars": 54742.6,
+      "total_con_cenat_ars": 64892.6,
+      "vigente_desde": null,
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Rosario – licencia particular 'Menor de 21 años' (3 años): sellado municipal",
+      "monto_ars": 66742.6,
+      "total_con_cenat_ars": 76892.6,
+      "vigente_desde": null,
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Así figura en la tabla oficial; corresponde a la renovación de 3 años de menores de 21."
+    },
+    {
+      "concepto": "Rosario – licencia particular 65 a 70 años (3 años): sellado municipal",
+      "monto_ars": 51192.0,
+      "total_con_cenat_ars": 61342.0,
+      "vigente_desde": null,
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Publicado como '$51.192,0'."
+    },
+    {
+      "concepto": "Rosario – licencia particular desde 71 años (1 año): sellado municipal",
+      "monto_ars": 25384.5,
+      "total_con_cenat_ars": 35534.5,
+      "vigente_desde": null,
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Publicado como '$25.384,5'."
+    },
+    {
+      "concepto": "Rosario – duplicado particular (menos de 1 año desde el psicofísico): sellado municipal",
+      "monto_ars": 9941.4,
+      "vigente_desde": null,
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Rosario – profesional jurisdiccional: sellado municipal",
+      "monto_ars": 34242.6,
+      "vigente_desde": null,
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-profesional",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Colegio de Médicos aparte según vigencia: $20.500 (1 año), $26.500 (2 años), $32.500 (3 años), $44.500 (5 años). Interjurisdiccional suma costos de prestadores privados desregulados."
+    },
+    {
+      "concepto": "Santa Fe capital – licencia nueva 21 a 65 años: total tasa administrativa + tasa médica",
+      "monto_ars": 63400,
+      "vigente_desde": null,
+      "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Tasa administrativa $19.000 + tasa médica $44.400. Más CENAT. Página modificada el 21-12-2026."
+    },
+    {
+      "concepto": "Santa Fe capital – licencia nueva 18 a 19 años: total",
+      "monto_ars": 39400,
+      "vigente_desde": null,
+      "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "$19.000 + $20.400"
+    },
+    {
+      "concepto": "Santa Fe capital – licencia nueva 19 a 20 años: total",
+      "monto_ars": 51400,
+      "vigente_desde": null,
+      "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "$19.000 + $32.400"
+    },
+    {
+      "concepto": "Santa Fe capital – licencia nueva 66 a 70 años: total",
+      "monto_ars": 55400,
+      "vigente_desde": null,
+      "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "$11.000 + $44.400"
+    },
+    {
+      "concepto": "Santa Fe capital – licencia nueva 71 años en adelante: total",
+      "monto_ars": 31400,
+      "vigente_desde": null,
+      "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "$11.000 + $20.400"
+    },
+    {
+      "concepto": "Santa Fe capital – renovación 21 a 65 años: total",
+      "monto_ars": 64400,
+      "vigente_desde": null,
+      "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "$20.000 + $44.400"
+    },
+    {
+      "concepto": "Santa Fe capital – renovación 18 a 19 años: total",
+      "monto_ars": 40400,
+      "vigente_desde": null,
+      "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Santa Fe capital – renovación 19 a 20 años: total",
+      "monto_ars": 52400,
+      "vigente_desde": null,
+      "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Santa Fe capital – renovación 66 a 70 años: total",
+      "monto_ars": 42400,
+      "vigente_desde": null,
+      "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Santa Fe capital – renovación 71 en adelante: total",
+      "monto_ars": 30400,
+      "vigente_desde": null,
+      "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Santa Fe capital – duplicado 18 a 65 años",
+      "monto_ars": 18000,
+      "vigente_desde": null,
+      "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Santa Fe capital – duplicado 66 en adelante",
+      "monto_ars": 10000,
+      "vigente_desde": null,
+      "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Rafaela – licencia 5 años de validez (total con CENAT)",
+      "monto_ars": 70179.23,
+      "vigente_desde": null,
+      "fuente_url": "https://www.rafaela.gob.ar/tramitesenlinea/Tramite.aspx?c=89&t=29",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "CENAT $10.150 + psicofísico $10.761,08 + estampillas $30.000 + libre deuda $3.635,50 + sellado $15.632,65"
+    },
+    {
+      "concepto": "Rafaela – licencia 4 años de validez (total)",
+      "monto_ars": 61052.7,
+      "vigente_desde": null,
+      "fuente_url": "https://www.rafaela.gob.ar/tramitesenlinea/Tramite.aspx?c=89&t=29",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Rafaela – licencia 3 años de validez (total)",
+      "monto_ars": 51926.17,
+      "vigente_desde": null,
+      "fuente_url": "https://www.rafaela.gob.ar/tramitesenlinea/Tramite.aspx?c=89&t=29",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Rafaela – licencia 2 años de validez (total)",
+      "monto_ars": 42799.64,
+      "vigente_desde": null,
+      "fuente_url": "https://www.rafaela.gob.ar/tramitesenlinea/Tramite.aspx?c=89&t=29",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Rafaela – licencia 1 año de validez (total)",
+      "monto_ars": 31673.11,
+      "vigente_desde": null,
+      "fuente_url": "https://www.rafaela.gob.ar/tramitesenlinea/Tramite.aspx?c=89&t=29",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Adicional publicado: $2.908,40 (sin aclarar concepto)."
+    },
+    {
+      "concepto": "Funes – hasta 1 año de vigencia",
+      "monto_ars": 40000,
+      "vigente_desde": null,
+      "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Instructivo 02/2026. No aclara si incluye CENAT."
+    },
+    {
+      "concepto": "Funes – hasta 2 años de vigencia",
+      "monto_ars": 45000,
+      "vigente_desde": null,
+      "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Funes – hasta 3 años de vigencia",
+      "monto_ars": 50000,
+      "vigente_desde": null,
+      "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Funes – hasta 5 años de vigencia",
+      "monto_ars": 50000,
+      "vigente_desde": null,
+      "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Funes – duplicado",
+      "monto_ars": 30000,
+      "vigente_desde": null,
+      "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    }
+  ],
+  "costos_nota": "Según Gestiones Ciudadanas (provincia), 'el valor de la licencia de conducir lo determina cada Centro de Habilitación de Conductores, por tratarse de una Tasa Municipal'. No hay tarifa provincial única. Ninguna fuente publica la fecha desde la que rigen los importes.",
+  "turnos": {
+    "url": "https://www.rosario.gob.ar/inicio/perfildigital/licenciaconducir",
+    "descripcion": "No hay un turnero provincial único: cada Centro emisor gestiona sus turnos. Rosario: Perfil Digital municipal. Santa Fe capital: app/turnero municipal (santafeciudad.gov.ar/appsantafe). Venado Tuerto: turnero gobdigital. Reconquista: 'Turnos para Licencia de Conducir' en su web. Funes: WhatsApp 3414936008.",
+    "por_municipio": [
+      {
+        "municipio": "Rosario",
+        "url": "https://www.rosario.gob.ar/inicio/perfildigital/licenciaconducir",
+        "descripcion": "Turnos con Perfil Digital.",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "municipio": "Santa Fe capital",
+        "url": "https://santafeciudad.gov.ar/appsantafe/",
+        "descripcion": "Enlace 'Acceder aquí' para turnos de charlas y trámite administrativo.",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "municipio": "Venado Tuerto",
+        "url": "https://venadotuerto.gobdigital.com.ar/web/turnos-motivos?t=3",
+        "descripcion": "Turno online (charla teórica y trámite).",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "municipio": "Reconquista",
+        "url": "https://reconquista.gob.ar/licencia-de-conducir/",
+        "descripcion": "Enlace 'Turnos para Licencia de Conducir'.",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "municipio": "Funes",
+        "url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+        "descripcion": "Turnos por WhatsApp 3414936008.",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      }
+    ],
+    "fecha_consulta": "2026-12-27"
+  },
+  "sedes": [
+    {
+      "nombre": "Centro Municipal de Educación Vial – Parque Juan de Garay (Santa Fe capital)",
+      "localidad": "Santa Fe",
+      "direccion": "Salvador Caputto 3800",
+      "horario": null,
+      "telefono": "(342) 4574166",
+      "localidades_asociadas": [],
+      "direccion_segun_listado_cenat": "SALVADOR CAPUTTO 3800",
+      "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+      "fuente_secundaria_url": "https://www.santafe.gob.ar/cenat/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Primera licencia: únicamente en el Centro de Educación Vial del Parque Juan de Garay (Salvador Caputto 3800). La renovación también puede hacerse en los Distritos La Costa (Ruta 1 km 2,7), Noreste (Aristóbulo del Valle 9446), Centro/Estación Belgrano (Bv. Gálvez 1150), Este/Prado Español (Av. Gral. Paz 6502-6600) y Noroeste/La Tablada (Teniente Loza 6970). La página municipal no publica horarios.",
+      "sedes_adicionales_fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/"
+    },
+    {
+      "nombre": "Dirección General de Tránsito – Municipalidad de Rosario",
+      "localidad": "Rosario",
+      "direccion": "Moreno 2510",
+      "horario": null,
+      "telefono": "0341 4808494",
+      "localidades_asociadas": [],
+      "direccion_segun_listado_cenat": "MORENO 2510",
+      "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+      "fuente_secundaria_url": "https://www.santafe.gob.ar/cenat/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "El examen teórico profesional se rinde en la DGT, Moreno 2510. En la modalidad 'teórico y práctico el mismo día', moto rinde en el Distrito Sudoeste (Av. Francia 4435) y auto en el Distrito Noroeste (Av. Provincias Unidas 150 bis; licencias hasta las 16 h con turnos programados). Teléfono del mapa: 0341 4808494.",
+      "sedes_adicionales_fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-profesional"
+    },
+    {
+      "nombre": "Centro de Emisión de Licencias Rafaela",
+      "localidad": "Rafaela",
+      "direccion": "Avda. Santa Fe 2112",
+      "horario": "Lunes a viernes de 07:00 a 15:00 (exámenes psicofísicos 07:00 a 15:00)",
+      "telefono": "(03492) 453173 - 453174 - 578092",
+      "localidades_asociadas": [
+        "COLONIA CASTELLANOS",
+        "CORONEL FRAGA",
+        "EGUSQUIZA",
+        "FIDELA",
+        "LEHMANN",
+        "PRESIDENTE ROCA",
+        "PUEBLO MARINI",
+        "RAFAELA",
+        "RAMONA",
+        "SAN ANTONIO",
+        "SUSANA",
+        "VILA",
+        "VILLA SAN JOSÉ"
+      ],
+      "direccion_segun_listado_cenat": "AV. SANTA FE 2112",
+      "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+      "fuente_secundaria_url": "https://www.santafe.gob.ar/cenat/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Horario y teléfonos según la página municipal de Rafaela.",
+      "horario_fuente_url": "https://www.rafaela.gob.ar/tramitesenlinea/Tramite.aspx?c=89&t=29"
+    },
+    {
+      "nombre": "Centro de Emisión de Licencias Venado Tuerto",
+      "localidad": "Venado Tuerto",
+      "direccion": "Juan B Justo 282",
+      "horario": "Lunes a viernes de 07:00 a 18:00 (según página municipal, sede indicada allí: Ruta 8 e Hipólito Yrigoyen)",
+      "telefono": "(3462) 408882",
+      "localidades_asociadas": [
+        "SAN EDUARDO",
+        "VENADO TUERTO"
+      ],
+      "direccion_segun_listado_cenat": "JUAN B. JUSTO 282",
+      "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+      "fuente_secundaria_url": "https://www.santafe.gob.ar/cenat/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "El mapa provincial y el listado CENAT indican Juan B. Justo 282. La página municipal de licencias indica como contacto 'Ruta 8 e Hipólito Yrigoyen', lunes a viernes de 07:00 a 18:00. Direcciones contradictorias entre fuentes oficiales: confirmar antes de publicar.",
+      "horario_fuente_url": "https://venadotuerto.gob.ar/tramites-y-servicios/licencia-de-conducir/"
+    },
+    {
+      "nombre": "Centro de Emisión de Licencias Reconquista",
+      "localidad": "Reconquista",
+      "direccion": "San Martin 1078",
+      "horario": "Lunes a viernes de 7:30 a 12:30 (según página municipal)",
+      "telefono": "(3482) 472000/2043/471304/300",
+      "localidades_asociadas": [
+        "GOLONDRINA",
+        "NICANOR MOLINAS",
+        "RECONQUISTA",
+        "EL ARAZA"
+      ],
+      "direccion_segun_listado_cenat": "IRIONDO 467",
+      "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+      "fuente_secundaria_url": "https://www.santafe.gob.ar/cenat/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "El mapa provincial indica San Martín 1078; el listado CENAT indica Iriondo 467; la página municipal indica atención en San Martín Nº 1060, lunes a viernes de 7:30 a 12:30, tel. 3482-696890. Direcciones contradictorias entre fuentes oficiales.",
+      "horario_fuente_url": "https://reconquista.gob.ar/licencia-de-conducir-servicio/"
+    },
+    {
+      "nombre": "Centro de Emisión de Licencias Esperanza",
+      "localidad": "Esperanza",
+      "direccion": "Amado Aufrank 890",
+      "horario": null,
+      "telefono": "(3496) 426333",
+      "localidades_asociadas": [
+        "PUJATO NORTE",
+        "ESPERANZA",
+        "EMPALME SAN CARLOS"
+      ],
+      "direccion_segun_listado_cenat": "A. AUFRANC 890",
+      "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+      "fuente_secundaria_url": "https://www.santafe.gob.ar/cenat/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "nombre": "Centro de Emisión de Licencias Santo Tomé",
+      "localidad": "Santo Tomé",
+      "direccion": "Tucumán y 4 de Enero (ex estación ferrocarril mitre)",
+      "horario": null,
+      "telefono": "(342) 4746048",
+      "localidades_asociadas": [],
+      "direccion_segun_listado_cenat": "TUCUMÁN Y 4 DE ENERO (EX ESTACIÓN FERROCARRIL MITRE) S/N",
+      "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+      "fuente_secundaria_url": "https://www.santafe.gob.ar/cenat/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "nombre": "Centro de Emisión de Licencias Funes",
+      "localidad": "Funes",
+      "direccion": "Moreno 1420 (instructivo municipal 02/2026); mapa provincial: Calvo 2095",
+      "horario": "Lunes a viernes 7:15 a 12:15 y 13:15 a 18:15 (instructivo municipal 02/2026)",
+      "telefono": "(341) 4936008",
+      "localidades_asociadas": [
+        "SAN JERÓNIMO SUD",
+        "FUNES"
+      ],
+      "direccion_segun_listado_cenat": "SANTA FE 2095",
+      "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+      "fuente_secundaria_url": "https://www.santafe.gob.ar/cenat/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "El instructivo municipal 02/2026 indica Centro de Habilitación de Conductores en Moreno 1420, lunes a viernes 7:15-12:15 y 13:15-18:15, tel./WhatsApp 0341 4936008. El mapa indica Calvo 2095 y el listado CENAT Santa Fe 2095.",
+      "horario_fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf"
+    },
+    {
+      "nombre": "Centro de Emisión de Licencias Casilda",
+      "localidad": "Casilda",
+      "direccion": "Casado 2090",
+      "horario": null,
+      "telefono": "(3464) 427916",
+      "localidades_asociadas": [
+        "CASILDA",
+        "PUJATO",
+        "SANFORD",
+        "FUENTES"
+      ],
+      "direccion_segun_listado_cenat": "CASADO 2090",
+      "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+      "fuente_secundaria_url": "https://www.santafe.gob.ar/cenat/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "nombre": "Centro de Emisión de Licencias Villa Constitución",
+      "localidad": "Villa Constitución",
+      "direccion": "Rivadavia e Ing. Acevedo",
+      "horario": null,
+      "telefono": "(3400) 477857 int. 111",
+      "localidades_asociadas": [
+        "VILLA CONSTITUCIÓN"
+      ],
+      "direccion_segun_listado_cenat": "RIVADAVIA E ING. ACEVEDO S/N",
+      "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+      "fuente_secundaria_url": "https://www.santafe.gob.ar/cenat/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "nombre": "Centro de Emisión de Licencias San Lorenzo",
+      "localidad": "San Lorenzo",
+      "direccion": "Urquiza 517",
+      "horario": null,
+      "telefono": "(3476) 438945/438921/942 (porteria)",
+      "localidades_asociadas": [
+        "RICARDONE",
+        "SAN LORENZO"
+      ],
+      "direccion_segun_listado_cenat": "URQUIZA 517",
+      "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+      "fuente_secundaria_url": "https://www.santafe.gob.ar/cenat/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "nombre": "Centro de Emisión de Licencias Sunchales",
+      "localidad": "Sunchales",
+      "direccion": "Av. H Yrigoyen esquina Pasteur",
+      "horario": null,
+      "telefono": "(3493) 420609 int. 119",
+      "localidades_asociadas": [
+        "VIRGINIA",
+        "COLONIA MAUA",
+        "MOISES VILLE",
+        "ATALIVA",
+        "GALISTEO",
+        "COLONIA RAQUEL",
+        "EUSEBIA",
+        "HUGENTOBLER",
+        "COLONIA BICHA",
+        "COLONIA ALDAO",
+        "COLONIA TACURALES",
+        "TACURAL",
+        "SUNCHALES",
+        "COLONIA BIGAND",
+        "HUMBERTO PRIMO"
+      ],
+      "direccion_segun_listado_cenat": "HORTENSIA CARDOSO 107",
+      "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+      "fuente_secundaria_url": "https://www.santafe.gob.ar/cenat/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "El listado del formulario CENAT indica otra dirección: HORTENSIA CARDOSO 107."
+    },
+    {
+      "nombre": "Centro de Emisión de Licencias Cañada De Gómez",
+      "localidad": "Cañada De Gómez",
+      "direccion": "Irigoyen y 7 de Octubre",
+      "horario": null,
+      "telefono": "(3471) 422008 Int 130",
+      "localidades_asociadas": [
+        "BUSTINZA",
+        "CAÑADA DE GÓMEZ"
+      ],
+      "direccion_segun_listado_cenat": "IRIGOYEN ESQUINA 7 DE OCTUBRE S/N",
+      "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+      "fuente_secundaria_url": "https://www.santafe.gob.ar/cenat/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "nombre": "Centro de Emisión de Licencias Avellaneda",
+      "localidad": "Avellaneda",
+      "direccion": "Calle n° 13 492",
+      "horario": null,
+      "telefono": "(3482) 481079 Int. 126",
+      "localidades_asociadas": [
+        "TARTAGAL",
+        "LOS LAURELES",
+        "LOS AMORES",
+        "LAS GRAZAS",
+        "LANTERI",
+        "LA SARITA",
+        "INGENIERO CHANOURDIE",
+        "AVELLANEDA",
+        "GUADALUPE NORTE"
+      ],
+      "direccion_segun_listado_cenat": "CALLE Nº 13 492",
+      "fuente_url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+      "fuente_secundaria_url": "https://www.santafe.gob.ar/cenat/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "nombre": "Distrito Noroeste – Rosario (examen de auto en modalidad teórico+práctico el mismo día)",
+      "localidad": "Rosario",
+      "direccion": "Av. Provincias Unidas 150 bis",
+      "horario": "Atención administrativa 8 a 13.30 h; trámites de licencias de conducir hasta las 16 h, con turnos programados",
+      "telefono": null,
+      "fuente_url": "https://www.rosario.gob.ar/inicio/distrito-noroeste",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "nombre": "Distrito Sudoeste – Rosario (examen de moto en modalidad teórico+práctico el mismo día)",
+      "localidad": "Rosario",
+      "direccion": "Av. Francia 4435",
+      "horario": "Atención administrativa 8 a 13:30 h",
+      "telefono": "0341 480-9090",
+      "fuente_url": "https://www.rosario.gob.ar/inicio/distrito-sudoeste",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "La página del distrito no dice explícitamente que allí se rinda la licencia; la asignación 'Moto rinde en el Distrito Sudoeste' surge de la página de licencia particular."
+    },
+    {
+      "nombre": "Distrito Centro / Estación Belgrano – Santa Fe capital (renovación; profesionales)",
+      "localidad": "Santa Fe",
+      "direccion": "Bv. Gálvez 1150",
+      "horario": "Lunes a viernes, trámite completo (sin horario publicado)",
+      "telefono": null,
+      "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "nombre": "Distrito La Costa – Santa Fe capital (renovación)",
+      "localidad": "Santa Fe",
+      "direccion": "Ruta 1 Km 2,7",
+      "horario": "Lunes a viernes, trámite completo (sin horario publicado)",
+      "telefono": null,
+      "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "nombre": "Distrito Este / Prado Español – Santa Fe capital (renovación)",
+      "localidad": "Santa Fe",
+      "direccion": "Av. Gral. Paz 6502-6600",
+      "horario": "Lunes a viernes, trámite completo (sin horario publicado)",
+      "telefono": null,
+      "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "nombre": "Distrito Noreste – Santa Fe capital (renovación)",
+      "localidad": "Santa Fe",
+      "direccion": "Aristóbulo del Valle 9446",
+      "horario": "Lunes a viernes trámite administrativo; examen de aptitud médica lunes, miércoles y viernes",
+      "telefono": null,
+      "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "nombre": "Distrito Noroeste / La Tablada – Santa Fe capital (renovación)",
+      "localidad": "Santa Fe",
+      "direccion": "Teniente Loza 6970",
+      "horario": "Lunes a viernes trámite administrativo; examen de aptitud médica martes y jueves",
+      "telefono": null,
+      "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    }
+  ],
+  "sedes_listado_completo": "centros_emisores.csv",
+  "normas_locales": [
+    {
+      "norma": "Alcohol: límites provinciales",
+      "detalle": "En la provincia rigen los límites de la Ley 13.133 / Código de Faltas 13.169 art. 98: más de 0,5 g/l autos particulares; más de 0,2 g/l motos; cualquier concentración para transporte de pasajeros, menores y carga. La APSV informó en 2026 que sanciona alcoholemias 'al superar los valores permitidos de 0,5 grs'. Santa Fe no figura entre las provincias adheridas al alcohol cero en rutas provinciales según Argentina.gob.ar.",
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=109638&cod=e9314a2a6562668a660e4d965d7d9e57",
+      "fuentes_adicionales": [
+        "https://www.santafe.gob.ar/noticias/noticia/imprimir/285685/",
+        "https://www.argentina.gob.ar/clone-consumo-de-alcohol/alcohol-cero-al-volante"
+      ],
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Alcohol cero en Rosario",
+      "detalle": "Ordenanza 10.182/2021: prohibido conducir cualquier vehículo a motor con más de 0 g/l en Rosario desde mayo de 2021. El manual de Rosario 2026 aclara que el examen teórico se hace en la plataforma de la APSV, con los mismos exámenes para toda la provincia, tomando como base la Ley 13.133 (0,50 autos / 0,20 motos / 0,00 profesionales).",
+      "fuente_url": "https://www.rosario.gob.ar/normativa/ver/visualExterna.do?accion=verNormativa&idNormativa=171987",
+      "fuente_manual": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Alcohol cero en rutas nacionales",
+      "detalle": "La ley nacional de alcohol cero rige para rutas nacionales.",
+      "fuente_url": "https://www.argentina.gob.ar/clone-consumo-de-alcohol/alcohol-cero-al-volante",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Casco y chaleco o bandolera reflectante",
+      "detalle": "Ley 13.133 art. 46: conductores y acompañantes de motovehículos, cuatriciclos y bicicletas deben circular con casco reglamentario y chaleco o bandolera reflectante; el material provincial agrega que deben llevar impreso el dominio. Falta grave.",
+      "fuente_url": "https://santafe.gob.ar/normativa/item.php?id=109602&cod=d89e2c5ccf15ec993cc48afc886e13c4",
+      "fuente_material": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Verificado en el PDF del texto actualizado de la Ley 13.133 publicado por el SIN provincial (versión 25-11-2010)."
+    },
+    {
+      "norma": "Principiante",
+      "detalle": "Toda licencia emitida por primera vez en Santa Fe lleva la leyenda 'Principiante' por 6 meses; en ese período no se puede conducir por rutas, autovías y/o autopistas (Rosario). Decreto 2570/2015: dos letreros verdes 'PRINCIPIANTE' de 10x15 cm; no habilita en zonas céntricas, autopistas ni semiautopistas durante 6 meses.",
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+      "fuente_decreto": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Sistema de puntos",
+      "detalle": "Ley 13.133 arts. 27-28 y Decreto 2570/2015 art. 27: saldo inicial de 20 puntos; la pérdida total hace caducar la licencia.",
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Curso de recuperación",
+      "detalle": "Ley 13.133 art. 23 inc. e): los aspirantes reprobados en los exámenes teóricos y/o prácticos por segunda vez realizarán un curso de recuperación. Decreto 2570/2015: no se puede volver a rendir antes de 10 días; tres reprobaciones impiden iniciar nueva solicitud de igual o superior clase por 90 días.",
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=362030&cod=78e93cac049838b5e73ad845630c5762",
+      "fuente_decreto": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "El 90% del Decreto 2570/2015 se refiere al examen práctico de aptitud conductiva y a los cursos de recupero de puntos, no al examen teórico."
+    },
+    {
+      "norma": "Velocidades en Rosario",
+      "detalle": "Manual de Rosario: bocacalle 30 km/h; calles 40 (mín. 20); avenidas/boulevares 60 (mín. 30); proximidad de escuela 20; entrada/salida escolar 5; pasos a nivel 20; ruta 110 particulares.",
+      "fuente_url": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Carriles exclusivos en Rosario",
+      "detalle": "Funcionan de 08 a 20 h; prohibido estacionar de 07 a 21 h; los no autorizados no pueden girar a la derecha en días y horarios de funcionamiento.",
+      "fuente_url": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Estacionamiento de motos en Rosario",
+      "detalle": "Reglas diferenciadas dentro y fuera del microcentro (manual de Rosario, pág. 19).",
+      "fuente_url": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Cambio de domicilio",
+      "detalle": "90 días desde el inicio del cambio de domicilio en el DNI para actualizar la licencia; luego caduca (art. 18 Ley 24.449).",
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Plazo del trámite",
+      "detalle": "Rosario: todas las etapas deben cumplirse en un año calendario; si no, el trámite caduca.",
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Nuevo examen práctico de motos",
+      "detalle": "La APSV implementó un examen práctico de motos unificado con tres ejercicios obligatorios (zigzag, maniobra en ocho y frenado) en los 105 CEL.",
+      "fuente_url": "https://www.santafe.gob.ar/noticias/noticia/imprimir/286014/",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "La noticia dice 'lunes 18' sin mes."
+    },
+    {
+      "norma": "Licencias profesionales interjurisdiccionales",
+      "detalle": "Rosario y Santa Fe capital: las clases profesionales pasaron a ser interjurisdiccionales (gestión mixta con prestadores privados); C, D1, D2, E2 pueden optar por jurisdiccional si conducen solo dentro de Santa Fe; E1 solo interjurisdiccional.",
+      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-profesional",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    }
+  ],
+  "contradicciones": [
+    {
+      "tema": "Duración del examen",
+      "no_oficial": "Trivorio (provincia, Rosario y simulador): 30 minutos.",
+      "oficial": "Ninguna fuente oficial consultada (Rosario, Rafaela, Funes, Alcorta, Santa Fe capital, Decreto 2570/2015, simulador APSV) publica un tiempo límite.",
+      "fuentes": [
+        "https://www.trivorio.com/licencia/santa-fe",
+        "https://www.trivorio.com/licencia/santa-fe/rosario",
+        "https://www.trivorio.com/licencia/santa-fe/simulador"
+      ],
+      "conclusion": "Los 30 minutos no están verificados."
+    },
+    {
+      "tema": "Cantidad de preguntas y aprobación",
+      "no_oficial": "Trivorio: 20 preguntas, 90% (18/20).",
+      "oficial": "Coincide con Rosario, Rafaela y Funes (20 preguntas, hasta 2 errores) y Alcorta (90%).",
+      "fuentes": [
+        "https://www.trivorio.com/licencia/santa-fe",
+        "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+        "https://www.rafaela.gob.ar/tramitesenlinea/Tramite.aspx?c=89&t=29",
+        "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+        "https://www.alcorta.gob.ar/archivos/Instructivo%20Licencia%20De%20Conducir.pdf"
+      ],
+      "conclusion": "En este punto Trivorio coincide con las fuentes oficiales; su FAQ aclara que en Rosario son 20 aleatorias y que puede variar en otras localidades según la clase, lo que es compatible con el simulador APSV ('la cantidad de preguntas dependerá de la clase')."
+    },
+    {
+      "tema": "Curso tras reprobar",
+      "no_oficial": "Trivorio: 'Si reprobás por segunda vez, tenés que hacer un curso de recuperación'.",
+      "oficial": "Ley 13.133 art. 23 inc. e): curso de recuperación para reprobados por segunda vez.",
+      "fuentes": [
+        "https://www.trivorio.com/licencia/santa-fe",
+        "https://www.santafe.gob.ar/normativa/item.php?id=362030&cod=78e93cac049838b5e73ad845630c5762"
+      ],
+      "conclusion": "Coincide."
+    },
+    {
+      "tema": "Dirección sede Rosario",
+      "no_oficial": "Trivorio: examen en la DGT, Moreno 2510, lunes a viernes 8:00 a 13:30; consultas +54 341 480-9090.",
+      "oficial": "Moreno 2510 confirmado (mapa provincial, CENAT, página profesional de Rosario). La modalidad mismo día deriva moto al Distrito Sudoeste y auto al Noroeste. El teléfono 480-9090 figura como contacto del Distrito Sudoeste.",
+      "fuentes": [
+        "https://www.trivorio.com/licencia/santa-fe/rosario",
+        "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+        "https://www.rosario.gob.ar/inicio/distrito-sudoeste"
+      ],
+      "conclusion": "Dirección correcta; el horario de la DGT no fue confirmado en fuente oficial."
+    },
+    {
+      "tema": "Dirección sede Santa Fe capital",
+      "no_oficial": "Trivorio: Caputto 3800, charla previa obligatoria.",
+      "oficial": "Coincide: primera licencia solo en Centro Municipal de Educación Vial, Salvador Caputto 3800, con charlas obligatorias.",
+      "fuentes": [
+        "https://www.trivorio.com/licencia/santa-fe",
+        "https://santafeciudad.gov.ar/licencia-de-conducir/"
+      ],
+      "conclusion": "Coincide."
+    },
+    {
+      "tema": "Dirección Venado Tuerto",
+      "no_oficial": null,
+      "oficial": "Mapa provincial y CENAT: Juan B. Justo 282. Página municipal: Ruta 8 e Hipólito Yrigoyen.",
+      "fuentes": [
+        "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+        "https://www.santafe.gob.ar/cenat/",
+        "https://venadotuerto.gob.ar/tramites-y-servicios/licencia-de-conducir/"
+      ],
+      "conclusion": "Contradicción entre fuentes oficiales."
+    },
+    {
+      "tema": "Dirección Reconquista",
+      "no_oficial": null,
+      "oficial": "Mapa: San Martín 1078. CENAT: Iriondo 467. Web municipal: San Martín Nº 1060.",
+      "fuentes": [
+        "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+        "https://www.santafe.gob.ar/cenat/",
+        "https://reconquista.gob.ar/licencia-de-conducir-servicio/"
+      ],
+      "conclusion": "Contradicción entre fuentes oficiales."
+    },
+    {
+      "tema": "Dirección Funes",
+      "no_oficial": null,
+      "oficial": "Instructivo municipal 02/2026: Moreno 1420. Mapa: Calvo 2095. CENAT: Santa Fe 2095.",
+      "fuentes": [
+        "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+        "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+        "https://www.santafe.gob.ar/cenat/"
+      ],
+      "conclusion": "Contradicción entre fuentes oficiales; el instructivo es el más reciente."
+    },
+    {
+      "tema": "Curso teórico en Rosario",
+      "no_oficial": null,
+      "oficial": "La página de licencia particular dice que el curso es 'asincrónico y sin turno'; la página 'Paso a paso' dice 'modalidad online y con turno previo'.",
+      "fuentes": [
+        "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+        "https://www.rosario.gob.ar/inicio/paso-paso-para-licencia-de-conducir-nueva"
+      ],
+      "conclusion": "Contradicción interna de rosario.gob.ar."
+    },
+    {
+      "tema": "Vigencia licencias profesionales",
+      "no_oficial": null,
+      "oficial": "Instructivo de Alcorta (archivo 2024): renovación profesional 2 años (21 a 45). Decreto 2641/2025 y Rosario: 5 años (21 a 45).",
+      "fuentes": [
+        "https://www.alcorta.gob.ar/archivos/Instructivo%20Licencia%20De%20Conducir.pdf",
+        "https://www.santafe.gob.ar/normativa/item.php?id=315728&cod=424189d2f0fc74914c35c164da3afa28",
+        "https://www.rosario.gob.ar/inicio/licencia-de-conducir"
+      ],
+      "conclusion": "Prevalece el Decreto 2641/2025."
+    },
+    {
+      "tema": "Valor de la UF",
+      "no_oficial": null,
+      "oficial": "Material provincial (2012): 1 UF = precio de 1 litro de nafta especial. Ley 13.899/2019: 1 UF = 50% de ese precio.",
+      "fuentes": [
+        "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+        "https://www.santafe.gob.ar/normativa/item.php?id=213923&cod=84dd3ef4a54e87b9699be6ebd617c9d0"
+      ],
+      "conclusion": "Material de estudio desactualizado en este punto."
+    },
+    {
+      "tema": "Requisito de chaleco reflectante",
+      "no_oficial": null,
+      "oficial": "Ley 13.133 art. 46 y material provincial: chaleco o bandolera reflectante con dominio impreso para motos y bicicletas.",
+      "fuentes": [
+        "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf"
+      ],
+      "conclusion": "Norma provincial específica que conviene incluir en el banco de Santa Fe."
+    }
+  ],
+  "no_verificado": [
+    {
+      "dato": "Tiempo límite del examen teórico",
+      "verificado": false,
+      "nota": "No publicado en fuentes oficiales consultadas."
+    },
+    {
+      "dato": "Cantidad de preguntas por clase distinta de B1",
+      "verificado": false,
+      "nota": "El simulador APSV dice que la cantidad depende de la clase; no se pudo ver por el captcha."
+    },
+    {
+      "dato": "Formato del examen en Santa Fe capital, Venado Tuerto y Reconquista",
+      "verificado": false,
+      "nota": "Sus páginas no publican cantidad de preguntas ni porcentaje; se infiere el formato provincial unificado por el manual de Rosario y el Decreto 2570/2015."
+    },
+    {
+      "dato": "Fecha de vigencia de los costos",
+      "verificado": false,
+      "nota": "Ningún municipio publica desde cuándo rigen los importes."
+    },
+    {
+      "dato": "Costos en Venado Tuerto y Reconquista",
+      "verificado": false,
+      "nota": "No publicados en las páginas consultadas."
+    },
+    {
+      "dato": "Horarios de atención de la mayoría de los CEL",
+      "verificado": false,
+      "nota": "El mapa oficial solo publica horarios de Correa y Empalme Villa Constitución."
+    },
+    {
+      "dato": "Reglamentación de la APSV sobre módulos de primeros auxilios (Ley 14.484/2026)",
+      "verificado": false,
+      "nota": "No encontrada."
+    },
+    {
+      "dato": "Si el contenido del examen provincial difiere del banco nacional ANSV",
+      "verificado": false,
+      "nota": "No se accedió al simulador oficial (captcha) ni a un temario oficial de la APSV; la comparación se basa en el material de estudio."
+    }
+  ],
+  "recomendacion_simulador": {
+    "tipo": "mixto",
+    "motivo": "El examen teórico de Santa Fe se rinde en una plataforma de la APSV que 'destina los mismos exámenes para todo el territorio provincial tomando la Ley 13.133 como ley base' (Manual de estudio para examen teórico de Rosario, 2026), y el Decreto 2570/2015 establece contenidos unificados provistos por la APSV. La Ley 13.133 adhiere a la Ley 24.449, por lo que gran parte del contenido coincide con el banco nacional. Pero hay contenidos provinciales propios que justifican preguntas específicas: Código de Faltas provincial 13.169, chaleco o bandolera reflectante con dominio (art. 46), sistema de puntos (20 puntos), principiante, requisitos y vigencias provinciales, curso con primeros auxilios (Ley 14.484/2026), y normas municipales como el alcohol cero de Rosario (Ord. 10.182/2021), velocidades en bocacalles y carriles exclusivos. Además, la aprobación es del 90%. Recomendación: simulador de Santa Fe que combine el banco nacional ANSV con un bloque provincial (y sub-bloque Rosario).",
+    "fuente_url": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+    "fuentes_adicionales": [
+      "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+      "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion",
+      "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+      "https://www.rosario.gob.ar/normativa/ver/visualExterna.do?accion=verNormativa&idNormativa=171987"
+    ],
+    "fecha_consulta": "2026-12-27"
+  }
+}

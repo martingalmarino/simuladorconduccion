@@ -167,3 +167,15 @@ export function createAttemptId(random: () => number = Math.random): string {
 export function isLearnMode(mode: PracticeModeId): boolean {
   return mode === 'learn';
 }
+
+export function isSimulacroMode(mode: PracticeModeId): boolean {
+  return mode === 'simulacro';
+}
+
+export function formatTimer(totalSeconds: number): string {
+  const safe = Math.max(0, Math.floor(totalSeconds));
+  const minutes = Math.floor(safe / 60);
+  const seconds = safe % 60;
+  return `${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+}
+

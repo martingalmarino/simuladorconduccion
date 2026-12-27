@@ -1,0 +1,822 @@
+{
+  "jurisdiccion": "Buenos Aires (Provincia)",
+  "jurisdiccion_id": "ar-b-buenos-aires",
+  "nivel": "provincial",
+  "fecha_consulta": "2026-12-27",
+  "organismo": "Ministerio de Transporte de la Provincia de Buenos Aires - Dirección Provincial de Política y Seguridad Vial (DPPYSV), Dirección de Licencias de Conducir y Antecedentes de Tránsito",
+  "normativa": [
+    {
+      "norma": "Ley 13.927",
+      "descripcion": "Código de Tránsito de la Provincia de Buenos Aires. Art. 1: adhiere, en cuanto no se opongan a la ley provincial, a las Leyes nacionales 24.449 y 26.363. Art. 8: el otorgamiento de las licencias, en forma delegada, está a cargo de la Municipalidad del domicilio real del interesado, previo informe de antecedentes de la DPPYSV y del Registro Nacional de Antecedentes de Tránsito (ANSV).",
+      "fuente_url": "https://normas.gba.gob.ar/documentos/0YqDnfd0.html",
+      "detalle": "Texto actualizado con las modificaciones de las Leyes 14.246, 14.331, 14.393, 14.774, 15.002, 15.078, 15.139, 15.143, 15.225, 15.321, 15.402, 15.613 y 15.657",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Decreto 532/09",
+      "descripcion": "Reglamentación de la Ley 13.927. Anexo II, Título I: Sistema Provincial de Licencias; art. 10 requisitos y exámenes eliminatorios con 30 días mínimos para volver a rendir; art. 13 validez según edad; art. 14 principiantes (6 meses); art. 15 autorización de menores; art. 16 renovación (hasta 1 mes antes y hasta 90 días después del vencimiento).",
+      "fuente_url": "https://normas.gba.gob.ar/documentos/B3yPzhj0.html",
+      "detalle": "Texto actualizado con Decretos 1552/10, 2036/11, 164/17, 1350/18 y 751/23",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Decreto 1350/18",
+      "descripcion": "Modifica el Decreto 532/09 (entre otros, el art. 14 sobre principiantes).",
+      "fuente_url": "https://normas.gba.gob.ar/ar-b/decreto/2018/1350/17729",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Decreto 751/2023",
+      "descripcion": "Modifica el Anexo I del Decreto 532/09.",
+      "fuente_url": "https://normas.gba.gob.ar/ar-b/decreto/2009/532/36346",
+      "detalle": "Surge de la lista de normas relacionadas en la ficha del Decreto 532/09; no se leyó el texto.",
+      "fecha_consulta": "2026-12-27",
+      "verificado": false
+    },
+    {
+      "norma": "Disposición DPPYSV 20/19",
+      "descripcion": "Aprueba las nuevas clases de licencias de conducir (Anexo IF-2019-06907422-GDEBA-DPPYSVMGGP).",
+      "fuente_url": "https://www.gba.gob.ar/static/seguridadvial/docs/dispo20_19.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Disposición DPPYSV 46/19 (23/09/2019)",
+      "descripcion": "Aprueba el Manual del Conductor (IF-2019-33097300), los protocolos de evaluación práctica de autos y motos, el Cuestionario de Preguntas y Respuestas (IF-2019-33101289) y el Manual para la Emisión y Tramitación de Licencias (IF-2019-33102019). Art. 3: uso obligatorio por los centros emisores para el curso, el examen teórico y el práctico.",
+      "fuente_url": "https://www.gba.gob.ar/static/seguridadvial/docs/dispo_manuales.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Disposición DPPYSV 7/2021",
+      "descripcion": "Incorpora el símbolo 'Estrella Amarilla' como contenido obligatorio de los cursos y exámenes teórico-prácticos para la licencia.",
+      "fuente_url": "https://www.gba.gob.ar/seguridadvial/normativa_vial_0",
+      "detalle": "Descripción tomada del listado oficial de normativa vial; no se abrió el texto de la disposición.",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Ley 15.402 (05/01/2023)",
+      "descripcion": "Alcohol cero: incorpora el art. 28 ter a la Ley 13.927 (prohibido conducir con alcoholemia superior a 0 mg/l) y modifica el régimen de sanciones (art. 39 bis).",
+      "fuente_url": "https://normas.gba.gob.ar/ar-b/ley/2023/15402/334888",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Ley 15.002",
+      "descripcion": "Modificatoria de la Ley 13.927 sobre circulación de cuatriciclos y triciclos motorizados (corredores y zonas de circulación segura) y texto del art. 8 sobre licencias. No es la ley de alcohol cero.",
+      "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Ley 15.657 (sancionada 06/10/2026)",
+      "descripcion": "Incorpora el Título IX ter y el art. 28 quáter a la Ley 13.927: prioridad de paso (regla de la derecha y excepciones).",
+      "fuente_url": "https://normas.gba.gob.ar/documentos/V92yGqTP.html",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Ley 13.074",
+      "descripcion": "Registro de Deudores Alimentarios Morosos (REDAM): la página oficial exige no estar inscripto para tramitar la licencia.",
+      "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Decreto nacional 196/25",
+      "descripcion": "Nuevos requisitos para licencias profesionales con alcance jurisdiccional o interjurisdiccional; la emisión se delega en las provincias.",
+      "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+      "detalle": "Citado por la página oficial provincial.",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Resolución 198/2025 del Ministerio de Transporte PBA",
+      "descripcion": "Marco de la 'Constancia de trámite aprobado' que entrega Lomas de Zamora por falta de insumos de la ANSV.",
+      "fuente_url": "https://lomasdezamora.eregulations.org/procedure/print/331/32/step/0?showRecourses=true&showCertification=false&l=es",
+      "detalle": "Citada por el portal oficial de trámites de Lomas de Zamora; no se leyó la resolución.",
+      "fecha_consulta": "2026-12-27",
+      "verificado": false
+    }
+  ],
+  "esquema_emision": {
+    "descripcion": "La Provincia emite la Licencia Nacional de Conducir, pero el otorgamiento está delegado en los 135 municipios, que usan el sistema provincial de emisión centralizada. El trámite se hace en el Centro Emisor de Licencias (CEL) del municipio que corresponde al domicilio del DNI.",
+    "circuito": [
+      "1. Consultar y regularizar infracciones con sentencia firme (provinciales en infraccionesba.gba.gob.ar, municipales en cada municipio, nacionales en consultainfracciones.seguridadvial.gob.ar).",
+      "2. Generar y pagar las boletas del CEPAT (provincial) y del CENAT (nacional) en Licencias BA. Pagarlas al menos 96 horas hábiles antes del turno; una vez abonadas valen 60 días para presentarlas en el CEL.",
+      "3. Sacar turno en el CEL del municipio (cada municipio define su sistema).",
+      "4. El día del turno: pagar la tasa municipal, la tasa provincial (incluye CEPAT) y el CENAT; toma de datos.",
+      "5. Solo primera vez o licencia vencida hace más de 90 días: curso de Educación Vial (mínimo 5 horas presenciales).",
+      "6. Examen psicofísico.",
+      "7. Examen teórico (primera vez, ampliación, licencia caduca o vencida, mayores de 70 años).",
+      "8. Examen práctico de idoneidad conductiva.",
+      "9. Aprobación e impresión de la licencia (en el acto o en 24-48 horas según el municipio, programa 'Licencias en el Acto')."
+    ],
+    "cepat": "Certificado Provincial de Antecedentes de Tránsito, emitido por la Provincia; su pago está incluido en la tasa provincial.",
+    "cenat": "Certificado Nacional de Antecedentes de Tránsito (ANSV / Registro Nacional de Reincidencia). En PBA la boleta se genera desde Licencias BA.",
+    "libre_deuda": "Hay que tener libre deuda de infracciones de tránsito con sentencia firme (municipales y de otras jurisdicciones) antes de iniciar el trámite.",
+    "fuente_url": [
+      "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+      "https://www.gba.gob.ar/static/seguridadvial/docs/manual_tramitacion.pdf",
+      "https://licenciasba.dppsv.gba.gob.ar/licencias/boletas_cenat_cepat/public/solicitante/new",
+      "https://normas.gba.gob.ar/documentos/0YqDnfd0.html"
+    ],
+    "fecha_consulta": "2026-12-27",
+    "verificado": true
+  },
+  "clases": [
+    {
+      "clase": "A1.1",
+      "descripcion": "Ciclomotores hasta 50 cc o 4 kW (eléctrica)",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A1.2",
+      "descripcion": "Motocicletas hasta 150 cc u 11 kW. Incluye A1.1",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A1.3",
+      "descripcion": "Motocicletas de más de 150 cc y hasta 300 cc (más de 11 kW y hasta 20 kW). Requiere 2 años previos en A1.2, salvo mayores de 21 años. Incluye A1.2",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A1.4",
+      "descripcion": "Motocicletas de más de 300 cc o más de 20 kW. Requiere 2 años previos en A1.3; mayores de 21 años, 1 año en motocicletas de cualquier cilindrada. Incluye A1.3",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A2.1",
+      "descripcion": "Triciclos y cuatriciclos sin cabina, con manillar, hasta 300 cc o 20 kW",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A2.2",
+      "descripcion": "Triciclos y cuatriciclos sin cabina, con manillar, de más de 300 cc o 20 kW. Antigüedad previa en A2.1",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A3",
+      "descripcion": "Triciclos y cuatriciclos cabinados con volante",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "B1",
+      "descripcion": "Automóviles, utilitarios, camionetas, vans de uso privado y casas rodantes motorizadas hasta 3.500 kg. Incluye A3",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "B2",
+      "descripcion": "Vehículos clase B1 con acoplado de hasta 750 kg o casa rodante no motorizada. Requiere 1 año en B1",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "C1",
+      "descripcion": "Camiones sin acoplado y casas rodantes motorizadas de más de 3.500 kg y hasta 12.000 kg. Incluye B1",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "C2",
+      "descripcion": "Camiones de más de 12.000 kg y hasta 24.000 kg. Incluye C1",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "C3",
+      "descripcion": "Camiones de más de 24.000 kg. Incluye C2",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "D1",
+      "descripcion": "Transporte de pasajeros hasta 8 plazas excluido el conductor. Incluye B1",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "D2",
+      "descripcion": "Transporte de pasajeros de más de 8 y hasta 20 plazas",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "D3",
+      "descripcion": "Transporte de pasajeros de más de 20 plazas. Incluye D2",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "D4",
+      "descripcion": "Servicios de urgencia, emergencia y similares; debe acompañarse de la subclase correspondiente",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "E1",
+      "descripcion": "Vehículos clase C y/o D con remolques y/o articulaciones. Incluye B2",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "E2",
+      "descripcion": "Maquinaria especial no agrícola",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "F",
+      "descripcion": "Vehículo adaptado a la condición física del titular",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "G1",
+      "descripcion": "Tractores agrícolas",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "G2",
+      "descripcion": "Maquinaria especial agrícola",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "G3",
+      "descripcion": "Tren agrícola; requiere B1 o G1 y 1 año de antigüedad en esa subclase",
+      "fuente_url": "https://publicaciones.transporte.gba.gob.ar/files/SegVial/Licencias_de_conducir/NormativaVial/Anexo%20Dispo%2020-19%20-%20Clases%20y%20Subclases%20de%20Licencias%20de%20Conducir.pdf",
+      "norma": "Disposición DPPYSV 20/19, Anexo",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    }
+  ],
+  "requisitos": {
+    "otorgamiento": [
+      {
+        "requisito": "Saber leer y escribir",
+        "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "DNI vigente con domicilio en el municipio donde se tramita, original y fotocopia",
+        "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Pago de la tasa municipal, la tasa provincial (incluye CEPAT) y el CENAT",
+        "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Libre deuda de infracciones de tránsito con sentencia firme",
+        "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "No estar inscripto en el REDAM (Ley 13.074)",
+        "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Aprobar el examen psicofísico",
+        "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Primera vez: curso obligatorio de Educación Vial (presencial en el municipio, mínimo 5 horas), examen teórico y examen práctico",
+        "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Menores de 18 años: autorización de ambos padres o tutor ante Juez de Paz o escribano",
+        "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Edades mínimas: 16 años para ciclomotores (hasta 50 cc), 17 años para las demás clases, 21 años para C, D y E",
+        "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Profesionales: certificado de antecedentes penales, mayores de 21, al menos un año con clase B, examen práctico y conocimientos teóricos de la especialidad",
+        "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Principiante: durante los primeros 6 meses, carteles 'PRINCIPIANTE' y prohibición de circular por rutas, autopistas y semiautopistas",
+        "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      }
+    ],
+    "renovacion": [
+      {
+        "requisito": "Se puede renovar desde 30 días antes del vencimiento (el Decreto 532/09 dice 'hasta un mes antes') y hasta 90 días corridos después; ese plazo no autoriza a conducir",
+        "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+        "fuente_adicional": "https://normas.gba.gob.ar/documentos/B3yPzhj0.html",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Si el vencimiento superó los 90 días, se tramita como original y hay que rendir todos los exámenes",
+        "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+        "fuente_adicional": "https://normas.gba.gob.ar/documentos/B3yPzhj0.html",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Renovación común: examen psicofísico; si hay antecedentes por infracciones graves, también teórico-práctico",
+        "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+        "fuente_adicional": "https://normas.gba.gob.ar/documentos/B3yPzhj0.html",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Mayores de 70 años: renovación anual y deben rendir nuevamente los exámenes, salvo el curso práctico de manejo",
+        "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+        "fuente_adicional": "https://normas.gba.gob.ar/documentos/B3yPzhj0.html",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Licencia anterior (o denuncia de extravío), DNI, CEPAT y CENAT pagos",
+        "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+        "fuente_adicional": "https://normas.gba.gob.ar/documentos/B3yPzhj0.html",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Vigencias: menores, 1 año la primera vez y 3 en la renovación siguiente; 21 a 65 años, hasta 5 años (particulares); profesionales 21 a 45, 2 años; 46 a 65, 1 año; 66 a 70, 3 años para A, B, F y G y 1 año para C y D",
+        "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+        "fuente_adicional": "https://normas.gba.gob.ar/documentos/B3yPzhj0.html",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      }
+    ]
+  },
+  "examen": {
+    "preguntas": 40,
+    "preguntas_detalle": "Batería de al menos 40 preguntas, clasificadas por clase de licencia; 5 de ellas son de contenido básico y fundamental y tienen carácter eliminatorio.",
+    "aprobacion": "75% y, además, responder correctamente las 5 preguntas eliminatorias",
+    "aprobacion_porcentaje": 75,
+    "tiempo_min": 120,
+    "tiempo_detalle": "Duración máxima de 2 horas; al cumplirse se evalúan las preguntas contestadas.",
+    "modalidad": "Escrita o con herramientas digitales; preguntas a desarrollar, de opción múltiple o combinadas. Los municipios pueden tener distintos modelos, que se renuevan mensualmente, y pueden agregar preguntas sobre normas locales.",
+    "oportunidades": "3 por año, con al menos 30 días corridos entre exámenes; si se desaprueba 3 veces, no se puede volver a solicitar hasta dentro de un año.",
+    "validez_aprobado_dias": 30,
+    "obligatorio_para": "Primera licencia, ampliación a una nueva clase, licencias caducas o vencidas y renovación de mayores de 70 años.",
+    "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+    "fuente_adicional": "https://www.gba.gob.ar/static/seguridadvial/docs/manual_tramitacion.pdf (Paso 7, págs. 10-12)",
+    "fecha_consulta": "2026-12-27",
+    "verificado": true
+  },
+  "examen_por_municipio": [
+    {
+      "municipio": "San Isidro",
+      "preguntas": 40,
+      "aprobacion": "75%",
+      "tiempo_min": null,
+      "modalidad": null,
+      "intentos": "Tres intentos, con un intervalo mínimo de 7 días entre cada uno",
+      "fuente_url": "https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/licencias-conducir-primera-vez",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "El intervalo de 7 días contradice el mínimo provincial de 30 días corridos."
+    },
+    {
+      "municipio": "General Pueyrredón (Mar del Plata)",
+      "preguntas": null,
+      "aprobacion": null,
+      "tiempo_min": null,
+      "modalidad": "Opción múltiple, examen totalmente digitalizado; el examen es distinto según el caso (original, D1/D3, categoría C)",
+      "fuente_url": "https://www.mardelplata.gob.ar/licencia-de-conducir/examenes",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "No publica cantidad de preguntas ni porcentaje."
+    },
+    {
+      "municipio": "Lomas de Zamora",
+      "preguntas": null,
+      "aprobacion": null,
+      "tiempo_min": null,
+      "modalidad": null,
+      "contenido": "Preguntas sobre señales de tránsito y situaciones cotidianas. Para licencias profesionales, examen teórico adicional sobre ubicación de hospitales, sedes de los tres poderes, terminales, cementerios y arterias principales.",
+      "fuente_url": "https://lomasdezamora.eregulations.org/procedure/print/331/32/step/0?showRecourses=true&showCertification=false&l=es",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "municipio": "Quilmes",
+      "preguntas": null,
+      "aprobacion": null,
+      "tiempo_min": null,
+      "modalidad": "La página menciona examen teórico y examen oral sobre señalización",
+      "fuente_url": "https://quilmes.gov.ar/pdf/licencia-de-conducir-general.php",
+      "fecha_consulta": "2026-12-27",
+      "verificado": false,
+      "nota": "La página parece desactualizada: usa la nomenclatura vieja de clases, publica aranceles 2017 y dice que la licencia se entrega a las 72 horas hábiles."
+    },
+    {
+      "municipio": "Lanús",
+      "preguntas": null,
+      "aprobacion": null,
+      "tiempo_min": null,
+      "modalidad": "El examen teórico se toma sobre el 'Manual de Preguntas Teóricas' según la categoría",
+      "fuente_url": "https://www.lanus.gob.ar/fichas/3574-licencias",
+      "fecha_consulta": "2026-12-27",
+      "verificado": false,
+      "nota": "PDF municipal de 2018, posiblemente desactualizado."
+    },
+    {
+      "municipio": "Morón",
+      "preguntas": null,
+      "aprobacion": null,
+      "tiempo_min": null,
+      "modalidad": null,
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-27",
+      "verificado": false,
+      "nota": "No se relevó en esta ola; queda para la ola 2."
+    }
+  ],
+  "manual": {
+    "titulo": "Manual del Conductor de la Provincia de Buenos Aires",
+    "url": "https://www.gba.gob.ar/static/seguridadvial/docs/manual_del_conductor.pdf",
+    "edicion": "IF-2019-33097300-GDEBA-DPPYSVMGGP, aprobado por Disposición DPPYSV 46/19 (23/09/2019); 184 páginas. El PDF publicado tiene fecha de modificación 17/09/2025, pero el contenido sigue siendo el de 2019 (por ejemplo, todavía indica 0,5 g/l de alcohol para particulares).",
+    "material_complementario": [
+      {
+        "titulo": "Cuestionario de Preguntas y Respuestas (batería oficial del examen teórico)",
+        "url": "https://www.gba.gob.ar/static/seguridadvial/docs/cuestionario.pdf",
+        "edicion": "IF-2019-33101289-GDEBA-DPPYSVMGGP, Disposición 46/19; 228 páginas; marca la respuesta correcta en verde"
+      },
+      {
+        "titulo": "Manual para la Emisión y Tramitación de Licencias de Conducir",
+        "url": "https://www.gba.gob.ar/static/seguridadvial/docs/manual_tramitacion.pdf",
+        "edicion": "IF-2019-33102019-GDEBA-DPPYSVMGGP, Disposición 46/19"
+      },
+      {
+        "titulo": "Protocolo de Evaluación de Conducción de Automóviles",
+        "url": "https://www.gba.gob.ar/static/seguridadvial/docs/protocolo_evaluacion_autos.pdf"
+      },
+      {
+        "titulo": "Protocolo de Evaluación de Conducción de Motovehículos",
+        "url": "https://www.gba.gob.ar/static/seguridadvial/docs/protocolo_evaluacion_motos.pdf"
+      }
+    ],
+    "manuales_municipales": [
+      {
+        "municipio": "San Isidro",
+        "titulo": "Manual de Educación Vial",
+        "url": "https://sanisidro.gob.ar/sites/default/files/documentos/2026/08/manual_educacion_vial.pdf",
+        "edicion": "Marzo 2026",
+        "nota": "Material municipal propio; ya refleja alcohol cero."
+      },
+      {
+        "municipio": "General Pueyrredón",
+        "titulo": "Manual de tránsito (material de estudio enlazado desde la página de exámenes)",
+        "url": "https://www.mardelplata.gob.ar/documentos/transporte_y_transito/manualdetransito-baja.pdf",
+        "edicion": "2017",
+        "nota": "Desactualizado en alcohol (menciona 0,5 g/l). No confirmé que sea el PDF enlazado como 'Original' en la página de exámenes."
+      }
+    ],
+    "fuente_url": "https://www.gba.gob.ar/seguridadvial/normativa_vial_0",
+    "fecha_consulta": "2026-12-27",
+    "verificado": true
+  },
+  "costos": [
+    {
+      "concepto": "Tasa provincial - original, renovación o reemplazo",
+      "monto_ars": 3520,
+      "vigente_desde": null,
+      "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "CEPAT - original, renovación o reemplazo",
+      "monto_ars": 2227.5,
+      "vigente_desde": null,
+      "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Costo provincial total (tasa provincial + CEPAT) - original, renovación o reemplazo",
+      "monto_ars": 5747.5,
+      "vigente_desde": null,
+      "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Tasa provincial - duplicados, triplicados y siguientes",
+      "monto_ars": 5940,
+      "vigente_desde": null,
+      "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Costo provincial total - duplicados, triplicados y siguientes",
+      "monto_ars": 8167.5,
+      "vigente_desde": null,
+      "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "CENAT (nacional)",
+      "monto_ars": 10150,
+      "vigente_desde": "2026-07-07",
+      "fuente_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/344130/20260707",
+      "detalle": "Disposición ANSV 202/2026, publicada el 07/07/2026. Coincide con el 'Nacional $10.150' que publica Lomas de Zamora.",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Tasa municipal - Lomas de Zamora, licencia original",
+      "monto_ars": 52560,
+      "vigente_desde": null,
+      "fuente_url": "https://lomasdezamora.eregulations.org/procedure/print/331/32/step/0?showRecourses=true&showCertification=false&l=es",
+      "detalle": "Total publicado $68.457,50 = municipal $52.560 + nacional $10.150 + provincial $5.747,50. Cita la Ordenanza Impositiva 2025.",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Tasa municipal - Lomas de Zamora, ampliación de categoría",
+      "monto_ars": 39712,
+      "vigente_desde": null,
+      "fuente_url": "https://lomasdezamora.eregulations.org/procedure/print/334/169/step/0?showRecourses=true&showCertification=false&l=es",
+      "detalle": "Total publicado $55.609,50.",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    }
+  ],
+  "costos_nota": "La página provincial no indica desde cuándo rigen los montos de la tasa provincial y del CEPAT; por eso vigente_desde queda en null. La tasa municipal la fija cada municipio.",
+  "turnos": {
+    "url": null,
+    "descripcion": "No hay un sistema provincial único de turnos: la página oficial indica que el turno se solicita en el Centro Emisor de Licencias del municipio. Las boletas de CEPAT y CENAT sí se generan en un sistema provincial: https://licenciasba.dppsv.gba.gob.ar/licencias/boletas_cenat_cepat/public/solicitante/new",
+    "turnos_municipales_encontrados": [
+      {
+        "municipio": "Lomas de Zamora",
+        "descripcion": "Turno únicamente vía web",
+        "fuente_url": "https://lomasdezamora.eregulations.org/procedure/print/331/32/step/0?showRecourses=true&showCertification=false&l=es"
+      },
+      {
+        "municipio": "San Isidro",
+        "descripcion": "Trámite online + presencial",
+        "fuente_url": "https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/licencias-conducir-primera-vez"
+      }
+    ],
+    "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+    "fecha_consulta": "2026-12-27",
+    "verificado": true
+  },
+  "sedes": [
+    {
+      "nombre": "Dirección Provincial de Política y Seguridad Vial (sede administrativa, no es un CEL)",
+      "localidad": "La Plata",
+      "direccion": "Diagonal 77 N° 45, La Plata (1900)",
+      "horario": null,
+      "telefono": "(221) 429-2045",
+      "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "nombre": "Subsecretaría de Licencias de Conducir y Educación Vial - Quilmes",
+      "localidad": "Quilmes",
+      "direccion": "Yrigoyen 280, entre Alberdi y Saavedra, Quilmes Centro",
+      "horario": "Cursos de Educación Vial 10:00-11:30 y 12:00-13:30; duplicados lunes a viernes 8 a 14",
+      "telefono": "4350-3000 internos 3600/3606/3608/3628",
+      "fuente_url": "https://quilmes.gov.ar/pdf/licencia-de-conducir-general.php",
+      "fecha_consulta": "2026-12-27",
+      "verificado": false,
+      "nota": "Página municipal aparentemente desactualizada. Trivorio indica otra sede (Av. Calchaquí 3049)."
+    },
+    {
+      "nombre": "Polo Vial - Lomas de Zamora",
+      "localidad": "Lomas de Zamora",
+      "direccion": "Las Heras 2200, Lomas de Zamora (1832)",
+      "horario": "Sábados 8:00 a 15:00 (según la ficha del trámite original)",
+      "telefono": "011 2073-6937 / 011 2058-2895",
+      "fuente_url": "https://lomasdezamora.eregulations.org/procedure/print/331/32/step/0?showRecourses=true&showCertification=false&l=es",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "nombre": "Subsecretaría de Movilidad - San Isidro",
+      "localidad": "Martínez",
+      "direccion": "Dardo Rocha 3444, Martínez, San Isidro",
+      "horario": null,
+      "telefono": "11-3561-3997",
+      "fuente_url": "https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/licencias-conducir-primera-vez",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "El examen práctico se toma en el Hipódromo de San Isidro, según la misma página."
+    }
+  ],
+  "normas_locales": [
+    {
+      "norma": "Alcohol cero - Ley 15.402",
+      "detalle": "Art. 28 ter de la Ley 13.927: prohibido conducir cualquier vehículo con motor con alcoholemia superior a 0 mg/l. Inhabilitación (art. 39 bis): 3 meses hasta 499 mg/l; 6 meses de 500 a 999; 12 meses de 1.000 a 1.500; 18 meses por encima de 1.500 y 18 meses por negarse al control. Además, curso obligatorio de educación vial.",
+      "fuente_url": "https://normas.gba.gob.ar/documentos/0YqDnfd0.html",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Prioridad de paso - Ley 15.657",
+      "detalle": "Art. 28 quáter: prioridad de quien viene por la derecha, con excepciones (señalización, ferrocarril, emergencias, vía de mayor jerarquía donde hay que detenerse siempre, peatones, rotonda, calle de tierra frente a pavimentada, detención total, giro, cruce alternado).",
+      "fuente_url": "https://normas.gba.gob.ar/documentos/V92yGqTP.html",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Principiantes - Decreto 532/09 art. 14",
+      "detalle": "6 meses con carteles PRINCIPIANTE (dos letreros verdes de 30 x 15 cm, adelante y atrás) y sin circular por rutas, autopistas ni semiautopistas.",
+      "fuente_url": "https://normas.gba.gob.ar/documentos/B3yPzhj0.html",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Cuatriciclos - Ley 15.002",
+      "detalle": "Circulación vedada en la vía pública salvo corredores y zonas de circulación segura aprobados por ordenanza municipal.",
+      "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Estrella Amarilla - Disposición 7/2021",
+      "detalle": "Contenido obligatorio de cursos y exámenes teórico-prácticos.",
+      "fuente_url": "https://www.gba.gob.ar/seguridadvial/normativa_vial_0",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "REDAM - Ley 13.074",
+      "detalle": "No estar inscripto en el Registro de Deudores Alimentarios Morosos.",
+      "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    }
+  ],
+  "contradicciones": [
+    {
+      "tema": "Duración del examen",
+      "no_oficial": "Trivorio, página provincial de Buenos Aires, muestra en el resumen '30 minutos Duración'.",
+      "oficial": "La Provincia fija una duración máxima de 2 horas.",
+      "fuente_no_oficial": "https://www.trivorio.com/licencia/buenos-aires",
+      "fuente_oficial": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+      "nota": "En sus páginas de simulador, Trivorio sí aclara que el máximo provincial es de 2 horas y que los 30 minutos son del simulacro."
+    },
+    {
+      "tema": "Formato de preguntas",
+      "no_oficial": "Trivorio presenta el examen como 'múltiple opción'.",
+      "oficial": "El examen puede tener preguntas a desarrollar, de opción múltiple o combinadas, en papel o en forma digital; cada municipio puede tener modelos distintos.",
+      "fuente_oficial": "https://www.gba.gob.ar/static/seguridadvial/docs/manual_tramitacion.pdf"
+    },
+    {
+      "tema": "Sede de Quilmes",
+      "no_oficial": "Trivorio: Centro Único de Monitoreo, Av. Calchaquí 3049, Quilmes Oeste.",
+      "oficial": "Municipio de Quilmes: Subsecretaría de Licencias de Conducir y Educación Vial, Yrigoyen 280, Quilmes Centro.",
+      "fuente_oficial": "https://quilmes.gov.ar/pdf/licencia-de-conducir-general.php",
+      "nota": "La página municipal parece vieja; hay que confirmarlo en la ola 2."
+    },
+    {
+      "tema": "Alcohol",
+      "no_oficial": null,
+      "oficial": "El Manual del Conductor provincial (pág. 82) dice 0,5 g/l para particulares, 0,2 g/l para motociclistas y 0 para profesionales. La batería oficial de 2019 marca como correctas respuestas de 0,5 g/l para automóviles (pregunta 277, eliminatoria, pág. 178) y dice que la tolerancia 0 es solo para transporte de carga y pasajeros (pregunta 299, pág. 182). La Ley 15.402 (2023) fijó alcohol cero para todos.",
+      "fuente_oficial": "https://www.gba.gob.ar/static/seguridadvial/docs/manual_del_conductor.pdf",
+      "nota": "Contradicción entre materiales oficiales provinciales de 2019 y la ley vigente. No usar esas preguntas del banco oficial sin corregirlas."
+    },
+    {
+      "tema": "Velocidad precautoria en bocacalle",
+      "no_oficial": null,
+      "oficial": "La batería oficial marca 'a no más de 10 km/h' en la pregunta 96 (pág. 54), pero 'no más de 30 km/h' en la pregunta 134 (pág. 61).",
+      "fuente_oficial": "https://www.gba.gob.ar/static/seguridadvial/docs/cuestionario.pdf",
+      "nota": "Inconsistencia interna de la batería. La pregunta 96 quedó marcada como no verificada."
+    },
+    {
+      "tema": "Intervalo entre intentos",
+      "no_oficial": null,
+      "oficial": "La Provincia exige al menos 30 días corridos entre exámenes. San Isidro publica 'intervalo mínimo de 7 días entre cada uno'.",
+      "fuente_oficial": "https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/licencias-conducir-primera-vez",
+      "fuente_provincial": "https://gba.gob.ar/seguridadvial/licencias_de_conducir"
+    },
+    {
+      "tema": "Número de ley de alcohol cero",
+      "no_oficial": null,
+      "oficial": "El Manual de Educación Vial de San Isidro (marzo 2026) atribuye el alcohol cero provincial a la 'Ley 27.714'. La norma provincial es la Ley 15.402; la Ley 27.714 es nacional.",
+      "fuente_oficial": "https://sanisidro.gob.ar/sites/default/files/documentos/2026/08/manual_educacion_vial.pdf"
+    },
+    {
+      "tema": "Cantidad de preguntas y aprobación",
+      "no_oficial": "Trivorio: 40 preguntas, 75% (30/40), 5 eliminatorias.",
+      "oficial": "Coincide con la Provincia: al menos 40 preguntas, 75%, 5 eliminatorias.",
+      "nota": "En esto Trivorio coincide con la fuente oficial."
+    }
+  ],
+  "recomendacion_simulador": {
+    "tipo": "propio",
+    "motivo": "PBA tiene material y formato propios, de uso obligatorio en los centros emisores (Disposición DPPYSV 46/19, art. 3): el Manual del Conductor provincial y la batería oficial 'Cuestionario de Preguntas y Respuestas' (228 páginas, con respuestas marcadas y preguntas eliminatorias señaladas). El examen provincial es de al menos 40 preguntas con 5 eliminatorias, 75%, hasta 2 horas, y puede ser escrito o digital, de opción múltiple o a desarrollar; los municipios pueden usar modelos distintos y sumar preguntas sobre normas locales. Además hay normas provinciales específicas que conviene evaluar: alcohol cero (Ley 15.402), prioridad de paso (Ley 15.657, art. 28 quáter), principiantes con prohibición de rutas (Decreto 532/09, art. 14), CEPAT y emisión municipal delegada. Conviene un simulador propio de PBA armado sobre la batería oficial, corrigiendo las preguntas de alcohol desactualizadas según la Ley 15.402 y sumando las de prioridad de paso de la Ley 15.657. El banco nacional sirve como complemento, no como reemplazo.",
+    "fuente_url": "https://www.gba.gob.ar/static/seguridadvial/docs/dispo_manuales.pdf",
+    "fuentes_adicionales": [
+      "https://www.gba.gob.ar/static/seguridadvial/docs/cuestionario.pdf",
+      "https://www.gba.gob.ar/static/seguridadvial/docs/manual_tramitacion.pdf",
+      "https://normas.gba.gob.ar/documentos/0YqDnfd0.html",
+      "https://normas.gba.gob.ar/documentos/V92yGqTP.html"
+    ]
+  },
+  "no_verificado": [
+    {
+      "dato": "Fecha desde la que rigen los montos de la tasa provincial ($3.520) y del CEPAT ($2.227,50)",
+      "motivo": "La página oficial no indica vigencia."
+    },
+    {
+      "dato": "Texto del Decreto 751/2023 y de la Resolución 198/2025 del Ministerio de Transporte PBA",
+      "motivo": "Solo se vieron citados."
+    },
+    {
+      "dato": "Sede, horarios y formato de examen de Quilmes",
+      "motivo": "La página municipal parece desactualizada y contradice a Trivorio."
+    },
+    {
+      "dato": "Formato de examen y sedes de Morón y Lanús",
+      "motivo": "No relevado en detalle; corresponde a la ola 2. El PDF de Lanús es de 2018."
+    },
+    {
+      "dato": "Si la batería oficial de 2019 sigue siendo la vigente en 2026",
+      "motivo": "Sigue publicada y enlazada en la página oficial de normativa, pero no encontré una disposición posterior que la actualice, pese a que su contenido de alcohol quedó desfasado."
+    },
+    {
+      "dato": "Respuesta correcta de la pregunta 96 de la batería (velocidad precautoria en bocacalle)",
+      "motivo": "Contradice a la pregunta 134 de la misma batería y al art. 51 de la Ley 24.449."
+    }
+  ]
+}

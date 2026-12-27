@@ -1,4 +1,4 @@
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import type {
   Asset,
@@ -182,7 +182,32 @@ export function validateContentBundle(input: {
   }
 
   if (input.siteConfig.officialExamMode.enabled) {
-    errors.push('El modo de examen oficial está habilitado sin perfiles verificados.');
+    // Los perfiles verificados viven en data/exam-profiles.json (no en site-config.profiles).
+    try {
+      const examProfilesPath = path.resolve(APP_ROOT, '../data/exam-profiles.json');
+      const raw = JSON.parse(readFileSync(examProfilesPath, 'utf8')) as {
+        profiles?: Array<{
+          enabled?: boolean;
+          verified?: boolean;
+          questionCount?: number | null;
+          passMark?: number | null;
+          jurisdictionId?: string | null;
+        }>;
+      };
+      const usable = (raw.profiles ?? []).filter(
+        (profile) =>
+          profile.enabled !== false &&
+          profile.verified === true &&
+          typeof profile.questionCount === 'number' &&
+          typeof profile.passMark === 'number' &&
+          Boolean(profile.jurisdictionId),
+      );
+      if (usable.length === 0) {
+        errors.push('El modo de examen oficial está habilitado sin perfiles verificados.');
+      }
+    } catch {
+      errors.push('No se pudo leer data/exam-profiles.json para validar el modo oficial.');
+    }
   }
 
   const jurisdictionSlugs = new Set(input.siteConfig.jurisdictions.map((j) => j.slug));

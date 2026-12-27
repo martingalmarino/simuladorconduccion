@@ -1,0 +1,1312 @@
+{
+  "jurisdiccion": "Nacional (Argentina)",
+  "nivel": "nacional",
+  "fecha_consulta": "2026-12-27",
+  "nota_origen": "ANSV no publica un banco oficial de preguntas del examen teórico de acceso libre (el test de validación del Curso Nacional está detrás de registro). Todas las preguntas son elaboradas a partir de la Ley 24.449 (texto actualizado), el Decreto 779/95 (texto actualizado), el Manual del Conductor ANSV y la normativa ANSV vigente.",
+  "total": 65,
+  "preguntas": [
+    {
+      "id": "nac-001",
+      "pregunta": "Según el Manual del Conductor de la ANSV, ¿qué forma y colores tienen generalmente las señales preventivas?",
+      "opciones": [
+        "Triangulares, fondo naranja",
+        "Circulares, fondo blanco con borde rojo",
+        "Cuadradas, fondo amarillo con borde y símbolo negros",
+        "Rectangulares, fondo verde con texto blanco"
+      ],
+      "respuesta_correcta": "Cuadradas, fondo amarillo con borde y símbolo negros",
+      "explicacion": "El manual describe las señales preventivas como cuadradas, con fondo amarillo y diagonal vertical, borde y símbolo negros. Las reglamentarias son generalmente circulares blancas con borde rojo, y las informativas de ruta o destino, rectangulares verdes.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/sites/default/files/ansv_licencias_manual_del_conductor.pdf",
+        "referencia": "Manual del Conductor para el Curso de Seguridad Vial (ANSV), pág. 76 (7.4.b Señales preventivas)"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "señales",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-002",
+      "pregunta": "¿Qué indican las señales transitorias y de qué color son, según el Manual del Conductor de la ANSV?",
+      "opciones": [
+        "Indican destinos y son verdes",
+        "Indican prohibiciones permanentes y son rojas",
+        "Indican servicios al usuario y son azules",
+        "Indican cambios ocasionales en la vía o la presencia de trabajadores o maquinarias, y son de color anaranjado"
+      ],
+      "respuesta_correcta": "Indican cambios ocasionales en la vía o la presencia de trabajadores o maquinarias, y son de color anaranjado",
+      "explicacion": "El manual ubica a las señales transitorias como una de las cuatro categorías de señalización vertical e indica que son de color anaranjado y señalan cambios ocasionales en la vía o la presencia de trabajadores o maquinarias.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/sites/default/files/ansv_licencias_manual_del_conductor.pdf",
+        "referencia": "Manual del Conductor para el Curso de Seguridad Vial (ANSV), pág. 76 (7.4.d Señales transitorias)"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "señales",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-003",
+      "pregunta": "Según el Manual del Conductor de la ANSV, las líneas longitudinales amarillas de la demarcación horizontal...",
+      "opciones": [
+        "marcan sendas peatonales",
+        "indican lugares de estacionamiento permitido",
+        "delimitan carriles de una misma dirección",
+        "separan corrientes de tránsito en dirección opuesta"
+      ],
+      "respuesta_correcta": "separan corrientes de tránsito en dirección opuesta",
+      "explicacion": "El manual indica que las líneas longitudinales amarillas separan las corrientes de tránsito en dirección opuesta, mientras que las longitudinales blancas separan corrientes de una misma dirección.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/sites/default/files/ansv_licencias_manual_del_conductor.pdf",
+        "referencia": "Manual del Conductor para el Curso de Seguridad Vial (ANSV), pág. 74 (7.1 Demarcación horizontal)"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "señales",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-004",
+      "pregunta": "¿Qué carácter tienen las líneas continuas blancas o amarillas de la demarcación horizontal, según el Manual del Conductor de la ANSV?",
+      "opciones": [
+        "Informativo: solo orientan sobre destinos",
+        "No tienen efecto sobre la circulación",
+        "Permisivo: habilitan el cambio de carril",
+        "Restrictivo: no pueden ser cruzadas y no habilitan el cambio de carril"
+      ],
+      "respuesta_correcta": "Restrictivo: no pueden ser cruzadas y no habilitan el cambio de carril",
+      "explicacion": "El manual dice que las líneas continuas blancas o amarillas son de carácter restrictivo, no pueden ser cruzadas y no habilitan el cambio de carril; cuando son dobles indican máximo riesgo y restricción. Las blancas de trazo intermitente, en cambio, tienen carácter permisivo para cambiar de carril.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/sites/default/files/ansv_licencias_manual_del_conductor.pdf",
+        "referencia": "Manual del Conductor para el Curso de Seguridad Vial (ANSV), pág. 74 (7.1 Demarcación horizontal)"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "señales",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-005",
+      "pregunta": "En una vía regulada por semáforos, con luz roja, el conductor debe:",
+      "opciones": [
+        "Detenerse antes de la línea marcada o de la senda peatonal y evitar luego cualquier movimiento",
+        "Reducir la velocidad y continuar",
+        "Detenerse solo si hay peatones cruzando",
+        "Avanzar con precaución si no vienen vehículos"
+      ],
+      "respuesta_correcta": "Detenerse antes de la línea marcada o de la senda peatonal y evitar luego cualquier movimiento",
+      "explicacion": "El art. 44 inc. a) punto 2 establece que con luz roja los vehículos deben detenerse antes de la línea marcada a tal efecto o de la senda peatonal, evitando luego cualquier movimiento.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 44 inc. a.2"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "señales",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-006",
+      "pregunta": "Con luz amarilla del semáforo, ¿qué debe hacer el conductor?",
+      "opciones": [
+        "Detenerse siempre, aunque ya esté cruzando",
+        "Detenerse si estima que no alcanzará a transponer la encrucijada antes de la luz roja",
+        "Girar a la izquierda",
+        "Acelerar para cruzar antes de la roja"
+      ],
+      "respuesta_correcta": "Detenerse si estima que no alcanzará a transponer la encrucijada antes de la luz roja",
+      "explicacion": "El art. 44 inc. a) punto 3 dispone que con luz amarilla el vehículo debe detenerse si se estima que no se alcanzará a transponer la encrucijada antes de la roja.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 44 inc. a.3"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "señales",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-007",
+      "pregunta": "¿Qué indica la luz roja intermitente de un semáforo?",
+      "opciones": [
+        "Que solo pueden avanzar los peatones",
+        "Cruce peligroso: hay que detener la marcha y reiniciarla solo cuando se observe que no existe riesgo",
+        "Que el semáforo está fuera de servicio y rige la prioridad de la derecha",
+        "Cruce riesgoso que se efectúa con precaución"
+      ],
+      "respuesta_correcta": "Cruce peligroso: hay que detener la marcha y reiniciarla solo cuando se observe que no existe riesgo",
+      "explicacion": "Según el art. 44 inc. a) punto 5, la luz intermitente roja advierte la presencia de un cruce peligroso: hay que detener la marcha y reiniciarla solo cuando se observe que no existe riesgo. La intermitente amarilla, en cambio, advierte un cruce riesgoso que se efectúa con precaución.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 44 inc. a.5"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "señales",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true,
+      "nota": "El Manual del Conductor ANSV (pág. 75) dice que la luz intermitente roja 'indica precaución para realizarlo', lo que contradice a la ley. Prevalece la ley."
+    },
+    {
+      "id": "nac-008",
+      "pregunta": "En un paso a nivel, ¿a qué equivale el comienzo del descenso de la barrera?",
+      "opciones": [
+        "No tiene ningún significado normativo",
+        "A la luz verde del semáforo",
+        "Al significado de la luz amarilla del semáforo",
+        "A la señal de Pare"
+      ],
+      "respuesta_correcta": "Al significado de la luz amarilla del semáforo",
+      "explicacion": "El art. 44 inc. a) punto 6 establece que en un paso a nivel el comienzo del descenso de la barrera equivale al significado de la luz amarilla del semáforo.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 44 inc. a.6"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "señales",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true,
+      "nota": "El Manual del Conductor ANSV (pág. 75) dice que, sin señales fonoluminosas, el comienzo del descenso de la barrera equivale a la luz ROJA. Prevalece la ley."
+    },
+    {
+      "id": "nac-009",
+      "pregunta": "En la vía pública, ¿cuál es el orden de prioridad que debe respetarse al circular?",
+      "opciones": [
+        "Las normas legales, las indicaciones de la autoridad y las señales del tránsito",
+        "Las normas legales, las señales de tránsito y las indicaciones de la autoridad",
+        "Las señales del tránsito, las normas legales y las indicaciones de la autoridad",
+        "Las indicaciones de la autoridad de comprobación o aplicación, las señales del tránsito y las normas legales"
+      ],
+      "respuesta_correcta": "Las indicaciones de la autoridad de comprobación o aplicación, las señales del tránsito y las normas legales",
+      "explicacion": "El art. 36 establece que se debe circular respetando las indicaciones de la autoridad de comprobación o aplicación, las señales del tránsito y las normas legales, en ese orden de prioridad.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 36"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "señales",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-010",
+      "pregunta": "¿De qué color son las señales informativas de ruta o destino, según el Manual del Conductor de la ANSV?",
+      "opciones": [
+        "Rectangulares con fondo verde, símbolo y texto blancos",
+        "Circulares con fondo blanco y borde rojo",
+        "Cuadradas con fondo amarillo",
+        "Anaranjadas"
+      ],
+      "respuesta_correcta": "Rectangulares con fondo verde, símbolo y texto blancos",
+      "explicacion": "El manual indica que las señales informativas de ruta o destino son rectangulares con fondo verde y símbolo y texto blancos; las de servicio tienen fondo azul.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/sites/default/files/ansv_licencias_manual_del_conductor.pdf",
+        "referencia": "Manual del Conductor para el Curso de Seguridad Vial (ANSV), pág. 76 (7.4.c Señales informativas)"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "señales",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-011",
+      "pregunta": "En una encrucijada sin señalización, ¿quién tiene prioridad de paso?",
+      "opciones": [
+        "El vehículo más grande",
+        "El que cruza desde la izquierda",
+        "El que circula más rápido",
+        "El que cruza desde la derecha"
+      ],
+      "respuesta_correcta": "El que cruza desde la derecha",
+      "explicacion": "El art. 41 dispone que todo conductor debe ceder siempre el paso en las encrucijadas al que cruza desde su derecha; esa prioridad es absoluta salvo las excepciones que enumera el mismo artículo.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 41"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "prioridades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-012",
+      "pregunta": "¿Cuál de estas situaciones hace perder la prioridad al que viene por la derecha?",
+      "opciones": [
+        "Que el otro vehículo sea más nuevo",
+        "Que el conductor de la derecha sea principiante",
+        "Que sea de noche",
+        "La señalización específica en contrario"
+      ],
+      "respuesta_correcta": "La señalización específica en contrario",
+      "explicacion": "El art. 41 enumera los casos en que se pierde la prioridad de la derecha; el primero es la señalización específica en contrario (por ejemplo, un Pare o Ceda el paso).",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 41 inc. a"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "prioridades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-013",
+      "pregunta": "Un conductor desemboca desde una calle de tierra a una calle pavimentada. ¿Qué debe hacer?",
+      "opciones": [
+        "Pierde la prioridad y debe ceder el paso",
+        "Tiene prioridad porque viene por la derecha",
+        "Tiene prioridad si circula despacio",
+        "Puede pasar si toca bocina"
+      ],
+      "respuesta_correcta": "Pierde la prioridad y debe ceder el paso",
+      "explicacion": "El art. 41 inc. g) punto 1 establece que la prioridad de la derecha se pierde cuando se desemboca desde una vía de tierra a una pavimentada.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 41 inc. g.1"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "prioridades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-014",
+      "pregunta": "En una rotonda, ¿quién tiene prioridad de paso?",
+      "opciones": [
+        "El que circula por la rotonda sobre el que intenta ingresar, debiendo cederla al que egresa, salvo señalización en contrario",
+        "El vehículo que viene por la derecha del que ingresa",
+        "El que intenta ingresar a la rotonda",
+        "El que circula más rápido"
+      ],
+      "respuesta_correcta": "El que circula por la rotonda sobre el que intenta ingresar, debiendo cederla al que egresa, salvo señalización en contrario",
+      "explicacion": "El art. 43 inc. e) establece que en una rotonda tiene prioridad de paso el que circula por ella sobre el que intenta ingresar, debiendo cederla al que egresa, salvo señalización en contrario. La circulación alrededor es ininterrumpida, dejando la zona central a la izquierda.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 43 inc. e"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "prioridades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-015",
+      "pregunta": "Antes de ingresar o cruzar una semiautopista, el conductor debe:",
+      "opciones": [
+        "Tocar bocina",
+        "Ceder el paso solo si viene un vehículo por la derecha",
+        "Acelerar para incorporarse",
+        "Siempre detener la marcha"
+      ],
+      "respuesta_correcta": "Siempre detener la marcha",
+      "explicacion": "El art. 41 inc. d) indica que la prioridad de la derecha se pierde ante los vehículos que circulan por una semiautopista, y que antes de ingresar o cruzarla se debe siempre detener la marcha.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 41 inc. d"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "prioridades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-016",
+      "pregunta": "Frente a peatones que cruzan lícitamente la calzada por la senda peatonal, el conductor:",
+      "opciones": [
+        "Puede seguir si toca bocina",
+        "Tiene prioridad si viene por la derecha",
+        "Solo debe ceder si el peatón es menor",
+        "Debe cederles el paso y detener el vehículo si pone en peligro al peatón"
+      ],
+      "respuesta_correcta": "Debe cederles el paso y detener el vehículo si pone en peligro al peatón",
+      "explicacion": "El art. 41 inc. e) establece que la prioridad de la derecha se pierde ante los peatones que cruzan lícitamente por la senda peatonal o en zona peligrosa señalizada, y que el conductor debe detener el vehículo si pone en peligro al peatón.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 41 inc. e"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "prioridades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-017",
+      "pregunta": "En una cuesta estrecha, ¿quién debe retroceder?",
+      "opciones": [
+        "El que desciende, salvo que este lleve acoplado y el que asciende no",
+        "Ninguno: ambos deben detenerse",
+        "El vehículo más liviano",
+        "El que asciende, siempre"
+      ],
+      "respuesta_correcta": "El que desciende, salvo que este lleve acoplado y el que asciende no",
+      "explicacion": "El art. 41 establece que en las cuestas estrechas debe retroceder el que desciende, salvo que este lleve acoplado y el que asciende no.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 41"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "prioridades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-018",
+      "pregunta": "Por regla general, ¿por qué lado debe hacerse el adelantamiento a otro vehículo?",
+      "opciones": [
+        "Por la izquierda",
+        "Por cualquier lado",
+        "Por la derecha",
+        "Por la banquina"
+      ],
+      "respuesta_correcta": "Por la izquierda",
+      "explicacion": "El art. 42 establece que el adelantamiento a otro vehículo debe hacerse por la izquierda, conforme a las reglas que enumera. Solo excepcionalmente se puede adelantar por la derecha (art. 42 inc. h).",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 42"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "prioridades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-019",
+      "pregunta": "¿En cuál de estos casos se permite excepcionalmente adelantar por la derecha?",
+      "opciones": [
+        "Cuando se circula por una calle angosta",
+        "Nunca está permitido",
+        "Cuando el vehículo de adelante indicó su intención de girar o detenerse a su izquierda",
+        "Cuando hay una curva cerrada"
+      ],
+      "respuesta_correcta": "Cuando el vehículo de adelante indicó su intención de girar o detenerse a su izquierda",
+      "explicacion": "El art. 42 inc. h) permite excepcionalmente adelantar por la derecha cuando el vehículo anterior indicó su intención de girar o detenerse a su izquierda, o cuando en un embotellamiento la fila de la izquierda no avanza o es más lenta.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 42 inc. h.1"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "prioridades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-020",
+      "pregunta": "En vías de doble mano reguladas por semáforos, ¿se puede girar a la izquierda?",
+      "opciones": [
+        "Sí, solo de noche",
+        "Sí, si no vienen vehículos",
+        "No, salvo que una señal lo permita",
+        "Sí, siempre"
+      ],
+      "respuesta_correcta": "No, salvo que una señal lo permita",
+      "explicacion": "El art. 44 inc. f) dispone que en vías de doble mano no se debe girar a la izquierda salvo señal que lo permita.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 44 inc. f"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "prioridades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-021",
+      "pregunta": "¿Cuál es la velocidad máxima en calles de zona urbana, salvo señalización en contrario?",
+      "opciones": [
+        "50 km/h",
+        "30 km/h",
+        "40 km/h",
+        "60 km/h"
+      ],
+      "respuesta_correcta": "40 km/h",
+      "explicacion": "El art. 51 inc. a) punto 1 fija en 40 km/h el límite máximo en calles de zona urbana.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 51 inc. a.1"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-022",
+      "pregunta": "¿Cuál es la velocidad máxima en avenidas de zona urbana?",
+      "opciones": [
+        "40 km/h",
+        "70 km/h",
+        "60 km/h",
+        "80 km/h"
+      ],
+      "respuesta_correcta": "60 km/h",
+      "explicacion": "El art. 51 inc. a) punto 2 fija en 60 km/h el límite máximo en avenidas de zona urbana.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 51 inc. a.2"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-023",
+      "pregunta": "En zona rural, ¿cuál es la velocidad máxima para motocicletas, automóviles y camionetas?",
+      "opciones": [
+        "110 km/h",
+        "90 km/h",
+        "130 km/h",
+        "100 km/h"
+      ],
+      "respuesta_correcta": "110 km/h",
+      "explicacion": "El art. 51 inc. b) punto 1 fija en 110 km/h el máximo en zona rural para motocicletas, automóviles y camionetas.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 51 inc. b.1"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-024",
+      "pregunta": "¿Cuál es la velocidad máxima para motocicletas y automóviles en autopistas?",
+      "opciones": [
+        "130 km/h",
+        "110 km/h",
+        "120 km/h",
+        "140 km/h"
+      ],
+      "respuesta_correcta": "130 km/h",
+      "explicacion": "El art. 51 inc. d) establece que en autopistas rigen los límites de zona rural, salvo para motocicletas y automóviles, que pueden llegar hasta 130 km/h.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 51 inc. d"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-025",
+      "pregunta": "¿Cuál es la velocidad máxima para motocicletas y automóviles en semiautopistas?",
+      "opciones": [
+        "120 km/h",
+        "100 km/h",
+        "130 km/h",
+        "110 km/h"
+      ],
+      "respuesta_correcta": "120 km/h",
+      "explicacion": "El art. 51 inc. c) establece que en semiautopistas rigen los mismos límites que en zona rural, salvo el de 120 km/h para motocicletas y automóviles.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 51 inc. c"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-026",
+      "pregunta": "En una encrucijada urbana sin semáforo, la velocidad debe ser:",
+      "opciones": [
+        "Hasta 40 km/h",
+        "La precautoria, nunca superior a 30 km/h",
+        "La misma que en la calle",
+        "Hasta 20 km/h"
+      ],
+      "respuesta_correcta": "La precautoria, nunca superior a 30 km/h",
+      "explicacion": "El art. 51 inc. e) punto 1 fija como límite máximo especial en encrucijadas urbanas sin semáforo la velocidad precautoria, nunca superior a 30 km/h.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 51 inc. e.1"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-027",
+      "pregunta": "En un paso a nivel sin barrera ni semáforos, la velocidad precautoria no debe superar:",
+      "opciones": [
+        "40 km/h",
+        "30 km/h",
+        "20 km/h",
+        "10 km/h"
+      ],
+      "respuesta_correcta": "20 km/h",
+      "explicacion": "El art. 51 inc. e) punto 2 establece que en pasos a nivel sin barrera ni semáforos rige la velocidad precautoria no superior a 20 km/h, después de asegurarse el conductor de que no viene un tren.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 51 inc. e.2"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-028",
+      "pregunta": "En rutas que atraviesan zonas urbanas, ¿cuál es la velocidad máxima salvo señalización en contrario?",
+      "opciones": [
+        "60 km/h",
+        "80 km/h",
+        "40 km/h",
+        "110 km/h"
+      ],
+      "respuesta_correcta": "60 km/h",
+      "explicacion": "El art. 51 inc. e) punto 4 fija 60 km/h en rutas que atraviesan zonas urbanas, salvo señalización en contrario.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 51 inc. e.4"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-029",
+      "pregunta": "¿Cuál es la velocidad máxima en zona rural para camiones?",
+      "opciones": [
+        "80 km/h",
+        "90 km/h",
+        "70 km/h",
+        "110 km/h"
+      ],
+      "respuesta_correcta": "80 km/h",
+      "explicacion": "El art. 51 inc. b) punto 3 fija en 80 km/h el máximo en zona rural para camiones y automotores con casa rodante acoplada.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 51 inc. b.3"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-030",
+      "pregunta": "En caminos y semiautopistas, ¿cuál es el límite mínimo de velocidad, salvo excepciones?",
+      "opciones": [
+        "30 km/h",
+        "60 km/h",
+        "40 km/h",
+        "20 km/h"
+      ],
+      "respuesta_correcta": "40 km/h",
+      "explicacion": "El art. 52 inc. a) punto 2 fija como límite mínimo en caminos y semiautopistas 40 km/h, salvo los vehículos que deban portar permisos y las maquinarias especiales.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 52 inc. a.2"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-031",
+      "pregunta": "Según la Ley 24.449 vigente, ¿cuál es el límite de alcoholemia permitido para conducir cualquier tipo de vehículo?",
+      "opciones": [
+        "0,0 solo para profesionales",
+        "0,5 g/l de sangre",
+        "0,2 g/l de sangre",
+        "Cero: está prohibido conducir con una alcoholemia superior a cero (0) miligramos por litro de sangre"
+      ],
+      "respuesta_correcta": "Cero: está prohibido conducir con una alcoholemia superior a cero (0) miligramos por litro de sangre",
+      "explicacion": "El art. 48 inc. a), sustituido por la Ley 27.714 (B.O. 3/5/2023), prohíbe conducir cualquier tipo de vehículo con una alcoholemia superior a cero (0) miligramos por litro de sangre.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 48 inc. a, texto según Ley 27.714"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "alcohol",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true,
+      "nota": "El Manual del Conductor ANSV (pág. 70) todavía menciona 0,5 g/l como umbral de intoxicación y tolerancia cero solo para profesionales; está desactualizado frente a la Ley 27.714."
+    },
+    {
+      "id": "nac-032",
+      "pregunta": "¿Está permitido conducir utilizando auriculares?",
+      "opciones": [
+        "Sí, para llamadas cortas",
+        "Sí, en zona rural",
+        "No, está prohibido conducir utilizando auriculares y sistemas de comunicación de operación manual continua",
+        "Sí, si es un solo auricular"
+      ],
+      "respuesta_correcta": "No, está prohibido conducir utilizando auriculares y sistemas de comunicación de operación manual continua",
+      "explicacion": "El art. 48 inc. x) prohíbe conducir utilizando auriculares y sistemas de comunicación de operación manual continua.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 48 inc. x"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "alcohol",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-033",
+      "pregunta": "Según el Manual del Conductor de la ANSV, ¿cuál de estos es un efecto del consumo de alcohol en quien conduce?",
+      "opciones": [
+        "Aumenta la capacidad de coordinación",
+        "Retardo en los reflejos y disminución de la capacidad de concentración",
+        "Mejora la visión periférica",
+        "Mejora la estimación de distancias"
+      ],
+      "respuesta_correcta": "Retardo en los reflejos y disminución de la capacidad de concentración",
+      "explicacion": "El manual enumera entre las alteraciones que produce el alcohol: retardo en los reflejos, disminución de la capacidad de concentración, de la visión periférica y de la coordinación, entre otras.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/sites/default/files/ansv_licencias_manual_del_conductor.pdf",
+        "referencia": "Manual del Conductor para el Curso de Seguridad Vial (ANSV), pág. 70 (6.4.b Bebidas alcohólicas)"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "alcohol",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-034",
+      "pregunta": "¿Cuál de estos documentos es indispensable llevar para circular con un automotor?",
+      "opciones": [
+        "El comprobante de pago de la patente",
+        "El título de propiedad original",
+        "El comprobante de seguro en vigencia",
+        "El certificado de domicilio"
+      ],
+      "respuesta_correcta": "El comprobante de seguro en vigencia",
+      "explicacion": "El art. 40 inc. c) exige llevar el comprobante de seguro en vigencia, que puede exhibirse en papel impreso o en formato digital.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 40 inc. c"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "documentación",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-035",
+      "pregunta": "Para circular con un automotor, el conductor debe:",
+      "opciones": [
+        "Llevar la licencia únicamente en rutas nacionales",
+        "Mostrar la licencia solo si hay un siniestro",
+        "Estar habilitado para ese tipo de vehículo y llevar consigo la licencia correspondiente",
+        "Tener la licencia solo si es profesional"
+      ],
+      "respuesta_correcta": "Estar habilitado para ese tipo de vehículo y llevar consigo la licencia correspondiente",
+      "explicacion": "El art. 40 inc. a) establece que para circular con automotor es indispensable que su conductor esté habilitado para conducir ese tipo de vehículo y que lleve consigo la licencia correspondiente.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 40 inc. a"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "documentación",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-036",
+      "pregunta": "¿Qué elementos debe poseer un automotor para circular, excepto las motocicletas?",
+      "opciones": [
+        "Rueda de auxilio obligatoria por ley",
+        "Botiquín y linterna",
+        "Matafuego y balizas portátiles normalizados",
+        "Cadenas para nieve"
+      ],
+      "respuesta_correcta": "Matafuego y balizas portátiles normalizados",
+      "explicacion": "El art. 40 inc. f) exige que el vehículo posea matafuego y balizas portátiles normalizados, excepto las motocicletas.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 40 inc. f"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "documentación",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-037",
+      "pregunta": "Si el titular de una licencia cambia datos consignados en ella y no lo denuncia, ¿cuándo pierde validez la licencia?",
+      "opciones": [
+        "Nunca",
+        "A los 30 días",
+        "A los 6 meses",
+        "A los 90 días de producido el cambio no denunciado"
+      ],
+      "respuesta_correcta": "A los 90 días de producido el cambio no denunciado",
+      "explicacion": "El art. 18 de la ley dice que la licencia caduca a los 90 días del cambio no denunciado; el art. 18 del Anexo 1 del Decreto 779/95 (texto según Decreto 196/2025) dice que pierde validez a los 90 días y queda habilitada nuevamente cuando se informa la actualización.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 18"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "documentación",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-038",
+      "pregunta": "¿Qué deben llevar puesto los ocupantes de una motocicleta para circular?",
+      "opciones": [
+        "Cascos normalizados, y anteojos el conductor si la moto no tiene parabrisas",
+        "Chaleco reflectivo obligatorio",
+        "Nada en particular dentro de la ciudad",
+        "Solo el conductor debe usar casco"
+      ],
+      "respuesta_correcta": "Cascos normalizados, y anteojos el conductor si la moto no tiene parabrisas",
+      "explicacion": "El art. 40 inc. j) exige que, tratándose de una motocicleta, sus ocupantes lleven puestos cascos normalizados y, si no tiene parabrisas, que su conductor use anteojos.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 40 inc. j"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "documentación",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-039",
+      "pregunta": "¿Dónde deben viajar los menores de 10 años?",
+      "opciones": [
+        "En el asiento delantero con cinturón",
+        "En el asiento delantero con airbag desactivado",
+        "En cualquier asiento",
+        "En el asiento trasero"
+      ],
+      "respuesta_correcta": "En el asiento trasero",
+      "explicacion": "El art. 40 inc. g) establece que los menores de 10 años deben viajar en el asiento trasero.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 40 inc. g"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "seguridad",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-040",
+      "pregunta": "¿Qué deben usar los ocupantes de los vehículos que por reglamentación deben tener correajes de seguridad?",
+      "opciones": [
+        "Solo en rutas",
+        "Los correajes (cinturones) de seguridad",
+        "Solo el conductor debe usarlos",
+        "Nada, es optativo"
+      ],
+      "respuesta_correcta": "Los correajes (cinturones) de seguridad",
+      "explicacion": "El art. 40 inc. k) exige que los ocupantes usen los correajes de seguridad en los vehículos que por reglamentación deben poseerlos.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 40 inc. k"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "seguridad",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-041",
+      "pregunta": "Durante los primeros seis meses, los conductores principiantes deben:",
+      "opciones": [
+        "Conducir solo acompañados",
+        "No circular por rutas",
+        "Conducir con un cartel que identifique esa condición, sin circular por zonas céntricas, autopistas ni semiautopistas",
+        "Conducir solo de día"
+      ],
+      "respuesta_correcta": "Conducir con un cartel que identifique esa condición, sin circular por zonas céntricas, autopistas ni semiautopistas",
+      "explicacion": "El art. 13 inc. d) del Anexo 1 del Decreto 779/95 (texto según Decreto 196/2025) establece que los principiantes, durante los primeros seis meses, deben conducir con un cartel que identifique esa condición y no pueden conducir en zonas céntricas, autopistas ni semiautopistas.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/recurso/30389/texactdto779-1995-anexo1/htm",
+        "referencia": "Decreto 779/95, Anexo 1 (texto actualizado), art. 13 inc. d"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "seguridad",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-042",
+      "pregunta": "En rutas nacionales, ¿qué luces deben permanecer encendidas?",
+      "opciones": [
+        "Las luces bajas o las luces diurnas (DRL), de día y de noche",
+        "Solo las luces de posición",
+        "Solo de noche",
+        "Las luces altas siempre"
+      ],
+      "respuesta_correcta": "Las luces bajas o las luces diurnas (DRL), de día y de noche",
+      "explicacion": "El art. 47 inc. a) establece que mientras el vehículo transite por rutas nacionales, las luces bajas o las luces diurnas deben permanecer encendidas, tanto de día como de noche, excepto cuando corresponda la alta y en cruces ferroviales.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 47 inc. a"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "seguridad",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-043",
+      "pregunta": "¿Cuándo deben usarse las luces intermitentes de emergencia?",
+      "opciones": [
+        "Para indicar la detención en estaciones de peaje, zonas peligrosas o maniobras riesgosas",
+        "Para indicar un giro",
+        "Para adelantarse",
+        "Siempre que llueva"
+      ],
+      "respuesta_correcta": "Para indicar la detención en estaciones de peaje, zonas peligrosas o maniobras riesgosas",
+      "explicacion": "El art. 47 inc. e) establece que las luces intermitentes de emergencia deben usarse para indicar la detención en estaciones de peaje, zonas peligrosas o en la ejecución de maniobras riesgosas.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 47 inc. e"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "seguridad",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-044",
+      "pregunta": "¿A qué distancia mínima de los rieles está prohibido detenerse en un paso a nivel cuando no hay barreras?",
+      "opciones": [
+        "A menos de 10 metros",
+        "A menos de 2 metros",
+        "A menos de 1 metro",
+        "A menos de 5 metros"
+      ],
+      "respuesta_correcta": "A menos de 5 metros",
+      "explicacion": "El art. 48 inc. k) prohíbe detenerse sobre los rieles o a menos de cinco metros de ellos cuando no hubiere barreras.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 48 inc. k"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "seguridad",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-045",
+      "pregunta": "¿Está permitido circular marcha atrás?",
+      "opciones": [
+        "Sí, en cualquier caso",
+        "Sí, si se usan las balizas",
+        "No, excepto para estacionar, egresar de un garaje o de una calle sin salida",
+        "Sí, solo en calles de tierra"
+      ],
+      "respuesta_correcta": "No, excepto para estacionar, egresar de un garaje o de una calle sin salida",
+      "explicacion": "El art. 48 inc. h) prohíbe circular marcha atrás, excepto para estacionar, egresar de un garaje o de una calle sin salida.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 48 inc. h"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "seguridad",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-046",
+      "pregunta": "En zona urbana, el estacionamiento debe efectuarse:",
+      "opciones": [
+        "Sobre la vereda",
+        "Paralelamente al cordón, dejando entre vehículos un espacio no inferior a 50 cm, salvo otra forma reglamentada por la autoridad local",
+        "A cualquier distancia de otros vehículos",
+        "En ángulo siempre"
+      ],
+      "respuesta_correcta": "Paralelamente al cordón, dejando entre vehículos un espacio no inferior a 50 cm, salvo otra forma reglamentada por la autoridad local",
+      "explicacion": "El art. 49 inc. a) establece que en zona urbana el estacionamiento se efectúa paralelamente al cordón dejando entre vehículos un espacio no inferior a 50 cm, pudiendo la autoridad local establecer otras formas.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 49 inc. a"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "seguridad",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-047",
+      "pregunta": "¿Qué vehículos no pueden circular por autopistas?",
+      "opciones": [
+        "Motocicletas",
+        "Ómnibus",
+        "Peatones, vehículos propulsados por el conductor, vehículos de tracción a sangre, ciclomotores y maquinaria especial",
+        "Camionetas"
+      ],
+      "respuesta_correcta": "Peatones, vehículos propulsados por el conductor, vehículos de tracción a sangre, ciclomotores y maquinaria especial",
+      "explicacion": "El art. 46 inc. b) establece que en autopistas no pueden circular peatones, vehículos propulsados por el conductor, vehículos de tracción a sangre, ciclomotores y maquinaria especial.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 46 inc. b"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "seguridad",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-048",
+      "pregunta": "¿Qué establece la velocidad precautoria?",
+      "opciones": [
+        "Que se circule a la mitad de la máxima",
+        "Que nunca se superen los 40 km/h",
+        "Que se circule siempre por el carril derecho",
+        "Que el conductor circule siempre a una velocidad tal que tenga el total dominio de su vehículo, según su salud, el vehículo, la visibilidad, la vía, el tiempo y el tránsito"
+      ],
+      "respuesta_correcta": "Que el conductor circule siempre a una velocidad tal que tenga el total dominio de su vehículo, según su salud, el vehículo, la visibilidad, la vía, el tiempo y el tránsito",
+      "explicacion": "El art. 50 establece que el conductor debe circular siempre a una velocidad tal que, teniendo en cuenta su salud, el estado del vehículo y su carga, la visibilidad, las condiciones de la vía, el tiempo y la densidad del tránsito, tenga siempre el total dominio de su vehículo y no entorpezca la circulación.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 50"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "seguridad",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-049",
+      "pregunta": "Según el Manual del Conductor de la ANSV, ¿cuál es la profundidad mínima del dibujo de los neumáticos?",
+      "opciones": [
+        "3 mm",
+        "1,6 mm",
+        "5 mm",
+        "0,8 mm"
+      ],
+      "respuesta_correcta": "1,6 mm",
+      "explicacion": "El manual indica que la profundidad del dibujo debe tener como mínimo 1,6 mm, aunque es más conveniente no bajar de los 2 mm; una profundidad inferior compromete el agarre y puede producir aquaplaning.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/sites/default/files/ansv_licencias_manual_del_conductor.pdf",
+        "referencia": "Manual del Conductor para el Curso de Seguridad Vial (ANSV), pág. 18 (2.1.d Neumáticos)"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "mecánica",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-050",
+      "pregunta": "¿Qué indica que el dibujo del neumático esté al mismo nivel que sus testigos de desgaste?",
+      "opciones": [
+        "Que el neumático está nuevo",
+        "Que necesita, obligatoriamente, cambiar el neumático",
+        "Que hay que rotar las ruedas",
+        "Que falta presión"
+      ],
+      "respuesta_correcta": "Que necesita, obligatoriamente, cambiar el neumático",
+      "explicacion": "El manual explica que los neumáticos tienen testigos al fondo de los canales de drenaje y que, cuando el dibujo y el testigo están al mismo nivel, se necesita obligatoriamente cambiar el neumático.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/sites/default/files/ansv_licencias_manual_del_conductor.pdf",
+        "referencia": "Manual del Conductor para el Curso de Seguridad Vial (ANSV), pág. 18 (2.1.d Neumáticos)"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "mecánica",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-051",
+      "pregunta": "Según la Ley 24.449, ¿está permitido circular con cubiertas con fallas o sin la profundidad legal de los canales?",
+      "opciones": [
+        "Sí, en zona urbana",
+        "No, está prohibido",
+        "Sí, si son traseras",
+        "Sí, a baja velocidad"
+      ],
+      "respuesta_correcta": "No, está prohibido",
+      "explicacion": "El art. 48 inc. l) prohíbe circular con cubiertas con fallas o sin la profundidad legal de los canales en su banda de rodamiento.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 48 inc. l"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "mecánica",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-052",
+      "pregunta": "¿De qué color son las luces de freno traseras?",
+      "opciones": [
+        "Naranja",
+        "Blanco",
+        "Rojo",
+        "Amarillo"
+      ],
+      "respuesta_correcta": "Rojo",
+      "explicacion": "El art. 31 inc. d) establece que las luces de freno traseras son de color rojo y se encienden al accionarse el mando de frenos.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 31 inc. d"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "mecánica",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-053",
+      "pregunta": "¿De qué color es la luz de retroceso?",
+      "opciones": [
+        "Blanca",
+        "Amarilla",
+        "Azul",
+        "Roja"
+      ],
+      "respuesta_correcta": "Blanca",
+      "explicacion": "El art. 31 inc. f) establece que la luz de retroceso es blanca.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 31 inc. f"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "mecánica",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-054",
+      "pregunta": "Según el Manual del Conductor de la ANSV, si un accidentado tiene heridas o hemorragias, se debe:",
+      "opciones": [
+        "Sentarlo y esperar",
+        "Darle agua y hacerlo caminar",
+        "Aplicar hielo directamente sobre la herida",
+        "Acostarlo con las piernas elevadas y aplicar presión con un pañuelo limpio o gasa durante diez minutos por lo menos"
+      ],
+      "respuesta_correcta": "Acostarlo con las piernas elevadas y aplicar presión con un pañuelo limpio o gasa durante diez minutos por lo menos",
+      "explicacion": "El manual indica acostar a la víctima con las piernas elevadas y aplicar presión con un pañuelo limpio o una gasa durante diez minutos por lo menos, manteniendo limpia la zona de la herida.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/sites/default/files/ansv_licencias_manual_del_conductor.pdf",
+        "referencia": "Manual del Conductor para el Curso de Seguridad Vial (ANSV), pág. 91 (8.2.b Primeros auxilios)"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "primeros auxilios",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-055",
+      "pregunta": "Si el objeto que causó una herida continúa insertado profundamente en la piel, según el Manual del Conductor de la ANSV:",
+      "opciones": [
+        "Debe moverse para ver la profundidad",
+        "No debe ser extraído",
+        "Debe lavarse con alcohol antes de retirarlo",
+        "Debe extraerse de inmediato"
+      ],
+      "respuesta_correcta": "No debe ser extraído",
+      "explicacion": "El manual indica que si el objeto que causó el daño continúa insertado en la piel profundamente, no debe ser extraído.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/sites/default/files/ansv_licencias_manual_del_conductor.pdf",
+        "referencia": "Manual del Conductor para el Curso de Seguridad Vial (ANSV), pág. 91 (8.2.b Primeros auxilios)"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "primeros auxilios",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-056",
+      "pregunta": "¿Cuál es la primera obligación de quien participa en un accidente de tránsito?",
+      "opciones": [
+        "Retirar el vehículo y seguir",
+        "Detenerse inmediatamente",
+        "Esperar a la policía sin bajarse",
+        "Llamar a su aseguradora antes de detenerse"
+      ],
+      "respuesta_correcta": "Detenerse inmediatamente",
+      "explicacion": "El art. 65 inc. a) establece que es obligatorio para los partícipes de un accidente de tránsito detenerse inmediatamente.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 65 inc. a"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "primeros auxilios",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-057",
+      "pregunta": "En un accidente, ¿qué datos debe suministrar cada partícipe a la otra parte y a la autoridad?",
+      "opciones": [
+        "Solo la patente",
+        "Ninguno, solo a la policía",
+        "Solo su número de teléfono",
+        "Los datos de su licencia de conductor y del seguro obligatorio"
+      ],
+      "respuesta_correcta": "Los datos de su licencia de conductor y del seguro obligatorio",
+      "explicacion": "El art. 65 inc. b) obliga a suministrar los datos de la licencia de conductor y del seguro obligatorio a la otra parte y a la autoridad interviniente; si no estuviesen presentes, deben adjuntarse al vehículo dañado.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 65 inc. b"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "primeros auxilios",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-058",
+      "pregunta": "¿Cuál es la edad mínima para obtener la licencia clase B.1 (automóviles)?",
+      "opciones": [
+        "17 años",
+        "21 años",
+        "16 años",
+        "18 años"
+      ],
+      "respuesta_correcta": "17 años",
+      "explicacion": "La Ley 24.449, art. 11 inc. b), fija 17 años para las clases restantes (distintas de C, D, E y ciclomotores). La tabla oficial de la ANSV indica para B.1 una edad de 17 a 65 años con vigencia máxima de 5 años.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/seguridadvial/licencianacional/clasesysubclases",
+        "referencia": "ANSV, Clases y subclases de licencias, tabla 'Edades y requisitos'; Ley 24.449 art. 11"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencias",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-059",
+      "pregunta": "¿Cuál es la edad mínima para conducir ciclomotores (clase A.1.1), en tanto no lleven pasajero?",
+      "opciones": [
+        "18 años",
+        "14 años",
+        "16 años",
+        "17 años"
+      ],
+      "respuesta_correcta": "16 años",
+      "explicacion": "El art. 11 inc. c) fija 16 años para ciclomotores, en tanto no lleven pasajero. La tabla de la ANSV indica para A.1.1 de 16 a 65 años.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 11 inc. c"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencias",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-060",
+      "pregunta": "¿Cuál es la edad mínima para las licencias profesionales clases C, D y E?",
+      "opciones": [
+        "20 años",
+        "25 años",
+        "18 años",
+        "21 años"
+      ],
+      "respuesta_correcta": "21 años",
+      "explicacion": "El art. 11 inc. a) fija 21 años para las clases C, D y E. Además, el art. 20 exige haber obtenido la clase B al menos un año antes.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 11 inc. a"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencias",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-061",
+      "pregunta": "¿Hasta cuántos años de validez pueden otorgarse las licencias nacionales de conducir?",
+      "opciones": [
+        "Sin vencimiento",
+        "Hasta 5 años",
+        "Hasta 2 años",
+        "Hasta 10 años"
+      ],
+      "respuesta_correcta": "Hasta 5 años",
+      "explicacion": "El art. 13 inc. c) establece que las licencias podrán otorgarse con una validez de hasta cinco (5) años, debiendo en cada renovación aprobar el examen psicofísico. A partir de los 65 años se reduce la vigencia.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion",
+        "referencia": "Ley 24.449 (texto actualizado), art. 13 inc. c"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencias",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-062",
+      "pregunta": "Para obtener la clase B.2 (auto con acoplado de hasta 750 kg), ¿qué se requiere?",
+      "opciones": [
+        "Nada adicional",
+        "Un curso profesional",
+        "Un año de antigüedad en la clase B.1",
+        "Tener 21 años"
+      ],
+      "respuesta_correcta": "Un año de antigüedad en la clase B.1",
+      "explicacion": "El art. 16 del Anexo 1 del Decreto 779/95 (texto actualizado) establece que para obtener la clase B.2 se requiere un (1) año de antigüedad en la clase B.1, y que incluye la clase B.1.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/recurso/30389/texactdto779-1995-anexo1/htm",
+        "referencia": "Decreto 779/95, Anexo 1 (texto actualizado), art. 16, Clase B 2"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencias",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-063",
+      "pregunta": "Según la normativa vigente, ¿en qué formato se otorga la Licencia Nacional de Conducir?",
+      "opciones": [
+        "Solo en formato físico",
+        "Solo en formato físico para profesionales",
+        "En formato digital solo en CABA",
+        "En formato digital, y puede replicarse en formato físico"
+      ],
+      "respuesta_correcta": "En formato digital, y puede replicarse en formato físico",
+      "explicacion": "El art. 13 inc. b) del Anexo 1 del Decreto 779/95, sustituido por el Decreto 196/2025, establece que la Licencia Nacional de Conducir será otorgada en formato digital y podrá ser replicada en formato físico; ambas tienen la misma validez legal.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/norma-410682/texto",
+        "referencia": "Decreto 196/2025, art. 1 (sustituye art. 13 inc. b del Anexo 1 del Decreto 779/95)"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencias",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-064",
+      "pregunta": "Según el reglamento nacional vigente del sistema de licencias, ¿cuántas preguntas tiene el examen teórico para las clases A, B y G y cuántas hay que responder bien para aprobar?",
+      "opciones": [
+        "40 preguntas, 36 correctas (90 %)",
+        "20 preguntas, 18 correctas",
+        "30 preguntas, 24 correctas",
+        "40 preguntas, 32 correctas (80 %)"
+      ],
+      "respuesta_correcta": "40 preguntas, 36 correctas (90 %)",
+      "explicacion": "El Anexo I de la Disposición ANSV 219/2025 (vigente desde su publicación, modificada por la 220/2025), Capítulo 2, Título III, punto 7, establece que el examen cuenta con cuarenta (40) preguntas de opción múltiple y que se requiere una calificación igual o superior al 90 %, es decir 36 sobre 40, además de responder correctamente las preguntas eliminatorias.",
+      "fuente": {
+        "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024",
+        "referencia": "Disposición ANSV 219/2025, Anexo I, Cap. 2, Título III, puntos 7 y 8"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencias",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "nac-065",
+      "pregunta": "¿Cuál es el tiempo máximo del examen teórico para las clases A, B y G según el reglamento nacional vigente?",
+      "opciones": [
+        "2 horas",
+        "1 hora y 15 minutos",
+        "45 minutos",
+        "30 minutos"
+      ],
+      "respuesta_correcta": "1 hora y 15 minutos",
+      "explicacion": "El Anexo I de la Disposición ANSV 219/2025, Capítulo 2, Título III, punto 8, establece que el tiempo depende de la categoría y no será mayor a una hora y quince minutos (1 h 15').",
+      "fuente": {
+        "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024",
+        "referencia": "Disposición ANSV 219/2025, Anexo I, Cap. 2, Título III, punto 8"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencias",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    }
+  ]
+}

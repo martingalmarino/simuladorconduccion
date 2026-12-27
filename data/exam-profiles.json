@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 3,
+  "description": "Perfiles de simulacro derivados de data/formatos-examen.json (investigación normativa 2026-12-27). Solo se muestran umbral/tiempo/cantidad oficiales cuando verified=true y el campo no es null. Mapeo: nacional→ar-nacional (página argentina), caba→ar-caba. Córdoba Capital está fuera de este sitio (guiadelconductor.ar). Santa Fe y PBA están documentadas pero enabled=false (sin banco en el sitio). Incluye composition (bloques), eliminatoriaRule y expectedOptionCount.",
+  "sourceFile": "formatos-examen.json",
+  "practiceDefaults": {
+    "questionCount": 20,
+    "timeLimitSeconds": 2400,
+    "label": "Práctica cronometrada (no oficial)",
+    "rationale": "Sin perfil verificado aplicable a este banco, el simulacro corre como práctica con tiempo sugerido. No muestra aprobado/desaprobado ni afirma equivalencia con el examen oficial."
+  },
+  "profiles": [
+    {
+      "id": "ar-nacional-b1",
+      "jurisdictionId": "ar-nacional",
+      "researchJurisdictionId": "nacional",
+      "licenseClass": "B1",
+      "enabled": true,
+      "verified": true,
+      "questionCount": 40,
+      "timeLimitSeconds": 4500,
+      "passMark": 36,
+      "passPercent": 90,
+      "passMarkType": "min_correct",
+      "passMarkText": "Calificación igual o superior al 90 %, es decir 36 de 40 preguntas correctas, además de responder correctamente las preguntas de carácter eliminatorio.",
+      "eliminatorias": {
+        "existen": "posibles",
+        "cantidad": null,
+        "detalle": "La norma dice que el examen podrá tener algunas preguntas de carácter eliminatorio; no fija cuántas. Este simulacro no marca eliminatorias: el umbral 36/40 es orientativo y no equivale al veredicto oficial completo."
+      },
+      "claimsFullOfficialEquivalence": false,
+      "sources": [
+        {
+          "title": "Disposición ANSV 219/2025, Anexo I — Examen teórico clases A, B y G",
+          "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024",
+          "locator": "Capítulo 2, Título III, puntos 7 y 8 (págs. 58-59 del anexo)",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "title": "Disposición ANSV 220/2025 (vigencia del Anexo I)",
+          "url": "https://www.argentina.gob.ar/normativa/nacional/norma-419407/texto",
+          "accessedAt": "2026-12-27"
+        }
+      ],
+      "verifiedAt": "2026-12-27",
+      "notes": "Estándar SiNaLiC / ANSV. El tiempo es tope de 75 min. Cada jurisdicción puede aplicar formato propio.",
+      "expectedOptionCount": null,
+      "eliminatoriaRule": null,
+      "composition": {
+        "strategy": "single-bank",
+        "total": 40,
+        "blocks": [
+          {
+            "id": "nacional",
+            "label": "Banco nacional (sitio)",
+            "sourceRef": "argentina-b1",
+            "count": 40,
+            "filter": null
+          }
+        ],
+        "eliminatoryQuota": null,
+        "notes": "Hoy usa el banco editorial argentina-b1. El banco research/nacional queda para migración futura."
+      }
+    },
+    {
+      "id": "ar-nacional-a",
+      "jurisdictionId": "ar-nacional",
+      "researchJurisdictionId": "nacional",
+      "licenseClass": "A",
+      "enabled": false,
+      "verified": true,
+      "questionCount": 40,
+      "timeLimitSeconds": 4500,
+      "passMark": 36,
+      "passPercent": 90,
+      "passMarkType": "min_correct",
+      "passMarkText": "Calificación igual o superior al 90 %, es decir 36 de 40 preguntas correctas, además de responder correctamente las preguntas de carácter eliminatorio.",
+      "eliminatorias": {
+        "existen": "posibles",
+        "cantidad": null,
+        "detalle": "La norma admite preguntas eliminatorias sin fijar cantidad. Sin banco de clase A cableado al simulacro B1."
+      },
+      "claimsFullOfficialEquivalence": false,
+      "sources": [
+        {
+          "title": "Disposición ANSV 219/2025, Anexo I — Examen teórico clases A, B y G",
+          "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024",
+          "locator": "Capítulo 2, Título III, puntos 7 y 8",
+          "accessedAt": "2026-12-27"
+        }
+      ],
+      "verifiedAt": "2026-12-27",
+      "notes": "Mismo formato que B1 a nivel nacional. enabled=false: el simulacro Astro actual usa bancos B1; la categoría A del sitio tiene otro motor.",
+      "expectedOptionCount": null,
+      "eliminatoriaRule": null,
+      "composition": null
+    },
+    {
+      "id": "ar-caba-b1",
+      "jurisdictionId": "ar-caba",
+      "researchJurisdictionId": "caba",
+      "licenseClass": "B1",
+      "enabled": true,
+      "verified": true,
+      "questionCount": 40,
+      "timeLimitSeconds": 2700,
+      "passMark": 34,
+      "passPercent": 85,
+      "passMarkType": "min_correct",
+      "passMarkText": "Mínimo de 85 % de respuestas correctas sobre 40 preguntas (34/40).",
+      "eliminatorias": {
+        "existen": null,
+        "cantidad": null,
+        "detalle": "El Manual de Procedimientos no menciona preguntas eliminatorias para el examen teórico."
+      },
+      "claimsFullOfficialEquivalence": true,
+      "sources": [
+        {
+          "title": "Disposición 562/DGHC/2025 — Manual de Procedimientos DGHC",
+          "url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/786610",
+          "locator": "Anexo I, B. Examen Teórico, puntos 2 y 3, págs. 95-96",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "title": "Material de estudio — examen teórico (GCBA)",
+          "url": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/licencias-de-conducir/material-de-estudio-para-examen-teorico",
+          "accessedAt": "2026-12-27"
+        }
+      ],
+      "verifiedAt": "2026-12-27",
+      "notes": "Examen oficial: multiple choice de tres opciones. Nuestro banco de práctica puede tener otra cantidad de opciones; el umbral 34/40 y los 45 min sí están verificados.",
+      "expectedOptionCount": 3,
+      "eliminatoriaRule": null,
+      "composition": {
+        "strategy": "single-bank",
+        "total": 40,
+        "blocks": [
+          {
+            "id": "caba",
+            "label": "Banco CABA (sitio)",
+            "sourceRef": "caba-b1",
+            "count": 40,
+            "filter": null
+          }
+        ],
+        "eliminatoryQuota": null,
+        "notes": "Simulador propio CABA: 3 opciones. Banco research/caba disponible para ampliar sin editar prompts."
+      }
+    },
+    {
+      "id": "ar-caba-a",
+      "jurisdictionId": "ar-caba",
+      "researchJurisdictionId": "caba",
+      "licenseClass": "A",
+      "enabled": false,
+      "verified": true,
+      "questionCount": 40,
+      "timeLimitSeconds": 2700,
+      "passMark": 34,
+      "passPercent": 85,
+      "passMarkType": "min_correct",
+      "passMarkText": "Mínimo de 85 % de respuestas correctas sobre 40 preguntas (34/40).",
+      "eliminatorias": {
+        "existen": null,
+        "cantidad": null,
+        "detalle": null
+      },
+      "claimsFullOfficialEquivalence": true,
+      "sources": [
+        {
+          "title": "Disposición 562/DGHC/2025 — Manual de Procedimientos DGHC",
+          "url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/786610",
+          "locator": "Anexo I, B. Examen Teórico, puntos 2 y 3",
+          "accessedAt": "2026-12-27"
+        }
+      ],
+      "verifiedAt": "2026-12-27",
+      "notes": "Mismo formato que B1 en CABA. enabled=false hasta cablear el banco de categoría A al simulacro.",
+      "expectedOptionCount": null,
+      "eliminatoriaRule": null,
+      "composition": null
+    },
+    {
+      "id": "ar-santa-fe-b1",
+      "jurisdictionId": null,
+      "researchJurisdictionId": "santa-fe",
+      "licenseClass": "B1",
+      "enabled": false,
+      "verified": true,
+      "questionCount": 20,
+      "timeLimitSeconds": null,
+      "passMark": 18,
+      "passPercent": 90,
+      "passMarkType": "min_correct",
+      "passMarkText": "Hasta 2 errores: mínimo 18 de 20 correctas (90 %). La cantidad puede variar según la clase en el simulador APSV.",
+      "eliminatorias": {
+        "existen": null,
+        "cantidad": null,
+        "detalle": null
+      },
+      "claimsFullOfficialEquivalence": false,
+      "sources": [
+        {
+          "title": "Rosario — Licencia de conducir particular (examen teórico)",
+          "url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+          "accessedAt": "2026-12-27"
+        }
+      ],
+      "verifiedAt": "2026-12-27",
+      "notes": "Sin banco en el sitio. tiempo_limite_min=null: no inventar timer; si se habilita, timer opcional solo como práctica no oficial.",
+      "expectedOptionCount": null,
+      "eliminatoriaRule": null,
+      "composition": {
+        "strategy": "multi-block",
+        "total": 20,
+        "blocks": [
+          {
+            "id": "nacional",
+            "label": "Bloque nacional",
+            "sourceRef": "argentina-b1",
+            "count": null,
+            "filter": null
+          },
+          {
+            "id": "provincial",
+            "label": "Bloque provincial Santa Fe",
+            "sourceRef": "research:santa-fe",
+            "count": null,
+            "filter": {
+              "alcance": "provincial"
+            }
+          },
+          {
+            "id": "rosario",
+            "label": "Bloque Rosario",
+            "sourceRef": "research:santa-fe",
+            "count": null,
+            "filter": {
+              "alcance": "municipal-rosario"
+            }
+          }
+        ],
+        "eliminatoryQuota": null,
+        "notes": "Mixto según recomendacion_simulador. Counts por bloque quedan null hasta definir el mix (total 20 / umbral 18). No inventar cantidades."
+      }
+    },
+    {
+      "id": "ar-pba-b1",
+      "jurisdictionId": null,
+      "researchJurisdictionId": "buenos-aires",
+      "licenseClass": "B1",
+      "enabled": false,
+      "verified": true,
+      "questionCount": 40,
+      "timeLimitSeconds": 7200,
+      "passMark": 30,
+      "passPercent": 75,
+      "passMarkType": "min_correct",
+      "passMarkText": "75 % (30/40) y, además, las 5 preguntas eliminatorias correctas.",
+      "eliminatorias": {
+        "existen": true,
+        "cantidad": 5,
+        "detalle": "El examen oficial exige 5 eliminatorias correctas. Nuestros bancos no marcan eliminatorias: no se puede simular esa regla; no afirmar equivalencia completa."
+      },
+      "claimsFullOfficialEquivalence": false,
+      "sources": [
+        {
+          "title": "PBA — Licencias de conducir (examen teórico)",
+          "url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "title": "Disposición DPPYSV 46/19 — Manuales de uso obligatorio",
+          "url": "https://www.gba.gob.ar/static/seguridadvial/docs/dispo_manuales.pdf",
+          "accessedAt": "2026-12-27"
+        }
+      ],
+      "verifiedAt": "2026-12-27",
+      "notes": "Sin banco en el sitio. Al habilitar: mostrar umbral 30/40 con nota explícita sobre las 5 eliminatorias.",
+      "expectedOptionCount": null,
+      "eliminatoriaRule": "all_must_be_correct",
+      "composition": {
+        "strategy": "single-bank",
+        "total": 40,
+        "blocks": [
+          {
+            "id": "pba",
+            "label": "Batería PBA",
+            "sourceRef": "research:buenos-aires",
+            "count": 40,
+            "filter": null
+          }
+        ],
+        "eliminatoryQuota": 5,
+        "notes": "Cupo de 5 eliminatorias del formato oficial; flags vienen de eliminatoria_en_bateria en el banco research. Sin página/banco de producción aún."
+      }
+    }
+  ]
+}

@@ -1,12 +1,18 @@
 import { afterEach, describe, expect, it } from 'vitest';
 import { createPracticeSession, type PreparedQuestion } from '../lib/createSession';
 import {
+  markSessionFinished,
+  persistFinishedAttempt,
+} from '../lib/finishAttempt';
+import {
   formatUmbralBanner,
   TIMEOUT_RESULT_MESSAGE,
   usesEstimatedFormat,
 } from '../lib/resultCopy';
+import { buildAttemptResult } from '../lib/scoring';
 import {
   clearSession,
+  loadHistory,
   loadSession,
   saveSession,
   sessionStorageKey,
@@ -304,28 +310,30 @@ describe('simulacro persistence / resume', () => {
     expect(decision.action).toBe('fresh');
   });
 
-  it('se limpia al reiniciar (Nuevo intento) y no reanuda un finished', () => {
+  it('Nuevo intento limpia el finished y deja fresh', () => {
     stubStorage();
     const { session, questions } = makeSimulacroSession();
-    saveSession(session);
+    const finished = markSessionFinished(session, false);
+    saveSession(finished);
+    expect(
+      decideSessionResume({
+        jurisdictionSlug: 'caba',
+        contentVersion: 'v1',
+        availableQuestionIds: collectAvailableQuestionIds(questions),
+        expectedMode: 'simulacro',
+      }).action,
+    ).toBe('show-results');
+
     clearSession('caba');
     expect(loadSession('caba', 'v1')).toEqual({ ok: true, value: null });
-
-    const finished: PracticeSession = {
-      ...session,
-      status: 'finished',
-      finishedAt: new Date().toISOString(),
-      timedOut: false,
-    };
-    saveSession(finished);
-    const decision = decideSessionResume({
+    const afterClear = decideSessionResume({
       jurisdictionSlug: 'caba',
       contentVersion: 'v1',
       availableQuestionIds: collectAvailableQuestionIds(questions),
       expectedMode: 'simulacro',
     });
-    expect(decision.action).toBe('fresh');
-    expect(loadSession('caba', 'v1')).toEqual({ ok: true, value: null });
+    expect(afterClear.action).toBe('fresh');
+    if (afterClear.action === 'fresh') expect(afterClear.reason).toBe('empty');
   });
 
   it('sessionHasValidQuestionIds exige orden e IDs presentes', () => {
@@ -333,5 +341,168 @@ describe('simulacro persistence / resume', () => {
     const ids = collectAvailableQuestionIds(questions);
     expect(sessionHasValidQuestionIds(session, ids)).toBe(true);
     expect(sessionHasValidQuestionIds(session, new Set(['otro']))).toBe(false);
+  });
+});
+
+function summaryFromSession(session: PracticeSession) {
+  const correctById = new Map(
+    session.questions.map((q) => [q.id, q.correctOptionId]),
+  );
+  const topicsById = new Map(session.questions.map((q) => [q.id, q.topic]));
+  return buildAttemptResult({
+    questionIds: session.questionIds,
+    answers: session.answers,
+    correctById,
+    topicsById,
+    passMark: session.passMark,
+    usesOfficialThreshold: session.usesOfficialThreshold,
+    eliminatoriaRule: session.eliminatoriaRule,
+    eliminatoryQuestionIds: session.questions
+      .filter((q) => q.eliminatoria === true)
+      .map((q) => q.id),
+  });
+}
+
+function reloadDecision(
+  questions: PreparedQuestion[],
+  nowMs?: number,
+) {
+  return decideSessionResume({
+    jurisdictionSlug: 'caba',
+    contentVersion: 'v1',
+    availableQuestionIds: collectAvailableQuestionIds(questions),
+    expectedMode: 'simulacro',
+    nowMs,
+  });
+}
+
+describe('resultado persistente tras finish / timeout', () => {
+  it('timeout + 2 recargas muestran el mismo resultado y no duplican historial', () => {
+    stubStorage();
+    const { session, questions } = makeSimulacroSession();
+    const q0 = session.questionIds[0];
+    session.answers[q0] = session.questions[0].correctOptionId;
+
+    const finished = markSessionFinished(session, true, '2026-01-01T12:00:00.000Z');
+    const summary = summaryFromSession(finished);
+    persistFinishedAttempt(finished, {
+      correct: summary.correct,
+      unanswered: summary.unanswered,
+      percentage: summary.percentage,
+    });
+
+    expect(finished.timedOut).toBe(true);
+    expect(TIMEOUT_RESULT_MESSAGE).toMatch(/Se acabó el tiempo/i);
+
+    const firstReload = reloadDecision(questions);
+    expect(firstReload.action).toBe('show-results');
+    if (firstReload.action !== 'show-results') return;
+    expect(firstReload.session.attemptId).toBe(finished.attemptId);
+    expect(firstReload.session.timedOut).toBe(true);
+    expect(firstReload.session.answers[q0]).toBe(session.questions[0].correctOptionId);
+    expect(summaryFromSession(firstReload.session)).toMatchObject({
+      correct: summary.correct,
+      unanswered: summary.unanswered,
+      percentage: summary.percentage,
+    });
+
+    // Segunda recarga: mismo resultado, sin re-finalizar.
+    const secondReload = reloadDecision(questions);
+    expect(secondReload.action).toBe('show-results');
+    if (secondReload.action !== 'show-results') return;
+    expect(secondReload.session.attemptId).toBe(finished.attemptId);
+    expect(summaryFromSession(secondReload.session).correct).toBe(summary.correct);
+
+    // Re-persistir (como si finish se llamara de nuevo) no duplica historial.
+    persistFinishedAttempt(finished, {
+      correct: summary.correct,
+      unanswered: summary.unanswered,
+      percentage: summary.percentage,
+    });
+    const hist = loadHistory();
+    expect(hist.ok).toBe(true);
+    if (hist.ok) {
+      expect(hist.value.filter((e) => e.attemptId === finished.attemptId)).toHaveLength(1);
+    }
+  });
+
+  it('finish normal + recarga muestra el resultado (sin timer / sin timedOut)', () => {
+    stubStorage();
+    const { session, questions } = makeSimulacroSession();
+    for (const id of session.questionIds) {
+      const q = session.questions.find((item) => item.id === id)!;
+      session.answers[id] = q.correctOptionId;
+    }
+    const finished = markSessionFinished(session, false, '2026-01-01T12:30:00.000Z');
+    const summary = summaryFromSession(finished);
+    persistFinishedAttempt(finished, {
+      correct: summary.correct,
+      unanswered: summary.unanswered,
+      percentage: summary.percentage,
+    });
+
+    const decision = reloadDecision(questions);
+    expect(decision.action).toBe('show-results');
+    if (decision.action !== 'show-results') return;
+    expect(decision.session.timedOut).toBe(false);
+    expect(decision.session.status).toBe('finished');
+    expect(decision.session.deadlineAt).toBe(session.deadlineAt);
+    // show-results (no resume/timeout): el caller no arranca el cronómetro.
+    expect(summaryFromSession(decision.session).correct).toBe(summary.correct);
+    expect(summary.correct).toBe(40);
+  });
+
+  it('Nuevo intento borra el resultado y un intento activo nuevo no hereda el finished', () => {
+    stubStorage();
+    const { session, questions } = makeSimulacroSession();
+    const finished = markSessionFinished(session, true);
+    const summary = summaryFromSession(finished);
+    persistFinishedAttempt(finished, {
+      correct: summary.correct,
+      unanswered: summary.unanswered,
+      percentage: summary.percentage,
+    });
+
+    clearSession('caba');
+    expect(loadSession('caba', 'v1')).toEqual({ ok: true, value: null });
+
+    const { session: next } = makeSimulacroSession({
+      startedAt: '2026-01-02T10:00:00.000Z',
+    });
+    saveSession(next);
+    const decision = reloadDecision(questions, Date.parse(next.startedAt) + 1_000);
+    expect(decision.action).toBe('resume');
+    if (decision.action === 'resume') {
+      expect(decision.session.attemptId).not.toBe(finished.attemptId);
+      expect(decision.session.status).toBe('active');
+    }
+
+    // El historial del intento anterior se conserva (solo se limpia la sesión).
+    const hist = loadHistory();
+    expect(hist.ok).toBe(true);
+    if (hist.ok) {
+      expect(hist.value.some((e) => e.attemptId === finished.attemptId)).toBe(true);
+    }
+  });
+
+  it('historial no se duplica al “finalizar” dos veces el mismo attemptId', () => {
+    stubStorage();
+    const { session } = makeSimulacroSession();
+    const finished = markSessionFinished(session, false);
+    const summary = summaryFromSession(finished);
+    const payload = {
+      correct: summary.correct,
+      unanswered: summary.unanswered,
+      percentage: summary.percentage,
+    };
+    persistFinishedAttempt(finished, payload);
+    persistFinishedAttempt(finished, payload);
+    persistFinishedAttempt(finished, payload);
+    const hist = loadHistory();
+    expect(hist.ok).toBe(true);
+    if (hist.ok) {
+      expect(hist.value).toHaveLength(1);
+      expect(hist.value[0].attemptId).toBe(finished.attemptId);
+    }
   });
 });

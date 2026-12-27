@@ -4,7 +4,9 @@ import { clearSession, loadSession, type StorageResult } from './session';
 export type ResumeDecision =
   | { action: 'fresh'; reason: string }
   | { action: 'resume'; session: PracticeSession }
-  | { action: 'timeout'; session: PracticeSession };
+  | { action: 'timeout'; session: PracticeSession }
+  /** Intento ya cerrado: volver a mostrar el resultado sin reiniciar el timer. */
+  | { action: 'show-results'; session: PracticeSession };
 
 export function sessionHasValidQuestionIds(
   session: PracticeSession,
@@ -73,14 +75,21 @@ export function decideSessionResume(input: {
 
   const session = loaded.value;
 
-  if (session.status !== 'active') {
-    // Intento terminado: no reanudar como activo (p. ej. tras finish se limpia;
-    // si quedó basura, la descartamos al pedir fresh en autostart).
-    if (input.expectedMode != null) {
+  if (session.status === 'finished') {
+    // Resultado persistido hasta “Nuevo intento”: no arrancar timer ni fresh.
+    if (
+      input.expectedMode != null &&
+      session.mode !== input.expectedMode
+    ) {
       clear(input.jurisdictionSlug);
-      return { action: 'fresh', reason: 'finished' };
+      return { action: 'fresh', reason: 'mode-mismatch' };
     }
-    return { action: 'fresh', reason: 'finished' };
+    return { action: 'show-results', session };
+  }
+
+  if (session.status !== 'active') {
+    clear(input.jurisdictionSlug);
+    return { action: 'fresh', reason: 'unknown-status' };
   }
 
   if (input.expectedMode != null && session.mode !== input.expectedMode) {

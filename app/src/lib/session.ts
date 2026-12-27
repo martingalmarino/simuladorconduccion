@@ -130,6 +130,10 @@ export function loadHistory(): StorageResult<PracticeHistoryEntry[]> {
 export function appendHistory(entry: PracticeHistoryEntry): StorageResult<true> {
   const current = loadHistory();
   if (!current.ok) return { ok: false, reason: current.reason };
+  // Idempotente: un mismo attemptId no se duplica al recargar resultados.
+  if (current.value.some((item) => item.attemptId === entry.attemptId)) {
+    return { ok: true, value: true };
+  }
   const next = [entry, ...current.value].slice(0, 20);
   const storage = getStorage();
   if (!storage) return { ok: false, reason: 'unavailable' };

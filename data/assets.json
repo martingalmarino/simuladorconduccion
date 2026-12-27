@@ -336,7 +336,7 @@
   {
     "id": "h13-cruce-ferroviario",
     "src": "/images/questions/h13-cruce-ferroviario.svg",
-    "alt": "Demarcación de cruce ferroviario.",
+    "alt": "Demarcación de cruce ferroviario: X blanca con F y C a los lados.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -356,7 +356,7 @@
   {
     "id": "h14-separador-transito",
     "src": "/images/questions/h14-separador-transito.svg",
-    "alt": "Señal de tránsito: Separador de tránsito.",
+    "alt": "Separador de tránsito: fila de elevaciones redondeadas amarillas sobre la calzada.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -567,7 +567,7 @@
   {
     "id": "h7-lineas-reduccion-velocidad",
     "src": "/images/questions/h7-lineas-reduccion-velocidad.svg",
-    "alt": "Señal de tránsito: Líneas auxiliares para reducción de velocidad.",
+    "alt": "Líneas blancas transversales continuas sobre la calzada, con espaciamiento variable.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -580,7 +580,6 @@
     "signFamily": "H",
     "shape": "road-marking",
     "colors": [
-      "yellow",
       "white",
       "asphalt"
     ]
@@ -794,7 +793,7 @@
   {
     "id": "i-fin-autopista",
     "src": "/images/questions/i-fin-autopista.svg",
-    "alt": "Señal de tránsito: Fin de autopista.",
+    "alt": "Rectángulo azul vertical con el esquema blanco de una autopista cruzado por una banda roja diagonal de abajo a la izquierda hacia arriba a la derecha: fin de autopista.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -835,7 +834,7 @@
   {
     "id": "i-mojon-kilometrico",
     "src": "/images/questions/i-mojon-kilometrico.svg",
-    "alt": "Señal de tránsito: Mojón kilométrico.",
+    "alt": "Mojón kilométrico blanco con borde negro y punta piramidal arriba, con el kilometraje 3-5-5 en negro.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -875,7 +874,7 @@
   {
     "id": "i-nomenclatura-urbana",
     "src": "/images/questions/i-nomenclatura-urbana.svg",
-    "alt": "Señal de tránsito: Nomenclatura urbana.",
+    "alt": "Cartel negro de nomenclatura urbana con flecha de sentido, San Martín, y numeración 1 a 100.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -895,7 +894,7 @@
   {
     "id": "i-permitido-girar",
     "src": "/images/questions/i-permitido-girar.svg",
-    "alt": "Señal de tránsito: Permitido girar (derecha).",
+    "alt": "Círculo azul con flecha blanca curva hacia la derecha: permitido girar.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -1016,7 +1015,7 @@
   {
     "id": "i-velocidades-maximas-permitidas",
     "src": "/images/questions/i-velocidades-maximas-permitidas.svg",
-    "alt": "Señal de tránsito: Velocidades máximas permitidas.",
+    "alt": "Placa negra de velocidades máximas permitidas: 90, 100 (autopista) y 80 (camión con acoplado).",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -2750,7 +2749,7 @@
   {
     "id": "semaforo-carril-reversible",
     "src": "/images/questions/semaforo-carril-reversible.svg",
-    "alt": "Semáforo de carril reversible: X roja.",
+    "alt": "Semáforo de carril reversible con carcasa negra: X roja y flecha verde hacia abajo.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -2763,10 +2762,11 @@
     "signFamily": "S",
     "shape": "device",
     "colors": [
-      "yellow",
       "black",
       "red",
-      "green"
+      "green",
+      "gray",
+      "asphalt"
     ]
   },
   {
@@ -2835,7 +2835,7 @@
   {
     "id": "semaforo-peatonal-ferroviario",
     "src": "/images/questions/semaforo-peatonal-ferroviario.svg",
-    "alt": "Semáforo peatonal ferroviario.",
+    "alt": "Semáforo peatonal ferroviario: unidad naranja de espera, unidad blanca de cruce y cartel APAGADO: PARE, MIRE Y ESCUCHE.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -2848,7 +2848,7 @@
     "signFamily": "S",
     "shape": "device",
     "colors": [
-      "yellow",
+      "orange",
       "white",
       "black"
     ]

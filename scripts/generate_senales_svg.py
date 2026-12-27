@@ -1630,11 +1630,13 @@ def build() -> None:
     add(
         "i-nomenclatura-urbana",
         "Nomenclatura urbana",
+        # Anexo L I.4 / figuras BO p.64 y ANSV p.11: principio ("1") a la izquierda y fin ("100") a la derecha.
         f'<rect x="80" y="130" width="480" height="140" fill="{BLACK}"/>'
         f'<rect x="96" y="146" width="90" height="108" fill="{BLACK}" stroke="{WHITE}" stroke-width="4"/>'
         f'<polygon points="150,200 118,178 118,222" fill="{WHITE}"/>'
         + text(360, 186, "San Martín", 32, WHITE)
-        + text(360, 236, "100", 36, WHITE),
+        + text(250, 236, "1", 36, WHITE)
+        + text(470, 236, "100", 36, WHITE),
     )
     add(
         "i5-identificacion-localidades",
@@ -1670,7 +1672,8 @@ def build() -> None:
     add(
         "i-mojon-kilometrico",
         "Mojón kilométrico",
-        f'<polygon points="250,70 390,70 390,300 320,340 250,300" fill="{WHITE}" stroke="{BLACK}" stroke-width="6"/>'
+        # Anexo L I.10 / figuras BO p.64 y ANSV p.11: punta piramidal arriba.
+        f'<polygon points="250,110 320,52 390,110 390,340 250,340" fill="{WHITE}" stroke="{BLACK}" stroke-width="6"/>'
         + text(320, 170, "3", 36)
         + text(320, 220, "5", 36)
         + text(320, 270, "5", 36),
@@ -1697,13 +1700,14 @@ def build() -> None:
     add(
         "i-fin-autopista",
         "Fin de autopista",
+        # Anexo L I.13 a): banda roja diagonal NE-SO (abajo-izquierda → arriba-derecha); BO p.64 / ANSV p.12.
         f'<rect x="200" y="50" width="240" height="300" rx="10" fill="{BLUE}"/>'
         f'<path d="M236 318 L292 168 H348 L404 318 Z" fill="{WHITE}"/>'
         f'<path d="M318 188 V310" stroke="{BLUE}" stroke-width="8"/>'
         f'<rect x="248" y="150" width="144" height="22" fill="{WHITE}"/>'
         f'<rect x="268" y="172" width="16" height="36" fill="{WHITE}"/>'
         f'<rect x="356" y="172" width="16" height="36" fill="{WHITE}"/>'
-        + slash(214, 64, 426, 336, 22),
+        + slash(214, 336, 426, 64, 22),
     )
     add(
         "i-utilizacion-carriles",
@@ -1757,7 +1761,7 @@ def build() -> None:
     add(
         "i-velocidades-maximas-permitidas",
         "Velocidades máximas permitidas",
-        # Catálogo I.17: marco negro, cabecera y tres bandas blancas. Velocidades 90, 100 y 80.
+        # I.17 / BO p.65 y ANSV p.12: 90 sin pictograma; autopista vista desde arriba (cruz/persona); camión con acoplado.
         f'<rect x="168" y="34" width="304" height="332" rx="6" fill="{BLACK}"/>'
         + f'<rect x="184" y="48" width="272" height="62" fill="{WHITE}"/>'
         + text(214, 90, "RA", 28, BLACK, anchor="start")
@@ -1767,16 +1771,22 @@ def build() -> None:
         + f'<circle cx="400" cy="156" r="26" fill="{WHITE}" stroke="{RED}" stroke-width="7"/>'
         + text(400, 164, "90", 22)
         + f'<rect x="184" y="202" width="272" height="68" fill="{WHITE}"/>'
-        + f'<path d="M206 252 L228 214 H268 L290 252 Z" fill="{BLACK}"/>'
-        + f'<path d="M248 222 V248" stroke="{WHITE}" stroke-width="4"/>'
+        # Pictograma de autopista vista desde arriba: trazo vertical con dos brazos (cruz/persona).
+        + f'<path d="M248 214 V258" stroke="{BLACK}" stroke-width="10" stroke-linecap="round"/>'
+        + f'<path d="M232 228 H264" stroke="{BLACK}" stroke-width="10" stroke-linecap="round"/>'
+        + f'<path d="M236 248 L220 258 M260 248 L276 258" stroke="{BLACK}" stroke-width="8" stroke-linecap="round"/>'
         + f'<circle cx="400" cy="236" r="26" fill="{WHITE}" stroke="{RED}" stroke-width="7"/>'
         + text(400, 244, "100", 20)
         + f'<rect x="184" y="282" width="272" height="68" fill="{WHITE}"/>'
+        # Camión con acoplado de perfil.
         + f'<g transform="translate(248,318)" fill="{BLACK}">'
-        + f'<rect x="-52" y="-16" width="48" height="26" rx="2"/>'
-        + f'<path d="M-4 -6 H26 L36 10 H-4 Z"/>'
-        + f'<circle cx="-36" cy="16" r="6"/>'
-        + f'<circle cx="22" cy="16" r="6"/>'
+        + f'<rect x="-58" y="-14" width="34" height="22" rx="2"/>'
+        + f'<path d="M-24 -6 H-4 L4 8 H-24 Z"/>'
+        + f'<rect x="2" y="-10" width="48" height="18" rx="2"/>'
+        + f'<circle cx="-46" cy="14" r="5"/>'
+        + f'<circle cx="-28" cy="14" r="5"/>'
+        + f'<circle cx="14" cy="14" r="5"/>'
+        + f'<circle cx="36" cy="14" r="5"/>'
         + f"</g>"
         + f'<circle cx="400" cy="316" r="24" fill="{WHITE}" stroke="{RED}" stroke-width="6"/>'
         + text(400, 324, "80", 18),
@@ -1821,9 +1831,11 @@ def build() -> None:
     add(
         "i-permitido-girar",
         "Permitido girar (derecha)",
+        # I.21 / BO p.65 y ANSV p.13: flecha blanca curva (mandan las figuras, no el texto de "ángulo recto").
         circ_blue(
-            f'<path d="M292 250 V168 Q292 138 322 138 H368" fill="none" stroke="{WHITE}" stroke-width="22"/>'
-            f'<polygon points="368,118 412,138 368,158" fill="{WHITE}"/>'
+            f'<path d="M278 268 C278 168 292 118 392 118" fill="none" stroke="{WHITE}" '
+            f'stroke-width="22" stroke-linecap="butt"/>'
+            f'<polygon points="392,98 436,118 392,138" fill="{WHITE}"/>'
         ),
     )
     add(
@@ -1887,15 +1899,11 @@ def build() -> None:
     add(
         "h7-lineas-reduccion-velocidad",
         "Líneas auxiliares para reducción de velocidad",
+        # H.7 / texto Anexo L + ANSV p.17: líneas blancas transversales continuas, espaciamiento variable.
         asphalt_panel()
         + "".join(
-            f'<path d="M110 {70 + i * 28} H530" stroke="{WHITE}" stroke-width="4" stroke-dasharray="10 10"/>'
-            for i in range(4)
-        )
-        + f'<path d="M110 200 H530" stroke="{YLINE}" stroke-width="8"/>'
-        + "".join(
-            f'<path d="M110 {230 + i * 28} H530" stroke="{WHITE}" stroke-width="4" stroke-dasharray="10 10"/>'
-            for i in range(4)
+            f'<path d="M150 {y} H490" stroke="{WHITE}" stroke-width="8" stroke-linecap="butt"/>'
+            for y in (58, 98, 132, 160, 184, 204, 220, 234, 246, 256, 264, 272, 279, 285, 290)
         ),
     )
     add(
@@ -1944,26 +1952,22 @@ def build() -> None:
     add(
         "h13-cruce-ferroviario",
         "Demarcación de cruce ferroviario",
+        # H.13 / texto Anexo L + ANSV p.18: F y C en los ángulos izquierdo y derecho de la X.
         asphalt_panel()
-        + f'<path d="M100 70 V330 M320 70 V330 M540 70 V330" stroke="{WHITE}" stroke-width="8"/>'
-        + f'<polygon points="196,108 172,120 172,96" fill="{WHITE}"/>'
-        + f'<rect x="196" y="102" width="40" height="12" fill="{WHITE}"/>'
-        + f'<polygon points="416,108 392,120 392,96" fill="{WHITE}"/>'
-        + f'<rect x="416" y="102" width="40" height="12" fill="{WHITE}"/>'
-        + f'<path d="M168 168 L252 252 M252 168 L168 252" stroke="{WHITE}" stroke-width="12" stroke-linecap="butt"/>'
-        + text(210, 158, "F", 26, WHITE)
-        + text(210, 286, "C", 26, WHITE)
-        + f'<path d="M388 168 L472 252 M472 168 L388 252" stroke="{WHITE}" stroke-width="12" stroke-linecap="butt"/>'
-        + text(430, 158, "F", 26, WHITE)
-        + text(430, 286, "C", 26, WHITE),
+        + f'<path d="M110 70 H530" stroke="{WHITE}" stroke-width="10"/>'
+        + f'<path d="M110 330 H530" stroke="{WHITE}" stroke-width="10"/>'
+        + f'<path d="M210 130 L430 270 M430 130 L210 270" stroke="{WHITE}" stroke-width="16" stroke-linecap="butt"/>'
+        + text(168, 210, "F", 42, WHITE)
+        + text(472, 210, "C", 42, WHITE),
     )
     add(
         "h14-separador-transito",
         "Separador de tránsito",
+        # H.14 / texto Anexo L + ANSV p.18: elevaciones redondeadas (corrugados) alineadas, amarillas.
         asphalt_panel()
-        + f'<rect x="110" y="176" width="420" height="28" fill="{YLINE}"/>'
         + "".join(
-            f'<text x="{140 + i * 40}" y="196" font-size="14" fill="{BLACK}" font-family="Arial">◀</text>'
+            f'<ellipse cx="{140 + i * 40}" cy="200" rx="16" ry="22" fill="{YLINE}" '
+            f'stroke="{BLACK}" stroke-width="2"/>'
             for i in range(10)
         ),
     )
@@ -2119,10 +2123,13 @@ def build() -> None:
     add(
         "semaforo-peatonal-ferroviario",
         "Semáforo peatonal ferroviario",
-        f'<rect x="200" y="80" width="240" height="240" rx="12" fill="{YELLOW}" stroke="{BLACK}" stroke-width="6"/>'
-        f'<rect x="224" y="104" width="192" height="192" rx="8" fill="{BLACK}"/>'
-        + f'<g transform="translate(320,198) scale(0.42) translate(-312,-153)">{pic_locomotive(WHITE, BLACK)}</g>'
-        + text(320, 360, "TREN", 22, BLACK),
+        # 36.a-1 / texto + BO p.63: unidad naranja (espera) + blanca (caminando) y cartel fijo debajo.
+        f'<rect x="230" y="28" width="180" height="150" rx="8" fill="{ORANGE}" stroke="{BLACK}" stroke-width="6"/>'
+        + person_stand(320, 112, 1.35, BLACK)
+        + f'<rect x="230" y="188" width="180" height="150" rx="8" fill="{WHITE}" stroke="{BLACK}" stroke-width="6"/>'
+        + person_walk_filled(320, 270, 1.15, BLACK)
+        + f'<rect x="150" y="352" width="340" height="36" fill="{WHITE}" stroke="{BLACK}" stroke-width="3"/>'
+        + text(320, 376, "APAGADO: PARE, MIRE Y ESCUCHE", 13, BLACK),
     )
     add(
         "semaforo-cruce-ferrovial",
@@ -2135,12 +2142,13 @@ def build() -> None:
     add(
         "semaforo-carril-reversible",
         "Semáforo de carril reversible: X roja",
-        f'<rect x="118" y="78" width="190" height="244" rx="12" fill="{YELLOW}" stroke="{BLACK}" stroke-width="8"/>'
-        f'<rect x="138" y="100" width="150" height="200" rx="8" fill="{BLACK}"/>'
+        # 36.d / ANSV p.19: carcasa negra (el Anexo L no fija el color; manda el catálogo).
+        f'<rect x="118" y="78" width="190" height="244" rx="12" fill="{BLACK}" stroke="{GRAY}" stroke-width="4"/>'
+        f'<rect x="138" y="100" width="150" height="200" rx="8" fill="{ASPHALT_DARK}"/>'
         f'<line x1="168" y1="140" x2="258" y2="260" stroke="{RED}" stroke-width="20" stroke-linecap="round"/>'
         f'<line x1="258" y1="140" x2="168" y2="260" stroke="{RED}" stroke-width="20" stroke-linecap="round"/>'
-        f'<rect x="332" y="78" width="190" height="244" rx="12" fill="{YELLOW}" stroke="{BLACK}" stroke-width="8"/>'
-        f'<rect x="352" y="100" width="150" height="200" rx="8" fill="{BLACK}"/>'
+        f'<rect x="332" y="78" width="190" height="244" rx="12" fill="{BLACK}" stroke="{GRAY}" stroke-width="4"/>'
+        f'<rect x="352" y="100" width="150" height="200" rx="8" fill="{ASPHALT_DARK}"/>'
         + arrow_dir(427, 200, "down", 120, 26, "#1f9d4a"),
     )
 

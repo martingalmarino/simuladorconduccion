@@ -456,10 +456,10 @@ Las reglamentarias transmiten órdenes de cumplimiento obligatorio. Las preventi
 
 - [Señales de tránsito argentinas (guía general)](/temas/senales-de-transito/)
 - [Señales reglamentarias](/temas/senales-de-transito/reglamentarias/)
-- Señales informativas (próximamente)
-- Demarcación horizontal (próximamente)
-- Semáforos y señales luminosas (próximamente)
-- Señales transitorias (próximamente)
+- [Señales informativas](/temas/senales-de-transito/informativas/)
+- [Demarcación horizontal](/temas/senales-de-transito/demarcacion-horizontal/)
+- [Semáforos y señales luminosas](/temas/senales-de-transito/semaforos/)
+- [Señales transitorias](/temas/senales-de-transito/transitorias/)
 
 <!--
 Imágenes (preventivas): SVG del repo (data/assets.json, commit d023230), referenciados por id con la ruta /images/questions/<id>.svg.

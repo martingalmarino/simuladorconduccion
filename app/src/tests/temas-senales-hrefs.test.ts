@@ -6,6 +6,10 @@ const ALLOWED_PATHS = [
   '/temas/senales-de-transito/',
   '/temas/senales-de-transito/reglamentarias/',
   '/temas/senales-de-transito/preventivas/',
+  '/temas/senales-de-transito/informativas/',
+  '/temas/senales-de-transito/demarcacion-horizontal/',
+  '/temas/senales-de-transito/semaforos/',
+  '/temas/senales-de-transito/transitorias/',
 ] as const;
 
 type AllowedPath = (typeof ALLOWED_PATHS)[number];
@@ -81,7 +85,7 @@ function idsInHtml(html: string): Set<string> {
 describe('temas/senales-de-transito hrefs', () => {
   const temasRoot = resolve(process.cwd(), 'src/pages/temas/senales-de-transito');
 
-  it('en fuentes markdown/astro solo enlaza a las tres guías publicadas (y anclas)', () => {
+  it('en fuentes markdown/astro solo enlaza a las siete guías publicadas (y anclas)', () => {
     const files = collectMarkdownFiles(temasRoot);
     expect(files.length).toBeGreaterThan(0);
     const bad: string[] = [];
@@ -96,7 +100,7 @@ describe('temas/senales-de-transito hrefs', () => {
     expect(bad).toEqual([]);
   });
 
-  it('cada enlace con #ancla entre las 3 páginas apunta a un id declarado en el destino', () => {
+  it('cada enlace con #ancla entre las 7 páginas apunta a un id declarado en el destino', () => {
     const files = collectMarkdownFiles(temasRoot);
     const idsByPath = new Map<AllowedPath, Set<string>>();
     for (const path of ALLOWED_PATHS) {
@@ -132,7 +136,7 @@ describe('temas/senales-de-transito hrefs', () => {
     expect(missing).toEqual([]);
   });
 
-  it('en dist/ (si existe) las tres páginas solo enlazan a rutas permitidas y las anclas existen', () => {
+  it('en dist/ (si existe) las siete páginas solo enlazan a rutas permitidas y las anclas existen', () => {
     const distRoot = resolve(process.cwd(), 'dist');
     if (!existsSync(distRoot)) return;
 

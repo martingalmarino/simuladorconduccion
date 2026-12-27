@@ -1,0 +1,57 @@
+---
+import Layout from '../../../components/Layout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import QuizApp from '../../../components/quiz/QuizApp';
+import {
+  getContentVersion,
+  getPracticeModesForJurisdiction,
+  getQuestionsForSlug,
+  getSiteConfig,
+  prepareQuestionsForClient,
+  requireJurisdiction,
+} from '../../../lib/content';
+import { resolveSimulacroConfig } from '../../../lib/examProfiles';
+
+export function getStaticPaths() {
+  return getSiteConfig().jurisdictions.map((jurisdiction) => ({
+    params: { slug: jurisdiction.slug },
+  }));
+}
+
+const slug = Astro.params.slug!;
+const jurisdiction = requireJurisdiction(slug);
+const config = getSiteConfig();
+const prepared = prepareQuestionsForClient(getQuestionsForSlug(slug));
+const contentVersion = getContentVersion();
+const practiceModes = getPracticeModesForJurisdiction(jurisdiction);
+const simulacroConfig = resolveSimulacroConfig(jurisdiction.id, prepared.length, {
+  officialExamModeEnabled: config.officialExamMode.enabled,
+});
+---
+
+<Layout
+  title={`Simulacro · ${jurisdiction.label}`}
+  description={`Simulacro cronometrado de práctica para ${jurisdiction.label}. No indexable.`}
+  pathname={`/simulacro/${slug}/`}
+  noindex={true}
+>
+  <Breadcrumbs
+    items={[
+      { label: 'Inicio', href: '/' },
+      { label: jurisdiction.label, href: `/test-de-conducir/${slug}/` },
+      { label: 'Simulacro' },
+    ]}
+  />
+
+  <QuizApp
+    client:load
+    jurisdiction={jurisdiction}
+    questions={prepared}
+    practiceModes={practiceModes}
+    contentVersion={contentVersion}
+    notice={jurisdiction.notice ?? config.notice}
+    initialMode="simulacro"
+    simulacroConfig={simulacroConfig}
+    autostart={true}
+  />
+</Layout>

@@ -10,6 +10,7 @@ import {
   prepareQuestionsForClient,
   requireJurisdiction,
 } from '../../../lib/content';
+import { resolveSimulacroConfig } from '../../../lib/examProfiles';
 
 const slug = 'cordoba-capital';
 const jurisdiction = requireJurisdiction(slug);
@@ -17,6 +18,9 @@ const config = getSiteConfig();
 const prepared = prepareQuestionsForClient(getQuestionsForSlug(slug));
 const contentVersion = getContentVersion();
 const practiceModes = getPracticeModesForJurisdiction(jurisdiction);
+const simulacroConfig = resolveSimulacroConfig(jurisdiction.id, prepared.length, {
+  officialExamModeEnabled: config.officialExamMode.enabled,
+});
 ---
 
 <Layout
@@ -40,5 +44,6 @@ const practiceModes = getPracticeModesForJurisdiction(jurisdiction);
     practiceModes={practiceModes}
     contentVersion={contentVersion}
     notice={jurisdiction.notice ?? config.notice}
+    simulacroConfig={simulacroConfig}
   />
 </Layout>

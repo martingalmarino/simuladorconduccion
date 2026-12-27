@@ -208,3 +208,16 @@ export function groupQuestionsByTopic(questions: Question[]): {
   }
   return [...map.entries()].map(([topic, list]) => ({ topic, questions: list }));
 }
+
+export function getAllPreparedQuestionsForClient() {
+  const config = getSiteConfig();
+  return config.jurisdictions.flatMap((jurisdiction) => {
+    const prepared = prepareQuestionsForClient(getBank(jurisdiction.bankId).questions);
+    return prepared.map((question) => ({
+      ...question,
+      bankId: jurisdiction.bankId,
+      jurisdictionLabel: jurisdiction.label,
+      jurisdictionSlug: jurisdiction.slug,
+    }));
+  });
+}

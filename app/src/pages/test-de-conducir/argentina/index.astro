@@ -11,6 +11,7 @@ import {
 } from '../../../lib/content';
 import { formatSourceDate, studyGraph, type FaqItem } from '../../../lib/studyGraph';
 import { topicLabel } from '../../../lib/topics';
+import { topicSlug } from '../../../lib/topicSlug';
 import RoadSigns from '../../../components/ui/RoadSigns.astro';
 import IndependenceNote from '../../../components/IndependenceNote.astro';
 
@@ -118,6 +119,7 @@ const jsonLd = studyGraph({
 
   <div class="btn-row">
     <a class="btn btn--primary" href={`/practicar/${slug}/`}>Empezar a practicar</a>
+    <a class="btn btn--secondary" href={`/simulacro/${slug}/`}>Simulacro cronometrado</a>
     <a class="btn btn--secondary" href="#banco-completo">Ver las {bank.questions.length} preguntas</a>
   </div>
     </div>
@@ -202,7 +204,13 @@ const jsonLd = studyGraph({
   <section class="section" aria-labelledby="temas-ar">
     <h2 id="temas-ar">Temas del examen teórico nacional que practicás</h2>
     <div class="topic-chips">
-      {groups.map((g) => <span class="chip">{topicLabel(g.topic)} ({g.questions.length})</span>)}
+      {
+        groups.map((g) => (
+          <a class="chip" href={`/practicar/${slug}/tema/${topicSlug(g.topic)}/`}>
+            {topicLabel(g.topic)} ({g.questions.length})
+          </a>
+        ))
+      }
     </div>
   </section>
 

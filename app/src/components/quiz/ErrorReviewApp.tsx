@@ -1,0 +1,271 @@
+import { useEffect, useId, useMemo, useRef, useState } from 'react';
+import type { PreparedQuestion } from '../../lib/createSession';
+import {
+  clearErrorQueue,
+  loadErrorQueue,
+  removeAnsweredFromQueue,
+  saveErrorQueue,
+  type ErrorQueueItem,
+} from '../../lib/errorQueue';
+import { gradeAnswer, shuffleOptions } from '../../lib/engine';
+import { topicLabel } from '../../lib/topics';
+import './quiz.css';
+
+export interface ReviewQuestion extends PreparedQuestion {
+  bankId: string;
+  jurisdictionLabel: string;
+  jurisdictionSlug: string;
+}
+
+interface Props {
+  questions: ReviewQuestion[];
+}
+
+type Phase = 'empty' | 'active' | 'done';
+
+export default function ErrorReviewApp({ questions }: Props) {
+  const [queueItems, setQueueItems] = useState<ErrorQueueItem[]>([]);
+  const [storageMessage, setStorageMessage] = useState<string | null>(null);
+  const [index, setIndex] = useState(0);
+  const [selected, setSelected] = useState<string | null>(null);
+  const [submitted, setSubmitted] = useState(false);
+  const [announce, setAnnounce] = useState('');
+  const [optionOrder, setOptionOrder] = useState<Record<string, string[]>>({});
+  const headingRef = useRef<HTMLHeadingElement>(null);
+  const headingId = useId();
+
+  const byId = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]);
+
+  const activeQuestions = useMemo(() => {
+    return queueItems
+      .map((item) => {
+        const q = byId.get(item.questionId);
+        if (!q) return null;
+        return { item, question: q };
+      })
+      .filter((row): row is { item: ErrorQueueItem; question: ReviewQuestion } => row != null);
+  }, [queueItems, byId]);
+
+  const phase: Phase =
+    activeQuestions.length === 0 ? (queueItems.length === 0 ? 'empty' : 'done') : 'active';
+
+  const current = activeQuestions[index] ?? activeQuestions[0];
+
+  useEffect(() => {
+    const loaded = loadErrorQueue();
+    if (!loaded.ok) {
+      setStorageMessage(
+        loaded.reason === 'corrupt'
+          ? 'No se pudo leer la cola de errores. Empezá de nuevo practicando.'
+          : 'El almacenamiento local no está disponible. El repaso no se puede persistir.',
+      );
+      setQueueItems([]);
+      return;
+    }
+    // Drop IDs that no longer exist in banks.
+    const valid = loaded.value.items.filter((item) => byId.has(item.questionId));
+    if (valid.length !== loaded.value.items.length) {
+      saveErrorQueue({ ...loaded.value, items: valid });
+    }
+    setQueueItems(valid);
+  }, [byId]);
+
+  useEffect(() => {
+    if (!current) return;
+    setSelected(null);
+    setSubmitted(false);
+    setOptionOrder((prev) => {
+      if (prev[current.question.id]) return prev;
+      return {
+        ...prev,
+        [current.question.id]: shuffleOptions(current.question.options).map((o) => o.id),
+      };
+    });
+    headingRef.current?.focus();
+  }, [current?.question.id]);
+
+  const options = useMemo(() => {
+    if (!current) return [];
+    const order = optionOrder[current.question.id];
+    if (!order) return current.question.options;
+    return order
+      .map((id) => current.question.options.find((o) => o.id === id))
+      .filter((o): o is NonNullable<typeof o> => Boolean(o));
+  }, [current, optionOrder]);
+
+  const submit = () => {
+    if (!current || !selected) return;
+    setSubmitted(true);
+    const ok = gradeAnswer(selected, current.question.correctOptionId);
+    if (ok) {
+      const loaded = loadErrorQueue();
+      if (loaded.ok) {
+        const next = removeAnsweredFromQueue(loaded.value, current.question.id);
+        saveErrorQueue(next);
+        setQueueItems(next.items);
+      } else {
+        setQueueItems((items) => items.filter((i) => i.questionId !== current.question.id));
+      }
+      setAnnounce('Correcto. Sacamos esta pregunta de tu cola de errores.');
+      setIndex(0);
+    } else {
+      setAnnounce('Incorrecto. La pregunta sigue en tu cola de errores.');
+    }
+  };
+
+  const onClear = () => {
+    const ok = window.confirm('¿Borrás toda la cola de errores de este dispositivo?');
+    if (!ok) return;
+    clearErrorQueue();
+    setQueueItems([]);
+    setAnnounce('Cola de errores vaciada.');
+  };
+
+  return (
+    <div className="quiz-app">
+      <div className="quiz-meta" aria-live="polite">
+        <span>Repaso de errores</span>
+        <span>{activeQuestions.length} en cola</span>
+      </div>
+      {storageMessage && <p className="storage-note">{storageMessage}</p>}
+      <p className="sr-only" aria-live="polite">
+        {announce}
+      </p>
+
+      {phase === 'empty' && (
+        <section className="card quiz-setup" aria-labelledby={headingId}>
+          <h1 id={headingId} style={{ maxWidth: 'none', fontSize: '1.6rem' }}>
+            No hay errores guardados
+          </h1>
+          <p className="muted">
+            Cuando falles o dejes sin responder en una práctica o simulacro, las preguntas quedan
+            acá en este dispositivo para repasarlas.
+          </p>
+          <div className="btn-row">
+            <a className="btn btn--primary" href="/test-de-conducir/">
+              Ir a los tests
+            </a>
+          </div>
+        </section>
+      )}
+
+      {phase === 'done' && (
+        <section className="card quiz-setup" aria-labelledby={headingId}>
+          <h1 id={headingId} style={{ maxWidth: 'none', fontSize: '1.6rem' }}>
+            Completaste el repaso
+          </h1>
+          <p className="muted">
+            Algunas preguntas de la cola ya no están en el banco actual y se descartaron.
+          </p>
+          <div className="btn-row">
+            <a className="btn btn--primary" href="/test-de-conducir/">
+              Volver a practicar
+            </a>
+          </div>
+        </section>
+      )}
+
+      {phase === 'active' && current && (
+        <section className="card quiz-card" aria-labelledby={headingId}>
+          <p className="muted" style={{ margin: '0 0 0.75rem' }}>
+            {current.question.jurisdictionLabel} · {topicLabel(current.question.topic)} · falla #
+            {current.item.missCount}
+          </p>
+          <h2 id={headingId} tabIndex={-1} ref={headingRef}>
+            {current.question.prompt}
+          </h2>
+
+          {current.question.image && (
+            <figure className="question-image">
+              <img
+                src={current.question.image.src}
+                alt={current.question.image.alt}
+                width={current.question.image.width}
+                height={current.question.image.height}
+                decoding="async"
+              />
+            </figure>
+          )}
+
+          <fieldset className="quiz-options">
+            <legend>Elegí una opción</legend>
+            {options.map((option) => {
+              const isSelected = selected === option.id;
+              let state: 'correct' | 'incorrect' | undefined;
+              if (submitted) {
+                if (option.id === current.question.correctOptionId) state = 'correct';
+                else if (isSelected) state = 'incorrect';
+              }
+              return (
+                <button
+                  key={option.id}
+                  type="button"
+                  className="quiz-option"
+                  data-selected={isSelected}
+                  data-state={state}
+                  disabled={submitted}
+                  aria-pressed={isSelected}
+                  onClick={() => {
+                    if (!submitted) setSelected(option.id);
+                  }}
+                >
+                  <span className="quiz-option__marker" aria-hidden="true" />
+                  <span>{option.text}</span>
+                </button>
+              );
+            })}
+          </fieldset>
+
+          {submitted && (
+            <div
+              className={`quiz-feedback ${
+                gradeAnswer(selected, current.question.correctOptionId)
+                  ? 'quiz-feedback--ok'
+                  : 'quiz-feedback--err'
+              }`}
+              role="status"
+            >
+              <p>
+                <strong>
+                  {gradeAnswer(selected, current.question.correctOptionId)
+                    ? 'Correcto — sale de la cola'
+                    : 'Incorrecto — sigue en la cola'}
+                </strong>
+              </p>
+              <p>{current.question.explanation}</p>
+            </div>
+          )}
+
+          <div className="quiz-nav">
+            {!submitted && (
+              <button
+                type="button"
+                className="btn btn--primary"
+                disabled={!selected}
+                onClick={submit}
+              >
+                Responder
+              </button>
+            )}
+            {submitted && activeQuestions.length > 0 && (
+              <button
+                type="button"
+                className="btn btn--primary"
+                onClick={() => {
+                  setIndex((value) =>
+                    activeQuestions.length <= 1 ? 0 : (value + 1) % activeQuestions.length,
+                  );
+                }}
+              >
+                Siguiente error
+              </button>
+            )}
+            <button type="button" className="btn btn--ghost" onClick={onClear}>
+              Vaciar cola
+            </button>
+          </div>
+        </section>
+      )}
+    </div>
+  );
+}

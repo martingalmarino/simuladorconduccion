@@ -4,7 +4,7 @@ export type ScopeKind = 'local' | 'national-framework';
 
 export type LicenseClass = 'B1';
 
-export type PracticeModeId = 'learn' | 'practice';
+export type PracticeModeId = 'learn' | 'practice' | 'simulacro';
 
 export type FeedbackTiming = 'immediate' | 'at-end';
 
@@ -164,7 +164,7 @@ export interface SessionQuestion {
 export type SessionAnswerMap = Record<string, string | null>;
 
 export interface PracticeSession {
-  schemaVersion: 1;
+  schemaVersion: 2;
   contentVersion: string;
   attemptId: string;
   bankId: string;
@@ -183,6 +183,18 @@ export interface PracticeSession {
   startedAt: string;
   finishedAt: string | null;
   status: 'active' | 'finished';
+  /** Tema fijo cuando la sesión es práctica por tema. */
+  topicFilter: string | null;
+  /** Límite de tiempo en segundos; null = sin cronómetro. */
+  timeLimitSeconds: number | null;
+  /** Instantánea ISO en la que vence el intento (solo si hay timeLimitSeconds). */
+  deadlineAt: string | null;
+  timedOut: boolean;
+  /** Snapshot del perfil de simulacro al iniciar. */
+  examProfileId: string | null;
+  usesOfficialThreshold: boolean;
+  passMark: number | null;
+  simulacroLabel: string | null;
 }
 
 export interface PracticeHistoryEntry {

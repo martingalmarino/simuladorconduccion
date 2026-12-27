@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "description": "Perfiles de formato de examen teórico por jurisdicción/clase. Completar solo con datos verificados; no inventar cantidades, tiempos ni umbrales.",
+  "practiceDefaults": {
+    "questionCount": 20,
+    "timeLimitSeconds": 2400,
+    "label": "Práctica cronometrada (no oficial)",
+    "rationale": "Mientras no haya perfil verificado, el simulacro corre como práctica con tiempo sugerido y cantidad fija del banco de práctica. No muestra aprobado/desaprobado ni afirma equivalencia con el examen oficial."
+  },
+  "profiles": [
+    {
+      "id": "ar-nacional-b1",
+      "jurisdictionId": "ar-nacional",
+      "licenseClass": "B1",
+      "verified": false,
+      "questionCount": null,
+      "timeLimitSeconds": null,
+      "passMark": null,
+      "passMarkType": "min_correct",
+      "sources": [],
+      "verifiedAt": null,
+      "notes": "Pendiente de verificación. El marco nacional no define un único examen unificado para todas las jurisdicciones."
+    },
+    {
+      "id": "ar-caba-b1",
+      "jurisdictionId": "ar-caba",
+      "licenseClass": "B1",
+      "verified": false,
+      "questionCount": null,
+      "timeLimitSeconds": null,
+      "passMark": null,
+      "passMarkType": "min_correct",
+      "sources": [],
+      "verifiedAt": null,
+      "notes": "Pendiente de verificación normativa por el agente de investigación. No usar cifras editoriales de páginas de estudio hasta completar sources + verifiedAt."
+    },
+    {
+      "id": "ar-x-cordoba-capital-b1",
+      "jurisdictionId": "ar-x-cordoba-capital",
+      "licenseClass": "B1",
+      "verified": false,
+      "questionCount": null,
+      "timeLimitSeconds": null,
+      "passMark": null,
+      "passMarkType": "min_correct",
+      "sources": [],
+      "verifiedAt": null,
+      "notes": "Pendiente de verificación normativa por el agente de investigación."
+    }
+  ]
+}

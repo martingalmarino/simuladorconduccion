@@ -1,0 +1,82 @@
+---
+import Layout from '../../../../../components/Layout.astro';
+import Breadcrumbs from '../../../../../components/Breadcrumbs.astro';
+import QuizApp from '../../../../../components/quiz/QuizApp';
+import {
+  getContentVersion,
+  getPracticeModesForJurisdiction,
+  getQuestionsForSlug,
+  getSiteConfig,
+  prepareQuestionsForClient,
+  requireJurisdiction,
+} from '../../../../../lib/content';
+import { resolveSimulacroConfig } from '../../../../../lib/examProfiles';
+import { findTopicBySlug, topicSlug } from '../../../../../lib/topicSlug';
+import { topicLabel } from '../../../../../lib/topics';
+
+export function getStaticPaths() {
+  const config = getSiteConfig();
+  return config.jurisdictions.flatMap((jurisdiction) => {
+    const questions = getQuestionsForSlug(jurisdiction.slug);
+    const topics = [...new Set(questions.map((q) => q.topic))];
+    return topics.map((topic) => ({
+      params: { slug: jurisdiction.slug, topic: topicSlug(topic) },
+    }));
+  });
+}
+
+const slug = Astro.params.slug!;
+const topicParam = Astro.params.topic!;
+const jurisdiction = requireJurisdiction(slug);
+const config = getSiteConfig();
+const prepared = prepareQuestionsForClient(getQuestionsForSlug(slug));
+const topics = [...new Set(prepared.map((q) => q.topic))];
+const topic = findTopicBySlug(topics, topicParam);
+
+if (!topic) {
+  return Astro.redirect(`/practicar/${slug}/`);
+}
+
+const contentVersion = getContentVersion();
+const practiceModes = getPracticeModesForJurisdiction(jurisdiction).filter(
+  (mode) => mode.id !== 'simulacro',
+);
+const simulacroConfig = resolveSimulacroConfig(jurisdiction.id, prepared.length, {
+  officialExamModeEnabled: config.officialExamMode.enabled,
+});
+const topicCount = prepared.filter((q) => q.topic === topic).length;
+---
+
+<Layout
+  title={`Practicar ${topicLabel(topic)} · ${jurisdiction.label}`}
+  description={`Práctica por tema (${topicLabel(topic)}) para ${jurisdiction.label}. No indexable.`}
+  pathname={`/practicar/${slug}/tema/${topicParam}/`}
+  noindex={true}
+>
+  <Breadcrumbs
+    items={[
+      { label: 'Inicio', href: '/' },
+      { label: jurisdiction.label, href: `/test-de-conducir/${slug}/` },
+      { label: 'Practicar', href: `/practicar/${slug}/` },
+      { label: topicLabel(topic) },
+    ]}
+  />
+
+  <p class="muted" style="max-width: 760px; margin: 0 auto 1rem;">
+    Práctica por tema: {topicLabel(topic)} ({topicCount} preguntas). Corrección inmediata. No es un
+    examen oficial.
+  </p>
+
+  <QuizApp
+    client:load
+    jurisdiction={jurisdiction}
+    questions={prepared}
+    practiceModes={practiceModes}
+    contentVersion={contentVersion}
+    notice={jurisdiction.notice ?? config.notice}
+    initialMode="learn"
+    initialTopic={topic}
+    simulacroConfig={simulacroConfig}
+    autostart={true}
+  />
+</Layout>

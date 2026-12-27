@@ -4,8 +4,10 @@ import type {
   SessionAnswerMap,
 } from '../types/content';
 
-const SESSION_PREFIX = 'tdc.session.v1.';
+const SESSION_PREFIX = 'tdc.session.v2.';
+const SESSION_LEGACY_PREFIX = 'tdc.session.v1.';
 const HISTORY_KEY = 'tdc.history.v1';
+const CURRENT_SESSION_SCHEMA = 2;
 
 export type StorageResult<T> =
   | { ok: true; value: T }
@@ -34,27 +36,37 @@ export function loadSession(
   const storage = getStorage();
   if (!storage) return { ok: false, reason: 'unavailable' };
 
-  const raw = storage.getItem(sessionStorageKey(jurisdictionSlug));
+  const key = sessionStorageKey(jurisdictionSlug);
+  const legacyKey = `${SESSION_LEGACY_PREFIX}${jurisdictionSlug}`;
+  const raw = storage.getItem(key) ?? storage.getItem(legacyKey);
   if (!raw) return { ok: true, value: null };
 
   try {
-    const parsed = JSON.parse(raw) as PracticeSession;
-    if (parsed.schemaVersion !== 1) {
-      storage.removeItem(sessionStorageKey(jurisdictionSlug));
+    const parsed = JSON.parse(raw) as PracticeSession & { schemaVersion?: number };
+    if (parsed.schemaVersion !== CURRENT_SESSION_SCHEMA) {
+      storage.removeItem(key);
+      storage.removeItem(legacyKey);
       return { ok: false, reason: 'incompatible' };
     }
     if (parsed.contentVersion !== expectedContentVersion) {
-      storage.removeItem(sessionStorageKey(jurisdictionSlug));
+      storage.removeItem(key);
+      storage.removeItem(legacyKey);
       return { ok: false, reason: 'incompatible' };
     }
     if (parsed.jurisdictionSlug !== jurisdictionSlug) {
-      storage.removeItem(sessionStorageKey(jurisdictionSlug));
+      storage.removeItem(key);
+      storage.removeItem(legacyKey);
       return { ok: false, reason: 'corrupt' };
+    }
+    if (storage.getItem(legacyKey)) {
+      storage.removeItem(legacyKey);
+      storage.setItem(key, JSON.stringify(parsed));
     }
     return { ok: true, value: parsed };
   } catch {
     try {
-      storage.removeItem(sessionStorageKey(jurisdictionSlug));
+      storage.removeItem(key);
+      storage.removeItem(legacyKey);
     } catch {
       /* ignore */
     }
@@ -78,6 +90,7 @@ export function clearSession(jurisdictionSlug: string): void {
   if (!storage) return;
   try {
     storage.removeItem(sessionStorageKey(jurisdictionSlug));
+    storage.removeItem(`${SESSION_LEGACY_PREFIX}${jurisdictionSlug}`);
   } catch {
     /* ignore */
   }

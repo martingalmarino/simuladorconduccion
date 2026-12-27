@@ -29,6 +29,15 @@
         50
       ],
       "timeLimitSeconds": null
+    },
+    {
+      "id": "simulacro",
+      "label": "Simulacro",
+      "feedback": "at-end",
+      "questionCounts": [
+        20
+      ],
+      "timeLimitSeconds": 2400
     }
   ],
   "jurisdictions": [
@@ -65,6 +74,15 @@
           ],
           "feedback": "at-end",
           "timeLimitSeconds": null
+        },
+        {
+          "id": "simulacro",
+          "label": "Simulacro",
+          "questionCounts": [
+            20
+          ],
+          "feedback": "at-end",
+          "timeLimitSeconds": 2400
         }
       ],
       "notice": "Práctica independiente sobre el marco nacional. No es un examen oficial ni reemplaza la preparación específica de tu jurisdicción.",

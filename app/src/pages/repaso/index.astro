@@ -1,0 +1,19 @@
+---
+import Layout from '../../components/Layout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import ErrorReviewApp from '../../components/quiz/ErrorReviewApp';
+import { getAllPreparedQuestionsForClient } from '../../lib/content';
+
+const questions = getAllPreparedQuestionsForClient();
+---
+
+<Layout
+  title="Repaso de errores"
+  description="Repasá en este dispositivo las preguntas que fallaste. No indexable."
+  pathname="/repaso/"
+  noindex={true}
+>
+  <Breadcrumbs items={[{ label: 'Inicio', href: '/' }, { label: 'Repaso de errores' }]} />
+
+  <ErrorReviewApp client:load questions={questions} />
+</Layout>

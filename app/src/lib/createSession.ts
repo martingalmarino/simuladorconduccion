@@ -6,6 +6,7 @@ import type {
   SessionQuestion,
   SiteConfig,
 } from '../types/content';
+import type { ResolvedSimulacroConfig } from '../types/exam';
 import {
   createAttemptId,
   selectQuestionIds,
@@ -37,8 +38,12 @@ export function createPracticeSession(input: {
   contentVersion: string;
   practiceModes: SiteConfig['practiceModes'];
   random?: () => number;
+  topicFilter?: string | null;
+  simulacro?: ResolvedSimulacroConfig | null;
+  startedAt?: string;
 }): PracticeSession {
   const random = input.random ?? Math.random;
+  const startedAt = input.startedAt ?? new Date().toISOString();
 
   const foreign = input.questions.find(
     (q) => q.jurisdictionId !== input.jurisdiction.id,
@@ -47,19 +52,62 @@ export function createPracticeSession(input: {
     throw new Error('Se detectaron preguntas de otra jurisdicción en el banco.');
   }
 
+  let pool = input.questions;
+  if (input.topicFilter) {
+    pool = input.questions.filter((q) => q.topic === input.topicFilter);
+    if (pool.length === 0) {
+      throw new Error(`No hay preguntas para el tema: ${input.topicFilter}`);
+    }
+  }
+
   const modeConfig = input.practiceModes.find((m) => m.id === input.mode);
-  if (!modeConfig) {
+  if (!modeConfig && input.mode !== 'simulacro') {
     throw new Error(`Modalidad desconocida: ${input.mode}`);
   }
-  if (!modeConfig.questionCounts.includes(input.questionCount)) {
+
+  let questionCount = input.questionCount;
+  let timeLimitSeconds: number | null = modeConfig?.timeLimitSeconds ?? null;
+  let feedback = modeConfig?.feedback ?? 'at-end';
+  let examProfileId: string | null = null;
+  let usesOfficialThreshold = false;
+  let passMark: number | null = null;
+  let simulacroLabel: string | null = null;
+
+  if (input.mode === 'simulacro') {
+    feedback = 'at-end';
+    const resolved = input.simulacro;
+    if (!resolved) {
+      throw new Error('Falta la configuración de simulacro.');
+    }
+    questionCount = Math.min(resolved.questionCount, pool.length);
+    timeLimitSeconds = resolved.timeLimitSeconds;
+    examProfileId = resolved.profileId;
+    usesOfficialThreshold = resolved.usesOfficialThreshold;
+    passMark = resolved.passMark;
+    simulacroLabel = resolved.label;
+  } else if (modeConfig) {
+    if (!input.topicFilter && !modeConfig.questionCounts.includes(input.questionCount)) {
+      throw new Error(
+        `La modalidad ${input.mode} no admite ${input.questionCount} preguntas.`,
+      );
+    }
+    if (input.topicFilter) {
+      questionCount = Math.min(input.questionCount, pool.length);
+    }
+  }
+
+  if (questionCount < 1) {
+    throw new Error('La cantidad de preguntas debe ser al menos 1.');
+  }
+  if (questionCount > pool.length) {
     throw new Error(
-      `La modalidad ${input.mode} no admite ${input.questionCount} preguntas.`,
+      `Se pidieron ${questionCount} preguntas, pero el filtro solo tiene ${pool.length}.`,
     );
   }
 
   const questionIds = selectQuestionIds(
-    input.questions.map((q) => ({ id: q.id, topic: q.topic })),
-    input.questionCount,
+    pool.map((q) => ({ id: q.id, topic: q.topic })),
+    questionCount,
     random,
   );
 
@@ -82,8 +130,13 @@ export function createPracticeSession(input: {
     };
   });
 
+  const deadlineAt =
+    timeLimitSeconds != null && timeLimitSeconds > 0
+      ? new Date(Date.parse(startedAt) + timeLimitSeconds * 1000).toISOString()
+      : null;
+
   return {
-    schemaVersion: 1,
+    schemaVersion: 2,
     contentVersion: input.contentVersion,
     attemptId: createAttemptId(random),
     bankId: input.jurisdiction.bankId,
@@ -92,15 +145,23 @@ export function createPracticeSession(input: {
     jurisdictionLabel: input.jurisdiction.label,
     licenseClasses: [...input.jurisdiction.licenseClasses],
     mode: input.mode,
-    feedback: modeConfig.feedback,
-    questionCount: input.questionCount,
+    feedback,
+    questionCount,
     questionIds,
     questions,
     answers: emptyAnswers(questionIds),
     submittedLearn: {},
     currentIndex: 0,
-    startedAt: new Date().toISOString(),
+    startedAt,
     finishedAt: null,
     status: 'active',
+    topicFilter: input.topicFilter ?? null,
+    timeLimitSeconds,
+    deadlineAt,
+    timedOut: false,
+    examProfileId,
+    usesOfficialThreshold,
+    passMark,
+    simulacroLabel,
   };
 }

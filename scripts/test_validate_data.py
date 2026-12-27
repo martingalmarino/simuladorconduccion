@@ -399,13 +399,86 @@ class ValidateDataTests(unittest.TestCase):
             errors,
         )
 
+    def _write_max_peligro_asset(self, *, shape='triangle', svg=None, colors=None, asset_id='p6-atencion'):
+        self._write_fixture()
+        svg_path = self.tmp / 'public' / 'images' / 'questions' / f'{asset_id}.svg'
+        svg_path.write_text(
+            svg
+            or (
+                '<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400">'
+                '<rect width="640" height="400" fill="#f5f7fb"/>'
+                '<polygon points="320,34 516,338 124,338" fill="#fff" '
+                'stroke="#c51f32" stroke-width="22"/>'
+                '<rect x="308" y="148" width="24" height="92" rx="8" fill="#121212"/>'
+                '</svg>'
+            ),
+            encoding='utf-8',
+        )
+        assets_path = self.tmp / 'data' / 'assets.json'
+        assets = json.loads(assets_path.read_text(encoding='utf-8'))
+        assets.append(
+            {
+                'id': asset_id,
+                'src': f'/images/questions/{asset_id}.svg',
+                'alt': 'Atención.',
+                'width': 640,
+                'height': 400,
+                'origin': 'original-vector',
+                'createdAt': '2026-12-27',
+                'usageStatus': 'catalog',
+                'signFamily': 'P',
+                'shape': shape,
+                'colors': colors or ['white', 'red', 'black'],
+            }
+        )
+        assets_path.write_text(json.dumps(assets, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+    def test_p_max_peligro_triangle_passes(self):
+        self._write_max_peligro_asset()
+        errors, _, payload = validate(self.tmp)
+        self.assertEqual(errors, [], errors)
+        self.assertEqual(payload['status'], 'PASS')
+
+    def test_p_max_peligro_diamond_declaration_fails(self):
+        self._write_max_peligro_asset(shape='diamond', colors=['yellow', 'black'])
+        errors, _, _ = validate(self.tmp)
+        self.assertTrue(
+            any('P family shape must be triangle: p6-atencion declared diamond' in e for e in errors),
+            errors,
+        )
+
+    def test_p_max_peligro_diamond_svg_fails(self):
+        diamond_svg = (
+            '<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400">'
+            '<rect width="640" height="400" fill="#f5f7fb"/>'
+            '<polygon points="320,26 512,190 320,354 128,190" fill="#f5d000" '
+            'stroke="#121212" stroke-width="8"/>'
+            '</svg>'
+        )
+        self._write_max_peligro_asset(svg=diamond_svg, colors=['white', 'red', 'black'])
+        errors, _, _ = validate(self.tmp)
+        self.assertTrue(
+            any('SVG shape does not match declared triangle: p6-atencion' in e for e in errors),
+            errors,
+        )
+
     def test_repo_assets_declare_family_shape_and_colors(self):
         assets = json.loads((REPO_ROOT / 'data' / 'assets.json').read_text(encoding='utf-8'))
         self.assertEqual(len(assets), 156)
+        max_peligro = {
+            'p1-cruce-ferrovial',
+            'p1-1-cruce-ferrovial-en-giro',
+            'p4-curva-cerrada',
+            'p5-cruce-peatones',
+            'p6-atencion',
+        }
         for asset in assets:
             self.assertIn(asset.get('signFamily'), ('P', 'R', 'I', 'H', 'S', 'T', 'F', 'group'), asset['id'])
             self.assertTrue(asset.get('shape'), asset['id'])
             self.assertTrue(asset.get('colors'), asset['id'])
+            if asset['id'] in max_peligro:
+                self.assertEqual(asset['shape'], 'triangle', asset['id'])
+                self.assertTrue({'white', 'red', 'black'}.issubset(asset['colors']), asset['id'])
 
 
 if __name__ == '__main__':

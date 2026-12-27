@@ -304,7 +304,24 @@ def validate(root=None):
                         archived_status,
                         f'Missing image file for archived {q.get("id")}: {image_id} ({assets[image_id]["src"]})',
                     )
-    check(used_assets == set(assets), 'Unreferenced assets')
+    # Assets with usageStatus "catalog" may sit unused until a future bank references them.
+    catalog_assets = {
+        asset_id
+        for asset_id, asset in assets.items()
+        if asset.get('usageStatus') == 'catalog'
+    }
+    unreferenced = set(assets) - used_assets
+    unexpected_unreferenced = unreferenced - catalog_assets
+    check(
+        not unexpected_unreferenced,
+        'Unreferenced assets: ' + ', '.join(sorted(unexpected_unreferenced)),
+    )
+    orphan_catalog = catalog_assets & used_assets
+    check(
+        not orphan_catalog,
+        'Catalog assets referenced by questions (drop usageStatus catalog): '
+        + ', '.join(sorted(orphan_catalog)),
+    )
     if config['officialExamMode']['enabled'] is True:
         try:
             exam_profiles = read_json(root, 'data/exam-profiles.json')

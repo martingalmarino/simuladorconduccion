@@ -108,6 +108,9 @@ export interface Asset {
   note?: string;
   sourceId?: string;
   locator?: string;
+  /** Catálogo de señales aún no referenciado por un banco publicado. */
+  usageStatus?: 'catalog';
+  license?: string;
 }
 
 export interface PracticeModeConfig {

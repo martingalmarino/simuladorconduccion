@@ -74,6 +74,16 @@
     "usage": "Anexo L vigente sustituido por el Decreto 196/2025. Decreto: https://www.argentina.gob.ar/normativa/nacional/decreto-196-2025-410682/texto"
   },
   {
+    "id": "ansv-catalogo-senaletica",
+    "title": "Anexo L — Sistema de Señalización Vial Uniforme (catálogo visual ANSV)",
+    "publisher": "Agencia Nacional de Seguridad Vial / Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/sites/default/files/2022/02/ansv_licencias_manual_senaletica_2.pdf",
+    "type": "official-catalogue",
+    "jurisdictionId": "ar-nacional",
+    "accessedAt": "2026-12-27",
+    "usage": "Referencia visual para formas, colores y pictogramas. Contenidos de argentina.gob.ar bajo CC BY 4.0 (términos del sitio)."
+  },
+  {
     "id": "sf-decreto-2570-2015",
     "title": "Decreto 2570/2015 — Reglamentación de licencias (Santa Fe)",
     "publisher": "Gobierno de Santa Fe",

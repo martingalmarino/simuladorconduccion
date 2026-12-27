@@ -215,9 +215,18 @@ export function validateContentBundle(input: {
     }
   }
 
-  for (const assetId of assetById.keys()) {
-    if (!usedAssets.has(assetId)) {
-      errors.push(`Imagen sin referencias: ${assetId}`);
+  for (const asset of input.assets) {
+    const referenced = usedAssets.has(asset.id);
+    if (asset.usageStatus === 'catalog') {
+      if (referenced) {
+        errors.push(
+          `Imagen de catálogo referenciada por preguntas (quitá usageStatus catalog): ${asset.id}`,
+        );
+      }
+      continue;
+    }
+    if (!referenced) {
+      errors.push(`Imagen sin referencias: ${asset.id}`);
     }
   }
 

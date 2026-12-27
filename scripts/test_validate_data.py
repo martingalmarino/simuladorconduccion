@@ -225,6 +225,60 @@ class ValidateDataTests(unittest.TestCase):
         self.assertFalse(any('Missing image asset' in e for e in errors), errors)
         self.assertTrue(any('Missing image asset' in w for w in warnings), warnings)
 
+    def test_catalog_assets_may_be_unreferenced(self):
+        self._write_fixture(question_count=3, expected_count=3, status='published')
+        assets_path = self.tmp / 'data' / 'assets.json'
+        assets = json.loads(assets_path.read_text(encoding='utf-8'))
+        catalog_svg = self.tmp / 'public' / 'images' / 'questions' / 'r2-contramano.svg'
+        shutil.copy(self.tmp / 'public' / 'images' / 'questions' / 'pare.svg', catalog_svg)
+        assets.append(
+            {
+                'id': 'r2-contramano',
+                'src': '/images/questions/r2-contramano.svg',
+                'alt': 'Señal de contramano.',
+                'width': 640,
+                'height': 400,
+                'origin': 'original-vector',
+                'createdAt': '2026-12-27',
+                'usageStatus': 'catalog',
+                'sourceId': 'ansv-catalogo-senaletica',
+                'license': 'CC-BY-4.0',
+            }
+        )
+        assets_path.write_text(json.dumps(assets, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+        errors, _, payload = validate(self.tmp)
+        self.assertEqual(errors, [], errors)
+        self.assertEqual(payload['status'], 'PASS')
+
+    def test_catalog_asset_referenced_by_question_fails(self):
+        self._write_fixture(question_count=3, expected_count=3, status='published', image_id='pare')
+        assets_path = self.tmp / 'data' / 'assets.json'
+        assets = json.loads(assets_path.read_text(encoding='utf-8'))
+        catalog_svg = self.tmp / 'public' / 'images' / 'questions' / 'r2-contramano.svg'
+        shutil.copy(self.tmp / 'public' / 'images' / 'questions' / 'pare.svg', catalog_svg)
+        assets.append(
+            {
+                'id': 'r2-contramano',
+                'src': '/images/questions/r2-contramano.svg',
+                'alt': 'Señal de contramano.',
+                'width': 640,
+                'height': 400,
+                'origin': 'original-vector',
+                'createdAt': '2026-12-27',
+                'usageStatus': 'catalog',
+            }
+        )
+        assets_path.write_text(json.dumps(assets, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+        bank_path = self.tmp / 'data' / 'caba-b1.json'
+        bank = json.loads(bank_path.read_text(encoding='utf-8'))
+        bank['questions'][0]['imageId'] = 'r2-contramano'
+        bank_path.write_text(json.dumps(bank, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+        errors, _, _ = validate(self.tmp)
+        self.assertTrue(
+            any('Catalog assets referenced' in e for e in errors),
+            errors,
+        )
+
     def test_repo_main_data_passes(self):
         errors, warnings, payload = validate(REPO_ROOT)
         self.assertEqual(errors, [], errors)

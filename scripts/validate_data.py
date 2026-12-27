@@ -41,7 +41,7 @@ COLOR_ALIASES = {
     'black': {'#121212', '#000', '#000000'},
     'white': {'#fff', '#ffffff', 'white'},
     'red': {'#c51f32'},
-    'blue': {'#0b3d91', '#1a3a8a', '#14233e', '#081a3d'},
+    'blue': {'#0b3d91', '#1a3a8a', '#14233e', '#081a3d', '#5eb3e4'},
     'green': {'#0a7a3e', '#1f9d4a'},
     'orange': {'#f07800'},
     'gray': {'#8b919c', '#7a8190', 'gray', 'grey'},

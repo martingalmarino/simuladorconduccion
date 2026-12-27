@@ -366,8 +366,8 @@ def car_front_r6(x, y, s=1.0) -> str:
 
 
 def pic_two_cars_overtake() -> str:
-    # Catálogo R.6: dos autos de frente, ambos negros; el de la izquierda va más adelante.
-    return car_front_r6(286, 186, 1.12) + car_front_r6(364, 196, 0.96)
+    # Catálogo R.6: dos autos de frente, lado a lado; el de la izquierda va un poco más adelante.
+    return car_front_r6(276, 198, 0.78) + car_front_r6(366, 188, 0.78)
 
 
 def pic_headlight() -> str:
@@ -400,14 +400,27 @@ def pic_pedestrian_white() -> str:
 
 
 def pic_horse_rider() -> str:
+    """Catálogo P.26: jinete de perfil, caballo mirando a la izquierda."""
     return (
-        f'<g transform="translate(318,210)">'
-        f'<ellipse cx="0" cy="10" rx="48" ry="18" fill="{BLACK}"/>'
-        f'<path d="M40 4 Q62 -8 58 -28 Q50 -18 36 -10" fill="{BLACK}"/>'
-        f'<path d="M-40 8 L-52 36 M-18 22 L-22 40 M18 22 L22 40 M40 16 L50 38" '
-        f'stroke="{BLACK}" stroke-width="7" stroke-linecap="round"/>'
-        f'<circle cx="8" cy="-28" r="8" fill="{BLACK}"/>'
-        f'<path d="M8 -20 L4 2" stroke="{BLACK}" stroke-width="7"/>'
+        f'<g transform="translate(318,208)" fill="{BLACK}">'
+        # cuerpo, pecho y grupa
+        f'<path d="M-46 6 Q-50 -16 -18 -18 Q18 -20 42 -8 Q54 2 46 16 Q10 24 -28 20 Q-50 16 -46 6 Z"/>'
+        # cuello y cabeza
+        f'<path d="M-40 -8 Q-52 -28 -46 -46 Q-38 -40 -34 -22 L-28 -6 Z"/>'
+        f'<path d="M-48 -44 Q-62 -50 -58 -36 Q-50 -34 -44 -40 Z"/>'
+        f'<path d="M-50 -48 L-54 -58 M-42 -48 L-40 -58" stroke="{BLACK}" stroke-width="3" '
+        f'stroke-linecap="round"/>'
+        # cola
+        f'<path d="M42 -4 Q62 2 56 28" fill="none" stroke="{BLACK}" stroke-width="6" '
+        f'stroke-linecap="round"/>'
+        # patas
+        f'<path d="M-34 16 L-40 42 M-16 18 L-18 44 M16 18 L20 44 M36 14 L44 40" '
+        f'stroke="{BLACK}" stroke-width="6" stroke-linecap="round"/>'
+        # jinete
+        f'<circle cx="2" cy="-40" r="8"/>'
+        f'<path d="M2 -32 L-2 -8" stroke="{BLACK}" stroke-width="7" stroke-linecap="round"/>'
+        f'<path d="M-2 -22 L-16 -14" stroke="{BLACK}" stroke-width="5" stroke-linecap="round"/>'
+        f'<path d="M0 -10 L-8 12" stroke="{BLACK}" stroke-width="6" stroke-linecap="round"/>'
         f"</g>"
     )
 
@@ -427,14 +440,29 @@ def pic_cow() -> str:
 
 
 def pic_deer() -> str:
+    """Catálogo P.27: ciervo de perfil saltando hacia la izquierda."""
     return (
-        f'<g transform="translate(318,214)">'
-        f'<ellipse cx="0" cy="4" rx="40" ry="16" fill="{BLACK}"/>'
-        f'<path d="M32 -2 Q52 -18 48 -40" fill="none" stroke="{BLACK}" stroke-width="8"/>'
-        f'<path d="M48 -40 L40 -54 M48 -40 L58 -52 M48 -40 L50 -58" stroke="{BLACK}" stroke-width="4"/>'
-        f'<path d="M-28 14 L-34 40 M-8 16 L-8 42 M12 16 L16 42 M30 12 L38 38" '
-        f'stroke="{BLACK}" stroke-width="6" stroke-linecap="round"/>'
-        f'<path d="M-38 0 Q-52 -10 -46 -22" fill="none" stroke="{BLACK}" stroke-width="5"/>'
+        f'<g transform="translate(326,198)" fill="{BLACK}">'
+        # cuerpo alargado
+        f'<path d="M-28 2 Q-6 -18 30 -10 Q52 -4 48 12 Q22 22 -8 18 Q-34 14 -28 2 Z"/>'
+        # cuello y cabeza
+        f'<path d="M-24 -4 L-46 -26 L-64 -20 L-54 -6 L-34 12 Z"/>'
+        f'<ellipse cx="-60" cy="-18" rx="11" ry="6.5"/>'
+        # cornamenta abierta
+        f'<path d="M-56 -26 L-62 -50 M-56 -26 L-44 -50 '
+        f'M-60 -40 L-74 -44 M-48 -40 L-36 -46" fill="none" stroke="{BLACK}" '
+        f'stroke-width="3.2" stroke-linecap="round"/>'
+        # patas: delanteras recogidas adelante, traseras extendidas atrás
+        f'<path d="M-20 12 L-46 18 L-58 8" fill="none" stroke="{BLACK}" stroke-width="6" '
+        f'stroke-linecap="round" stroke-linejoin="round"/>'
+        f'<path d="M-8 16 L-18 34 L-30 30" fill="none" stroke="{BLACK}" stroke-width="6" '
+        f'stroke-linecap="round" stroke-linejoin="round"/>'
+        f'<path d="M24 12 L46 28" stroke="{BLACK}" stroke-width="6" stroke-linecap="round"/>'
+        f'<path d="M36 6 L62 16 L70 8" fill="none" stroke="{BLACK}" stroke-width="6" '
+        f'stroke-linecap="round" stroke-linejoin="round"/>'
+        # cola corta
+        f'<path d="M46 -2 Q58 -12 50 -18" fill="none" stroke="{BLACK}" stroke-width="4" '
+        f'stroke-linecap="round"/>'
         f"</g>"
     )
 
@@ -451,15 +479,22 @@ def pic_plane() -> str:
 
 
 def pic_tram() -> str:
+    """Catálogo P.29: tranvía de costado, frente a la izquierda, con pantógrafo."""
     return (
-        f'<g transform="translate(320,198)">'
-        f'<rect x="-58" y="-28" width="116" height="50" rx="6" fill="{BLACK}"/>'
-        f'<rect x="-46" y="-18" width="28" height="18" fill="{YELLOW}"/>'
-        f'<rect x="-10" y="-18" width="28" height="18" fill="{YELLOW}"/>'
-        f'<rect x="26" y="-18" width="22" height="18" fill="{YELLOW}"/>'
-        f'<circle cx="-32" cy="28" r="9" fill="{BLACK}"/>'
-        f'<circle cx="32" cy="28" r="9" fill="{BLACK}"/>'
-        f'<path d="M0 -28 V-48 H18" stroke="{BLACK}" stroke-width="5"/>'
+        f'<g transform="translate(318,198)">'
+        f'<rect x="-70" y="-22" width="132" height="44" rx="3" fill="{BLACK}"/>'
+        f'<rect x="-78" y="-8" width="12" height="24" fill="{BLACK}"/>'
+        f'<rect x="-66" y="-14" width="18" height="22" fill="{YELLOW}"/>'
+        f'<rect x="-28" y="-14" width="22" height="16" fill="{YELLOW}"/>'
+        f'<rect x="0" y="-14" width="22" height="16" fill="{YELLOW}"/>'
+        f'<rect x="28" y="-14" width="22" height="16" fill="{YELLOW}"/>'
+        f'<circle cx="-40" cy="28" r="8" fill="{BLACK}"/>'
+        f'<circle cx="-22" cy="28" r="8" fill="{BLACK}"/>'
+        f'<circle cx="28" cy="28" r="8" fill="{BLACK}"/>'
+        f'<circle cx="46" cy="28" r="8" fill="{BLACK}"/>'
+        f'<path d="M8 -22 L28 -48" fill="none" stroke="{BLACK}" stroke-width="4" '
+        f'stroke-linecap="round"/>'
+        f'<path d="M18 -48 H52" stroke="{BLACK}" stroke-width="4" stroke-linecap="round"/>'
         f"</g>"
     )
 
@@ -489,13 +524,18 @@ def pic_ambulance() -> str:
 
 
 def pic_wind_tree() -> str:
-    """Catálogo P.30: palmera curvada por el viento y dos ráfagas."""
+    """Catálogo P.30: palmera con la copa volada a la derecha y ráfagas."""
     return (
-        f'<path d="M292 258 Q286 190 318 148" fill="none" stroke="{BLACK}" stroke-width="10" stroke-linecap="round"/>'
-        f'<path d="M318 148 Q286 128 268 150 Q300 142 318 168 Q300 132 336 118 Q328 146 318 168 '
-        f'Q348 128 372 146 Q340 150 322 172 Q360 158 378 182 Q338 168 318 176 Z" fill="{BLACK}"/>'
-        f'<path d="M248 176 Q268 168 286 180" fill="none" stroke="{BLACK}" stroke-width="5" stroke-linecap="round"/>'
-        f'<path d="M242 198 Q264 190 284 202" fill="none" stroke="{BLACK}" stroke-width="5" stroke-linecap="round"/>'
+        f'<path d="M292 268 Q300 210 328 168" fill="none" stroke="{BLACK}" stroke-width="11" '
+        f'stroke-linecap="round"/>'
+        f'<path d="M286 268 H312" stroke="{BLACK}" stroke-width="8" stroke-linecap="round"/>'
+        f'<path d="M328 168 Q300 150 286 172 Q312 158 330 176 Q308 138 338 128 '
+        f'Q332 156 336 174 Q356 140 378 158 Q350 160 340 180 Q368 168 386 188 '
+        f'Q352 176 338 186 Q360 198 352 214 Q330 190 324 180 Z" fill="{BLACK}"/>'
+        f'<path d="M352 150 H396" stroke="{BLACK}" stroke-width="4" stroke-linecap="round"/>'
+        f'<path d="M358 166 H404" stroke="{BLACK}" stroke-width="4" stroke-linecap="round"/>'
+        f'<path d="M354 182 H398" stroke="{BLACK}" stroke-width="4" stroke-linecap="round"/>'
+        f'<path d="M348 198 H388" stroke="{BLACK}" stroke-width="4" stroke-linecap="round"/>'
     )
 
 
@@ -538,14 +578,20 @@ def pic_locomotive(fill: str = BLACK, cut: str = WHITE) -> str:
 
 
 def pic_roundabout() -> str:
-    """Catálogo P.21: dos flechas curvas que cierran un giro antihorario."""
+    """Catálogo P.21: tres flechas curvas en sentido antihorario."""
     return (
-        f'<path d="M286 132 A62 62 0 0 0 258 214" fill="none" stroke="{BLACK}" stroke-width="16" '
+        # arco superior: la punta queda a la izquierda y mira hacia abajo-izquierda
+        f'<path d="M368 142 A70 70 0 0 0 268 156" fill="none" stroke="{BLACK}" stroke-width="15" '
         f'stroke-linecap="butt"/>'
-        f'<polygon points="246,236 278,214 250,198" fill="{BLACK}"/>'
-        f'<path d="M354 248 A62 62 0 0 0 382 166" fill="none" stroke="{BLACK}" stroke-width="16" '
+        f'<polygon points="248,168 278,142 286,176" fill="{BLACK}"/>'
+        # arco derecho: la punta queda arriba y mira hacia arriba
+        f'<path d="M378 214 A70 70 0 0 0 352 132" fill="none" stroke="{BLACK}" stroke-width="15" '
         f'stroke-linecap="butt"/>'
-        f'<polygon points="394,144 362,166 390,182" fill="{BLACK}"/>'
+        f'<polygon points="348,112 328,146 366,142" fill="{BLACK}"/>'
+        # arco inferior: la punta queda a la derecha y mira hacia la derecha
+        f'<path d="M286 252 A70 70 0 0 0 368 236" fill="none" stroke="{BLACK}" stroke-width="15" '
+        f'stroke-linecap="butt"/>'
+        f'<polygon points="392,228 356,214 364,250" fill="{BLACK}"/>'
     )
 
 
@@ -599,48 +645,62 @@ def pic_kids_ball() -> str:
 
 
 def pic_cyclist_diamond() -> str:
+    """Catálogo P.26: ciclista de perfil, mirando a la izquierda."""
     return (
-        f'<g transform="translate(320,214)">'
+        f'<g transform="translate(320,214) scale(-1,1)">'
         f'<circle cx="-36" cy="18" r="20" fill="none" stroke="{BLACK}" stroke-width="7"/>'
         f'<circle cx="38" cy="18" r="20" fill="none" stroke="{BLACK}" stroke-width="7"/>'
-        f'<path d="M-36 18 L-6 -16 H22 L38 18 M-6 -16 L0 18 L22 -16 M-6 -16 L-16 -34" '
-        f'fill="none" stroke="{BLACK}" stroke-width="7" stroke-linecap="round"/>'
-        f'<circle cx="-14" cy="-44" r="9" fill="{BLACK}"/>'
+        f'<path d="M-36 18 L-8 -8 H20 L38 18" fill="none" stroke="{BLACK}" stroke-width="6" '
+        f'stroke-linecap="round"/>'
+        f'<path d="M-8 -8 L2 18 L20 -8" fill="none" stroke="{BLACK}" stroke-width="6"/>'
+        f'<path d="M-4 -12 L8 -36 L22 -28 L10 -8 Z" fill="{BLACK}"/>'
+        f'<circle cx="16" cy="-46" r="9" fill="{BLACK}"/>'
+        f'<path d="M8 -8 L-6 16" stroke="{BLACK}" stroke-width="7" stroke-linecap="round"/>'
+        f'<path d="M18 -22 L34 -8" stroke="{BLACK}" stroke-width="6" stroke-linecap="round"/>'
         f"</g>"
     )
 
 
-def pic_curve_arrow(kind: str) -> str:
+def pic_curve_arrow(kind: str, fill: str = BLACK) -> str:
     if kind == "right":
-        # Catálogo P.7 curva común: flecha curva suave hacia la derecha.
         return (
-            f'<path d="M300 252 C300 188 318 148 368 140" fill="none" stroke="{BLACK}" stroke-width="18"/>'
-            f'<polygon points="392,132 356,118 362,158" fill="{BLACK}"/>'
+            f'<path d="M300 252 C300 188 318 148 368 140" fill="none" stroke="{fill}" stroke-width="18"/>'
+            f'<polygon points="392,132 356,118 362,158" fill="{fill}"/>'
+        )
+    if kind == "left":
+        # Catálogo P.7: el asta nace abajo y la punta mira arriba-izquierda.
+        return (
+            f'<path d="M338 258 C338 196 318 150 278 136" fill="none" stroke="{fill}" '
+            f'stroke-width="18" stroke-linecap="butt"/>'
+            f'<polygon points="252,118 292,124 268,158" fill="{fill}"/>'
         )
     if kind == "closed":
-        # Catálogo P.4: gancho de curva cerrada. El trazo entra desde abajo a la
-        # derecha, dobla y la punta señala arriba a la derecha.
+        # Catálogo P.4: el asta entra desde abajo a la derecha, quiebra a la
+        # izquierda y la punta señala arriba a la derecha.
         return (
-            f'<path d="M392 248 C330 262 268 236 262 196 C258 162 292 138 332 132" '
-            f'fill="none" stroke="{BLACK}" stroke-width="20" stroke-linecap="butt"/>'
-            f'<polygon points="366,112 326,128 348,162" fill="{BLACK}"/>'
+            f'<path d="M372 258 L286 214 L352 162" fill="none" stroke="{fill}" '
+            f'stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter"/>'
+            f'<polygon points="378,138 332,154 360,184" fill="{fill}"/>'
         )
     if kind == "counter":
         return (
-            f'<path d="M300 260 V200 Q300 160 340 150 Q372 142 372 118" fill="none" stroke="{BLACK}" stroke-width="16"/>'
-            f'<polygon points="372,98 354,128 390,128" fill="{BLACK}"/>'
+            f'<path d="M300 260 V200 Q300 160 340 150 Q372 142 372 118" fill="none" stroke="{fill}" stroke-width="16"/>'
+            f'<polygon points="372,98 354,128 390,128" fill="{fill}"/>'
         )
     if kind == "s":
         return (
             f'<path d="M292 260 Q292 210 330 200 Q368 190 368 150 Q368 120 330 112" fill="none" '
-            f'stroke="{BLACK}" stroke-width="16"/>'
-            f'<polygon points="318,96 348,112 322,132" fill="{BLACK}"/>'
+            f'stroke="{fill}" stroke-width="16"/>'
+            f'<polygon points="318,96 348,112 322,132" fill="{fill}"/>'
         )
     if kind == "winding":
+        # Catálogo P.8: la ese arranca abajo a la derecha, el primer quiebre
+        # va a la izquierda y la punta mira hacia arriba.
         return (
-            f'<path d="M300 268 Q340 240 300 214 Q260 188 300 162 Q340 136 308 112" fill="none" '
-            f'stroke="{BLACK}" stroke-width="16"/>'
-            f'<polygon points="292,96 322,112 292,128" fill="{BLACK}"/>'
+            f'<path d="M348 270 C348 238 292 234 292 206 C292 178 348 174 348 148 '
+            f'C348 126 318 116 312 106" fill="none" stroke="{fill}" stroke-width="16" '
+            f'stroke-linecap="butt"/>'
+            f'<polygon points="312,88 294,114 330,114" fill="{fill}"/>'
         )
     raise ValueError(kind)
 
@@ -669,11 +729,26 @@ def pic_narrow(one_side: bool) -> str:
 
 
 def pic_profile(kind: str) -> str:
+    """Catálogo P.11: perfiles rellenos, con base plana."""
     if kind == "irregular":
-        return f'<path d="M230 220 H260 L275 190 L295 230 L315 188 L335 228 L355 192 L375 220 H410" fill="none" stroke="{BLACK}" stroke-width="12" stroke-linejoin="round"/>'
+        # Catálogo P.11: cuatro lomos redondeados y base plana.
+        bumps = ["M232 228"]
+        x = 232
+        for _ in range(4):
+            bumps.append(f"V214 Q{x + 8} 198 {x + 22} 198 Q{x + 36} 198 {x + 44} 214 V228")
+            x += 44
+        bumps.append("V248 H232 Z")
+        return f'<path d="{" ".join(bumps)}" fill="{BLACK}"/>'
     if kind == "baden":
-        return f'<path d="M230 200 H270 Q320 250 370 200 H410" fill="none" stroke="{BLACK}" stroke-width="14"/>'
-    return f'<path d="M230 230 H270 Q320 170 370 230 H410" fill="none" stroke="{BLACK}" stroke-width="14"/>'
+        # Catálogo P.11 badén: extremos altos y una depresión suave.
+        return (
+            f'<path d="M228 208 H250 Q268 208 286 222 Q320 242 354 222 Q372 208 390 208 '
+            f'H412 V240 H228 Z" fill="{BLACK}"/>'
+        )
+    # Catálogo P.11 lomada: lomo redondeado y base plana.
+    return (
+        f'<path d="M228 236 H258 Q320 188 382 236 H412 V252 H228 Z" fill="{BLACK}"/>'
+    )
 
 
 def pic_stones() -> str:
@@ -717,13 +792,18 @@ def pic_narrow_bridge() -> str:
 
 
 def pic_drawbridge() -> str:
+    """Catálogo P.17: dos tableros en rampa hacia el vano y tres olas en zigzag."""
+    waves = []
+    for y in (236, 252, 268):
+        waves.append(
+            f'<path d="M268 {y} L280 {y - 8} L292 {y} L304 {y - 8} L316 {y} '
+            f'L328 {y - 8} L340 {y} L352 {y - 8} L364 {y}" fill="none" '
+            f'stroke="{BLACK}" stroke-width="5" stroke-linejoin="miter"/>'
+        )
     return (
-        f'<rect x="236" y="214" width="50" height="18" fill="{BLACK}"/>'
-        f'<rect x="354" y="214" width="50" height="18" fill="{BLACK}"/>'
-        f'<polygon points="286,214 318,140 330,148 298,214" fill="{BLACK}"/>'
-        f'<polygon points="354,214 322,140 310,148 342,214" fill="{BLACK}"/>'
-        f'<path d="M250 250 Q320 268 390 250" fill="none" stroke="{BLACK}" stroke-width="6"/>'
-        f'<path d="M258 262 Q320 278 382 262" fill="none" stroke="{BLACK}" stroke-width="5"/>'
+        f'<polygon points="226,214 292,214 308,168 248,176" fill="{BLACK}"/>'
+        f'<polygon points="414,214 348,214 332,168 392,176" fill="{BLACK}"/>'
+        + "".join(waves)
     )
 
 
@@ -744,21 +824,33 @@ def pic_width_limit() -> str:
 
 
 def pic_divided(start: bool) -> str:
-    island = f'<ellipse cx="320" cy="190" rx="16" ry="48" fill="{BLACK}"/>'
+    """Catálogo P.20: las dos flechas miran hacia arriba; se abren o se cierran en la isla."""
     if start:
+        island = (
+            f'<path d="M320 118 Q340 156 332 206 Q326 224 320 224 Q314 224 308 206 '
+            f'Q300 156 320 118 Z" fill="{BLACK}"/>'
+        )
         return (
             island
-            + f'<path d="M286 250 V150" stroke="{BLACK}" stroke-width="14"/>'
-            + f'<polygon points="286,128 268,158 304,158" fill="{BLACK}"/>'
-            + f'<path d="M354 130 V230" stroke="{BLACK}" stroke-width="14"/>'
-            + f'<polygon points="354,252 336,222 372,222" fill="{BLACK}"/>'
+            + f'<path d="M300 252 C278 226 262 196 266 158" fill="none" stroke="{BLACK}" '
+            f'stroke-width="14" stroke-linecap="butt"/>'
+            + f'<polygon points="266,132 246,164 286,164" fill="{BLACK}"/>'
+            + f'<path d="M340 252 C362 226 378 196 374 158" fill="none" stroke="{BLACK}" '
+            f'stroke-width="14" stroke-linecap="butt"/>'
+            + f'<polygon points="374,132 354,164 394,164" fill="{BLACK}"/>'
         )
+    island = (
+        f'<path d="M320 168 Q340 204 332 250 Q326 268 320 268 Q314 268 308 250 '
+        f'Q300 204 320 168 Z" fill="{BLACK}"/>'
+    )
     return (
         island
-        + f'<path d="M286 130 V230" stroke="{BLACK}" stroke-width="14"/>'
-        + f'<polygon points="286,252 268,222 304,222" fill="{BLACK}"/>'
-        + f'<path d="M354 250 V150" stroke="{BLACK}" stroke-width="14"/>'
-        + f'<polygon points="354,128 336,158 372,158" fill="{BLACK}"/>'
+        + f'<path d="M262 252 C262 214 278 186 300 160" fill="none" stroke="{BLACK}" '
+        f'stroke-width="14" stroke-linecap="butt"/>'
+        + f'<polygon points="308,136 284,160 322,168" fill="{BLACK}"/>'
+        + f'<path d="M378 252 C378 214 362 186 340 160" fill="none" stroke="{BLACK}" '
+        f'stroke-width="14" stroke-linecap="butt"/>'
+        + f'<polygon points="332,136 318,168 356,160" fill="{BLACK}"/>'
     )
 
 
@@ -871,35 +963,49 @@ def pic_digger() -> str:
 
 
 def pic_flagger() -> str:
+    """Catálogo T.5: silueta rellena con bandera en la mano derecha."""
     return (
-        f'<g transform="translate(318,214)">'
-        f'<circle cx="0" cy="-54" r="11" fill="{BLACK}"/>'
-        f'<path d="M0 -42 L0 10 L-18 50 M0 10 L18 50 M0 -22 L-22 -6 M0 -22 L26 -40" '
-        f'fill="none" stroke="{BLACK}" stroke-width="8" stroke-linecap="round"/>'
-        f'<polygon points="26,-40 62,-52 58,-28" fill="{BLACK}"/>'
+        f'<g fill="{BLACK}">'
+        f'<circle cx="292" cy="128" r="16"/>'
+        f'<polygon points="274,148 314,148 322,214 268,214"/>'
+        f'<polygon points="276,210 268,276 294,276 304,210"/>'
+        f'<polygon points="306,210 318,276 344,276 322,210"/>'
+        f'<path d="M274 160 L236 176" fill="none" stroke="{BLACK}" stroke-width="14" '
+        f'stroke-linecap="round"/>'
+        f'<path d="M314 158 L352 132" fill="none" stroke="{BLACK}" stroke-width="14" '
+        f'stroke-linecap="round"/>'
+        f'<polygon points="348,118 404,104 396,146 344,142"/>'
         f"</g>"
     )
 
 
 def pic_heavy_equip() -> str:
-    """Catálogo T.7: excavadora de oruga, brazo, balde y leyenda PESADO."""
+    """Catálogo T.7: excavadora de oruga, brazo curvo y balde. Sin leyenda."""
     return (
-        f'<g transform="translate(320,196)" fill="{BLACK}">'
-        f'<rect x="-62" y="8" width="92" height="22" rx="10"/>'
-        f'<circle cx="-42" cy="19" r="6" fill="{ORANGE}"/>'
-        f'<circle cx="-16" cy="19" r="6" fill="{ORANGE}"/>'
-        f'<circle cx="10" cy="19" r="6" fill="{ORANGE}"/>'
-        f'<rect x="-28" y="-18" width="48" height="28" rx="3"/>'
-        f'<rect x="8" y="-38" width="28" height="28" rx="2"/>'
-        f'<path d="M-28 -14 L-78 -46" stroke="{BLACK}" stroke-width="10" stroke-linecap="round"/>'
-        f'<polygon points="-92,-38 -70,-58 -62,-38 -84,-28"/>'
+        f'<g transform="translate(328,204)" fill="{BLACK}">'
+        f'<rect x="-70" y="10" width="108" height="26" rx="12"/>'
+        f'<circle cx="-48" cy="23" r="7" fill="{ORANGE}"/>'
+        f'<circle cx="-22" cy="23" r="7" fill="{ORANGE}"/>'
+        f'<circle cx="4" cy="23" r="7" fill="{ORANGE}"/>'
+        f'<circle cx="28" cy="23" r="7" fill="{ORANGE}"/>'
+        f'<rect x="-36" y="-22" width="58" height="34" rx="3"/>'
+        f'<rect x="8" y="-48" width="32" height="30" rx="2"/>'
+        f'<rect x="16" y="-40" width="16" height="14" fill="{ORANGE}"/>'
+        f'<path d="M-30 -16 C-58 -28 -78 -8 -86 18" fill="none" stroke="{BLACK}" '
+        f'stroke-width="11" stroke-linecap="round"/>'
+        f'<path d="M-98 8 Q-86 28 -68 22 L-78 4 Z"/>'
         f"</g>"
-        + text(320, 268, "PESADO", 22)
     )
 
 
 def pic_shoulder_work() -> str:
-    return pic_digger() + f'<path d="M268 286 H392" stroke="{BLACK}" stroke-width="8"/>'
+    """Catálogo T.8: el mismo operario y la leyenda EN LA BANQUINA, dentro del rombo."""
+    return (
+        f'<g transform="translate(320,168) scale(0.78) translate(-320,-196)">{pic_digger()}</g>'
+        + f'<path d="M268 248 H392" stroke="{BLACK}" stroke-width="6"/>'
+        + text(320, 272, "EN LA", 15)
+        + text(320, 292, "BANQUINA", 15)
+    )
 
 
 def _clip_poly_rect(points, x0, y0, x1, y1):
@@ -963,13 +1069,18 @@ def stripe_band(x, y, w, h) -> str:
     return "".join(parts)
 
 
-def orange_rect(title_lines, band=True) -> str:
+def orange_rect(title_lines, band=True, arrow=False) -> str:
     body = f'<rect x="150" y="70" width="340" height="250" rx="10" fill="{ORANGE}" stroke="{BLACK}" stroke-width="6"/>'
     if band:
         body += stripe_band(158, 78, 324, 52)
     y = 200 if band else 190
+    if arrow:
+        body += (
+            f'<path d="M188 {y + 8} V{y - 28}" stroke="{BLACK}" stroke-width="8"/>'
+            f'<polygon points="188,{y - 46} 174,{y - 24} 202,{y - 24}" fill="{BLACK}"/>'
+        )
     for i, line in enumerate(title_lines):
-        body += text(320, y + i * 42, line, 32 if len(line) > 12 else 40, BLACK)
+        body += text(332 if arrow else 320, y + i * 42, line, 32 if len(line) > 12 else 40, BLACK)
     return body
 
 
@@ -1125,7 +1236,8 @@ def build() -> None:
         "Tránsito pesado a la derecha",
         circ_white(
             # Catálogo R.23: flecha a la izquierda apunta a la derecha; camión visto de atrás.
-            f'<polygon points="286,190 252,168 252,212" fill="{BLACK}"/>'
+            f'<rect x="228" y="182" width="34" height="16" fill="{BLACK}"/>'
+            f'<polygon points="286,190 256,166 256,214" fill="{BLACK}"/>'
             f'<rect x="314" y="112" width="92" height="86" rx="3" fill="{BLACK}"/>'
             f'<rect x="322" y="122" width="34" height="52" fill="{BLACK}" stroke="{WHITE}" stroke-width="3"/>'
             f'<rect x="364" y="122" width="34" height="52" fill="{BLACK}" stroke="{WHITE}" stroke-width="3"/>'
@@ -1145,9 +1257,10 @@ def build() -> None:
         "r24-peatones-izquierda",
         "Peatones por la izquierda",
         circ_white(
-            # Catálogo R.24: peatón a la izquierda camina hacia la izquierda; flecha a la derecha.
-            person_walk(286, 216, 1.35, BLACK, flip=True)
-            + f'<polygon points="348,190 384,168 384,212" fill="{BLACK}"/>'
+            # Catálogo R.24: peatón relleno camina a la izquierda; flecha a la derecha apunta a la izquierda.
+            f'<g transform="translate(572,0) scale(-1,1)">{person_walk_filled(286, 216, 1.35)}</g>'
+            + f'<rect x="338" y="182" width="42" height="16" fill="{BLACK}"/>'
+            + f'<polygon points="316,190 344,166 344,214" fill="{BLACK}"/>'
         ),
     )
     add(
@@ -1191,14 +1304,14 @@ def build() -> None:
         f'<defs><clipPath id="r31clip"><circle cx="320" cy="190" r="132"/></clipPath></defs>'
         f'<circle cx="320" cy="190" r="140" fill="{WHITE}" stroke="{GRAY}" stroke-width="10"/>'
         f'<g clip-path="url(#r31clip)">'
-        + car_rear(286, 188, 0.92)
-        + car_rear(356, 188, 0.92)
-        + f'<path d="M248 214 H394" stroke="{BLACK}" stroke-width="4"/>'
         + "".join(
             f'<line x1="{196 + i * 16}" y1="302" x2="{276 + i * 16}" y2="78" '
             f'stroke="{GRAY}" stroke-width="7"/>'
             for i in range(7)
         )
+        + car_front_r6(276, 198, 0.78)
+        + car_front_r6(366, 188, 0.78)
+        + f'<path d="M236 222 H404" stroke="{BLACK}" stroke-width="4"/>'
         + "</g>",
     )
     add(
@@ -1267,7 +1380,7 @@ def build() -> None:
     add("p6-atencion", "Atención", diamond() + pic_bang())
 
     # Yellow diamonds
-    add("p7-curva", "Curva", diamond() + pic_curve_arrow("right"))
+    add("p7-curva", "Curva", diamond() + pic_curve_arrow("left"))
     add("p8-camino-sinuoso", "Camino sinuoso", diamond() + pic_curve_arrow("winding"))
     add("p9-pendiente-descendente", "Pendiente descendente", diamond() + pic_slope(True))
     add("p9-pendiente-ascendente", "Pendiente ascendente", diamond() + pic_slope(False))
@@ -1313,12 +1426,16 @@ def build() -> None:
     add(
         "p31-flecha-direccional",
         "Flecha direccional",
+        # Catálogo P.31, variante izquierda: flecha y cheurones apuntan a la izquierda.
         f'<rect x="90" y="110" width="460" height="180" fill="{YELLOW}" stroke="{BLACK}" stroke-width="8"/>'
-        f'<path d="M160 170 H430" stroke="{BLACK}" stroke-width="18"/>'
-        f'<polygon points="150,170 190,148 190,192" fill="{BLACK}"/>'
+        f'<path d="M90 200 H550" stroke="{BLACK}" stroke-width="6"/>'
+        f'<path d="M200 156 H470" stroke="{BLACK}" stroke-width="16"/>'
+        f'<polygon points="168,156 206,134 206,178" fill="{BLACK}"/>'
         + "".join(
-            f'<polygon points="{110 + i * 50},230 {140 + i * 50},230 {120 + i * 50},270 {90 + i * 50},270" fill="{BLACK}"/>'
-            for i in range(9)
+            f'<path d="M{168 + i * 48} 214 L{140 + i * 48} 246 L{168 + i * 48} 278" '
+            f'fill="none" stroke="{BLACK}" stroke-width="10" stroke-linecap="square" '
+            f'stroke-linejoin="miter"/>'
+            for i in range(8)
         ),
     )
     add("p32-proximidad-semaforo", "Proximidad de semáforo", diamond() + pic_traffic_light_diamond())
@@ -1326,19 +1443,19 @@ def build() -> None:
         "p33-proximidad-senal-restrictiva",
         "Proximidad de señal restrictiva (PARE)",
         diamond()
-        + text(320, 128, "a 200 m", 22)
-        + f'<polygon points="286,150 334,150 358,174 358,222 334,246 286,246 262,222 262,174" fill="{RED}"/>'
-        + text(320, 210, "PARE", 22, WHITE),
+        + text(320, 118, "a 200 m", 22)
+        + f'<polygon points="278,148 362,148 392,178 392,250 362,280 278,280 248,250 248,178" fill="{RED}"/>'
+        + text(320, 226, "PARE", 26, WHITE),
     )
     add(
         "p34-fin-prevencion",
         "Fin de prevención",
         diamond(WHITE, BLACK, 8)
-        + pic_curve_arrow("winding")
-        + f'<g stroke="{GRAY}" stroke-width="8">'
+        + pic_curve_arrow("winding", GRAY)
+        + f'<g stroke="{GRAY}" stroke-width="4">'
         + "".join(
-            f'<line x1="{248 + i * 16}" y1="268" x2="{300 + i * 16}" y2="118"/>'
-            for i in range(7)
+            f'<line x1="{236 + i * 14}" y1="268" x2="{292 + i * 14}" y2="118"/>'
+            for i in range(6)
         )
         + "</g>",
     )
@@ -1476,16 +1593,25 @@ def build() -> None:
     add(
         "i-utilizacion-carriles",
         "Indicación de utilización de carriles",
-        f'<rect x="90" y="70" width="460" height="260" fill="{GREEN}"/>'
-        + arrow_up(180, 130, 70, 22, WHITE)
-        + arrow_up(320, 130, 70, 22, WHITE)
-        + arrow_up(460, 130, 70, 22, WHITE)
-        + car_side(140, 230, 0.85, WHITE)
-        + car_side(280, 230, 0.85, WHITE)
-        + f'<rect x="424" y="214" width="78" height="42" rx="4" fill="{WHITE}"/>'
-        + f'<rect x="434" y="222" width="18" height="14" fill="{GREEN}"/>'
-        + f'<rect x="458" y="222" width="18" height="14" fill="{GREEN}"/>'
-        + f'<rect x="482" y="222" width="12" height="14" fill="{GREEN}"/>',
+        # Catálogo I.14: orla blanca, tres flechas, autos y colectivo, y base de carriles.
+        f'<rect x="86" y="64" width="468" height="272" fill="{GREEN}" stroke="{WHITE}" stroke-width="10"/>'
+        + arrow_up(176, 124, 58, 18, WHITE)
+        + arrow_up(320, 124, 58, 18, WHITE)
+        + arrow_up(464, 124, 58, 18, WHITE)
+        + f'<rect x="140" y="188" width="72" height="48" rx="8" fill="{WHITE}"/>'
+        + f'<rect x="152" y="198" width="48" height="16" rx="2" fill="{GREEN}"/>'
+        + f'<circle cx="158" cy="238" r="7" fill="{WHITE}"/>'
+        + f'<circle cx="194" cy="238" r="7" fill="{WHITE}"/>'
+        + f'<rect x="284" y="188" width="72" height="48" rx="8" fill="{WHITE}"/>'
+        + f'<rect x="296" y="198" width="48" height="16" rx="2" fill="{GREEN}"/>'
+        + f'<circle cx="302" cy="238" r="7" fill="{WHITE}"/>'
+        + f'<circle cx="338" cy="238" r="7" fill="{WHITE}"/>'
+        + f'<rect x="422" y="176" width="84" height="62" rx="6" fill="{WHITE}"/>'
+        + f'<rect x="432" y="186" width="28" height="18" fill="{GREEN}"/>'
+        + f'<rect x="468" y="186" width="28" height="18" fill="{GREEN}"/>'
+        + f'<circle cx="442" cy="240" r="7" fill="{WHITE}"/>'
+        + f'<circle cx="486" cy="240" r="7" fill="{WHITE}"/>'
+        + f'<path d="M118 292 H522 V268 H500 V280 H392 V268 H370 V280 H270 V268 H248 V280 H140 V268 H118 Z" fill="{WHITE}"/>',
     )
     add(
         "i15-calle-sin-salida",
@@ -1497,51 +1623,84 @@ def build() -> None:
     add(
         "i-camino-paso-transitable",
         "Camino o paso transitable",
-        f'<rect x="200" y="50" width="240" height="300" fill="{BLACK}"/>'
-        + text(320, 110, "PUYEHUE", 28, WHITE)
-        + text(320, 150, "CERRADO", 24, RED)
-        + f'<rect x="230" y="180" width="180" height="50" fill="{WHITE}"/>'
-        + f'<rect x="230" y="250" width="180" height="50" fill="{WHITE}"/>',
+        # Catálogo I.16: CERRADO en franja roja y ABIERTO en franja verde.
+        f'<rect x="78" y="58" width="220" height="284" rx="8" fill="{BLACK}"/>'
+        + text(188, 108, "PUYEHUE", 26, WHITE)
+        + f'<rect x="104" y="124" width="168" height="40" fill="{RED}"/>'
+        + text(188, 152, "CERRADO", 22, WHITE)
+        + f'<rect x="104" y="184" width="168" height="52" fill="{WHITE}"/>'
+        + f'<rect x="104" y="254" width="168" height="52" fill="{WHITE}"/>'
+        + f'<rect x="342" y="58" width="220" height="284" rx="8" fill="{BLACK}"/>'
+        + text(452, 108, "PUYEHUE", 26, WHITE)
+        + f'<rect x="368" y="124" width="168" height="40" fill="{GREEN}"/>'
+        + text(452, 152, "ABIERTO", 22, WHITE)
+        + f'<rect x="368" y="180" width="168" height="64" fill="{WHITE}"/>'
+        + text(452, 206, "Transitable", 16, BLACK)
+        + text(452, 228, "hasta", 16, BLACK)
+        + f'<rect x="368" y="258" width="168" height="52" fill="{WHITE}"/>',
     )
     add(
         "i-velocidades-maximas-permitidas",
         "Velocidades máximas permitidas",
-        f'<rect x="170" y="36" width="300" height="328" fill="{WHITE}" stroke="{BLACK}" stroke-width="6"/>'
-        + f'<rect x="186" y="52" width="70" height="36" fill="{BLUE}"/>'
-        + text(221, 78, "RA", 22, WHITE)
-        + f'<path d="M300 70 H454" stroke="{BLACK}" stroke-width="4"/>'
-        + f'<circle cx="400" cy="130" r="34" fill="{WHITE}" stroke="{RED}" stroke-width="8"/>'
-        + text(400, 140, "130", 22)
-        + car_side(200, 210, 0.7)
-        + f'<circle cx="400" cy="230" r="34" fill="{WHITE}" stroke="{RED}" stroke-width="8"/>'
-        + text(400, 240, "110", 22)
-        + f'<g transform="translate(230,318) scale(0.62)">{pic_truck().replace("translate(300,198)", "translate(0,0)")}</g>'
-        + f'<circle cx="400" cy="320" r="28" fill="{WHITE}" stroke="{RED}" stroke-width="7"/>'
-        + text(400, 328, "80", 18),
+        # Catálogo I.17: marco negro, cabecera y tres bandas blancas. Velocidades 90, 100 y 80.
+        f'<rect x="168" y="34" width="304" height="332" rx="6" fill="{BLACK}"/>'
+        + f'<rect x="184" y="48" width="272" height="62" fill="{WHITE}"/>'
+        + text(214, 90, "RA", 28, BLACK, anchor="start")
+        + f'<rect x="292" y="62" width="86" height="34" fill="#5eb3e4"/>'
+        + f'<rect x="292" y="73" width="86" height="12" fill="{WHITE}"/>'
+        + f'<rect x="184" y="122" width="272" height="68" fill="{WHITE}"/>'
+        + f'<circle cx="400" cy="156" r="26" fill="{WHITE}" stroke="{RED}" stroke-width="7"/>'
+        + text(400, 164, "90", 22)
+        + f'<rect x="184" y="202" width="272" height="68" fill="{WHITE}"/>'
+        + f'<path d="M206 252 L228 214 H268 L290 252 Z" fill="{BLACK}"/>'
+        + f'<path d="M248 222 V248" stroke="{WHITE}" stroke-width="4"/>'
+        + f'<circle cx="400" cy="236" r="26" fill="{WHITE}" stroke="{RED}" stroke-width="7"/>'
+        + text(400, 244, "100", 20)
+        + f'<rect x="184" y="282" width="272" height="68" fill="{WHITE}"/>'
+        + f'<g transform="translate(248,318)" fill="{BLACK}">'
+        + f'<rect x="-52" y="-16" width="48" height="26" rx="2"/>'
+        + f'<path d="M-4 -6 H26 L36 10 H-4 Z"/>'
+        + f'<circle cx="-36" cy="16" r="6"/>'
+        + f'<circle cx="22" cy="16" r="6"/>'
+        + f"</g>"
+        + f'<circle cx="400" cy="316" r="24" fill="{WHITE}" stroke="{RED}" stroke-width="6"/>'
+        + text(400, 324, "80", 18),
     )
     add(
         "i-esquema-recorrido",
         "Esquema de recorrido",
-        f'<rect x="120" y="70" width="400" height="260" fill="{GREEN}"/>'
-        + "".join(
-            f'<rect x="{150 + (i % 4) * 80}" y="{100 + (i // 4) * 70}" width="56" height="48" fill="{WHITE}"/>'
-            for i in range(12)
-        )
-        + f'<path d="M178 292 V210 H258 V160 H360 V128" fill="none" stroke="#063d22" stroke-width="14"/>'
-        + f'<polygon points="360,104 340,136 380,136" fill="#063d22"/>',
+        # Catálogo I.18: manzanas verdes y recorrido que sube, gira y termina a la izquierda.
+        f'<rect x="120" y="70" width="400" height="260" fill="{WHITE}" stroke="{BLACK}" stroke-width="6"/>'
+        + f'<rect x="140" y="88" width="70" height="36" fill="{GREEN}"/>'
+        + f'<rect x="236" y="88" width="150" height="36" fill="{GREEN}"/>'
+        + f'<rect x="412" y="88" width="88" height="36" fill="{GREEN}"/>'
+        + f'<rect x="140" y="148" width="52" height="150" fill="{GREEN}"/>'
+        + f'<rect x="250" y="148" width="90" height="70" fill="{GREEN}"/>'
+        + f'<rect x="400" y="148" width="100" height="70" fill="{GREEN}"/>'
+        + f'<rect x="250" y="250" width="90" height="58" fill="{GREEN}"/>'
+        + f'<rect x="400" y="250" width="100" height="58" fill="{GREEN}"/>'
+        + f'<path d="M214 308 V268 Q214 236 250 236 H330 Q366 236 366 200 V168 Q366 132 330 132 H188" '
+        f'fill="none" stroke="{BLACK}" stroke-width="16" stroke-linejoin="round"/>'
+        + f'<polygon points="156,132 196,112 196,152" fill="{BLACK}"/>',
     )
     add(
         "i-desvio-cambio-sentido",
         "Desvío por cambio de sentido de circulación",
-        f'<rect x="120" y="70" width="400" height="260" fill="{BLUE}"/>'
-        + "".join(
-            f'<rect x="{150 + (i % 4) * 80}" y="{100 + (i // 4) * 70}" width="56" height="48" fill="{WHITE}"/>'
-            for i in range(12)
-        )
-        + f'<path d="M178 292 V156 H400 V228" fill="none" stroke="#081a3d" stroke-width="16"/>'
-        + f'<polygon points="400,256 378,220 422,220" fill="#081a3d"/>'
-        + f'<circle cx="250" cy="200" r="24" fill="{WHITE}" stroke="{RED}" stroke-width="8"/>'
-        + f'<rect x="236" y="192" width="28" height="16" fill="{RED}"/>',
+        # Catálogo I.19: manzanas azules, desvío hacia arriba y contramano a la izquierda.
+        f'<rect x="120" y="70" width="400" height="260" fill="{WHITE}" stroke="{BLACK}" stroke-width="6"/>'
+        + f'<rect x="140" y="88" width="70" height="28" fill="{BLUE}"/>'
+        + f'<rect x="250" y="88" width="120" height="28" fill="{BLUE}"/>'
+        + f'<rect x="430" y="88" width="70" height="28" fill="{BLUE}"/>'
+        + f'<rect x="140" y="140" width="70" height="168" fill="{BLUE}"/>'
+        + f'<rect x="268" y="140" width="110" height="70" fill="{BLUE}"/>'
+        + f'<rect x="430" y="140" width="70" height="70" fill="{BLUE}"/>'
+        + f'<rect x="268" y="248" width="110" height="60" fill="{BLUE}"/>'
+        + f'<rect x="430" y="248" width="70" height="60" fill="{BLUE}"/>'
+        + f'<path d="M232 308 V230 Q232 198 268 198 H340 Q376 198 376 162 V118" '
+        f'fill="none" stroke="{BLACK}" stroke-width="16" stroke-linejoin="round"/>'
+        + f'<polygon points="376,92 356,124 396,124" fill="{BLACK}"/>'
+        + f'<circle cx="232" cy="176" r="22" fill="{WHITE}" stroke="{RED}" stroke-width="7"/>'
+        + f'<rect x="218" y="170" width="28" height="12" fill="{RED}"/>',
     )
     add("i-estacionamiento-permitido", "Estacionamiento permitido", circ_blue(text(320, 230, "E", 120, WHITE)))
     add(
@@ -1645,7 +1804,12 @@ def build() -> None:
     add(
         "h10-inscripcion-pare",
         "Inscripción horizontal PARE",
-        asphalt_panel() + text(320, 220, "PARE", 72, WHITE),
+        asphalt_panel()
+        # Catálogo H.10: P arriba y E abajo; cada letra va girada.
+        + "".join(
+            f'<g transform="translate(320,{118 + i * 58}) rotate(90)">{text(0, 16, ch, 52, WHITE)}</g>'
+            for i, ch in enumerate("PARE")
+        ),
     )
     add(
         "h11-estacionamiento",
@@ -1667,16 +1831,16 @@ def build() -> None:
         "Demarcación de cruce ferroviario",
         asphalt_panel()
         + f'<path d="M100 70 V330 M320 70 V330 M540 70 V330" stroke="{WHITE}" stroke-width="8"/>'
-        + f'<polygon points="210,118 186,130 186,106" fill="{WHITE}"/>'
-        + f'<rect x="210" y="112" width="36" height="12" fill="{WHITE}"/>'
-        + f'<polygon points="430,118 406,130 406,106" fill="{WHITE}"/>'
-        + f'<rect x="430" y="112" width="36" height="12" fill="{WHITE}"/>'
-        + text(210, 200, "X", 48, WHITE)
-        + text(186, 236, "F", 22, WHITE)
-        + text(234, 236, "C", 22, WHITE)
-        + text(430, 200, "X", 48, WHITE)
-        + text(406, 236, "F", 22, WHITE)
-        + text(454, 236, "C", 22, WHITE),
+        + f'<polygon points="196,108 172,120 172,96" fill="{WHITE}"/>'
+        + f'<rect x="196" y="102" width="40" height="12" fill="{WHITE}"/>'
+        + f'<polygon points="416,108 392,120 392,96" fill="{WHITE}"/>'
+        + f'<rect x="416" y="102" width="40" height="12" fill="{WHITE}"/>'
+        + f'<path d="M168 168 L252 252 M252 168 L168 252" stroke="{WHITE}" stroke-width="12" stroke-linecap="butt"/>'
+        + text(210, 158, "F", 26, WHITE)
+        + text(210, 286, "C", 26, WHITE)
+        + f'<path d="M388 168 L472 252 M472 168 L388 252" stroke="{WHITE}" stroke-width="12" stroke-linecap="butt"/>'
+        + text(430, 158, "F", 26, WHITE)
+        + text(430, 286, "C", 26, WHITE),
     )
     add(
         "h14-separador-transito",
@@ -1719,10 +1883,25 @@ def build() -> None:
         "h16-tachas",
         "Tachas reflectivas",
         asphalt_panel()
-        + f'<path d="M110 190 H530" stroke="{YLINE}" stroke-width="8"/>'
-        + f'<circle cx="200" cy="190" r="16" fill="{YLINE}" stroke="{BLACK}" stroke-width="3"/>'
-        + f'<circle cx="320" cy="190" r="16" fill="{YLINE}" stroke="{BLACK}" stroke-width="3"/>'
-        + f'<circle cx="440" cy="190" r="16" fill="{YLINE}" stroke="{BLACK}" stroke-width="3"/>',
+        # Catálogo H.16: calzada con flechas, líneas y la tacha en un recuadro.
+        + f'<path d="M110 118 H530" stroke="{WHITE}" stroke-width="4" stroke-dasharray="16 12"/>'
+        + f'<path d="M430 96 H500" stroke="{WHITE}" stroke-width="8"/>'
+        + f'<polygon points="410,96 438,82 438,110" fill="{WHITE}"/>'
+        + f'<path d="M430 140 H500" stroke="{WHITE}" stroke-width="8"/>'
+        + f'<polygon points="410,140 438,126 438,154" fill="{WHITE}"/>'
+        + f'<path d="M110 196 H530" stroke="{YLINE}" stroke-width="6" stroke-dasharray="18 12"/>'
+        + f'<circle cx="300" cy="196" r="10" fill="{YLINE}" stroke="{BLACK}" stroke-width="2"/>'
+        + f'<circle cx="390" cy="196" r="10" fill="{YLINE}" stroke="{BLACK}" stroke-width="2"/>'
+        + f'<path d="M150 250 H230" stroke="{WHITE}" stroke-width="8"/>'
+        + f'<polygon points="250,250 222,236 222,264" fill="{WHITE}"/>'
+        + f'<path d="M110 292 H530" stroke="{WHITE}" stroke-width="4" stroke-dasharray="16 12"/>'
+        + f'<path d="M150 330 H230" stroke="{WHITE}" stroke-width="8"/>'
+        + f'<polygon points="250,330 222,316 222,344" fill="{WHITE}"/>'
+        + f'<circle cx="188" cy="128" r="52" fill="{YLINE}" stroke="{BLACK}" stroke-width="4"/>'
+        + f'<rect x="150" y="104" width="76" height="16" fill="{YLINE}"/>'
+        + f'<rect x="150" y="120" width="76" height="16" fill="{RED}"/>'
+        + f'<rect x="150" y="136" width="76" height="16" fill="{YLINE}"/>'
+        + f'<circle cx="188" cy="128" r="52" fill="none" stroke="{BLACK}" stroke-width="4"/>',
     )
     add(
         "h17-delineadores",
@@ -1730,24 +1909,35 @@ def build() -> None:
         asphalt_panel()
         + f'<path d="M110 120 H530" stroke="{YLINE}" stroke-width="8"/>'
         + f'<path d="M110 160 H530" stroke="{WHITE}" stroke-width="5" stroke-dasharray="16 12"/>'
+        + f'<rect x="110" y="268" width="420" height="64" fill="#d9dee6"/>'
         + "".join(
-            f'<circle cx="{160 + i * 80}" cy="300" r="10" fill="{ORANGE}"/>' for i in range(5)
-        )
-        + f'<rect x="110" y="250" width="420" height="70" fill="#d9dee6"/>',
+            (
+                f'<polygon points="{150 + i * 80},318 {168 + i * 80},278 {186 + i * 80},318" fill="{ORANGE}"/>'
+                f'<polygon points="{156 + i * 80},304 {168 + i * 80},286 {180 + i * 80},304" fill="{WHITE}"/>'
+            )
+            for i in range(5)
+        ),
     )
     add(
         "h18-marcas-niebla",
         "Marcas para niebla",
         asphalt_panel()
+        # Catálogo H.18: cheurones a la izquierda arriba y a la derecha abajo, con flechas.
         + "".join(
-            f'<polygon points="{140 + i * 50},120 {170 + i * 50},120 {155 + i * 50},150" fill="{WHITE}"/>'
-            for i in range(6)
+            f'<path d="M{176 + i * 42} 86 L{154 + i * 42} 112 L{176 + i * 42} 138" '
+            f'fill="none" stroke="{WHITE}" stroke-width="8" stroke-linecap="square"/>'
+            for i in range(3)
         )
-        + f'<path d="M110 200 H530" stroke="{WHITE}" stroke-width="5" stroke-dasharray="16 12"/>'
-        + f'<path d="M110 250 H530" stroke="{YLINE}" stroke-width="8"/>'
+        + f'<path d="M430 112 H500" stroke="{WHITE}" stroke-width="8"/>'
+        + f'<polygon points="410,112 438,98 438,126" fill="{WHITE}"/>'
+        + f'<path d="M110 176 H530" stroke="{WHITE}" stroke-width="4" stroke-dasharray="16 12"/>'
+        + f'<path d="M110 200 H530" stroke="{YLINE}" stroke-width="7"/>'
+        + f'<path d="M140 268 H220" stroke="{WHITE}" stroke-width="8"/>'
+        + f'<polygon points="240,268 212,254 212,282" fill="{WHITE}"/>'
         + "".join(
-            f'<polygon points="{300 + i * 50},280 {330 + i * 50},280 {315 + i * 50},310" fill="{WHITE}"/>'
-            for i in range(4)
+            f'<path d="M{360 + i * 48} 248 L{384 + i * 48} 276 L{360 + i * 48} 304" '
+            f'fill="none" stroke="{WHITE}" stroke-width="8" stroke-linecap="square"/>'
+            for i in range(2)
         ),
     )
 
@@ -1840,7 +2030,11 @@ def build() -> None:
     )
 
     # Temporary
-    add("t1-carretera-en-construccion", "Calle o carretera en construcción", orange_rect(["CALLE EN", "CONSTRUCCION", "A 150 m"]))
+    add(
+        "t1-carretera-en-construccion",
+        "Calle o carretera en construcción",
+        orange_rect(["CALLE EN", "CONSTRUCCION", "A 150 m"], arrow=True),
+    )
     add("t2-desvio", "Desvío", orange_rect(["DESVIO"]))
     add(
         "t3-un-solo-carril",
@@ -1853,8 +2047,12 @@ def build() -> None:
     add("t6-hombres-trabajando", "Hombres trabajando", diamond_orange() + pic_digger())
     add("t7-equipo-pesado", "Equipo pesado en la vía", diamond_orange() + pic_heavy_equip())
     add("t8-trabajos-banquina", "Trabajos en banquina", diamond_orange() + pic_shoulder_work())
-    add("t9-zona-explosivos", "Zona de explosivos", orange_rect(["ZONA DE", "EXPLOSIVOS"]))
-    add("t10-longitud-construccion", "Longitud de la construcción", orange_rect(["CARRETERA EN", "CONSTRUCCION", "PROXIMOS ...km"]))
+    add("t9-zona-explosivos", "Zona de explosivos", orange_rect(["ZONA DE", "EXPLOSIVOS"], arrow=True))
+    add(
+        "t10-longitud-construccion",
+        "Longitud de la construcción",
+        orange_rect(["CARRETERA EN", "CONSTRUCCION", "PROXIMOS ...km"], arrow=True),
+    )
     add(
         "t11-fin-construccion",
         "Fin de construcción",

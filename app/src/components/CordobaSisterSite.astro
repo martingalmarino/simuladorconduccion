@@ -1,0 +1,44 @@
+---
+interface Props {
+  class?: string;
+}
+
+const { class: className } = Astro.props;
+---
+
+<aside class:list={['cordoba-sister', className]} aria-labelledby="cordoba-sister-title">
+  <h2 id="cordoba-sister-title">¿Rendís en Córdoba?</h2>
+  <p>
+    La práctica para Córdoba Capital está en nuestro sitio hermano
+    <a href="https://www.guiadelconductor.ar/" rel="noopener noreferrer" target="_blank"
+      >guiadelconductor.ar</a
+    >.
+  </p>
+</aside>
+
+<style>
+  .cordoba-sister {
+    margin: 1.5rem 0 0;
+    padding: 1rem 1.15rem;
+    border: 1px solid var(--td-border, #dce3ef);
+    border-radius: 12px;
+    background: #fff;
+  }
+
+  .cordoba-sister h2 {
+    margin: 0 0 0.4rem;
+    font-size: 1.05rem;
+    color: var(--td-ink, #14233e);
+  }
+
+  .cordoba-sister p {
+    margin: 0;
+    color: var(--td-muted, #53647d);
+    line-height: 1.5;
+    font-size: 0.95rem;
+  }
+
+  .cordoba-sister a {
+    font-weight: 600;
+  }
+</style>

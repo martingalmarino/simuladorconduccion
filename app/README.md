@@ -1,6 +1,6 @@
 # Test de conducir — aplicación
 
-Sitio de práctica del examen teórico de conducir (autos, muestra B1 introductoria) para **CABA** y **Córdoba Capital**. Construido con Astro + TypeScript e isla React solo en las sesiones de práctica.
+Sitio de práctica del examen teórico de conducir (autos, muestra B1 introductoria) para el **marco nacional** y **CABA**. Construido con Astro + TypeScript e isla React solo en las sesiones de práctica. Córdoba Capital se atiende en guiadelconductor.ar.
 
 Los JSON del paquete padre (`../data/`) son la única fuente de verdad del contenido.
 
@@ -41,11 +41,12 @@ INDEXABLE_PRODUCTION=true SITE_URL=https://tu-dominio.com npm run build
 |---|---|
 | `/` | Sí |
 | `/test-de-conducir/` | Sí |
+| `/test-de-conducir/argentina/` | Sí |
 | `/test-de-conducir/caba/` | Sí |
-| `/test-de-conducir/cordoba-capital/` | Sí |
+| `/test-de-conducir/categoria-a/` | Sí |
 | `/fuentes-y-metodologia/` | Sí |
+| `/practicar/argentina/` | No |
 | `/practicar/caba/` | No |
-| `/practicar/cordoba-capital/` | No |
 
 ## Notas
 

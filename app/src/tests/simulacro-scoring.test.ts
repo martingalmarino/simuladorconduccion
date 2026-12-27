@@ -148,13 +148,14 @@ describe('threshold gating', () => {
     expect(resolved.sources[0].title).toMatch(/ANSV 219\/2025/);
   });
 
-  it('Córdoba sin verified cae a práctica cronometrada sin umbral', () => {
+  it('jurisdicción sin perfil en exam-profiles cae a práctica cronometrada sin umbral', () => {
     const resolved = resolveSimulacroConfig('ar-x-cordoba-capital', 50, {
       officialExamModeEnabled: true,
     });
     expect(resolved.mode).toBe('practice-timed');
     expect(resolved.usesOfficialThreshold).toBe(false);
     expect(resolved.passMark).toBeNull();
+    expect(resolved.profileId).toBeNull();
   });
 
   it('con officialExamMode deshabilitado no muestra umbral aunque el perfil esté verified', () => {

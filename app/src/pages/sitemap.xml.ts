@@ -6,7 +6,6 @@ const INDEXABLE_PATHS = [
   '/test-de-conducir/',
   '/test-de-conducir/argentina/',
   '/test-de-conducir/caba/',
-  '/test-de-conducir/cordoba-capital/',
   '/test-de-conducir/categoria-a/',
   '/fuentes-y-metodologia/',
   '/privacidad/',

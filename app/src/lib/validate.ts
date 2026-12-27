@@ -126,6 +126,27 @@ export function validateContentBundle(input: {
     }
   }
 
+  const activeBankIds = new Set(input.siteConfig.jurisdictions.map((j) => j.bankId));
+  for (const archived of input.siteConfig.archivedBanks ?? []) {
+    if (activeBankIds.has(archived.bankId)) {
+      errors.push(`Banco archivado todavía activo: ${archived.bankId}`);
+    }
+    const bank = bankById.get(archived.bankId);
+    if (!bank) {
+      errors.push(`Banco archivado ausente: ${archived.bankId}`);
+      continue;
+    }
+    for (const question of bank.questions) {
+      if (question.imageId) {
+        if (!assetById.has(question.imageId)) {
+          errors.push(`Imagen desconocida ${question.imageId} en banco archivado ${question.id}`);
+        } else {
+          usedAssets.add(question.imageId);
+        }
+      }
+    }
+  }
+
   for (const assetId of assetById.keys()) {
     if (!usedAssets.has(assetId)) {
       errors.push(`Imagen sin referencias: ${assetId}`);

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "description": "Perfiles de simulacro derivados de data/formatos-examen.json (investigación normativa 2026-12-27). Solo se muestran umbral/tiempo/cantidad oficiales cuando verified=true y el campo no es null. Mapeo: nacional→ar-nacional (página argentina), caba→ar-caba. Córdoba Capital queda fuera de alcance (sin formato verificado en ese relevamiento). Santa Fe y PBA están documentadas pero sin banco en el sitio. Incluye composition (bloques), eliminatoriaRule y expectedOptionCount.",
+  "description": "Perfiles de simulacro derivados de data/formatos-examen.json (investigación normativa 2026-12-27). Solo se muestran umbral/tiempo/cantidad oficiales cuando verified=true y el campo no es null. Mapeo: nacional→ar-nacional (página argentina), caba→ar-caba. Córdoba Capital está fuera de este sitio (guiadelconductor.ar). Santa Fe y PBA están documentadas pero enabled=false (sin banco en el sitio). Incluye composition (bloques), eliminatoriaRule y expectedOptionCount.",
   "sourceFile": "formatos-examen.json",
   "practiceDefaults": {
     "questionCount": 20,
@@ -178,41 +178,6 @@
       "expectedOptionCount": null,
       "eliminatoriaRule": null,
       "composition": null
-    },
-    {
-      "id": "ar-x-cordoba-capital-b1",
-      "jurisdictionId": "ar-x-cordoba-capital",
-      "researchJurisdictionId": null,
-      "licenseClass": "B1",
-      "enabled": true,
-      "verified": false,
-      "questionCount": null,
-      "timeLimitSeconds": null,
-      "passMark": null,
-      "passPercent": null,
-      "passMarkType": null,
-      "passMarkText": null,
-      "eliminatorias": null,
-      "claimsFullOfficialEquivalence": false,
-      "sources": [],
-      "verifiedAt": null,
-      "notes": "Fuera del relevamiento de formatos-examen.json (se redirige a guiadelconductor). El simulacro corre solo como práctica cronometrada no oficial, sin umbral.",
-      "expectedOptionCount": null,
-      "eliminatoriaRule": null,
-      "composition": {
-        "strategy": "single-bank",
-        "total": null,
-        "blocks": [
-          {
-            "id": "cordoba",
-            "label": "Banco Córdoba Capital (práctica)",
-            "sourceRef": "cordoba-capital-b1",
-            "count": null,
-            "filter": null
-          }
-        ],
-        "notes": "Sin formato oficial verificado; composition count null → practiceDefaults."
-      }
     },
     {
       "id": "ar-santa-fe-b1",

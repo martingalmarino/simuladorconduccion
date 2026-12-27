@@ -1,6 +1,7 @@
 ---
 import Layout from '../components/Layout.astro';
 import PracticeLauncher from '../components/PracticeLauncher.astro';
+import CordobaSisterSite from '../components/CordobaSisterSite.astro';
 import bancoCategoriaA from '../data/preguntas-categoria-a.json';
 import { getBank, getSiteConfig, resolveQuestionSources } from '../lib/content';
 import { absoluteUrl, getSiteRuntime } from '../lib/site';
@@ -24,12 +25,6 @@ const exampleSource = example ? resolveQuestionSources(example)[0] : undefined;
 const placeStyle: Record<string, { stripe: string; tag: string; title: string; subtitle: string }> = {
   argentina: { stripe: 'azul', tag: 'Autos · B1', title: 'Argentina', subtitle: 'Marco nacional' },
   caba: { stripe: 'amarillo', tag: 'Autos · B1', title: 'CABA', subtitle: 'Ciudad de Buenos Aires' },
-  'cordoba-capital': {
-    stripe: 'naranja',
-    tag: 'Autos · B1',
-    title: 'Córdoba Capital',
-    subtitle: 'Ciudad de Córdoba',
-  },
 };
 
 const pageUrl = absoluteUrl('/');
@@ -153,7 +148,7 @@ const jsonLd = [
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-4.5 7-11a7 7 0 1 0-14 0c0 6.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
             </div>
             <h3>Elegí jurisdicción</h3>
-            <p>CABA o Córdoba Capital. Cada banco responde a su propia normativa local.</p>
+            <p>Práctica general o CABA. Cada banco responde a su propia normativa.</p>
             <a href="#jurisdicciones">Ir a las ciudades →</a>
           </article>
           <article class="home-step">
@@ -199,8 +194,8 @@ const jsonLd = [
           <p class="home-kicker">Jurisdicciones</p>
           <h2 id="jurisdicciones-titulo">Elegí dónde vas a practicar</h2>
           <p class="home-lede">
-            Hoy hay práctica para autos en dos ciudades y para motos (categoría A). Cada ciudad usa
-            su propia normativa local.
+            Hoy hay práctica general, CABA y motos (categoría A). Cada banco usa su propia
+            normativa.
           </p>
         </div>
         <div class="home-places">
@@ -262,6 +257,7 @@ const jsonLd = [
             </div>
           </article>
         </div>
+        <CordobaSisterSite class="home-cordoba-sister" />
       </div>
     </section>
 
@@ -277,7 +273,7 @@ const jsonLd = [
           <p class="home-note">
             Solo elegí tu ciudad y empezá. No pedimos registro ni datos personales. El historial de
             prácticas queda en tu dispositivo. Hoy podés practicar autos (clase B1) en práctica
-            general, CABA y Córdoba Capital, y motos (categoría A).
+            general y CABA, y motos (categoría A).
           </p>
           <a class="home-btn home-btn--secondary" href="/fuentes-y-metodologia/">
             Ver fuentes y metodología
@@ -331,22 +327,19 @@ const jsonLd = [
           <details>
             <summary>¿Cuántas preguntas hay?</summary>
             <p>
-              {questionCount} en cada banco (práctica general, CABA y Córdoba Capital). Podés
-              practicar con 10, 20 o las {questionCount}. Si elegís {questionCount}, usás todas las
-              disponibles: no se generan preguntas nuevas al azar.
+              {questionCount} en cada banco (práctica general y CABA). Podés practicar con 10, 20 o
+              las {questionCount}. Si elegís {questionCount}, usás todas las disponibles: no se
+              generan preguntas nuevas al azar.
             </p>
           </details>
           <details>
             <summary>¿Qué categorías se pueden practicar?</summary>
             <p>
-              Autos (clase B1) en práctica general, CABA y Córdoba Capital, y motos (categoría A).
-            </p>
-          </details>
-          <details>
-            <summary>¿Córdoba Capital vale para toda la provincia?</summary>
-            <p>
-              No. El material se basa en la normativa de la ciudad de Córdoba. No aplica
-              automáticamente a otros municipios.
+              Autos (clase B1) en práctica general y CABA, y motos (categoría A). Si rendís en
+              Córdoba Capital, la práctica está en
+              <a href="https://www.guiadelconductor.ar/" rel="noopener noreferrer" target="_blank"
+                >guiadelconductor.ar</a
+              >.
             </p>
           </details>
           <details>

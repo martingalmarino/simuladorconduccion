@@ -136,6 +136,8 @@ export interface SiteConfig {
   jurisdictions: JurisdictionConfig[];
   plannedClasses: string[];
   upcomingTests: UpcomingTest[];
+  /** Bancos que ya no se publican en este sitio (p. ej. Córdoba → guiadelconductor.ar). */
+  archivedBanks?: { bankId: string; reason: string }[];
   notice: string;
   launchReview: {
     humanContentReviewComplete: boolean;

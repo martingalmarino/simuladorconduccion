@@ -1,6 +1,6 @@
 ---
 import Layout from '../../components/Layout.astro';
-import { SITE, responsibleName } from '../../config/site';
+import { SITE, hasOwnerName, responsibleName } from '../../config/site';
 
 const owner = responsibleName();
 const title = 'Términos y condiciones de uso | Práctica Vial';
@@ -36,9 +36,9 @@ const description =
 
     <h2>4. Propiedad intelectual</h2>
     <p>
-      Los textos, explicaciones, diseño y código del sitio pertenecen {SITE.ownerName.startsWith('TODO')
-        ? 'al equipo de Práctica Vial'
-        : `a ${owner}`}. Las normas citadas son de dominio público.
+      Los textos, explicaciones, diseño y código del sitio pertenecen {hasOwnerName()
+        ? `a ${owner}`
+        : 'al equipo de Práctica Vial'}. Las normas citadas son de dominio público.
     </p>
 
     <h2>5. Enlaces externos</h2>

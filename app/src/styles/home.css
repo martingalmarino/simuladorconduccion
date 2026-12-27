@@ -17,12 +17,12 @@ body:has(.home) {
   --sombra: 0 1px 2px rgba(27, 35, 51, 0.06), 0 8px 24px rgba(27, 35, 51, 0.07);
   background: var(--crema);
   color: var(--tinta);
-  font-family: Inter, system-ui, sans-serif;
+  font-family: var(--td-font);
 }
 
 .home {
   color: var(--tinta);
-  font-family: Inter, system-ui, sans-serif;
+  font-family: var(--td-font);
   font-size: 16px;
   line-height: 1.6;
 }
@@ -31,7 +31,7 @@ body:has(.home) {
 .home h2,
 .home h3,
 .home-launch__title {
-  font-family: Nunito, Inter, system-ui, sans-serif;
+  font-family: var(--td-font);
   color: var(--tinta);
   letter-spacing: -0.03em;
 }
@@ -136,7 +136,7 @@ body:has(.home) {
 
 .site-header--home .nav a:not(.btn) {
   color: var(--gris);
-  font-family: Inter, system-ui, sans-serif;
+  font-family: var(--td-font);
   letter-spacing: 0;
   text-transform: none;
   font-size: 16px;
@@ -160,7 +160,7 @@ body:has(.home) {
   color: #fff !important;
   -webkit-text-fill-color: #fff !important;
   box-shadow: none;
-  font-family: Inter, system-ui, sans-serif;
+  font-family: var(--td-font);
 }
 
 .home-nav-cta:hover,
@@ -248,7 +248,7 @@ body:has(.home) {
 
 .home .home-launch .launch-field label {
   color: var(--tinta);
-  font-family: Inter, system-ui, sans-serif;
+  font-family: var(--td-font);
   font-size: 16px;
 }
 
@@ -267,7 +267,7 @@ body:has(.home) {
 .home .home-launch .launch-scope,
 .home .home-launch .launch-hint,
 .home .home-launch .launch-upcoming-note {
-  font-family: Inter, system-ui, sans-serif;
+  font-family: var(--td-font);
   color: var(--tinta);
 }
 
@@ -285,7 +285,7 @@ body:has(.home) {
   padding: 10px 18px;
   border-radius: 999px;
   border: 1px solid transparent;
-  font-family: Inter, system-ui, sans-serif;
+  font-family: var(--td-font);
   font-size: 16px;
   font-weight: 700;
   line-height: 1.2;
@@ -442,7 +442,7 @@ body:has(.home) {
 
 .home-place__count strong {
   color: var(--azul);
-  font-family: Nunito, Inter, system-ui, sans-serif;
+  font-family: var(--td-font);
   font-size: 40px;
   font-weight: 800;
   line-height: 1;
@@ -587,7 +587,7 @@ body:has(.home) {
 }
 
 .home-q h3 {
-  font-family: Inter, system-ui, sans-serif;
+  font-family: var(--td-font);
   font-size: 18px;
   font-weight: 700;
   letter-spacing: 0;
@@ -679,7 +679,7 @@ body:has(.home) {
 .home-faq summary::after {
   content: '+';
   color: var(--naranja-btn);
-  font-family: Nunito, Inter, system-ui, sans-serif;
+  font-family: var(--td-font);
   font-size: 28px;
   font-weight: 800;
   line-height: 1;

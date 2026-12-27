@@ -32,7 +32,8 @@ import './quiz.css';
 
 export interface QuizAppProps {
   jurisdiction: JurisdictionConfig;
-  questions: PreparedQuestion[];
+  /** URL estática del banco preparado (evita inlinear ~60 KB en el HTML). */
+  questionsUrl: string;
   practiceModes: SiteConfig['practiceModes'];
   contentVersion: string;
   notice: string;
@@ -102,7 +103,7 @@ function modeHelp(
 export default function QuizApp(props: QuizAppProps) {
   const {
     jurisdiction,
-    questions,
+    questionsUrl,
     practiceModes,
     contentVersion,
     notice,
@@ -112,7 +113,11 @@ export default function QuizApp(props: QuizAppProps) {
     autostart = false,
   } = props;
 
+  const [questions, setQuestions] = useState<PreparedQuestion[] | null>(null);
+  const [questionsError, setQuestionsError] = useState<string | null>(null);
+
   const topicOptions = useMemo(() => {
+    if (!questions) return [];
     const set = new Set(questions.map((q) => q.topic));
     return [...set].sort((a, b) => topicLabel(a).localeCompare(topicLabel(b), 'es'));
   }, [questions]);
@@ -122,9 +127,6 @@ export default function QuizApp(props: QuizAppProps) {
   const [topic, setTopic] = useState<string | null>(initialTopic);
   const [count, setCount] = useState(() => {
     if (initialMode === 'simulacro' && simulacroConfig) return simulacroConfig.questionCount;
-    if (initialTopic) {
-      return questions.filter((q) => q.topic === initialTopic).length;
-    }
     return 10;
   });
   const [session, setSession] = useState<PracticeSession | null>(null);
@@ -145,7 +147,7 @@ export default function QuizApp(props: QuizAppProps) {
   const availableCounts =
     mode === 'simulacro' && simulacroConfig
       ? [simulacroConfig.questionCount]
-      : topic
+      : topic && questions
         ? [questions.filter((q) => q.topic === topic).length]
         : (modeConfig?.questionCounts ?? [10]);
 
@@ -153,6 +155,31 @@ export default function QuizApp(props: QuizAppProps) {
     const queue = loadErrorQueue();
     if (queue.ok) setErrorQueueCount(queue.value.items.length);
   };
+
+  useEffect(() => {
+    let cancelled = false;
+    setQuestions(null);
+    setQuestionsError(null);
+    didAutostart.current = false;
+    fetch(questionsUrl)
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json() as Promise<PreparedQuestion[]>;
+      })
+      .then((data) => {
+        if (!cancelled) setQuestions(data);
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setQuestionsError(
+            'No se pudieron cargar las preguntas. Recargá la página o probá de nuevo en unos segundos.',
+          );
+        }
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [questionsUrl]);
 
   useEffect(() => {
     if (autostart) return;
@@ -291,6 +318,7 @@ export default function QuizApp(props: QuizAppProps) {
     count?: number;
     topic?: string | null;
   }) => {
+    if (!questions?.length) return;
     const nextMode = override?.mode ?? mode;
     const nextTopic = override?.topic !== undefined ? override.topic : topic;
     const nextCount =
@@ -327,7 +355,7 @@ export default function QuizApp(props: QuizAppProps) {
   };
 
   useEffect(() => {
-    if (!autostart || didAutostart.current) return;
+    if (!autostart || didAutostart.current || !questions?.length) return;
     didAutostart.current = true;
     startNew({
       mode: initialMode,
@@ -339,8 +367,8 @@ export default function QuizApp(props: QuizAppProps) {
             ? questions.filter((q) => q.topic === initialTopic).length
             : count,
     });
-    // eslint-disable-next-line react-hooks/exhaustive-deps -- autostart once
-  }, [autostart]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- autostart once questions are ready
+  }, [autostart, questions]);
 
   useEffect(() => {
     if (phase === 'active' && questionHeadingRef.current) {
@@ -510,9 +538,13 @@ export default function QuizApp(props: QuizAppProps) {
           </h1>
           <IndependenceNote />
           <p className="muted">{notice}</p>
-          <p className="muted">
-            Hay {questions.length} preguntas disponibles. Si elegís {questions.length}, practicás
-            todas (no se generan {questions.length} nuevas cada vez).
+          {questionsError && <p className="storage-note">{questionsError}</p>}
+          <p className="muted" role="status">
+            {questions
+              ? `Hay ${questions.length} preguntas disponibles. Si elegís ${questions.length}, practicás todas (no se generan ${questions.length} nuevas cada vez).`
+              : questionsError
+                ? null
+                : 'Cargando preguntas…'}
           </p>
 
           <label id="mode-label">Modalidad</label>
@@ -576,7 +608,7 @@ export default function QuizApp(props: QuizAppProps) {
                     onClick={() => setCount(n)}
                   >
                     {n} preguntas
-                    {n === questions.length ? ' (todas)' : ''}
+                    {questions && n === questions.length ? ' (todas)' : ''}
                   </button>
                 ))}
               </div>
@@ -622,8 +654,17 @@ export default function QuizApp(props: QuizAppProps) {
           )}
 
           <div className="btn-row">
-            <button type="button" className="btn btn--primary" onClick={() => startNew()}>
-              {mode === 'simulacro' ? 'Empezar simulacro' : 'Empezar a practicar'}
+            <button
+              type="button"
+              className="btn btn--primary"
+              onClick={() => startNew()}
+              disabled={!questions?.length}
+            >
+              {!questions
+                ? 'Cargando…'
+                : mode === 'simulacro'
+                  ? 'Empezar simulacro'
+                  : 'Empezar a practicar'}
             </button>
             <a className="btn btn--secondary" href={`/test-de-conducir/${jurisdiction.slug}/`}>
               Estudiar las preguntas
@@ -653,6 +694,21 @@ export default function QuizApp(props: QuizAppProps) {
                 Borrar historial local
               </button>
             </div>
+          )}
+        </section>
+      )}
+
+      {phase === 'active' && !session && (
+        <section className="card quiz-setup" aria-labelledby={headingId}>
+          <h1 id={headingId} style={{ maxWidth: 'none', fontSize: '1.6rem' }}>
+            {questionsError ? 'No se pudo iniciar' : 'Preparando práctica…'}
+          </h1>
+          {questionsError ? (
+            <p className="storage-note">{questionsError}</p>
+          ) : (
+            <p className="muted" role="status">
+              Cargando preguntas…
+            </p>
           )}
         </section>
       )}

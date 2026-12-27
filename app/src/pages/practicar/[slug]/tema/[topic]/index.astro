@@ -7,7 +7,6 @@ import {
   getPracticeModesForJurisdiction,
   getQuestionsForSlug,
   getSiteConfig,
-  prepareQuestionsForClient,
   requireJurisdiction,
 } from '../../../../../lib/content';
 import { resolveSimulacroConfig } from '../../../../../lib/examProfiles';
@@ -29,22 +28,23 @@ const slug = Astro.params.slug!;
 const topicParam = Astro.params.topic!;
 const jurisdiction = requireJurisdiction(slug);
 const config = getSiteConfig();
-const prepared = prepareQuestionsForClient(getQuestionsForSlug(slug));
-const topics = [...new Set(prepared.map((q) => q.topic))];
+const bank = getQuestionsForSlug(slug);
+const topics = [...new Set(bank.map((q) => q.topic))];
 const topic = findTopicBySlug(topics, topicParam);
 
 if (!topic) {
   return Astro.redirect(`/practicar/${slug}/`);
 }
 
+const questionsUrl = `/data/practice/${slug}.json`;
 const contentVersion = getContentVersion();
 const practiceModes = getPracticeModesForJurisdiction(jurisdiction).filter(
   (mode) => mode.id !== 'simulacro',
 );
-const simulacroConfig = resolveSimulacroConfig(jurisdiction.id, prepared.length, {
+const simulacroConfig = resolveSimulacroConfig(jurisdiction.id, bank.length, {
   officialExamModeEnabled: config.officialExamMode.enabled,
 });
-const topicCount = prepared.filter((q) => q.topic === topic).length;
+const topicCount = bank.filter((q) => q.topic === topic).length;
 ---
 
 <Layout
@@ -68,9 +68,9 @@ const topicCount = prepared.filter((q) => q.topic === topic).length;
   </p>
 
   <QuizApp
-    client:load
+    client:idle
     jurisdiction={jurisdiction}
-    questions={prepared}
+    questionsUrl={questionsUrl}
     practiceModes={practiceModes}
     contentVersion={contentVersion}
     notice={jurisdiction.notice ?? config.notice}

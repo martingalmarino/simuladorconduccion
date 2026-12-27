@@ -1,9 +1,11 @@
 ---
 import GoogleTagManager from './GoogleTagManager.astro';
 import SEOHead from './SEOHead.astro';
+import SiteFonts from './SiteFonts.astro';
 import Header from './Header.astro';
 import Footer from './Footer.astro';
 import { getSiteRuntime } from '../lib/site';
+import '../styles/fonts.css';
 import '../styles/global.css';
 import '../styles/internal.css';
 
@@ -44,21 +46,7 @@ const isPractice = pathname.startsWith('/practicar/');
       exactTitle={exactTitle}
       jsonLd={jsonLd}
     />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    {
-      isHome ? (
-        <link
-          href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
-          rel="stylesheet"
-        />
-      ) : (
-        <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@700;800;900&display=swap"
-          rel="stylesheet"
-        />
-      )
-    }
+    <SiteFonts />
     <slot name="head" />
   </head>
   <body class:list={[!isHome && 'site-internal', isPractice && 'site-practice']}>

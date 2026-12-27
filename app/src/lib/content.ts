@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import type {
@@ -62,7 +63,8 @@ function loadBundle() {
     bank.questions.map((q) => `${q.id}:${q.version}`),
   );
   versionParts.sort();
-  const contentVersion = `1.0.0:${versionParts.join('|')}`;
+  // Hash corto para no inlinear un string enorme en las islas del simulador.
+  const contentVersion = `1.0.0:${createHash('sha256').update(versionParts.join('|')).digest('hex').slice(0, 16)}`;
 
   cached = {
     siteConfig,

@@ -99,14 +99,6 @@ def diamond_orange() -> str:
     return diamond(ORANGE, BLACK, 8)
 
 
-def tri_max(inner: str = "") -> str:
-    return (
-        f'<polygon points="320,34 516,338 124,338" fill="{WHITE}" stroke="{RED}" '
-        f'stroke-width="22" stroke-linejoin="round"/>'
-        + inner
-    )
-
-
 def text(x, y, content, size=42, fill=BLACK, weight="bold", anchor="middle") -> str:
     return (
         f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-family="Arial,sans-serif" '
@@ -595,15 +587,14 @@ def pic_curve_arrow(kind: str) -> str:
             f'<polygon points="392,132 356,118 362,158" fill="{BLACK}"/>'
         )
     if kind == "closed":
-        # Catálogo P.4: quiebre a la izquierda; tramo inferior apunta a la
-        # izquierda y la punta superior señala arriba a la derecha.
+        # P.4 en rombo: quiebre a la izquierda, centrado en (320, 190).
         return (
-            f'<path d="M378 258 L252 236" fill="none" stroke="{BLACK}" stroke-width="22" '
+            f'<path d="M392 232 L268 210" fill="none" stroke="{BLACK}" stroke-width="20" '
             f'stroke-linecap="butt"/>'
-            f'<polygon points="214,230 258,212 262,260" fill="{BLACK}"/>'
-            f'<path d="M256 238 L338 162" fill="none" stroke="{BLACK}" stroke-width="22" '
+            f'<polygon points="232,204 274,188 276,232" fill="{BLACK}"/>'
+            f'<path d="M272 214 L348 146" fill="none" stroke="{BLACK}" stroke-width="20" '
             f'stroke-linecap="butt"/>'
-            f'<polygon points="362,142 318,156 348,196" fill="{BLACK}"/>'
+            f'<polygon points="368,128 328,140 356,176" fill="{BLACK}"/>'
         )
     if kind == "counter":
         return (
@@ -778,10 +769,10 @@ def pic_cross_rail() -> str:
 
 
 def _zebra_row(y: float, h: float, x0: float, x1: float, n: int = 6) -> str:
-    """Franjas de senda en perspectiva, recortadas al ancho útil del triángulo."""
+    """Franjas de senda en perspectiva, dentro del rombo."""
     gap = (x1 - x0) / n
     bar = gap * 0.52
-    skew = 4.0
+    skew = 3.0
     parts = []
     for i in range(n):
         left = x0 + i * gap
@@ -794,23 +785,27 @@ def _zebra_row(y: float, h: float, x0: float, x1: float, n: int = 6) -> str:
 
 
 def pic_ped_crosswalk() -> str:
-    """Catálogo P.5: peatón entero caminando sobre la senda, sin recortes ni orla comida."""
-    # Base interior del triángulo ≈ y=327; las franjas quedan por encima.
+    """P.5: peatón entero sobre la senda, sin recortar la orla del rombo."""
+    # El rombo se estrecha hacia abajo: la última franja queda en y≈268.
     stripes = (
-        _zebra_row(268, 12, 248, 400)
-        + _zebra_row(284, 13, 236, 412)
-        + _zebra_row(301, 14, 224, 424)
+        _zebra_row(228, 10, 268, 384, 5)
+        + _zebra_row(242, 11, 256, 396, 5)
+        + _zebra_row(257, 11, 246, 406, 5)
     )
-    # El peatón se dibuja encima y queda entero; los pies apoyan en la senda.
-    person = person_walk_filled(318, 252, 1.38, BLACK)
+    person = person_walk_filled(318, 214, 1.22, BLACK)
     return stripes + person
 
 
 def pic_bang() -> str:
     return (
-        f'<rect x="308" y="148" width="24" height="92" rx="8" fill="{BLACK}"/>'
-        f'<circle cx="320" cy="268" r="14" fill="{BLACK}"/>'
+        f'<rect x="308" y="108" width="24" height="108" rx="8" fill="{BLACK}"/>'
+        f'<circle cx="320" cy="246" r="14" fill="{BLACK}"/>'
     )
+
+
+def pic_locomotive_diamond() -> str:
+    """Locomotora centrada dentro del rombo de P.1 / P.1-1."""
+    return f'<g transform="translate(22,42) scale(0.86)">{pic_locomotive()}</g>'
 
 
 def pic_digger() -> str:
@@ -1143,18 +1138,19 @@ def build() -> None:
         circ_white(pic_headlight()),
     )
 
-    # Máximo peligro (Anexo L punto 13.a.2 y 14; catálogo ANSV p.6):
-    # triángulo blanco con orla roja. El resto de las preventivas es rombo amarillo.
+    # Anexo L: las preventivas de peligro son rombo amarillo con orla negra.
+    # P.2 (paneles), P.3 (cruz), P.31 (flecha) y P.34 (fin) conservan su forma propia.
     add(
         "p1-cruce-ferrovial",
         "Cruce ferrovial",
-        tri_max(f'<g transform="translate(8,48) scale(0.88) translate(22,6)">{pic_locomotive()}</g>'),
+        diamond() + pic_locomotive_diamond(),
     )
     add(
         "p1-1-cruce-ferrovial-en-giro",
         "Cruce ferrovial en giro",
-        f'<g transform="translate(320,8) scale(0.86) translate(-320,-8)">'
-        + tri_max(f'<g transform="translate(8,48) scale(0.88) translate(22,6)">{pic_locomotive()}</g>')
+        f'<g transform="translate(320,6) scale(0.84) translate(-320,-10)">'
+        + diamond()
+        + pic_locomotive_diamond()
         + "</g>"
         + f'<rect x="230" y="348" width="180" height="36" fill="{WHITE}" stroke="{BLACK}" stroke-width="3"/>'
         + text(300, 373, "EN GIRO", 16)
@@ -1192,9 +1188,9 @@ def build() -> None:
         f'<rect x="-18" y="-18" width="36" height="36" fill="{WHITE}"/>'
         f"</g>",
     )
-    add("p4-curva-cerrada", "Curva cerrada", tri_max(pic_curve_arrow("closed")))
-    add("p5-cruce-peatones", "Cruce de peatones", tri_max(pic_ped_crosswalk()))
-    add("p6-atencion", "Atención", tri_max(pic_bang()))
+    add("p4-curva-cerrada", "Curva cerrada", diamond() + pic_curve_arrow("closed"))
+    add("p5-cruce-peatones", "Cruce de peatones", diamond() + pic_ped_crosswalk())
+    add("p6-atencion", "Atención", diamond() + pic_bang())
 
     # Yellow diamonds
     add("p7-curva", "Curva", diamond() + pic_curve_arrow("right"))

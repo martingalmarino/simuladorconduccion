@@ -76,8 +76,6 @@ faq:
   - pregunta: "¿Rige alcohol cero en Rosario?"
     respuesta: "Sí. La Ordenanza 10.182/2021 prohíbe conducir cualquier vehículo a motor con más de 0 g/l de alcohol en sangre en Rosario. El examen teórico, en cambio, se toma en la plataforma provincial de la APSV, que usa como base la Ley 13.133."
 ---
-# Licencia de conducir en Rosario: cómo tramitarla paso a paso
-
 Para sacar la licencia de conducir en Rosario sacás turno con tu Perfil Digital y rendís el psicofísico en el Centro Municipal de Distrito que te corresponda. Después hacés el curso online, sin turno, y rendís el teórico y el práctico, por etapas o el mismo día. El teórico tiene 20 preguntas y se aprueba con hasta 2 errores.
 
 

@@ -91,8 +91,6 @@ faq:
   - pregunta: "¿Los jóvenes de 18 a 21 tienen que hacer algún curso?"
     respuesta: "Sí. Entre los 18 y los 21 años se pide el curso nacional Mi Primera Licencia, de la ANSV, además del curso de formación vial."
 ---
-# Licencia de conducir en Santa Fe: guía para tramitarla en tu municipio
-
 En Santa Fe la licencia la otorgan los municipios y comunas autorizados por la Agencia Provincial de Seguridad Vial (APSV), en el centro que corresponde a tu domicilio real. El examen teórico es informatizado, con contenidos unificados de la APSV: en Rosario, Rafaela y Funes son 20 preguntas y se aprueba con hasta 2 errores.
 
 

@@ -71,8 +71,6 @@ faq:
   - pregunta: "¿Cuánto tiempo tenés para terminar el trámite?"
     respuesta: "Tenés 180 días corridos para finalizar el trámite de otorgamiento."
 ---
-# Licencia de conducir en CABA: cómo sacarla paso a paso
-
 Para sacar la licencia de conducir en CABA iniciás el trámite online con tu usuario miBA, hacés el curso de educación vial de 3 horas y después rendís en la sede la evaluación psicofísica, el examen teórico y el práctico. El teórico tiene 40 preguntas con 3 opciones, se aprueba con el 85 % y dura 45 minutos.
 
 

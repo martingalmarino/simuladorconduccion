@@ -73,8 +73,6 @@ faq:
   - pregunta: "¿Hasta cuándo podés renovar la licencia?"
     respuesta: "Podés renovar desde 30 días antes del vencimiento y hasta 90 días corridos después. Ese plazo no te autoriza a conducir con la licencia vencida. Si pasaron más de 90 días, el trámite se hace como original y tenés que rendir todos los exámenes."
 ---
-# Licencia de conducir en la Provincia de Buenos Aires: requisitos y trámite
-
 En la Provincia de Buenos Aires tramitás la licencia en el Centro Emisor de Licencias del municipio de tu domicilio. Pagás el CEPAT y el CENAT, hacés el curso de Educación Vial (mínimo 5 horas, primera vez), el psicofísico, el teórico y el práctico. El teórico tiene al menos 40 preguntas y se aprueba con el 75 %.
 
 

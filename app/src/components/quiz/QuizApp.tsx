@@ -502,10 +502,19 @@ export default function QuizApp(props: QuizAppProps) {
       questionHeadingRef.current.scrollIntoView({ block: 'start', behavior: 'auto' });
       return;
     }
-    if (phase === 'results' && resultsHeadingRef.current) {
-      window.scrollTo({ top: 0, behavior: 'auto' });
-      resultsHeadingRef.current.focus({ preventScroll: false });
-      resultsHeadingRef.current.scrollIntoView({ block: 'start', behavior: 'auto' });
+    if (phase === 'results') {
+      // Ir al tope del documento (no scrollIntoView del h1: deja el banner a media altura).
+      const goTop = () => {
+        window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+        resultsHeadingRef.current?.focus({ preventScroll: true });
+      };
+      goTop();
+      const raf = window.requestAnimationFrame(goTop);
+      const t = window.setTimeout(goTop, 50);
+      return () => {
+        window.cancelAnimationFrame(raf);
+        window.clearTimeout(t);
+      };
     }
   }, [phase, session?.currentIndex, session?.attemptId, session?.timedOut]);
 

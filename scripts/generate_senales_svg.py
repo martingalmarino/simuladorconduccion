@@ -213,13 +213,26 @@ def person_stand(x, y, s=1.0, fill=BLACK) -> str:
 
 
 def person_walk_filled(x, y, s=1.0, fill=BLACK, flip: bool = False) -> str:
-    """Silueta rellena caminando; flip=True la orienta hacia la izquierda."""
+    """Silueta de perfil caminando (hacia +x); flip=True la orienta a la izquierda.
+
+    Cabeza adelantada, pierna de paso adelante y brazo delantero al frente —
+    el sentido se lee claro a gran tamaño, sin huecos en el torso.
+    """
     sx = -abs(s) if flip else abs(s)
     return (
         f'<g transform="translate({x},{y}) scale({sx},{abs(s)})" fill="{fill}">'
-        f'<circle cx="2" cy="-36" r="9"/>'
-        f'<path d="M-6 -26 L-10 4 L-20 26 L-8 28 L2 8 L10 28 L22 24 L10 2 L8 -22 L18 -8 L24 -14 L8 -28 Z"/>'
-        f'<path d="M-4 -22 L-18 -6 L-12 0 L0 -16 Z"/>'
+        # Cabeza adelantada (perfil hacia +x).
+        f'<circle cx="14" cy="-40" r="10"/>'
+        # Contorno cerrado, sin autointersecciones ni muescas.
+        f'<path d="'
+        f'M4 -30 '
+        f'L14 -28 L18 -18 '  # cuello/hombro delantero
+        f'L32 -8 L36 -14 L20 -22 '  # brazo delantero
+        f'L16 -8 L14 2 '  # costado delantero hasta cadera
+        f'L36 28 L28 34 L10 12 '  # pierna de paso (+x)
+        f'L4 34 L-10 32 L-2 8 '  # pierna de apoyo
+        f'L-6 -6 L-22 6 L-26 0 L-8 -18 '  # brazo trasero
+        f'L-2 -28 Z"/>'
         f"</g>"
     )
 
@@ -332,20 +345,25 @@ def pic_truck_stuck_rail() -> str:
 
 
 def pic_no_lane_change() -> str:
-    """R.10: línea de carril continua + flecha vertical en S (dos curvas opuestas)."""
+    """R.10: línea de carril continua + flecha vertical en S (dos curvas opuestas).
+
+    Línea sólida a la izquierda; flecha en S a su derecha, con holgura blanca
+    entre ambos (no se cruzan ni se funden). La S cambia de lado respecto de
+    su propio eje (dos curvas opuestas) y remata arriba. Trazos ~18–22 como
+    el resto de las R.
+    """
+    # Línea: x=278 ± 9 → borde derecho 287.
     lane = (
-        f'<path d="M286 112 V268" stroke="{BLACK}" stroke-width="10" '
+        f'<path d="M278 102 V278" stroke="{BLACK}" stroke-width="18" '
         f'stroke-linecap="butt"/>'
     )
-    # Flecha en S: parte de abajo a la derecha del carril, curva a la izquierda,
-    # vuelve a la derecha y termina hacia arriba (sentido del tránsito).
+    # S: x entre ~330 y ~400; borde izquierdo del trazo ≈ 319 → hueco ≥ 30 px.
     arrow = (
-        f'<path d="M338 262 '
-        f'C308 248 292 228 292 204 '
-        f'C292 178 338 168 338 142 '
-        f'C338 124 320 116 320 116" fill="none" stroke="{BLACK}" '
-        f'stroke-width="16" stroke-linecap="butt" stroke-linejoin="round"/>'
-        f'<polygon points="320,96 300,124 340,124" fill="{BLACK}"/>'
+        f'<path d="M400 270 '
+        f'C400 242 330 228 330 188 '
+        f'C330 148 400 134 400 106" fill="none" stroke="{BLACK}" '
+        f'stroke-width="22" stroke-linecap="butt" stroke-linejoin="round"/>'
+        f'<polygon points="400,84 374,118 426,118" fill="{BLACK}"/>'
     )
     return lane + arrow
 
@@ -999,7 +1017,8 @@ def pic_ped_crosswalk() -> str:
         + _zebra_row(284, 13, 236, 412)
         + _zebra_row(301, 14, 224, 424)
     )
-    person = person_walk_filled(318, 252, 1.38, BLACK, flip=True)
+    # flip=True: cabeza y pierna de paso hacia la izquierda.
+    person = person_walk_filled(322, 250, 1.42, BLACK, flip=True)
     return stripes + person
 
 

@@ -4,10 +4,11 @@ import type {
   SessionAnswerMap,
 } from '../types/content';
 
-const SESSION_PREFIX = 'tdc.session.v2.';
-const SESSION_LEGACY_PREFIX = 'tdc.session.v1.';
+/** Clave versionada: subir aquí + schemaVersion al cambiar el shape persistido. */
+const SESSION_PREFIX = 'tdc.session.v3.';
+const SESSION_LEGACY_PREFIXES = ['tdc.session.v2.', 'tdc.session.v1.'] as const;
 const HISTORY_KEY = 'tdc.history.v1';
-const CURRENT_SESSION_SCHEMA = 2;
+export const CURRENT_SESSION_SCHEMA = 3;
 
 export type StorageResult<T> =
   | { ok: true; value: T }
@@ -29,6 +30,10 @@ export function sessionStorageKey(jurisdictionSlug: string): string {
   return `${SESSION_PREFIX}${jurisdictionSlug}`;
 }
 
+function legacySessionKeys(jurisdictionSlug: string): string[] {
+  return SESSION_LEGACY_PREFIXES.map((prefix) => `${prefix}${jurisdictionSlug}`);
+}
+
 export function loadSession(
   jurisdictionSlug: string,
   expectedContentVersion: string,
@@ -37,36 +42,38 @@ export function loadSession(
   if (!storage) return { ok: false, reason: 'unavailable' };
 
   const key = sessionStorageKey(jurisdictionSlug);
-  const legacyKey = `${SESSION_LEGACY_PREFIX}${jurisdictionSlug}`;
-  const raw = storage.getItem(key) ?? storage.getItem(legacyKey);
+  const legacyKeys = legacySessionKeys(jurisdictionSlug);
+  const raw = storage.getItem(key) ?? legacyKeys.map((k) => storage.getItem(k)).find(Boolean) ?? null;
   if (!raw) return { ok: true, value: null };
 
   try {
     const parsed = JSON.parse(raw) as PracticeSession & { schemaVersion?: number };
     if (parsed.schemaVersion !== CURRENT_SESSION_SCHEMA) {
       storage.removeItem(key);
-      storage.removeItem(legacyKey);
+      for (const legacyKey of legacyKeys) storage.removeItem(legacyKey);
       return { ok: false, reason: 'incompatible' };
     }
     if (parsed.contentVersion !== expectedContentVersion) {
       storage.removeItem(key);
-      storage.removeItem(legacyKey);
+      for (const legacyKey of legacyKeys) storage.removeItem(legacyKey);
       return { ok: false, reason: 'incompatible' };
     }
     if (parsed.jurisdictionSlug !== jurisdictionSlug) {
       storage.removeItem(key);
-      storage.removeItem(legacyKey);
+      for (const legacyKey of legacyKeys) storage.removeItem(legacyKey);
       return { ok: false, reason: 'corrupt' };
     }
-    if (storage.getItem(legacyKey)) {
-      storage.removeItem(legacyKey);
-      storage.setItem(key, JSON.stringify(parsed));
+    for (const legacyKey of legacyKeys) {
+      if (storage.getItem(legacyKey)) {
+        storage.removeItem(legacyKey);
+        storage.setItem(key, JSON.stringify(parsed));
+      }
     }
     return { ok: true, value: parsed };
   } catch {
     try {
       storage.removeItem(key);
-      storage.removeItem(legacyKey);
+      for (const legacyKey of legacyKeys) storage.removeItem(legacyKey);
     } catch {
       /* ignore */
     }
@@ -90,7 +97,9 @@ export function clearSession(jurisdictionSlug: string): void {
   if (!storage) return;
   try {
     storage.removeItem(sessionStorageKey(jurisdictionSlug));
-    storage.removeItem(`${SESSION_LEGACY_PREFIX}${jurisdictionSlug}`);
+    for (const legacyKey of legacySessionKeys(jurisdictionSlug)) {
+      storage.removeItem(legacyKey);
+    }
   } catch {
     /* ignore */
   }

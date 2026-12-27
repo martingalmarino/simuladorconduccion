@@ -759,6 +759,8 @@ footer.site-footer.site-footer--home a:hover {
 
 .home-logo--footer {
   height: 40px;
+  width: auto;
+  aspect-ratio: 172 / 40;
 }
 
 @media (max-width: 1024px) {

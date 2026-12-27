@@ -233,7 +233,7 @@ export function createPracticeSession(input: {
       : null;
 
   return {
-    schemaVersion: 2,
+    schemaVersion: 3,
     contentVersion: input.contentVersion,
     attemptId: createAttemptId(random),
     bankId: input.jurisdiction.bankId,

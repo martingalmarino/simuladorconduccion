@@ -110,10 +110,13 @@ body.site-internal .internal-logo {
   display: block;
   width: auto;
   height: 44px;
+  aspect-ratio: 190 / 44;
 }
 
 body.site-internal .internal-logo--footer {
   height: 40px;
+  width: auto;
+  aspect-ratio: 172 / 40;
 }
 
 body.site-internal .nav a:not(.btn) {

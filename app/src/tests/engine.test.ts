@@ -306,7 +306,7 @@ describe('corrupt storage fallback', () => {
     // @ts-expect-error test stub
     globalThis.window = { localStorage: storage };
 
-    store.set('tdc.session.v2.caba', '{not-json');
+    store.set('tdc.session.v3.caba', '{not-json');
     const result = loadSession('caba', 'v1');
     expect(result.ok).toBe(false);
     if (!result.ok) expect(result.reason).toBe('corrupt');

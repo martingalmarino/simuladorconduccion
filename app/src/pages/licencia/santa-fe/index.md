@@ -66,6 +66,12 @@ fuentes:
   - nombre: "Reconquista: Licencia de conducir"
     url: "https://reconquista.gob.ar/licencia-de-conducir-servicio/"
     fecha_consulta: "2026-12-27"
+  - nombre: "Reconquista: Nueva ubicación del Departamento de Licencias de Conducir (18/06/2024)"
+    url: "https://reconquista.gob.ar/nueva-ubicacion-del-departamento-de-licencias-de-conducir/"
+    fecha_consulta: "2026-12-27"
+  - nombre: "Reconquista: Secretaría de Control Público, Licencia de conducir"
+    url: "https://reconquista.gob.ar/secretaria-de-control-publico/licencia-de-conducir/"
+    fecha_consulta: "2026-12-27"
   - nombre: "Alcorta: Instructivo de licencia de conducir"
     url: "https://www.alcorta.gob.ar/archivos/Instructivo%20Licencia%20De%20Conducir.pdf"
     fecha_consulta: "2026-12-27"
@@ -92,7 +98,6 @@ faq:
     respuesta: "Sí. Entre los 18 y los 21 años se pide el curso nacional Mi Primera Licencia, de la ANSV, además del curso de formación vial."
 ---
 En Santa Fe la licencia la otorgan los municipios y comunas autorizados por la Agencia Provincial de Seguridad Vial (APSV), en el centro que corresponde a tu domicilio real. El examen teórico es informatizado, con contenidos unificados de la APSV: en Rosario, Rafaela y Funes son 20 preguntas y se aprueba con hasta 2 errores.
-
 
 ## ¿Quién otorga la licencia en Santa Fe?
 
@@ -215,7 +220,7 @@ En **Santa Fe capital**, la primera licencia se tramita únicamente en el Centro
 
 - **Venado Tuerto:** el Centro de Emisión de Licencias funciona en Ruta 8 e Hipólito Yrigoyen, de lunes a viernes de 07:00 a 18:00 ([Venado Tuerto](https://venadotuerto.gob.ar/tramites-y-servicios/licencia-de-conducir/)).
 - **Funes:** el Centro de Habilitación de Conductores está en Moreno 1420. La capacitación en seguridad vial, que se hace antes del turno del trámite, es presencial en el Centro de Jubilados, Santa Fe 1969 ([instructivo municipal de Funes 11-2026](https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_11_2026.pdf)).
-- **Reconquista:** las fuentes oficiales publican direcciones distintas para el centro de licencias, así que confirmá la dirección con el municipio antes de ir ([Reconquista](https://reconquista.gob.ar/licencia-de-conducir-servicio/)).
+- **Reconquista:** el Departamento de Licencias de Conducir funciona en San Martín 1060, de lunes a viernes de 7:30 a 12:30, según la [noticia municipal del 18/06/2024](https://reconquista.gob.ar/nueva-ubicacion-del-departamento-de-licencias-de-conducir/) y la [página de la Secretaría de Control Público](https://reconquista.gob.ar/secretaria-de-control-publico/licencia-de-conducir/).
 
 El [mapa oficial de centros de emisión](https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM) lista los centros de la provincia con su domicilio y teléfono. Antes de ir, confirmá la dirección en el sitio de tu municipio: en algunas localidades, las fuentes oficiales publican direcciones distintas.
 
@@ -275,14 +280,16 @@ Sí. Entre los 18 y los 21 años se pide el curso nacional Mi Primera Licencia, 
 
 ## Fuentes oficiales consultadas
 
-- [Gestiones Ciudadanas Santa Fe: Licencia de Conducir](https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74). Consultado el 27/12/2026.
+- [Gestiones Ciudadanas Santa Fe: Licencia de Conducir, obtención en Centro de Habilitación de Conductores](https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74). Consultado el 27/12/2026.
 - [Ley Provincial 13.133, texto actualizado](https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion). Consultado el 27/12/2026.
 - [Ley Provincial 14.484/2026](https://www.santafe.gob.ar/normativa/item.php?id=362030&cod=78e93cac049838b5e73ad845630c5762). Consultado el 27/12/2026.
 - [Decreto Provincial 2570/2015](https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520). Consultado el 27/12/2026.
 - [Decreto Provincial 2641/2025](https://www.santafe.gob.ar/normativa/item.php?id=315728&cod=424189d2f0fc74914c35c164da3afa28). Consultado el 27/12/2026.
 - [Ley Provincial 13.169/2010: Código de Faltas del Tránsito](https://www.santafe.gob.ar/normativa/item.php?id=109638&cod=e9314a2a6562668a660e4d965d7d9e57). Consultado el 27/12/2026.
 - [APSV: material de estudio Formación de Conductores](https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf). Consultado el 27/12/2026.
+- [Simulador oficial de examen teórico APSV](https://www.santafe.gob.ar/examenlicencia/examenETLC/listarCuestionarios.php). Consultado el 27/12/2026.
 - [Mapa oficial de centros de emisión de licencias](https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM). Consultado el 27/12/2026.
+- [APSV: nuevo examen práctico de motos](https://www.santafe.gob.ar/noticias/noticia/imprimir/286014/). Consultado el 27/12/2026.
 - [Rosario: Licencia de conducir (clases y vigencias)](https://www.rosario.gob.ar/inicio/licencia-de-conducir). Consultado el 27/12/2026.
 - [Rosario: Licencia de conducir particular](https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular). Consultado el 27/12/2026.
 - [Santa Fe capital: Licencia de conducir](https://santafeciudad.gov.ar/licencia-de-conducir/). Consultado el 27/12/2026.
@@ -290,3 +297,8 @@ Sí. Entre los 18 y los 21 años se pide el curso nacional Mi Primera Licencia, 
 - [Funes: Instructivo de licencias 11-2026](https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_11_2026.pdf). Consultado el 27/12/2026.
 - [Venado Tuerto: Licencia de conducir](https://venadotuerto.gob.ar/tramites-y-servicios/licencia-de-conducir/). Consultado el 27/12/2026.
 - [Reconquista: Licencia de conducir](https://reconquista.gob.ar/licencia-de-conducir-servicio/). Consultado el 27/12/2026.
+- [Reconquista: Nueva ubicación del Departamento de Licencias de Conducir (18/06/2024)](https://reconquista.gob.ar/nueva-ubicacion-del-departamento-de-licencias-de-conducir/). Consultado el 27/12/2026.
+- [Reconquista: Secretaría de Control Público, Licencia de conducir](https://reconquista.gob.ar/secretaria-de-control-publico/licencia-de-conducir/). Consultado el 27/12/2026.
+- [Alcorta: Instructivo de licencia de conducir](https://www.alcorta.gob.ar/archivos/Instructivo%20Licencia%20De%20Conducir.pdf). Consultado el 27/12/2026.
+- [Venado Tuerto: Licencia original](https://venadotuerto.gob.ar/tramites-y-servicios/licencia-de-conducir/original/). Consultado el 27/12/2026.
+- [Reconquista: manual Formación de Conductores 2022](https://reconquista.gob.ar/wp-content/uploads/2022/11/manual2022.pdf). Consultado el 27/12/2026.

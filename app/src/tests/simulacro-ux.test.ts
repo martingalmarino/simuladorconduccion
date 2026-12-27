@@ -18,9 +18,12 @@ import {
   sessionStorageKey,
 } from '../lib/session';
 import {
+  FINISHED_RESULT_TTL_MS,
   collectAvailableQuestionIds,
   decideSessionResume,
   isDeadlineExpired,
+  isFinishedResultExpired,
+  resolveFinishedAtMs,
   sessionHasValidQuestionIds,
 } from '../lib/sessionResume';
 import { resolveSimulacroConfig } from '../lib/examProfiles';
@@ -383,7 +386,9 @@ describe('resultado persistente tras finish / timeout', () => {
     const q0 = session.questionIds[0];
     session.answers[q0] = session.questions[0].correctOptionId;
 
-    const finished = markSessionFinished(session, true, '2026-01-01T12:00:00.000Z');
+    const finishedAt = '2026-01-01T12:00:00.000Z';
+    const withinTtlMs = Date.parse(finishedAt) + 60_000;
+    const finished = markSessionFinished(session, true, finishedAt);
     const summary = summaryFromSession(finished);
     persistFinishedAttempt(finished, {
       correct: summary.correct,
@@ -394,7 +399,7 @@ describe('resultado persistente tras finish / timeout', () => {
     expect(finished.timedOut).toBe(true);
     expect(TIMEOUT_RESULT_MESSAGE).toMatch(/Se acabó el tiempo/i);
 
-    const firstReload = reloadDecision(questions);
+    const firstReload = reloadDecision(questions, withinTtlMs);
     expect(firstReload.action).toBe('show-results');
     if (firstReload.action !== 'show-results') return;
     expect(firstReload.session.attemptId).toBe(finished.attemptId);
@@ -407,7 +412,7 @@ describe('resultado persistente tras finish / timeout', () => {
     });
 
     // Segunda recarga: mismo resultado, sin re-finalizar.
-    const secondReload = reloadDecision(questions);
+    const secondReload = reloadDecision(questions, withinTtlMs);
     expect(secondReload.action).toBe('show-results');
     if (secondReload.action !== 'show-results') return;
     expect(secondReload.session.attemptId).toBe(finished.attemptId);
@@ -433,7 +438,8 @@ describe('resultado persistente tras finish / timeout', () => {
       const q = session.questions.find((item) => item.id === id)!;
       session.answers[id] = q.correctOptionId;
     }
-    const finished = markSessionFinished(session, false, '2026-01-01T12:30:00.000Z');
+    const finishedAt = '2026-01-01T12:30:00.000Z';
+    const finished = markSessionFinished(session, false, finishedAt);
     const summary = summaryFromSession(finished);
     persistFinishedAttempt(finished, {
       correct: summary.correct,
@@ -441,7 +447,7 @@ describe('resultado persistente tras finish / timeout', () => {
       percentage: summary.percentage,
     });
 
-    const decision = reloadDecision(questions);
+    const decision = reloadDecision(questions, Date.parse(finishedAt) + 60_000);
     expect(decision.action).toBe('show-results');
     if (decision.action !== 'show-results') return;
     expect(decision.session.timedOut).toBe(false);
@@ -503,6 +509,157 @@ describe('resultado persistente tras finish / timeout', () => {
     if (hist.ok) {
       expect(hist.value).toHaveLength(1);
       expect(hist.value[0].attemptId).toBe(finished.attemptId);
+    }
+  });
+});
+
+describe('TTL 24 h del resultado finished', () => {
+  it('FINISHED_RESULT_TTL_MS es 24 horas en ms', () => {
+    expect(FINISHED_RESULT_TTL_MS).toBe(24 * 60 * 60 * 1000);
+  });
+
+  it('a las 23 h el resultado sigue visible', () => {
+    stubStorage();
+    const { session, questions } = makeSimulacroSession();
+    const finishedAt = '2026-06-01T10:00:00.000Z';
+    const finished = markSessionFinished(session, false, finishedAt);
+    const summary = summaryFromSession(finished);
+    persistFinishedAttempt(finished, {
+      correct: summary.correct,
+      unanswered: summary.unanswered,
+      percentage: summary.percentage,
+    });
+
+    const at23h = Date.parse(finishedAt) + 23 * 60 * 60 * 1000;
+    expect(isFinishedResultExpired(Date.parse(finishedAt), at23h)).toBe(false);
+
+    const decision = reloadDecision(questions, at23h);
+    expect(decision.action).toBe('show-results');
+    if (decision.action === 'show-results') {
+      expect(decision.session.attemptId).toBe(finished.attemptId);
+      expect(loadSession('caba', 'v1').ok).toBe(true);
+      const loaded = loadSession('caba', 'v1');
+      expect(loaded.ok && loaded.value?.attemptId).toBe(finished.attemptId);
+    }
+
+    // El historial no se toca.
+    const hist = loadHistory();
+    expect(hist.ok && hist.value.some((e) => e.attemptId === finished.attemptId)).toBe(true);
+  });
+
+  it('a las 25 h muestra el intro y limpia la sesión (historial intacto)', () => {
+    stubStorage();
+    const { session, questions } = makeSimulacroSession();
+    const finishedAt = '2026-06-01T10:00:00.000Z';
+    const finished = markSessionFinished(session, true, finishedAt);
+    const summary = summaryFromSession(finished);
+    persistFinishedAttempt(finished, {
+      correct: summary.correct,
+      unanswered: summary.unanswered,
+      percentage: summary.percentage,
+    });
+
+    const at25h = Date.parse(finishedAt) + 25 * 60 * 60 * 1000;
+    expect(isFinishedResultExpired(Date.parse(finishedAt), at25h)).toBe(true);
+
+    const decision = reloadDecision(questions, at25h);
+    expect(decision.action).toBe('fresh');
+    if (decision.action === 'fresh') expect(decision.reason).toBe('finished-expired');
+    expect(loadSession('caba', 'v1')).toEqual({ ok: true, value: null });
+
+    const hist = loadHistory();
+    expect(hist.ok).toBe(true);
+    if (hist.ok) {
+      expect(hist.value.filter((e) => e.attemptId === finished.attemptId)).toHaveLength(1);
+    }
+  });
+
+  it('datos viejos sin finishedAt usan deadlineAt y no rompen', () => {
+    stubStorage();
+    const { session, questions } = makeSimulacroSession({
+      startedAt: '2026-06-01T09:00:00.000Z',
+      timeLimitSeconds: 2700,
+    });
+    // Simula payload viejo: finished sin finishedAt.
+    const legacy: PracticeSession = {
+      ...session,
+      status: 'finished',
+      finishedAt: null,
+      timedOut: true,
+    };
+    expect(legacy.deadlineAt).toBeTruthy();
+    saveSession(legacy);
+
+    const deadlineMs = Date.parse(legacy.deadlineAt!);
+    expect(resolveFinishedAtMs(legacy)).toBe(deadlineMs);
+
+    const withinTtl = deadlineMs + 60_000;
+    const decision = reloadDecision(questions, withinTtl);
+    expect(decision.action).toBe('show-results');
+    if (decision.action === 'show-results') {
+      expect(decision.session.finishedAt).toBe(new Date(deadlineMs).toISOString());
+    }
+    // Persistió finishedAt en la sesión, sin tocar historial.
+    const reloaded = loadSession('caba', 'v1');
+    expect(reloaded.ok && reloaded.value?.finishedAt).toBe(
+      new Date(deadlineMs).toISOString(),
+    );
+    const hist = loadHistory();
+    expect(hist.ok && hist.value).toEqual([]);
+  });
+
+  it('sin finishedAt ni deadlineAt ni historial → se trata como vencido', () => {
+    stubStorage();
+    const { session, questions } = makeSimulacroSession();
+    const orphan: PracticeSession = {
+      ...session,
+      status: 'finished',
+      finishedAt: null,
+      deadlineAt: null,
+      timedOut: false,
+    };
+    saveSession(orphan);
+    expect(resolveFinishedAtMs(orphan)).toBeNull();
+
+    const decision = reloadDecision(questions, Date.now());
+    expect(decision.action).toBe('fresh');
+    if (decision.action === 'fresh') expect(decision.reason).toBe('finished-expired');
+    expect(loadSession('caba', 'v1')).toEqual({ ok: true, value: null });
+  });
+
+  it('sin finishedAt, usa el historial como referencia y no duplica entradas', () => {
+    stubStorage();
+    const { session, questions } = makeSimulacroSession({
+      startedAt: '2026-06-01T09:00:00.000Z',
+    });
+    const histFinishedAt = '2026-06-01T10:05:00.000Z';
+    const legacy: PracticeSession = {
+      ...session,
+      status: 'finished',
+      finishedAt: null,
+      deadlineAt: null,
+      timedOut: false,
+    };
+    saveSession(legacy);
+    // Historial ya tiene el intento (como en un finish previo).
+    persistFinishedAttempt(
+      { ...legacy, finishedAt: histFinishedAt },
+      { correct: 10, unanswered: 0, percentage: 25 },
+    );
+    // Regrabar sesión sin finishedAt (solo historial como referencia).
+    saveSession(legacy);
+
+    const withinTtl = Date.parse(histFinishedAt) + 60_000;
+    const decision = reloadDecision(questions, withinTtl);
+    expect(decision.action).toBe('show-results');
+    if (decision.action === 'show-results') {
+      expect(decision.session.finishedAt).toBe(histFinishedAt);
+    }
+
+    const hist = loadHistory();
+    expect(hist.ok).toBe(true);
+    if (hist.ok) {
+      expect(hist.value.filter((e) => e.attemptId === legacy.attemptId)).toHaveLength(1);
     }
   });
 });

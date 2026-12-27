@@ -1,5 +1,14 @@
 import type { PracticeModeId, PracticeSession } from '../types/content';
-import { clearSession, loadSession, type StorageResult } from './session';
+import {
+  clearSession,
+  loadHistory,
+  loadSession,
+  saveSession,
+  type StorageResult,
+} from './session';
+
+/** Cuánto tiempo se reabre el resultado terminado tras recargar (24 h). */
+export const FINISHED_RESULT_TTL_MS = 24 * 60 * 60 * 1000;
 
 export type ResumeDecision =
   | { action: 'fresh'; reason: string }
@@ -42,6 +51,37 @@ export function isDeadlineExpired(
   return deadlineMs <= nowMs;
 }
 
+function parseTimestampMs(value: string | null | undefined): number | null {
+  if (!value) return null;
+  const ms = Date.parse(value);
+  return Number.isNaN(ms) ? null : ms;
+}
+
+/**
+ * Referencia de cierre del resultado: finishedAt, o deadlineAt / historial si faltaba.
+ * Sin ninguna referencia válida → null (se trata como vencido).
+ */
+export function resolveFinishedAtMs(
+  session: PracticeSession,
+  historyFinishedAt?: string | null,
+): number | null {
+  return (
+    parseTimestampMs(session.finishedAt) ??
+    parseTimestampMs(session.deadlineAt) ??
+    parseTimestampMs(historyFinishedAt) ??
+    null
+  );
+}
+
+export function isFinishedResultExpired(
+  finishedAtMs: number | null,
+  nowMs: number = Date.now(),
+  ttlMs: number = FINISHED_RESULT_TTL_MS,
+): boolean {
+  if (finishedAtMs == null) return true;
+  return nowMs - finishedAtMs > ttlMs;
+}
+
 /**
  * Decide si reanudar un intento activo, cortarlo por tiempo vencido o empezar de cero.
  * Ignora datos inválidos/stale con seguridad (limpia la clave versionada).
@@ -56,9 +96,13 @@ export function decideSessionResume(input: {
   nowMs?: number;
   load?: typeof loadSession;
   clear?: typeof clearSession;
+  save?: typeof saveSession;
+  history?: typeof loadHistory;
 }): ResumeDecision {
   const load = input.load ?? loadSession;
   const clear = input.clear ?? clearSession;
+  const save = input.save ?? saveSession;
+  const historyLoader = input.history ?? loadHistory;
   const nowMs = input.nowMs ?? Date.now();
 
   const loaded: StorageResult<PracticeSession | null> = load(
@@ -76,7 +120,7 @@ export function decideSessionResume(input: {
   const session = loaded.value;
 
   if (session.status === 'finished') {
-    // Resultado persistido hasta “Nuevo intento”: no arrancar timer ni fresh.
+    // Resultado persistido hasta “Nuevo intento” o hasta vencer el TTL de 24 h.
     if (
       input.expectedMode != null &&
       session.mode !== input.expectedMode
@@ -84,6 +128,33 @@ export function decideSessionResume(input: {
       clear(input.jurisdictionSlug);
       return { action: 'fresh', reason: 'mode-mismatch' };
     }
+
+    let historyFinishedAt: string | null = null;
+    if (!parseTimestampMs(session.finishedAt)) {
+      const hist = historyLoader();
+      if (hist.ok) {
+        historyFinishedAt =
+          hist.value.find((entry) => entry.attemptId === session.attemptId)?.finishedAt ??
+          null;
+      }
+    }
+
+    const finishedAtMs = resolveFinishedAtMs(session, historyFinishedAt);
+    if (isFinishedResultExpired(finishedAtMs, nowMs)) {
+      clear(input.jurisdictionSlug);
+      return { action: 'fresh', reason: 'finished-expired' };
+    }
+
+    // Datos viejos sin finishedAt: persistir la referencia resuelta (sin tocar historial).
+    if (!parseTimestampMs(session.finishedAt) && finishedAtMs != null) {
+      const withFinishedAt: PracticeSession = {
+        ...session,
+        finishedAt: new Date(finishedAtMs).toISOString(),
+      };
+      save(withFinishedAt);
+      return { action: 'show-results', session: withFinishedAt };
+    }
+
     return { action: 'show-results', session };
   }
 

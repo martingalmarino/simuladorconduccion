@@ -41,7 +41,6 @@ export const LICENSE_HUB = {
     { nombre: "ANSV: Municipios que otorgan la Licencia Nacional de Conducir", url: "https://www.argentina.gob.ar/seguridadvial/municipios-licencia-nacional", fecha_consulta: "2026-12-27" },
     { nombre: "GCBA: Otorgamiento de licencia de conducir", url: "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir", fecha_consulta: "2026-12-27" },
     { nombre: "Ley 7021 (CABA): Ley Arancelaria 2027, Anexo I, art. 21", url: "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/891840", fecha_consulta: "2026-12-27" },
-    { nombre: "Ley 15.558: Ley Impositiva 2026, arts. 53 y 61", url: "https://normas.gba.gob.ar/documentos/Bd5moXfD.html", fecha_consulta: "2026-12-27" },
     { nombre: "Seguridad Vial PBA: Licencias de conducir", url: "https://gba.gob.ar/seguridadvial/licencias_de_conducir", fecha_consulta: "2026-12-27" },
     { nombre: "Santa Fe: Gestiones Ciudadanas, licencia de conducir", url: "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74", fecha_consulta: "2026-12-27" },
     { nombre: "Municipalidad de Rosario: Licencia de conducir particular", url: "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular", fecha_consulta: "2026-12-27" },

@@ -73,7 +73,7 @@ El estándar nacional no se aplica igual en todos lados. Esta tabla compara las 
 | Jurisdicción | Examen teórico | Base del arancel local | Guía |
 |---|---|---|---|
 | CABA | 40 preguntas con 3 opciones; se aprueba con el 85 % (34 de 40); 45 minutos | Ley 7021, art. 21, vigente desde el 01/01/2027: 36 UF para otorgamiento, renovación, ampliación y canje | [Licencia en CABA](/licencia/caba/) |
-| Provincia de Buenos Aires | Al menos 40 preguntas; se aprueba con el 75 % y las 5 preguntas eliminatorias correctas; máximo 2 horas | Tasa provincial y CEPAT según la [Ley 15.558](https://normas.gba.gob.ar/documentos/Bd5moXfD.html), art. 61, más la tasa municipal que fija cada municipio | [Licencia en la Provincia de Buenos Aires](/licencia/buenos-aires/) |
+| Provincia de Buenos Aires | Al menos 40 preguntas; se aprueba con el 75 % y las 5 preguntas eliminatorias correctas; máximo 2 horas | Tasa provincial más CEPAT, más la tasa municipal que fija cada municipio | [Licencia en la Provincia de Buenos Aires](/licencia/buenos-aires/) |
 | Santa Fe | 20 preguntas y hasta 2 errores en Rosario, Rafaela y Funes; la cantidad puede depender de la clase | Tasa municipal: la fija cada centro de habilitación | [Licencia en Santa Fe](/licencia/santa-fe/) |
 | Rosario | 20 preguntas; se aprueba con hasta 2 errores | Ordenanza 10.722/2024, en módulos tributarios | [Licencia en Rosario](/licencia/santa-fe/rosario/) |
 

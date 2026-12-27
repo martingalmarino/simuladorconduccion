@@ -58,11 +58,20 @@ fuentes:
   - nombre: "Disposición ANSV 202/2026 (CENAT)"
     url: "https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto"
     fecha_consulta: "2026-12-27"
+  - nombre: "Decreto Provincial 2641/2025"
+    url: "https://www.santafe.gob.ar/normativa/item.php?id=315728&cod=424189d2f0fc74914c35c164da3afa28"
+    fecha_consulta: "2026-12-27"
+  - nombre: "Ordenanza Municipal de Rosario 10.722/2024"
+    url: "https://www.rosario.gob.ar/normativa/ver/visualExterna.do?accion=verNormativa&idNormativa=239324"
+    fecha_consulta: "2026-12-27"
+  - nombre: "Resolución 300/2026 (valor del módulo tributario)"
+    url: "https://www.rosario.gob.ar/normativa/verArchivo?tipo=pdf&id=268309&modo=attachment"
+    fecha_consulta: "2026-12-27"
 faq:
   - pregunta: "¿Cómo saco turno para la licencia en Rosario?"
     respuesta: "Los turnos se gestionan con el Perfil Digital de la Municipalidad de Rosario. Desde ahí iniciás el trámite y agendás el turno para el examen psicofísico. Te llega un mail como constancia, que indica qué llevar y dónde presentarte."
   - pregunta: "¿El curso de educación vial de Rosario necesita turno?"
-    respuesta: "Para las licencias particulares, no. La página oficial dice que el Curso de Educación y Seguridad Vial es asincrónico y sin turno, y que podés hacerlo antes o después del psicofísico. Si sos profesional y vas a ampliar tu licencia, confirmá la modalidad en la página oficial, porque las páginas municipales no coinciden."
+    respuesta: "Para las licencias particulares, no. La página oficial dice que el Curso de Educación y Seguridad Vial es asincrónico y sin turno, y que podés hacerlo antes o después del psicofísico. Si sos profesional y vas a ampliar tu licencia, confirmá la modalidad con la DGT, porque las páginas municipales no coinciden."
   - pregunta: "¿Cuántas preguntas tiene el examen teórico en Rosario?"
     respuesta: "Son 20 preguntas aleatorias y se aprueba con hasta 2 errores, es decir, con al menos 18 de 20 correctas. La Municipalidad no publica cuánto tiempo dura el examen."
   - pregunta: "¿Cuánto cuesta la licencia en Rosario?"
@@ -77,7 +86,6 @@ faq:
     respuesta: "Sí. La Ordenanza 10.182/2021 prohíbe conducir cualquier vehículo a motor con más de 0 g/l de alcohol en sangre en Rosario. El examen teórico, en cambio, se toma en la plataforma provincial de la APSV, que usa como base la Ley 13.133."
 ---
 Para sacar la licencia de conducir en Rosario sacás turno con tu Perfil Digital y rendís el psicofísico en el Centro Municipal de Distrito que te corresponda. Después hacés el curso online, sin turno, y rendís el teórico y el práctico, por etapas o el mismo día. El teórico tiene 20 preguntas y se aprueba con hasta 2 errores.
-
 
 La licencia en Rosario la otorga la Municipalidad, a través de la Dirección General de Tránsito (DGT) y los Centros Municipales de Distrito, como centro habilitado por la Agencia Provincial de Seguridad Vial (APSV). Si buscás la información de toda la provincia, mirá la guía de [licencia de conducir en Santa Fe](/licencia/santa-fe/).
 
@@ -112,6 +120,19 @@ Las boletas tienen que estar abonadas al momento del turno del psicofísico. Alg
 
 Es el primer paso presencial. Presentate 15 minutos antes de la hora. Los pasos a paso indican el "Centro Municipal de Distrito correspondiente" sin decir cuál le toca a cada persona: fijate en el mail del turno.
 
+Estos son los seis Centros Municipales de Distrito de la ciudad. La Municipalidad no publica cuáles toman el psicofísico: el que te corresponde se define cuando sacás el turno, y el mail de constancia te indica el lugar. Los horarios son los de atención administrativa de cada distrito.
+
+| Centro Municipal de Distrito | Dirección | Atención administrativa |
+|---|---|---|
+| Centro (Antonio Berni) | Guillermo Wheelwright 1486 | 8 a 13.30 h |
+| Norte | Portal Rosario, Nansen 323, primer nivel, local 1109 | 8 a 16 h |
+| Noroeste (Olga y Leticia Cossettini) | Av. Provincias Unidas 150 bis | 8 a 13.30 h; trámites de licencias de conducir hasta las 16 h, con turnos programados |
+| Oeste | Pte. Juan Domingo Perón 4602 | 8 a 13.30 h |
+| Sur | Av. Uriburu 637 | 8 a 13.30 h |
+| Sudoeste | Av. Francia 4435 | 8 a 13:30 h |
+
+Si sos profesional y vas a ampliar tu licencia, el psicofísico se hace en la Dirección General de Tránsito, Moreno 2510.
+
 **Qué llevar al psicofísico:**
 - DNI o DNI Digital con domicilio actual.
 - Solo si corresponde: licencias anteriores, informe o certificado médico, y el Certificado Único de Veterano de Guerra de Malvinas.
@@ -123,7 +144,7 @@ Para las licencias particulares, el curso es online y no necesita turno. La pág
 
 El curso tiene 11 videos breves y actividades interactivas en la plataforma Moodle, con validación de identidad, y se hace desde el [Perfil Digital](https://capacitaciones.rosario.gob.ar/course/view.php?id=2). También podés hacerlo en una escuela de conductores habilitada; después tenés que informar la asistencia online.
 
-**Si sos profesional y vas a ampliar tu licencia:** las páginas municipales no coinciden sobre si el curso lleva turno. La página de licencia profesional dice que es asincrónico y no necesitás turno, pero el paso a paso de profesionales con ampliación describe un curso por Google Meet con turno. Confirmalo en la [página oficial](https://www.rosario.gob.ar/inicio/licencia-de-conducir-profesional) antes de organizarte.
+**Si sos profesional y vas a ampliar tu licencia:** las páginas municipales no coinciden sobre si el curso lleva turno. La página de licencia profesional dice que es asincrónico y no necesitás turno, pero el paso a paso de profesionales con ampliación describe un curso por Google Meet con turno. Confirmalo con la DGT antes de organizarte.
 
 ### 5. Rendí el teórico y el práctico
 
@@ -195,6 +216,10 @@ El sellado municipal **no incluye el CENAT**, que se paga aparte. Para las licen
 
 La fila "Menor de 21 años" figura así en la tabla oficial y corresponde a la licencia de 3 años que sigue a la primera licencia de 18 a 20 años.
 
+La tabla de costos municipal rotula las franjas como "21 a 64 años" y "65 a 70 años", distinto de los tramos de vigencia de la norma, que son de 21 a 65 y de 66 a 70 años. Mantenemos los rótulos tal como están publicados.
+
+**Base normativa de los aranceles:** la tasa la fija la [Ordenanza 10.722/2024](https://www.rosario.gob.ar/normativa/ver/visualExterna.do?accion=verNormativa&idNormativa=239324), publicada en el Boletín Oficial Municipal el 30/12/2024, en módulos tributarios (MT): 62 MT por la licencia particular válida hasta 5 años, 40 MT "a partir de 65 años" y 15 MT para mayores de 70 años. El MT vale $526 desde el 01/10/2026 ([Resolución 300/2026](https://www.rosario.gob.ar/normativa/verArchivo?tipo=pdf&id=268309&modo=attachment)). Los montos en pesos publicados incluyen el psicofísico.
+
 **Licencias profesionales:** el sellado municipal es de $34.242,60, monto publicado por la [Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-profesional) al 27/12/2026, más el CENAT. En la profesional jurisdiccional se suma el Colegio de Médicos según la vigencia: $20.500 (1 año), $26.500 (2 años), $32.500 (3 años) o $44.500 (5 años). En la interjurisdiccional se suman los costos de los prestadores privados.
 
 ## Clases, edades y vigencias en Rosario
@@ -219,13 +244,15 @@ La página de Rosario no indica edad mínima para la clase A.4. Para la clase F,
 | Edad | Vigencia |
 |---|---|
 | Particulares de 18 a 20 años | 1 año la primera vez; después, 3 años |
-| Particulares de 21 a 64 años | 5 años | <!-- pendiente IN: corte 64/65 -->
+| Particulares de 21 a 65 años | 5 años |
 | Particulares de 66 a 70 años | 3 años |
 | Particulares desde 71 años | 1 año |
 | Profesionales de 21 a 45 años | 5 años |
 | Profesionales de 46 a 65 años | 3 años |
 | Profesionales de 66 a 70 años | 2 años |
 | Profesionales mayores de 70 años | 1 año, solo renovación; hay que rendir psicofísico, teórico y práctico |
+
+Si ya cumpliste 65 años, seguís en el tramo largo: 5 años si la licencia es particular y 3 años si es profesional. La vigencia más corta empieza a los 66. Así lo fijan el [Decreto 2570/2015](https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520), art. 23 a), incisos 2 y 7, para las particulares, y el [Decreto 2641/2025](https://www.santafe.gob.ar/normativa/item.php?id=315728&cod=424189d2f0fc74914c35c164da3afa28) para las profesionales ("entre los 46 y 65 años: 3 años; entre los 66 y 70: 2 años").
 
 El día y el mes de vencimiento corresponden a la fecha en que te entregan la licencia, no a tu cumpleaños.
 
@@ -262,7 +289,7 @@ Los turnos se gestionan con el Perfil Digital de la Municipalidad de Rosario. De
 
 ### ¿El curso de educación vial de Rosario necesita turno?
 
-Para las licencias particulares, no. La página oficial dice que el Curso de Educación y Seguridad Vial es asincrónico y sin turno, y que podés hacerlo antes o después del psicofísico. Si sos profesional y vas a ampliar tu licencia, confirmá la modalidad en la página oficial, porque las páginas municipales no coinciden.
+Para las licencias particulares, no. La página oficial dice que el Curso de Educación y Seguridad Vial es asincrónico y sin turno, y que podés hacerlo antes o después del psicofísico. Si sos profesional y vas a ampliar tu licencia, confirmá la modalidad con la DGT, porque las páginas municipales no coinciden.
 
 ### ¿Cuántas preguntas tiene el examen teórico en Rosario?
 
@@ -300,9 +327,16 @@ Sí. La Ordenanza 10.182/2021 prohíbe conducir cualquier vehículo a motor con 
 - [Municipalidad de Rosario: Licencia de conducir (clases y vigencias)](https://www.rosario.gob.ar/inicio/licencia-de-conducir). Consultado el 27/12/2026.
 - [Municipalidad de Rosario: Licencia de conducir profesional](https://www.rosario.gob.ar/inicio/licencia-de-conducir-profesional). Consultado el 27/12/2026.
 - [Municipalidad de Rosario: Paso a paso para licencia de conducir nueva](https://www.rosario.gob.ar/inicio/paso-paso-para-licencia-de-conducir-nueva). Consultado el 27/12/2026.
+- [Municipalidad de Rosario: Paso a paso para profesionales con ampliación](https://www.rosario.gob.ar/inicio/paso-paso-para-renovar-la-licencia-de-conducir-de-profesionales-con-ampliacion). Consultado el 27/12/2026.
+- [Municipalidad de Rosario: Turnos licencia (Perfil Digital)](https://www.rosario.gob.ar/inicio/perfildigital/licenciaconducir). Consultado el 27/12/2026.
+- [Municipalidad de Rosario: Curso de Educación y Seguridad Vial online](https://capacitaciones.rosario.gob.ar/course/view.php?id=2). Consultado el 27/12/2026.
 - [Municipalidad de Rosario: Manual de estudio para examen teórico (marzo 2026)](https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf). Consultado el 27/12/2026.
 - [Municipalidad de Rosario: Distrito Noroeste](https://www.rosario.gob.ar/inicio/distrito-noroeste). Consultado el 27/12/2026.
 - [Municipalidad de Rosario: Distrito Sudoeste](https://www.rosario.gob.ar/inicio/distrito-sudoeste). Consultado el 27/12/2026.
+- [Rosario Noticias: exámenes en los distritos (08/07/2026)](https://rosarionoticias.gob.ar/page/noticias/id/692878/title/Comenzaron-los-ex%C3%A1menes-para-la-licencia-de-conducir-en-los-distritos-y-ahora-el-tr%C3%A1mite-se-resuelve-en-una-hora). Consultado el 27/12/2026.
 - [Ordenanza Municipal de Rosario 10.182/2021 (alcohol cero)](https://www.rosario.gob.ar/normativa/ver/visualExterna.do?accion=verNormativa&idNormativa=171987). Consultado el 27/12/2026.
 - [Decreto Provincial 2570/2015](https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520). Consultado el 27/12/2026.
 - [Disposición ANSV 202/2026 (CENAT)](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto). Consultado el 27/12/2026.
+- [Decreto Provincial 2641/2025](https://www.santafe.gob.ar/normativa/item.php?id=315728&cod=424189d2f0fc74914c35c164da3afa28). Consultado el 27/12/2026.
+- [Ordenanza Municipal de Rosario 10.722/2024](https://www.rosario.gob.ar/normativa/ver/visualExterna.do?accion=verNormativa&idNormativa=239324). Consultado el 27/12/2026.
+- [Resolución 300/2026 (valor del módulo tributario)](https://www.rosario.gob.ar/normativa/verArchivo?tipo=pdf&id=268309&modo=attachment). Consultado el 27/12/2026.

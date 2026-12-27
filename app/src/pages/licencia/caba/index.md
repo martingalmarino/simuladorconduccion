@@ -73,7 +73,6 @@ faq:
 ---
 Para sacar la licencia de conducir en CABA iniciás el trámite online con tu usuario miBA, hacés el curso de educación vial de 3 horas y después rendís en la sede la evaluación psicofísica, el examen teórico y el práctico. El teórico tiene 40 preguntas con 3 opciones, se aprueba con el 85 % y dura 45 minutos.
 
-
 ## ¿Qué necesitás para sacar la licencia en CABA?
 
 El otorgamiento corresponde a tu primera licencia o a una licencia vencida hace más de un año. La primera vez, la licencia se otorga con la condición de principiante.
@@ -146,8 +145,6 @@ El GCBA publica el material en su página de [material de estudio para el examen
 Para repasar la señalización, mirá la guía de señales de tránsito argentinas (próximamente).
 
 ## ¿Cuánto cuesta la licencia en CABA?
-
-<!-- PENDIENTE: agregar montos en pesos cuando el GCBA los publique y volver a poner "costos" en title/description -->
 
 Desde el 01/01/2027, la [Ley 7021, art. 21](https://boletinoficial.buenosaires.gob.ar/normativaba/norma/891840) fija los aranceles de las licencias de conducir de CABA en unidades fijas (UF). La unidad fija es el equivalente al precio promedio en la Ciudad de medio litro de la nafta de mayor octanaje, y su valor se determina cada semestre ([Instituto de Estadística y Censos de la Ciudad](https://www.estadisticaciudad.gob.ar/eyc/unidad-fija-uf/)). Para saber cuánto es en pesos, consultá la [página de aranceles del GCBA](https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/licencias-de-conducir/aranceles).
 
@@ -290,9 +287,10 @@ Tenés 180 días corridos para finalizar el trámite de otorgamiento.
 - [GCBA: Aranceles de licencias de conducir](https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/licencias-de-conducir/aranceles). Consultado el 27/12/2026.
 - [GCBA: Material de estudio para examen teórico](https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/licencias-de-conducir/material-de-estudio-para-examen-teorico). Consultado el 27/12/2026.
 - [GCBA: Manual de conducción de vehículos urbanos de cuatro ruedas (2023)](https://buenosaires.gob.ar/sites/default/files/2026-11/MANUAL_Vehiculo_4Ruedas.pdf). Consultado el 27/12/2026.
+- [GCBA: Manual de conducción motovehicular (2023)](https://buenosaires.gob.ar/sites/default/files/2026-11/MANUAL%20MOTO%202023%20SA.pdf). Consultado el 27/12/2026.
 - [GCBA: Clases y subclases de licencias](https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg). Consultado el 27/12/2026.
 - [GCBA: Vigencias de licencias](https://buenosaires.gob.ar/sites/default/files/2026-10/Vigencias.jpeg). Consultado el 27/12/2026.
 - [GCBA: Reevaluación del examen práctico o teórico](https://buenosaires.gob.ar/tramites/reevaluacion-del-examen-practico-o-teorico). Consultado el 27/12/2026.
-- [Disposición 562/DGHC/2025, anexo: Manual de Procedimientos](https://upload.wikimedia.org/wikipedia/commons/6/68/PE-DIS-SECGVC-DGHC-562-25-ANX-Manual_de_Procedimientos.pdf). Consultado el 27/12/2026.
+- [Disposición 562/DGHC/2025, anexo: Manual de Procedimientos (formato del examen teórico, págs. 95-97)](https://upload.wikimedia.org/wikipedia/commons/6/68/PE-DIS-SECGVC-DGHC-562-25-ANX-Manual_de_Procedimientos.pdf). Consultado el 27/12/2026.
 - [Ley 7021 (CABA): Ley Arancelaria 2027, Anexo I, art. 21](https://boletinoficial.buenosaires.gob.ar/normativaba/norma/891840). Consultado el 27/12/2026.
 - [Ley 2148: Código de Tránsito y Transporte de CABA, texto actualizado](https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion). Consultado el 27/12/2026.

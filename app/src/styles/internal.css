@@ -798,11 +798,25 @@ body.site-internal .license-hub__intro {
 }
 
 body.site-internal .license-hub__intro h1 {
-  max-width: 18em;
+  max-width: 22em;
+}
+
+body.site-internal .license-hub__guides {
+  margin: 28px 0 8px;
+}
+
+body.site-internal .license-hub__guides h2 {
+  margin: 0 0 16px;
+  font-size: 28px;
 }
 
 body.site-internal .license-hub__grid {
   margin-top: 8px;
+}
+
+body.site-internal .license-hub__grid h3 {
+  margin: 0 0 8px;
+  font-size: 22px;
 }
 
 body.site-internal .btn.is-disabled,

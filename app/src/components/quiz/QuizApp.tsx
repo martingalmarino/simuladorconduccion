@@ -166,9 +166,27 @@ export default function QuizApp(props: QuizAppProps) {
   const [remainingSeconds, setRemainingSeconds] = useState<number | null>(null);
   const [errorQueueCount, setErrorQueueCount] = useState(0);
   const questionHeadingRef = useRef<HTMLHeadingElement>(null);
+  const resultsHeadingRef = useRef<HTMLHeadingElement>(null);
   const headingId = useId();
   const finishingRef = useRef(false);
   const didAutostart = useRef(false);
+
+  useEffect(() => {
+    // Evita que el browser restaure el scroll al medio al recargar un intento.
+    const previous = window.history.scrollRestoration;
+    try {
+      window.history.scrollRestoration = 'manual';
+    } catch {
+      /* ignore */
+    }
+    return () => {
+      try {
+        window.history.scrollRestoration = previous;
+      } catch {
+        /* ignore */
+      }
+    };
+  }, []);
 
   const modesForUi = practiceModes;
   const modeConfig = modesForUi.find((m) => m.id === mode) ?? modesForUi[0];
@@ -480,9 +498,16 @@ export default function QuizApp(props: QuizAppProps) {
 
   useEffect(() => {
     if (phase === 'active' && questionHeadingRef.current) {
-      questionHeadingRef.current.focus();
+      questionHeadingRef.current.focus({ preventScroll: false });
+      questionHeadingRef.current.scrollIntoView({ block: 'start', behavior: 'auto' });
+      return;
     }
-  }, [phase, session?.currentIndex]);
+    if (phase === 'results' && resultsHeadingRef.current) {
+      window.scrollTo({ top: 0, behavior: 'auto' });
+      resultsHeadingRef.current.focus({ preventScroll: false });
+      resultsHeadingRef.current.scrollIntoView({ block: 'start', behavior: 'auto' });
+    }
+  }, [phase, session?.currentIndex, session?.attemptId, session?.timedOut]);
 
   const goTo = (index: number) => {
     const currentSession = sessionRef.current;
@@ -1084,7 +1109,12 @@ export default function QuizApp(props: QuizAppProps) {
 
       {phase === 'results' && session && summary && (
         <section className="card results-summary" aria-labelledby={headingId}>
-          <h1 id={headingId} style={{ maxWidth: 'none', fontSize: '1.6rem' }}>
+          <h1
+            id={headingId}
+            ref={resultsHeadingRef}
+            tabIndex={-1}
+            style={{ maxWidth: 'none', fontSize: '1.6rem' }}
+          >
             {isSimulacro ? 'Resultado del simulacro' : 'Resultado de la práctica'}
           </h1>
           <IndependenceNote />

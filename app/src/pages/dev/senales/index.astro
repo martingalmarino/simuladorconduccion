@@ -1,0 +1,65 @@
+---
+import Layout from '../../../components/Layout.astro';
+import { getAssets } from '../../../lib/content';
+
+/** Lámina interna de revisión; noindex y fuera del sitemap. */
+const assets = getAssets()
+  .filter((asset) => asset.usageStatus === 'catalog' || asset.origin === 'original-vector')
+  .sort((a, b) => a.id.localeCompare(b.id, 'es'));
+
+const catalog = assets.filter((asset) => asset.usageStatus === 'catalog');
+const used = assets.filter((asset) => asset.usageStatus !== 'catalog');
+---
+
+<Layout
+  title="Dev: lámina de señales (noindex)"
+  description="Contact sheet interno de SVG de señales. No publicar ni indexar."
+  pathname="/dev/senales/"
+  noindex={true}
+>
+  <h1>Lámina de señales (revisión interna)</h1>
+  <p class="lede">
+    Página de desarrollo para revisar SVG registrados. Noindex; no figura en el sitemap.
+  </p>
+  <p class="muted">Catálogo pendiente de banco: {catalog.length} · Ya usados en bancos: {used.length}</p>
+
+  <h2>Catálogo (usageStatus: catalog)</h2>
+  <div class="senales-sheet">
+    {
+      catalog.map((asset) => (
+        <figure class="senales-sheet__item">
+          <img src={asset.src} alt={asset.alt} width={asset.width} height={asset.height} loading="lazy" />
+          <figcaption>
+            <code>{asset.id}</code>
+          </figcaption>
+        </figure>
+      ))
+    }
+  </div>
+</Layout>
+
+<style>
+  .senales-sheet {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+    gap: 1rem;
+    margin: 1.5rem 0 3rem;
+  }
+  .senales-sheet__item {
+    margin: 0;
+    padding: 0.5rem;
+    background: #fff;
+    border: 1px solid #d8dee8;
+  }
+  .senales-sheet__item img {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #f5f7fb;
+  }
+  .senales-sheet__item figcaption {
+    margin-top: 0.4rem;
+    font-size: 0.8rem;
+    word-break: break-all;
+  }
+</style>

@@ -7,7 +7,14 @@
     "height": 400,
     "origin": "original-vector",
     "createdAt": "2026-10-20",
-    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación."
+    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación.",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "semaforo-amarillo-intermitente",
@@ -17,7 +24,13 @@
     "height": 400,
     "origin": "original-vector",
     "createdAt": "2026-10-20",
-    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación."
+    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación.",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "semaforo-rojo-intermitente",
@@ -27,7 +40,14 @@
     "height": 400,
     "origin": "original-vector",
     "createdAt": "2026-10-20",
-    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación."
+    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación.",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "doble-linea-continua",
@@ -37,7 +57,14 @@
     "height": 400,
     "origin": "original-vector",
     "createdAt": "2026-10-20",
-    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación."
+    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación.",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "white",
+      "asphalt"
+    ]
   },
   {
     "id": "pare",
@@ -47,7 +74,13 @@
     "height": 400,
     "origin": "original-vector",
     "createdAt": "2026-10-20",
-    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación."
+    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación.",
+    "signFamily": "R",
+    "shape": "octagon",
+    "colors": [
+      "white",
+      "red"
+    ]
   },
   {
     "id": "ceda-el-paso",
@@ -57,7 +90,14 @@
     "height": 400,
     "origin": "original-vector",
     "createdAt": "2026-10-20",
-    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación."
+    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación.",
+    "signFamily": "R",
+    "shape": "inverted-triangle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "velocidad-maxima-40",
@@ -67,7 +107,14 @@
     "height": 400,
     "origin": "original-vector",
     "createdAt": "2026-10-20",
-    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación."
+    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación.",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "ar50-semaforo-rojo",
@@ -79,7 +126,14 @@
     "createdAt": "2026-10-21",
     "sourceId": "ar-ley-24449",
     "locator": "Artículo 44 a.2 a a.5",
-    "note": "Ilustración educativa original; la intermitencia se indica con texto, sin animación."
+    "note": "Ilustración educativa original; la intermitencia se indica con texto, sin animación.",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "ar50-semaforo-amarillo",
@@ -91,7 +145,13 @@
     "createdAt": "2026-10-21",
     "sourceId": "ar-ley-24449",
     "locator": "Artículo 44 a.2 a a.5",
-    "note": "Ilustración educativa original; la intermitencia se indica con texto, sin animación."
+    "note": "Ilustración educativa original; la intermitencia se indica con texto, sin animación.",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "ar50-semaforo-amarillo-intermitente",
@@ -103,7 +163,13 @@
     "createdAt": "2026-10-21",
     "sourceId": "ar-ley-24449",
     "locator": "Artículo 44 a.2 a a.5",
-    "note": "Ilustración educativa original; la intermitencia se indica con texto, sin animación."
+    "note": "Ilustración educativa original; la intermitencia se indica con texto, sin animación.",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "ar50-semaforo-rojo-intermitente",
@@ -115,6 +181,3007 @@
     "createdAt": "2026-10-21",
     "sourceId": "ar-ley-24449",
     "locator": "Artículo 44 a.2 a a.5",
-    "note": "Ilustración educativa original; la intermitencia se indica con texto, sin animación."
+    "note": "Ilustración educativa original; la intermitencia se indica con texto, sin animación.",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "f1-ramal-ferroviario-inactivo",
+    "src": "/images/questions/f1-ramal-ferroviario-inactivo.svg",
+    "alt": "Señal de tránsito: Ramal ferroviario inactivo.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "F",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black"
+    ]
+  },
+  {
+    "id": "f2-cuidado-trenes-paso-peatonal",
+    "src": "/images/questions/f2-cuidado-trenes-paso-peatonal.svg",
+    "alt": "Señal de tránsito: Cuidado trenes (paso peatonal).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "F",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "f3-cruce-sin-barreras",
+    "src": "/images/questions/f3-cruce-sin-barreras.svg",
+    "alt": "Señal de tránsito: Cruce sin barreras.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "F",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "h1-separacion-sentidos",
+    "src": "/images/questions/h1-separacion-sentidos.svg",
+    "alt": "Señal de tránsito: Línea de separación de sentidos de circulación.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "white",
+      "asphalt"
+    ]
+  },
+  {
+    "id": "h10-inscripcion-pare",
+    "src": "/images/questions/h10-inscripcion-pare.svg",
+    "alt": "Señal de tránsito: Inscripción horizontal PARE.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "white",
+      "asphalt"
+    ]
+  },
+  {
+    "id": "h11-estacionamiento",
+    "src": "/images/questions/h11-estacionamiento.svg",
+    "alt": "Demarcación de estacionamiento.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "white",
+      "asphalt"
+    ]
+  },
+  {
+    "id": "h12-inscripcion-ceda-el-paso",
+    "src": "/images/questions/h12-inscripcion-ceda-el-paso.svg",
+    "alt": "Señal de tránsito: Inscripción horizontal CEDA EL PASO.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "white",
+      "asphalt"
+    ]
+  },
+  {
+    "id": "h13-cruce-ferroviario",
+    "src": "/images/questions/h13-cruce-ferroviario.svg",
+    "alt": "Demarcación de cruce ferroviario.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "white",
+      "asphalt"
+    ]
+  },
+  {
+    "id": "h14-separador-transito",
+    "src": "/images/questions/h14-separador-transito.svg",
+    "alt": "Señal de tránsito: Separador de tránsito.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "black",
+      "asphalt"
+    ]
+  },
+  {
+    "id": "h15-cordon-pintado",
+    "src": "/images/questions/h15-cordon-pintado.svg",
+    "alt": "Cordón pintado rojo.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "white",
+      "red",
+      "gray",
+      "asphalt"
+    ]
+  },
+  {
+    "id": "h16-tachas",
+    "src": "/images/questions/h16-tachas.svg",
+    "alt": "Señal de tránsito: Tachas reflectivas.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "black",
+      "red",
+      "asphalt"
+    ]
+  },
+  {
+    "id": "h17-delineadores",
+    "src": "/images/questions/h17-delineadores.svg",
+    "alt": "Señal de tránsito: Delineadores de calzada.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "white",
+      "orange",
+      "asphalt"
+    ]
+  },
+  {
+    "id": "h18-marcas-niebla",
+    "src": "/images/questions/h18-marcas-niebla.svg",
+    "alt": "Señal de tránsito: Marcas para niebla.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "white",
+      "asphalt"
+    ]
+  },
+  {
+    "id": "h2-linea-carril",
+    "src": "/images/questions/h2-linea-carril.svg",
+    "alt": "Señal de tránsito: Línea de carril discontinua.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "white",
+      "asphalt"
+    ]
+  },
+  {
+    "id": "h3-borde-calzada",
+    "src": "/images/questions/h3-borde-calzada.svg",
+    "alt": "Señal de tránsito: Línea de borde de calzada.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "white",
+      "asphalt"
+    ]
+  },
+  {
+    "id": "h4-linea-detencion",
+    "src": "/images/questions/h4-linea-detencion.svg",
+    "alt": "Señal de tránsito: Línea de detención.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "white",
+      "asphalt"
+    ]
+  },
+  {
+    "id": "h5-senda-peatonal",
+    "src": "/images/questions/h5-senda-peatonal.svg",
+    "alt": "Señal de tránsito: Senda peatonal (cebrado).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "white",
+      "asphalt"
+    ]
+  },
+  {
+    "id": "h6-senda-ciclistas",
+    "src": "/images/questions/h6-senda-ciclistas.svg",
+    "alt": "Señal de tránsito: Senda para ciclistas (cebrado).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "white",
+      "black",
+      "asphalt"
+    ]
+  },
+  {
+    "id": "h7-lineas-reduccion-velocidad",
+    "src": "/images/questions/h7-lineas-reduccion-velocidad.svg",
+    "alt": "Señal de tránsito: Líneas auxiliares para reducción de velocidad.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "white",
+      "asphalt"
+    ]
+  },
+  {
+    "id": "h8-marcas-canalizadoras",
+    "src": "/images/questions/h8-marcas-canalizadoras.svg",
+    "alt": "Señal de tránsito: Marcas canalizadoras de tránsito.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "white",
+      "asphalt"
+    ]
+  },
+  {
+    "id": "h9-flechas",
+    "src": "/images/questions/h9-flechas.svg",
+    "alt": "Señal de tránsito: Flecha simple de demarcación horizontal.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "white",
+      "asphalt"
+    ]
+  },
+  {
+    "id": "i-camino-paso-transitable",
+    "src": "/images/questions/i-camino-paso-transitable.svg",
+    "alt": "Señal de tránsito: Camino o paso transitable.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "red",
+      "green"
+    ]
+  },
+  {
+    "id": "i-comienzo-autopista",
+    "src": "/images/questions/i-comienzo-autopista.svg",
+    "alt": "Señal de tránsito: Comienzo de autopista.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "blue"
+    ]
+  },
+  {
+    "id": "i-comienzo-fin-zona-urbana",
+    "src": "/images/questions/i-comienzo-fin-zona-urbana.svg",
+    "alt": "Señal de tránsito: Comienzo o fin de zona urbana.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "green"
+    ]
+  },
+  {
+    "id": "i-desvio-cambio-sentido",
+    "src": "/images/questions/i-desvio-cambio-sentido.svg",
+    "alt": "Señal de tránsito: Desvío por cambio de sentido de circulación.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "red",
+      "blue",
+      "black"
+    ]
+  },
+  {
+    "id": "i-direcciones-permitidas",
+    "src": "/images/questions/i-direcciones-permitidas.svg",
+    "alt": "Señal de tránsito: Direcciones permitidas (derecha).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "blue"
+    ]
+  },
+  {
+    "id": "i-educativa-respete-las-senales",
+    "src": "/images/questions/i-educativa-respete-las-senales.svg",
+    "alt": "Señal educativa: respete las señales.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black"
+    ]
+  },
+  {
+    "id": "i-esquema-recorrido",
+    "src": "/images/questions/i-esquema-recorrido.svg",
+    "alt": "Señal de tránsito: Esquema de recorrido.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "green",
+      "black"
+    ]
+  },
+  {
+    "id": "i-estacionamiento-permitido",
+    "src": "/images/questions/i-estacionamiento-permitido.svg",
+    "alt": "Señal de tránsito: Estacionamiento permitido.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "blue"
+    ]
+  },
+  {
+    "id": "i-fin-autopista",
+    "src": "/images/questions/i-fin-autopista.svg",
+    "alt": "Señal de tránsito: Fin de autopista.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "red",
+      "blue"
+    ]
+  },
+  {
+    "id": "i-jurisdiccion-accidente-geografico",
+    "src": "/images/questions/i-jurisdiccion-accidente-geografico.svg",
+    "alt": "Señal de tránsito: Identificación de jurisdicción o accidente geográfico.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "green"
+    ]
+  },
+  {
+    "id": "i-mojon-kilometrico",
+    "src": "/images/questions/i-mojon-kilometrico.svg",
+    "alt": "Señal de tránsito: Mojón kilométrico.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "post",
+    "colors": [
+      "white",
+      "black"
+    ]
+  },
+  {
+    "id": "i-nomenclatura-autopista",
+    "src": "/images/questions/i-nomenclatura-autopista.svg",
+    "alt": "Señal de tránsito: Nomenclatura de autopista.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "blue"
+    ]
+  },
+  {
+    "id": "i-nomenclatura-urbana",
+    "src": "/images/questions/i-nomenclatura-urbana.svg",
+    "alt": "Señal de tránsito: Nomenclatura urbana.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black"
+    ]
+  },
+  {
+    "id": "i-permitido-girar",
+    "src": "/images/questions/i-permitido-girar.svg",
+    "alt": "Señal de tránsito: Permitido girar (derecha).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "blue"
+    ]
+  },
+  {
+    "id": "i-ruta-nacional",
+    "src": "/images/questions/i-ruta-nacional.svg",
+    "alt": "Señal de tránsito: Ruta nacional.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "shield",
+    "colors": [
+      "white",
+      "black"
+    ]
+  },
+  {
+    "id": "i-ruta-panamericana",
+    "src": "/images/questions/i-ruta-panamericana.svg",
+    "alt": "Señal de tránsito: Ruta Panamericana.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "shield",
+    "colors": [
+      "white",
+      "black"
+    ]
+  },
+  {
+    "id": "i-ruta-provincial",
+    "src": "/images/questions/i-ruta-provincial.svg",
+    "alt": "Señal de tránsito: Ruta provincial.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black"
+    ]
+  },
+  {
+    "id": "i-servicio-estacion",
+    "src": "/images/questions/i-servicio-estacion.svg",
+    "alt": "Señal de tránsito: Estación de servicio.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "blue"
+    ]
+  },
+  {
+    "id": "i-utilizacion-carriles",
+    "src": "/images/questions/i-utilizacion-carriles.svg",
+    "alt": "Señal de tránsito: Indicación de utilización de carriles.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "green"
+    ]
+  },
+  {
+    "id": "i-velocidades-maximas-permitidas",
+    "src": "/images/questions/i-velocidades-maximas-permitidas.svg",
+    "alt": "Señal de tránsito: Velocidades máximas permitidas.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "red",
+      "blue"
+    ]
+  },
+  {
+    "id": "i15-calle-sin-salida",
+    "src": "/images/questions/i15-calle-sin-salida.svg",
+    "alt": "Señal de tránsito: Camino o calle sin salida.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "red",
+      "blue"
+    ]
+  },
+  {
+    "id": "i5-identificacion-localidades",
+    "src": "/images/questions/i5-identificacion-localidades.svg",
+    "alt": "Señal de tránsito: Identificación de localidades.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "green"
+    ]
+  },
+  {
+    "id": "i6-7-orientacion",
+    "src": "/images/questions/i6-7-orientacion.svg",
+    "alt": "Señal de tránsito: Orientación en caminos.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "green"
+    ]
+  },
+  {
+    "id": "luces-bajas-cartel",
+    "src": "/images/questions/luces-bajas-cartel.svg",
+    "alt": "Señal de tránsito: Transitar con luces bajas encendidas.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "p1-1-cruce-ferrovial-en-giro",
+    "src": "/images/questions/p1-1-cruce-ferrovial-en-giro.svg",
+    "alt": "Señal de tránsito: Cruce ferrovial en giro.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
+  },
+  {
+    "id": "p1-cruce-ferrovial",
+    "src": "/images/questions/p1-cruce-ferrovial.svg",
+    "alt": "Señal de tránsito: Cruce ferrovial.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
+  },
+  {
+    "id": "p10-estrechamiento",
+    "src": "/images/questions/p10-estrechamiento.svg",
+    "alt": "Señal de tránsito: Estrechamiento en las dos manos.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p11-1-riesgo-atascamiento",
+    "src": "/images/questions/p11-1-riesgo-atascamiento.svg",
+    "alt": "Señal de tránsito: Riesgo de atascamiento.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
+  },
+  {
+    "id": "p11-baden",
+    "src": "/images/questions/p11-baden.svg",
+    "alt": "Señal de tránsito: Perfil irregular (badén).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p11-calzada-irregular",
+    "src": "/images/questions/p11-calzada-irregular.svg",
+    "alt": "Señal de tránsito: Perfil irregular (calzada irregular).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p11-lomada",
+    "src": "/images/questions/p11-lomada.svg",
+    "alt": "Señal de tránsito: Perfil irregular (lomada).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p12-calzada-resbaladiza",
+    "src": "/images/questions/p12-calzada-resbaladiza.svg",
+    "alt": "Señal de tránsito: Calzada resbaladiza.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
+  },
+  {
+    "id": "p13-proyeccion-piedras",
+    "src": "/images/questions/p13-proyeccion-piedras.svg",
+    "alt": "Señal de tránsito: Proyección de piedras.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
+  },
+  {
+    "id": "p14-derrumbes",
+    "src": "/images/questions/p14-derrumbes.svg",
+    "alt": "Señal de tránsito: Derrumbes.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
+  },
+  {
+    "id": "p15-tunel",
+    "src": "/images/questions/p15-tunel.svg",
+    "alt": "Señal de tránsito: Túnel.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
+  },
+  {
+    "id": "p16-puente-angosto",
+    "src": "/images/questions/p16-puente-angosto.svg",
+    "alt": "Señal de tránsito: Puente angosto.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p17-puente-movil",
+    "src": "/images/questions/p17-puente-movil.svg",
+    "alt": "Señal de tránsito: Puente móvil.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p18-altura-limitada",
+    "src": "/images/questions/p18-altura-limitada.svg",
+    "alt": "Señal de tránsito: Altura limitada.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p19-ancho-limitado",
+    "src": "/images/questions/p19-ancho-limitado.svg",
+    "alt": "Señal de tránsito: Ancho limitado.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p2-chevron-curva",
+    "src": "/images/questions/p2-chevron-curva.svg",
+    "alt": "Señal de tránsito: Panel de prevención (curva).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "p2-panel-aproximacion",
+    "src": "/images/questions/p2-panel-aproximacion.svg",
+    "alt": "Señal de tránsito: Panel de prevención (aproximación).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "p2-panel-obstaculo-rigido",
+    "src": "/images/questions/p2-panel-obstaculo-rigido.svg",
+    "alt": "Señal de tránsito: Panel de prevención (obstáculo rígido).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "p20-fin-calzada-dividida",
+    "src": "/images/questions/p20-fin-calzada-dividida.svg",
+    "alt": "Señal de tránsito: Fin de calzada dividida.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p20-principio-calzada-dividida",
+    "src": "/images/questions/p20-principio-calzada-dividida.svg",
+    "alt": "Señal de tránsito: Principio de calzada dividida.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p21-rotonda",
+    "src": "/images/questions/p21-rotonda.svg",
+    "alt": "Señal de tránsito: Rotonda.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p22-incorporacion-transito-lateral",
+    "src": "/images/questions/p22-incorporacion-transito-lateral.svg",
+    "alt": "Señal de tránsito: Incorporación de tránsito lateral.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p23-inicio-doble-circulacion",
+    "src": "/images/questions/p23-inicio-doble-circulacion.svg",
+    "alt": "Señal de tránsito: Inicio de doble circulación.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p24-1-encrucijada-paso-a-nivel-en-giro",
+    "src": "/images/questions/p24-1-encrucijada-paso-a-nivel-en-giro.svg",
+    "alt": "Señal de tránsito: Encrucijada con paso a nivel en giro.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p24-bifurcacion",
+    "src": "/images/questions/p24-bifurcacion.svg",
+    "alt": "Señal de tránsito: Encrucijada (bifurcación).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p24-cruce",
+    "src": "/images/questions/p24-cruce.svg",
+    "alt": "Señal de tránsito: Encrucijada (cruce).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p24-empalme",
+    "src": "/images/questions/p24-empalme.svg",
+    "alt": "Señal de tránsito: Encrucijada (empalme).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p25-escolares",
+    "src": "/images/questions/p25-escolares.svg",
+    "alt": "Señal de tránsito: Escolares.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p25-ninos",
+    "src": "/images/questions/p25-ninos.svg",
+    "alt": "Señal de tránsito: Niños.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p26-ciclistas",
+    "src": "/images/questions/p26-ciclistas.svg",
+    "alt": "Señal de tránsito: Ciclistas.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p26-jinetes",
+    "src": "/images/questions/p26-jinetes.svg",
+    "alt": "Señal de tránsito: Jinetes.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p27-animales-sueltos-ciervo",
+    "src": "/images/questions/p27-animales-sueltos-ciervo.svg",
+    "alt": "Señal de tránsito: Animales sueltos (ciervo).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p27-animales-sueltos-vaca",
+    "src": "/images/questions/p27-animales-sueltos-vaca.svg",
+    "alt": "Señal de tránsito: Animales sueltos (vaca).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p28-corredor-aereo",
+    "src": "/images/questions/p28-corredor-aereo.svg",
+    "alt": "Señal de tránsito: Corredor aéreo.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p29-vehiculos-extranos",
+    "src": "/images/questions/p29-vehiculos-extranos.svg",
+    "alt": "Señal de tránsito: Presencia de vehículo extraño (tranvía).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p3-cruz-san-andres",
+    "src": "/images/questions/p3-cruz-san-andres.svg",
+    "alt": "Señal de tránsito: Cruz de San Andrés.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "cross",
+    "colors": [
+      "white",
+      "red"
+    ]
+  },
+  {
+    "id": "p30-vientos-fuertes-laterales",
+    "src": "/images/questions/p30-vientos-fuertes-laterales.svg",
+    "alt": "Señal de tránsito: Vientos fuertes laterales.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p31-flecha-direccional",
+    "src": "/images/questions/p31-flecha-direccional.svg",
+    "alt": "Señal de tránsito: Flecha direccional.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "rectangle",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p32-proximidad-semaforo",
+    "src": "/images/questions/p32-proximidad-semaforo.svg",
+    "alt": "Señal de tránsito: Proximidad de semáforo.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black",
+      "red",
+      "green"
+    ]
+  },
+  {
+    "id": "p33-proximidad-senal-restrictiva",
+    "src": "/images/questions/p33-proximidad-senal-restrictiva.svg",
+    "alt": "Señal de tránsito: Proximidad de señal restrictiva (PARE).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "p34-fin-prevencion",
+    "src": "/images/questions/p34-fin-prevencion.svg",
+    "alt": "Señal de tránsito: Fin de prevención.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "white",
+      "black",
+      "gray"
+    ]
+  },
+  {
+    "id": "p4-curva-cerrada",
+    "src": "/images/questions/p4-curva-cerrada.svg",
+    "alt": "Señal de tránsito: Curva cerrada.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p5-cruce-peatones",
+    "src": "/images/questions/p5-cruce-peatones.svg",
+    "alt": "Señal de tránsito: Cruce de peatones.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p6-atencion",
+    "src": "/images/questions/p6-atencion.svg",
+    "alt": "Señal de tránsito: Atención.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p7-curva",
+    "src": "/images/questions/p7-curva.svg",
+    "alt": "Señal de tránsito: Curva.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p8-camino-sinuoso",
+    "src": "/images/questions/p8-camino-sinuoso.svg",
+    "alt": "Señal de tránsito: Camino sinuoso.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "p9-pendiente-ascendente",
+    "src": "/images/questions/p9-pendiente-ascendente.svg",
+    "alt": "Señal de tránsito: Pendiente ascendente.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
+  },
+  {
+    "id": "p9-pendiente-descendente",
+    "src": "/images/questions/p9-pendiente-descendente.svg",
+    "alt": "Señal de tránsito: Pendiente descendente.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
+  },
+  {
+    "id": "r1-no-avanzar",
+    "src": "/images/questions/r1-no-avanzar.svg",
+    "alt": "Señal de tránsito: No avanzar.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r10-prohibicion-cambiar-carril",
+    "src": "/images/questions/r10-prohibicion-cambiar-carril.svg",
+    "alt": "Señal de tránsito: Prohibición de cambiar de carril.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r11-limitacion-peso",
+    "src": "/images/questions/r11-limitacion-peso.svg",
+    "alt": "Señal de tránsito: Limitación de peso.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r12-limitacion-altura",
+    "src": "/images/questions/r12-limitacion-altura.svg",
+    "alt": "Señal de tránsito: Limitación de altura.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r13-limitacion-ancho",
+    "src": "/images/questions/r13-limitacion-ancho.svg",
+    "alt": "Señal de tránsito: Limitación de ancho.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r14-limitacion-largo",
+    "src": "/images/questions/r14-limitacion-largo.svg",
+    "alt": "Señal de tránsito: Limitación de largo.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r16-velocidad-minima",
+    "src": "/images/questions/r16-velocidad-minima.svg",
+    "alt": "Señal de tránsito: Límite de velocidad mínima.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "red",
+      "blue"
+    ]
+  },
+  {
+    "id": "r17-estacionamiento-exclusivo",
+    "src": "/images/questions/r17-estacionamiento-exclusivo.svg",
+    "alt": "Señal de tránsito: Estacionamiento exclusivo.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "red",
+      "blue"
+    ]
+  },
+  {
+    "id": "r18-circulacion-exclusiva",
+    "src": "/images/questions/r18-circulacion-exclusiva.svg",
+    "alt": "Señal de tránsito: Circulación exclusiva (transporte público).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "red",
+      "blue"
+    ]
+  },
+  {
+    "id": "r19-cadenas-nieve",
+    "src": "/images/questions/r19-cadenas-nieve.svg",
+    "alt": "Señal de tránsito: Uso de cadenas para nieve.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r2-contramano",
+    "src": "/images/questions/r2-contramano.svg",
+    "alt": "Señal de tránsito: Contramano.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "red"
+    ]
+  },
+  {
+    "id": "r20-giro-obligatorio",
+    "src": "/images/questions/r20-giro-obligatorio.svg",
+    "alt": "Señal de tránsito: Giro obligatorio (derecha).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r21-sentido-circulacion",
+    "src": "/images/questions/r21-sentido-circulacion.svg",
+    "alt": "Señal de tránsito: Sentido de circulación (derecha).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r22-paso-obligado",
+    "src": "/images/questions/r22-paso-obligado.svg",
+    "alt": "Señal de tránsito: Paso obligado (derecha).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r23-transito-pesado-derecha",
+    "src": "/images/questions/r23-transito-pesado-derecha.svg",
+    "alt": "Señal de tránsito: Tránsito pesado a la derecha.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r24-peatones-izquierda",
+    "src": "/images/questions/r24-peatones-izquierda.svg",
+    "alt": "Señal de tránsito: Peatones por la izquierda.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r25-puesto-control",
+    "src": "/images/questions/r25-puesto-control.svg",
+    "alt": "Señal de tránsito: Puesto de control.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r26-comienzo-doble-mano",
+    "src": "/images/questions/r26-comienzo-doble-mano.svg",
+    "alt": "Señal de tránsito: Comienzo de doble mano.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r29-preferencia-avance",
+    "src": "/images/questions/r29-preferencia-avance.svg",
+    "alt": "Señal de tránsito: Preferencia de avance.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r3-no-circular",
+    "src": "/images/questions/r3-no-circular.svg",
+    "alt": "Señal de tránsito: Prohibición de circular (autos).",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r30-barrera-ferrovial",
+    "src": "/images/questions/r30-barrera-ferrovial.svg",
+    "alt": "Señal de tránsito: Barreras ferroviales.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "device",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r31-fin-prohibicion",
+    "src": "/images/questions/r31-fin-prohibicion.svg",
+    "alt": "Señal de tránsito: Fin de prohibición.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "gray",
+      "black"
+    ]
+  },
+  {
+    "id": "r32-fin-imposicion",
+    "src": "/images/questions/r32-fin-imposicion.svg",
+    "alt": "Señal de tránsito: Fin de prescripción.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "red",
+      "blue"
+    ]
+  },
+  {
+    "id": "r4-no-girar-derecha",
+    "src": "/images/questions/r4-no-girar-derecha.svg",
+    "alt": "Señal de tránsito: No girar a la derecha.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r4-no-girar-izquierda",
+    "src": "/images/questions/r4-no-girar-izquierda.svg",
+    "alt": "Señal de tránsito: No girar a la izquierda.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r5-no-girar-en-u",
+    "src": "/images/questions/r5-no-girar-en-u.svg",
+    "alt": "Señal de tránsito: No girar en U.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r6-no-adelantar",
+    "src": "/images/questions/r6-no-adelantar.svg",
+    "alt": "Señal de tránsito: Prohibido adelantar.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r7-no-ruidos-molestos",
+    "src": "/images/questions/r7-no-ruidos-molestos.svg",
+    "alt": "Señal de tránsito: No ruidos molestos.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r8-no-estacionar",
+    "src": "/images/questions/r8-no-estacionar.svg",
+    "alt": "Señal de tránsito: No estacionar.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "r9-no-estacionar-ni-detenerse",
+    "src": "/images/questions/r9-no-estacionar-ni-detenerse.svg",
+    "alt": "Señal de tránsito: No estacionar ni detenerse.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "semaforo-amarillo",
+    "src": "/images/questions/semaforo-amarillo.svg",
+    "alt": "Semáforo: luz amarilla fija.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black"
+    ]
+  },
+  {
+    "id": "semaforo-carril-reversible",
+    "src": "/images/questions/semaforo-carril-reversible.svg",
+    "alt": "Semáforo de carril reversible: X roja.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black",
+      "red",
+      "green"
+    ]
+  },
+  {
+    "id": "semaforo-cruce-ferrovial",
+    "src": "/images/questions/semaforo-cruce-ferrovial.svg",
+    "alt": "Semáforos especiales para cruce ferrovial.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "black",
+      "red"
+    ]
+  },
+  {
+    "id": "semaforo-flecha-direccional",
+    "src": "/images/questions/semaforo-flecha-direccional.svg",
+    "alt": "Semáforo con flecha direccional.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black",
+      "green"
+    ]
+  },
+  {
+    "id": "semaforo-peatonal",
+    "src": "/images/questions/semaforo-peatonal.svg",
+    "alt": "Semáforo peatonal.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "white",
+      "black",
+      "orange"
+    ]
+  },
+  {
+    "id": "semaforo-peatonal-ferroviario",
+    "src": "/images/questions/semaforo-peatonal-ferroviario.svg",
+    "alt": "Semáforo peatonal ferroviario.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
+  },
+  {
+    "id": "semaforo-verde",
+    "src": "/images/questions/semaforo-verde.svg",
+    "alt": "Semáforo: luz verde.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black",
+      "green"
+    ]
+  },
+  {
+    "id": "senales-resumen-grupos",
+    "src": "/images/questions/senales-resumen-grupos.svg",
+    "alt": "Lámina resumen con una señal de cada grupo.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "group",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "white",
+      "black",
+      "red",
+      "blue",
+      "green",
+      "orange",
+      "asphalt"
+    ]
+  },
+  {
+    "id": "t1-carretera-en-construccion",
+    "src": "/images/questions/t1-carretera-en-construccion.svg",
+    "alt": "Señal de tránsito: Calle o carretera en construcción.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "orange"
+    ]
+  },
+  {
+    "id": "t10-longitud-construccion",
+    "src": "/images/questions/t10-longitud-construccion.svg",
+    "alt": "Señal de tránsito: Longitud de la construcción.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "orange"
+    ]
+  },
+  {
+    "id": "t11-fin-construccion",
+    "src": "/images/questions/t11-fin-construccion.svg",
+    "alt": "Señal de tránsito: Fin de construcción.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "rectangle",
+    "colors": [
+      "black",
+      "orange"
+    ]
+  },
+  {
+    "id": "t2-desvio",
+    "src": "/images/questions/t2-desvio.svg",
+    "alt": "Señal de tránsito: Desvío.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "orange"
+    ]
+  },
+  {
+    "id": "t3-un-solo-carril",
+    "src": "/images/questions/t3-un-solo-carril.svg",
+    "alt": "Señal de tránsito: Carretera de un solo carril.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "orange"
+    ]
+  },
+  {
+    "id": "t4-estrechamiento-calzada",
+    "src": "/images/questions/t4-estrechamiento-calzada.svg",
+    "alt": "Señal de tránsito: Estrechamiento de calzada.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "diamond",
+    "colors": [
+      "black",
+      "orange"
+    ]
+  },
+  {
+    "id": "t5-banderillero",
+    "src": "/images/questions/t5-banderillero.svg",
+    "alt": "Señal de tránsito: Banderillero.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "diamond",
+    "colors": [
+      "black",
+      "orange"
+    ]
+  },
+  {
+    "id": "t6-hombres-trabajando",
+    "src": "/images/questions/t6-hombres-trabajando.svg",
+    "alt": "Señal de tránsito: Hombres trabajando.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "diamond",
+    "colors": [
+      "black",
+      "orange"
+    ]
+  },
+  {
+    "id": "t7-equipo-pesado",
+    "src": "/images/questions/t7-equipo-pesado.svg",
+    "alt": "Señal de tránsito: Equipo pesado en la vía.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "diamond",
+    "colors": [
+      "black",
+      "orange"
+    ]
+  },
+  {
+    "id": "t8-trabajos-banquina",
+    "src": "/images/questions/t8-trabajos-banquina.svg",
+    "alt": "Señal de tránsito: Trabajos en banquina.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "diamond",
+    "colors": [
+      "black",
+      "orange"
+    ]
+  },
+  {
+    "id": "t9-zona-explosivos",
+    "src": "/images/questions/t9-zona-explosivos.svg",
+    "alt": "Señal de tránsito: Zona de explosivos.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "orange"
+    ]
+  },
+  {
+    "id": "transitoria-cono",
+    "src": "/images/questions/transitoria-cono.svg",
+    "alt": "Señal de tránsito: Cono de demarcación transitoria.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "device",
+    "colors": [
+      "white",
+      "orange"
+    ]
+  },
+  {
+    "id": "transitoria-tambor",
+    "src": "/images/questions/transitoria-tambor.svg",
+    "alt": "Señal de tránsito: Tambor de demarcación transitoria.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "device",
+    "colors": [
+      "white",
+      "black",
+      "orange"
+    ]
+  },
+  {
+    "id": "transitoria-valla",
+    "src": "/images/questions/transitoria-valla.svg",
+    "alt": "Señal de tránsito: Valla de demarcación transitoria.",
+    "width": 640,
+    "height": 400,
+    "origin": "original-vector",
+    "createdAt": "2026-12-27",
+    "usageStatus": "catalog",
+    "sourceId": "ansv-catalogo-senaletica",
+    "locator": "Catálogo visual Anexo L (ANSV)",
+    "license": "CC-BY-4.0",
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "device",
+    "colors": [
+      "white",
+      "black",
+      "orange"
+    ]
   }
 ]

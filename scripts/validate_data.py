@@ -21,6 +21,48 @@ ROOT = Path(__file__).resolve().parents[1]
 REQUIRED_SOURCE_IDS = ('ar-anexo-l-decreto-196-2025',)
 ALLOWED_BANK_STATUSES = ('published', 'draft')
 
+SIGN_FAMILIES = ('P', 'R', 'I', 'H', 'S', 'T', 'F', 'group')
+SIGN_SHAPES = (
+    'circle',
+    'diamond',
+    'triangle',
+    'inverted-triangle',
+    'octagon',
+    'rectangle',
+    'cross',
+    'chevron',
+    'shield',
+    'post',
+    'road-marking',
+    'device',
+)
+COLOR_ALIASES = {
+    'yellow': {'#f5d000', '#ffd333'},
+    'black': {'#121212', '#000', '#000000'},
+    'white': {'#fff', '#ffffff', 'white'},
+    'red': {'#c51f32'},
+    'blue': {'#0b3d91', '#1a3a8a', '#14233e', '#081a3d', '#5eb3e4'},
+    'green': {'#0a7a3e', '#1f9d4a'},
+    'orange': {'#f07800'},
+    'gray': {'#8b919c', '#7a8190', 'gray', 'grey'},
+    'asphalt': {'#3f4654', '#2c313c', '#4b5563'},
+}
+# Preventivas que no son rombo: paneles, cruz, flecha. P.34 sigue siendo rombo (blanco).
+P_SHAPE_EXCEPTIONS = {
+    'p2-panel-aproximacion': 'rectangle',
+    'p2-panel-obstaculo-rigido': 'rectangle',
+    'p2-chevron-curva': 'rectangle',
+    'p3-cruz-san-andres': 'cross',
+    'p31-flecha-direccional': 'rectangle',
+}
+# Reglamentarias con silueta propia.
+R_SHAPE_EXCEPTIONS = {
+    'pare': 'octagon',
+    'ceda-el-paso': 'inverted-triangle',
+    'r30-barrera-ferrovial': 'device',
+}
+SVG_NS = '{http://www.w3.org/2000/svg}'
+
 
 def valid_date(value):
     try:
@@ -36,6 +78,201 @@ def read_json(root, relative):
 
 def asset_path(root, asset):
     return (root / 'public' / asset['src'].lstrip('/')).resolve()
+
+
+def _local(tag):
+    return tag.split('}', 1)[-1]
+
+
+def _norm_color(value):
+    if not value:
+        return None
+    color = value.strip().lower()
+    if color in ('none', 'transparent'):
+        return None
+    return color
+
+
+def _numbers(text):
+    return [float(item) for item in re.findall(r'-?\d+(?:\.\d+)?', text or '')]
+
+
+def _points(text):
+    nums = _numbers(text)
+    return list(zip(nums[0::2], nums[1::2]))
+
+
+def _is_diamond(points):
+    if len(points) != 4:
+        return False
+    xs = [p[0] for p in points]
+    ys = [p[1] for p in points]
+    if xs.count(min(xs)) != 1 or xs.count(max(xs)) != 1:
+        return False
+    if ys.count(min(ys)) != 1 or ys.count(max(ys)) != 1:
+        return False
+    top = points[ys.index(min(ys))]
+    bottom = points[ys.index(max(ys))]
+    left = points[xs.index(min(xs))]
+    right = points[xs.index(max(xs))]
+    return abs(top[0] - bottom[0]) < 12 and abs(left[1] - right[1]) < 12
+
+
+def _polygon_shape(points):
+    if len(points) == 3:
+        ys = [p[1] for p in points]
+        top = [p for p in points if abs(p[1] - min(ys)) < 4]
+        bottom = [p for p in points if abs(p[1] - max(ys)) < 4]
+        if len(top) == 2 and len(bottom) == 1:
+            return 'inverted-triangle'
+        return 'triangle'
+    if len(points) == 4 and _is_diamond(points):
+        return 'diamond'
+    if len(points) == 8:
+        return 'octagon'
+    if len(points) == 5:
+        return 'post'
+    return None
+
+
+def _span(points):
+    if not points:
+        return 0
+    xs = [p[0] for p in points]
+    ys = [p[1] for p in points]
+    return max(max(xs) - min(xs), max(ys) - min(ys))
+
+
+def collect_svg_colors(svg_root):
+    colors = set()
+    for element in svg_root.iter():
+        for attr in ('fill', 'stroke'):
+            color = _norm_color(element.get(attr))
+            if color:
+                colors.add(color)
+    return colors
+
+
+def svg_has_shape(svg_root, shape):
+    """True if the SVG contains a plate or device matching the declared shape."""
+    diamonds = []
+    circles = []
+    device_circles = []
+    rects = []
+    polygons = []
+    paths = []
+    for element in svg_root.iter():
+        tag = _local(element.tag)
+        if tag == 'polygon':
+            points = _points(element.get('points'))
+            polygons.append((points, element.get('fill'), element.get('stroke')))
+            kind = _polygon_shape(points)
+            if kind == 'diamond' and _span(points) >= 160:
+                diamonds.append(element)
+        elif tag == 'circle':
+            radius = float(element.get('r') or 0)
+            if radius >= 90:
+                circles.append(element)
+            if radius >= 8:
+                device_circles.append(element)
+        elif tag == 'rect':
+            width = float(element.get('width') or 0)
+            height = float(element.get('height') or 0)
+            if width >= 600 and height >= 380:
+                continue
+            if width >= 80 and height >= 60:
+                rects.append(element)
+        elif tag == 'path' and _norm_color(element.get('fill')):
+            paths.append(element)
+
+    if shape == 'diamond':
+        return bool(diamonds)
+    if shape == 'circle':
+        return bool(circles)
+    if shape == 'octagon':
+        return any(_polygon_shape(points) == 'octagon' and _span(points) >= 160 for points, _, _ in polygons)
+    if shape == 'inverted-triangle':
+        return any(
+            _polygon_shape(points) == 'inverted-triangle' and _span(points) >= 160
+            for points, _, _ in polygons
+        )
+    if shape == 'triangle':
+        return any(
+            _polygon_shape(points) == 'triangle' and _span(points) >= 80
+            for points, _, _ in polygons
+        )
+    if shape == 'rectangle':
+        return bool(rects)
+    if shape == 'road-marking':
+        return any(
+            float(element.get('width') or 0) >= 400 and float(element.get('height') or 0) >= 280
+            for element in rects
+        )
+    if shape == 'cross':
+        stroked = [
+            points for points, fill, stroke in polygons
+            if _norm_color(stroke) in COLOR_ALIASES['red'] and len(points) >= 6
+        ]
+        return len(stroked) >= 2
+    if shape == 'shield':
+        return any(_norm_color(element.get('stroke')) in COLOR_ALIASES['black'] for element in paths)
+    if shape == 'post':
+        return any(_polygon_shape(points) == 'post' for points, _, _ in polygons)
+    if shape == 'device':
+        return bool(rects or device_circles or polygons or paths)
+    if shape == 'chevron':
+        return any(len(points) >= 6 for points, _, _ in polygons)
+    return False
+
+
+def family_shape_errors(asset, svg_root):
+    """Return validation errors for family/shape/color metadata versus the SVG."""
+    errors = []
+    asset_id = asset['id']
+    family = asset.get('signFamily')
+    shape = asset.get('shape')
+    colors = asset.get('colors')
+    if family not in SIGN_FAMILIES:
+        errors.append(f'Missing or invalid signFamily: {asset_id}')
+    if shape not in SIGN_SHAPES:
+        errors.append(f'Missing or invalid shape: {asset_id}')
+    if not isinstance(colors, list) or not colors or any(color not in COLOR_ALIASES for color in colors):
+        errors.append(f'Missing or invalid colors: {asset_id}')
+        colors = []
+    if family not in SIGN_FAMILIES or shape not in SIGN_SHAPES:
+        return errors
+
+    if family == 'P':
+        expected = P_SHAPE_EXCEPTIONS.get(asset_id, 'diamond')
+        if shape != expected:
+            errors.append(
+                f'P family shape must be {expected}: {asset_id} declared {shape}'
+            )
+        if asset_id not in P_SHAPE_EXCEPTIONS and asset_id != 'p34-fin-prevencion':
+            if 'yellow' not in colors or 'black' not in colors:
+                errors.append(f'P diamond must declare yellow and black: {asset_id}')
+    elif family == 'R':
+        expected = R_SHAPE_EXCEPTIONS.get(asset_id, 'circle')
+        if shape != expected:
+            errors.append(
+                f'R family shape must be {expected}: {asset_id} declared {shape}'
+            )
+    elif family == 'H' and shape != 'road-marking':
+        errors.append(f'H family shape must be road-marking: {asset_id}')
+    elif family == 'S' and shape != 'device':
+        errors.append(f'S family shape must be device: {asset_id}')
+    elif family == 'F' and shape != 'rectangle':
+        errors.append(f'F family shape must be rectangle: {asset_id}')
+
+    if not svg_has_shape(svg_root, shape):
+        errors.append(f'SVG shape does not match declared {shape}: {asset_id}')
+
+    present = collect_svg_colors(svg_root)
+    for color in colors:
+        aliases = COLOR_ALIASES[color]
+        if present.isdisjoint(aliases):
+            errors.append(f'SVG missing declared color {color}: {asset_id}')
+    return errors
 
 
 def asset_file_missing(root, asset):
@@ -100,6 +337,8 @@ def validate(root=None):
             )
             text = path.read_text()
             check('<script' not in text and 'href=' not in text, f"Unexpected active/external SVG content: {a['id']}")
+            for message in family_shape_errors(a, svg_root):
+                errors.append(message)
 
     all_ids = set()
     used_assets = set()
@@ -304,7 +543,24 @@ def validate(root=None):
                         archived_status,
                         f'Missing image file for archived {q.get("id")}: {image_id} ({assets[image_id]["src"]})',
                     )
-    check(used_assets == set(assets), 'Unreferenced assets')
+    # Assets with usageStatus "catalog" may sit unused until a future bank references them.
+    catalog_assets = {
+        asset_id
+        for asset_id, asset in assets.items()
+        if asset.get('usageStatus') == 'catalog'
+    }
+    unreferenced = set(assets) - used_assets
+    unexpected_unreferenced = unreferenced - catalog_assets
+    check(
+        not unexpected_unreferenced,
+        'Unreferenced assets: ' + ', '.join(sorted(unexpected_unreferenced)),
+    )
+    orphan_catalog = catalog_assets & used_assets
+    check(
+        not orphan_catalog,
+        'Catalog assets referenced by questions (drop usageStatus catalog): '
+        + ', '.join(sorted(orphan_catalog)),
+    )
     if config['officialExamMode']['enabled'] is True:
         try:
             exam_profiles = read_json(root, 'data/exam-profiles.json')

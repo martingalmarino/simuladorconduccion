@@ -97,6 +97,22 @@ export interface Source {
   usage?: string;
 }
 
+export type SignFamily = 'P' | 'R' | 'I' | 'H' | 'S' | 'T' | 'F' | 'group';
+
+export type SignShape =
+  | 'circle'
+  | 'diamond'
+  | 'triangle'
+  | 'inverted-triangle'
+  | 'octagon'
+  | 'rectangle'
+  | 'cross'
+  | 'chevron'
+  | 'shield'
+  | 'post'
+  | 'road-marking'
+  | 'device';
+
 export interface Asset {
   id: string;
   src: string;
@@ -108,6 +124,15 @@ export interface Asset {
   note?: string;
   sourceId?: string;
   locator?: string;
+  /** Catálogo de señales aún no referenciado por un banco publicado. */
+  usageStatus?: 'catalog';
+  license?: string;
+  /** Familia del Anexo L / catálogo ANSV. */
+  signFamily?: SignFamily;
+  /** Silueta de la placa o del dispositivo. */
+  shape?: SignShape;
+  /** Colores declarados de la señal (nombres, no hex). */
+  colors?: string[];
 }
 
 export interface PracticeModeConfig {

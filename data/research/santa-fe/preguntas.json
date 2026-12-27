@@ -324,18 +324,18 @@
       "pregunta": "Toda licencia emitida por primera vez en la provincia de Santa Fe lleva la leyenda \"Principiante\". ¿Qué restricción implica durante ese período?",
       "opciones": [
         "No se puede conducir de noche",
-        "Durante seis meses no se puede conducir por rutas, autovías y/o autopistas",
+        "Durante seis meses no se puede conducir en zonas céntricas, autopistas ni semiautopistas",
         "Solo se puede circular los fines de semana",
         "No se puede llevar acompañantes durante un año"
       ],
       "respuesta_correcta": 1,
-      "respuesta_correcta_texto": "Durante seis meses no se puede conducir por rutas, autovías y/o autopistas",
-      "explicacion": "Rosario informa que los nuevos conductores obtienen la licencia con la leyenda 'Principiante' por seis meses y durante ese tiempo no pueden conducir por rutas, autovías y/o autopistas. El Decreto 2570/2015 agrega zonas céntricas y semiautopistas.",
+      "respuesta_correcta_texto": "Durante seis meses no se puede conducir en zonas céntricas, autopistas ni semiautopistas",
+      "explicacion": "El Decreto provincial 2570/2015 (punto 6) establece que la licencia de principiante no habilita durante seis meses a conducir en zonas céntricas (art. 48 inc. e del Decreto Nacional 779/95), ni en autopistas, ni semiautopistas. Rosario informa en su página una restricción distinta (rutas, autovías y/o autopistas), sin norma municipal que la respalde.",
       "fuente": {
-        "url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
-        "detalle": "rosario.gob.ar, Licencia de conducir particular, 'Leyenda Principiante'"
+        "url": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+        "detalle": "Decreto 2570/2015, punto 6"
       },
-      "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+      "fuente_url": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
       "fecha_consulta": "2026-12-27",
       "categoria": "licencia",
       "alcance": "provincial",

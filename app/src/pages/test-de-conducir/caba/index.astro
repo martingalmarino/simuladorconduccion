@@ -23,9 +23,9 @@ const sources = sourcesForJurisdiction(jurisdiction.id);
 const updated = sources.map((source) => source.accessedAt).sort().at(-1) ?? '2026-10-20';
 let questionIndex = 0;
 
+const bankQuestionCount = bank.questions.length;
 const title = 'Test de conducir CABA 2026: simulador del examen teórico';
-const description =
-  'Practicá el examen teórico de CABA para auto (B1): 50 preguntas con respuesta explicada según la Ley 2148 y el manual oficial. Gratis y sin registro.';
+const description = `Practicá el examen teórico de CABA para auto (B1): ${bankQuestionCount} preguntas con respuesta explicada según la Ley 2148 y el manual oficial. Gratis y sin registro.`;
 
 const faq: FaqItem[] = [
   {
@@ -75,7 +75,7 @@ const jsonLd = studyGraph({
   title,
   description,
   dateModified: updated,
-  quizName: '50 preguntas del examen teórico de conducir de CABA (clase B1)',
+  quizName: `${bankQuestionCount} preguntas del examen teórico de conducir de CABA (clase B1)`,
   legislationName: 'Código de Tránsito y Transporte de la Ciudad de Buenos Aires (Ley 2148)',
   coverageType: 'AdministrativeArea',
   coverageName: 'Ciudad Autónoma de Buenos Aires',
@@ -106,7 +106,7 @@ const jsonLd = studyGraph({
   <h1>Test de conducir CABA: practicá el examen teórico de auto (B1)</h1>
   <IndependenceNote />
   <p class="lede">
-    Prepará el examen teórico de la licencia de conducir en la Ciudad de Buenos Aires con 50
+    Prepará el examen teórico de la licencia de conducir en la Ciudad de Buenos Aires con {bankQuestionCount}
     preguntas para autos (clase B1). Están basadas en el Código de Tránsito y Transporte de CABA (Ley
     2148) y en el Manual de Conducción Vehicular Teórica del Gobierno de la Ciudad. Cada respuesta
     tiene explicación y fuente. Es una práctica independiente: no es el examen oficial ni el temario
@@ -209,7 +209,7 @@ const jsonLd = studyGraph({
   </section>
 
   <section id="banco-completo" class="section" aria-labelledby="banco-caba-titulo">
-    <h2 id="banco-caba-titulo">50 preguntas del examen de conducir de CABA con respuestas</h2>
+    <h2 id="banco-caba-titulo">{bankQuestionCount} preguntas del examen de conducir de CABA con respuestas</h2>
     <p class="muted">
       Cada pregunta incluye la respuesta correcta, la explicación y la fuente.
     </p>
@@ -272,6 +272,7 @@ const jsonLd = studyGraph({
         <a href="/test-de-conducir/argentina/">Test de conducir Argentina (normativa nacional)</a>
       </li>
       <li><a href="/practicar/caba/">Práctica interactiva de CABA</a></li>
+      <li><a href="/test-de-conducir/santa-fe/">Test de conducir Santa Fe</a></li>
       <li><a href="/fuentes-y-metodologia/">Fuentes y metodología</a></li>
       <li>
         <a href="https://www.guiadelconductor.ar/" rel="noopener noreferrer" target="_blank"

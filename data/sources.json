@@ -72,5 +72,141 @@
     "jurisdictionId": "ar-nacional",
     "accessedAt": "2026-12-27",
     "usage": "Anexo L vigente sustituido por el Decreto 196/2025. Decreto: https://www.argentina.gob.ar/normativa/nacional/decreto-196-2025-410682/texto"
+  },
+  {
+    "id": "sf-decreto-2570-2015",
+    "title": "Decreto 2570/2015 — Reglamentación de licencias (Santa Fe)",
+    "publisher": "Gobierno de Santa Fe",
+    "jurisdictionId": "ar-santa-fe",
+    "url": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
+    "type": "legislation",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "sf-ley-13133",
+    "title": "Ley 13.133/2010 — Sistema de Licencias provincial (texto actualizado)",
+    "publisher": "Argentina.gob.ar / Santa Fe",
+    "jurisdictionId": "ar-santa-fe",
+    "url": "https://www.argentina.gob.ar/normativa/provincial/ley-13133-123456789-0abc-defg-331-3100svorpyel/actualizacion",
+    "type": "legislation",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "sf-gestiones-ciudadanas",
+    "title": "Gestiones Ciudadanas — Licencia de Conducir (Santa Fe)",
+    "publisher": "Gobierno de Santa Fe",
+    "jurisdictionId": "ar-santa-fe",
+    "url": "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74",
+    "type": "official-procedure",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "sf-material-apsv",
+    "title": "Material de estudio provincial APSV — Formación de Conductores",
+    "publisher": "APSV Santa Fe",
+    "jurisdictionId": "ar-santa-fe",
+    "url": "https://www.santafe.gob.ar/index.php/web/content/download/156883/764852/file/Material%20de%20Estudio.pdf",
+    "type": "official-study-guide",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "sf-rosario-particular",
+    "title": "Rosario — Licencia de conducir particular",
+    "publisher": "Municipalidad de Rosario",
+    "jurisdictionId": "ar-santa-fe",
+    "url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+    "type": "official-procedure",
+    "accessedAt": "2026-12-27",
+    "usage": "Umbral oficial 20 preguntas / hasta 2 errores. La distribución nacional+provincial del simulacro es una propuesta no oficial."
+  },
+  {
+    "id": "sf-rosario-manual-2026",
+    "title": "Rosario — Manual de estudio para examen teórico (marzo 2026)",
+    "publisher": "Municipalidad de Rosario",
+    "jurisdictionId": "ar-santa-fe",
+    "url": "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf",
+    "type": "official-study-guide",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "sf-centros-mapa",
+    "title": "Mapa oficial — Centros de emisión de licencias (Santa Fe)",
+    "publisher": "Gobierno de Santa Fe",
+    "jurisdictionId": "ar-santa-fe",
+    "url": "https://www.google.com/maps/d/u/0/viewer?hl=es-419&mid=1InjdKZdwqeb6pcV0NLPQRemlwRM",
+    "type": "official-directory",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "sf-d0de477974",
+    "title": "Ley 14.484/2026, artículo 1 (art. 23 inc. d Ley 13.133)",
+    "publisher": "Santa Fe / municipio",
+    "jurisdictionId": "ar-santa-fe",
+    "url": "https://www.santafe.gob.ar/normativa/item.php?id=362030&cod=78e93cac049838b5e73ad845630c5762",
+    "type": "reference",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "sf-6fdbdc8566",
+    "title": "rosario.gob.ar, Licencia de conducir, tabla de clases y vigencias",
+    "publisher": "Santa Fe / municipio",
+    "jurisdictionId": "ar-santa-fe",
+    "url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir",
+    "type": "reference",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "sf-6ecc5735df",
+    "title": "Decreto 2641/2025, artículo 1",
+    "publisher": "Santa Fe / municipio",
+    "jurisdictionId": "ar-santa-fe",
+    "url": "https://www.santafe.gob.ar/normativa/item.php?id=315728&cod=424189d2f0fc74914c35c164da3afa28",
+    "type": "reference",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "sf-ebaf9f8e15",
+    "title": "rafaela.gob.ar, Trámites en línea, Otorgamiento Licencia de Conducir, requisitos",
+    "publisher": "Santa Fe / municipio",
+    "jurisdictionId": "ar-santa-fe",
+    "url": "https://www.rafaela.gob.ar/tramitesenlinea/Tramite.aspx?c=89&t=29",
+    "type": "reference",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "sf-647c9a8dde",
+    "title": "Ley 13.169, artículo 98",
+    "publisher": "Santa Fe / municipio",
+    "jurisdictionId": "ar-santa-fe",
+    "url": "https://www.santafe.gob.ar/normativa/item.php?id=109638&cod=e9314a2a6562668a660e4d965d7d9e57",
+    "type": "reference",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "sf-994c495dc8",
+    "title": "Ordenanza 10.182/2021, artículo 1",
+    "publisher": "Santa Fe / municipio",
+    "jurisdictionId": "ar-santa-fe",
+    "url": "https://www.rosario.gob.ar/normativa/ver/visualExterna.do?accion=verNormativa&idNormativa=171987",
+    "type": "reference",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "sf-892505b602",
+    "title": "Ley 13.133 (texto actualizado SIN), artículo 46; material provincial pág. 70",
+    "publisher": "Santa Fe / municipio",
+    "jurisdictionId": "ar-santa-fe",
+    "url": "https://santafe.gob.ar/normativa/item.php?id=109602&cod=d89e2c5ccf15ec993cc48afc886e13c4",
+    "type": "reference",
+    "accessedAt": "2026-12-27"
+  },
+  {
+    "id": "sf-d840aec4a8",
+    "title": "Ley 13.899/2019, artículo 1",
+    "publisher": "Santa Fe / municipio",
+    "jurisdictionId": "ar-santa-fe",
+    "url": "https://www.santafe.gob.ar/normativa/item.php?id=213923&cod=84dd3ef4a54e87b9699be6ebd617c9d0",
+    "type": "reference",
+    "accessedAt": "2026-12-27"
   }
 ]

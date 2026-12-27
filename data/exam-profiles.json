@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "description": "Perfiles de simulacro derivados de data/formatos-examen.json (investigación normativa 2026-12-27). Solo se muestran umbral/tiempo/cantidad oficiales cuando verified=true y el campo no es null. Mapeo: nacional→ar-nacional (página argentina), caba→ar-caba. Córdoba Capital está fuera de este sitio (guiadelconductor.ar). Santa Fe y PBA están documentadas pero enabled=false (sin banco en el sitio). Incluye composition (bloques), eliminatoriaRule y expectedOptionCount.",
+  "description": "Perfiles de simulacro derivados de data/formatos-examen.json (investigación normativa 2026-12-27). Solo se muestran umbral/tiempo/cantidad oficiales cuando verified=true y el campo no es null, salvo timeEstimated/distributionEstimated (Santa Fe). Mapeo: nacional→ar-nacional (página argentina), caba→ar-caba, santa-fe→ar-santa-fe. Córdoba Capital está fuera de este sitio (guiadelconductor.ar). PBA documentada pero enabled=false.",
   "sourceFile": "formatos-examen.json",
   "practiceDefaults": {
     "questionCount": 20,
@@ -181,13 +181,13 @@
     },
     {
       "id": "ar-santa-fe-b1",
-      "jurisdictionId": null,
+      "jurisdictionId": "ar-santa-fe",
       "researchJurisdictionId": "santa-fe",
       "licenseClass": "B1",
-      "enabled": false,
+      "enabled": true,
       "verified": true,
       "questionCount": 20,
-      "timeLimitSeconds": null,
+      "timeLimitSeconds": 2400,
       "passMark": 18,
       "passPercent": 90,
       "passMarkType": "min_correct",
@@ -202,11 +202,17 @@
         {
           "title": "Rosario — Licencia de conducir particular (examen teórico)",
           "url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+          "locator": "20 preguntas, hasta 2 errores",
+          "accessedAt": "2026-12-27"
+        },
+        {
+          "title": "Decreto 2570/2015 — examen teórico informatizado unificado (APSV)",
+          "url": "https://www.santafe.gob.ar/normativa/item.php?id=126914&cod=b69e5cb93ca6c0c249fc13d91d36a520",
           "accessedAt": "2026-12-27"
         }
       ],
       "verifiedAt": "2026-12-27",
-      "notes": "Sin banco en el sitio. tiempo_limite_min=null: no inventar timer; si se habilita, timer opcional solo como práctica no oficial.",
+      "notes": "Umbral 18/20 verificado (Rosario / práctica provincial). Sin tiempo ni distribución oficial publicados: usamos 40 min estimados (2 min/pregunta, ratio ANSV) y un split no oficial 10 nacional + 10 provincial. No etiquetar como examen oficial.",
       "expectedOptionCount": null,
       "eliminatoriaRule": null,
       "composition": {
@@ -217,14 +223,14 @@
             "id": "nacional",
             "label": "Bloque nacional",
             "sourceRef": "argentina-b1",
-            "count": null,
+            "count": 10,
             "filter": null
           },
           {
             "id": "provincial",
             "label": "Bloque provincial Santa Fe",
-            "sourceRef": "research:santa-fe",
-            "count": null,
+            "sourceRef": "santa-fe-b1",
+            "count": 10,
             "filter": {
               "alcance": "provincial"
             }
@@ -232,16 +238,18 @@
           {
             "id": "rosario",
             "label": "Bloque Rosario",
-            "sourceRef": "research:santa-fe",
-            "count": null,
+            "sourceRef": "santa-fe-b1",
+            "count": 0,
             "filter": {
               "alcance": "municipal-rosario"
             }
           }
         ],
         "eliminatoryQuota": null,
-        "notes": "Mixto según recomendacion_simulador. Counts por bloque quedan null hasta definir el mix (total 20 / umbral 18). No inventar cantidades."
-      }
+        "notes": "Split no oficial tomado de jurisdiccion.json examen.distribucion_bloques.propuesta_no_oficial (nacional 10 + provincial 10 + local_rosario 0). El banco nacional es argentina-b1."
+      },
+      "timeEstimated": true,
+      "distributionEstimated": true
     },
     {
       "id": "ar-pba-b1",

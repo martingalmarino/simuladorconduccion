@@ -119,6 +119,56 @@ describe('eliminatorias all_must_be_correct', () => {
 });
 
 describe('composición multi-bloque (Santa Fe)', () => {
+  it('perfil productivo: 10 nacional + 10 provincial + 0 rosario = 20', () => {
+    const nacional = adaptResearchBank(loadResearch('nacional'));
+    const santaFe = adaptResearchBank(loadResearch('santa-fe'));
+    const ids = resolveExamQuestionIds({
+      questions: [],
+      questionCount: 20,
+      composition: {
+        strategy: 'multi-block',
+        total: 20,
+        blocks: [
+          {
+            id: 'nacional',
+            label: 'Nacional',
+            sourceRef: 'argentina-b1',
+            count: 10,
+            filter: null,
+          },
+          {
+            id: 'provincial',
+            label: 'Provincial',
+            sourceRef: 'santa-fe-b1',
+            count: 10,
+            filter: { alcance: 'provincial' },
+          },
+          {
+            id: 'rosario',
+            label: 'Rosario',
+            sourceRef: 'santa-fe-b1',
+            count: 0,
+            filter: { alcance: 'municipal-rosario' },
+          },
+        ],
+      },
+      questionsBySource: new Map([
+        ['argentina-b1', nacional],
+        ['santa-fe-b1', santaFe],
+      ]),
+      random: seededRandom(5),
+    });
+    expect(ids).toHaveLength(20);
+    expect(new Set(ids).size).toBe(20);
+    const byId = new Map(santaFe.map((q) => [q.id, q]));
+    const fromProv = ids.filter((id) => byId.get(id)?.blockId === 'provincial');
+    const fromRos = ids.filter((id) => byId.get(id)?.blockId === 'municipal-rosario');
+    const fromNac = ids.filter((id) => !byId.has(id));
+    expect(fromNac).toHaveLength(10);
+    expect(fromProv).toHaveLength(10);
+    expect(fromRos).toHaveLength(0);
+  });
+
   it('filtra por alcance provincial / rosario y combina con nacional', () => {
     const nacional = adaptResearchBank(loadResearch('nacional')).map((q) => ({
       ...q,
@@ -131,7 +181,6 @@ describe('composición multi-bloque (Santa Fe)', () => {
     expect(provincial.length).toBeGreaterThan(5);
     expect(rosario.length).toBeGreaterThan(2);
 
-    // Counts de ejemplo solo en el test (la config productiva deja count null).
     const ids = selectQuestionIdsFromBlocks(
       [
         { id: 'nacional', count: 12, questions: nacional },

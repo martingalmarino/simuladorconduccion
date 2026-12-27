@@ -78,6 +78,15 @@ function IndependenceNote() {
   );
 }
 
+function FormatDisclaimerNote({ text }: { text: string }) {
+  return (
+    <p className="storage-note" role="note">
+      {text}. Detalle en{' '}
+      <a href="/fuentes-y-metodologia/">Fuentes y metodología</a>.
+    </p>
+  );
+}
+
 function modeHelp(
   mode: PracticeModeId,
   simulacroConfig: ResolvedSimulacroConfig | null | undefined,
@@ -91,8 +100,13 @@ function modeHelp(
   if (simulacroConfig?.usesOfficialThreshold) {
     const timeBit = simulacroConfig.timerIsOfficial
       ? `Tiempo oficial: ${Math.round((simulacroConfig.timeLimitSeconds ?? 0) / 60)} min.`
-      : 'Sin tiempo límite oficial publicado: el intento corre sin cronómetro obligatorio.';
-    return `No se revela si acertaste hasta el final. Umbral verificado: ${simulacroConfig.passMark} correctas de ${simulacroConfig.questionCount}${simulacroConfig.passPercent ? ` (${simulacroConfig.passPercent}%)` : ''}. ${timeBit}`;
+      : simulacroConfig.timeEstimated && simulacroConfig.timeLimitSeconds != null
+        ? `Tiempo estimado: ${Math.round(simulacroConfig.timeLimitSeconds / 60)} min (sin tope oficial publicado).`
+        : 'Sin tiempo límite oficial publicado: el intento corre sin cronómetro obligatorio.';
+    const formatBit = simulacroConfig.formatDisclaimer
+      ? ` ${simulacroConfig.formatDisclaimer}.`
+      : '';
+    return `No se revela si acertaste hasta el final. Umbral verificado: ${simulacroConfig.passMark} correctas de ${simulacroConfig.questionCount}${simulacroConfig.passPercent ? ` (${simulacroConfig.passPercent}%)` : ''}. ${timeBit}${formatBit}`;
   }
   return (
     simulacroConfig?.rationale ??
@@ -114,6 +128,9 @@ export default function QuizApp(props: QuizAppProps) {
   } = props;
 
   const [questions, setQuestions] = useState<PreparedQuestion[] | null>(null);
+  const [compositionSources, setCompositionSources] = useState<
+    ReadonlyMap<string, readonly PreparedQuestion[]>
+  >(new Map());
   const [questionsError, setQuestionsError] = useState<string | null>(null);
 
   const topicOptions = useMemo(() => {
@@ -164,10 +181,25 @@ export default function QuizApp(props: QuizAppProps) {
     fetch(questionsUrl)
       .then((response) => {
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        return response.json() as Promise<PreparedQuestion[]>;
+        return response.json() as Promise<
+          | PreparedQuestion[]
+          | {
+              questions: PreparedQuestion[];
+              compositionSources?: Record<string, PreparedQuestion[]>;
+            }
+        >;
       })
       .then((data) => {
-        if (!cancelled) setQuestions(data);
+        if (cancelled) return;
+        if (Array.isArray(data)) {
+          setQuestions(data);
+          setCompositionSources(new Map());
+          return;
+        }
+        setQuestions(data.questions);
+        setCompositionSources(
+          new Map(Object.entries(data.compositionSources ?? {})),
+        );
       })
       .catch(() => {
         if (!cancelled) {
@@ -338,6 +370,10 @@ export default function QuizApp(props: QuizAppProps) {
       practiceModes,
       topicFilter: nextTopic,
       simulacro: nextMode === 'simulacro' ? simulacroConfig : null,
+      compositionSources:
+        nextMode === 'simulacro' && compositionSources.size > 0
+          ? compositionSources
+          : undefined,
     });
     clearSession(jurisdiction.slug);
     finishingRef.current = false;
@@ -620,12 +656,21 @@ export default function QuizApp(props: QuizAppProps) {
               <p className="muted" style={{ marginBottom: '0.5rem' }}>
                 {simulacroConfig.questionCount} preguntas
                 {simulacroConfig.timeLimitSeconds != null
-                  ? ` · ${Math.round(simulacroConfig.timeLimitSeconds / 60)} min${simulacroConfig.timerIsOfficial ? '' : ' (timer de práctica, no oficial)'}`
+                  ? ` · ${Math.round(simulacroConfig.timeLimitSeconds / 60)} min${
+                      simulacroConfig.timerIsOfficial
+                        ? ''
+                        : simulacroConfig.timeEstimated
+                          ? ' (estimado)'
+                          : ' (timer de práctica, no oficial)'
+                    }`
                   : ' · sin cronómetro (no hay tiempo oficial publicado)'}
                 {simulacroConfig.usesOfficialThreshold
                   ? ` · umbral ${simulacroConfig.passMark}/${simulacroConfig.questionCount}`
                   : ' · sin umbral oficial'}
               </p>
+              {simulacroConfig.formatDisclaimer ? (
+                <FormatDisclaimerNote text={simulacroConfig.formatDisclaimer} />
+              ) : null}
               {simulacroConfig.passMarkText && (
                 <p className="muted" style={{ fontSize: '0.92rem' }}>
                   {simulacroConfig.passMarkText}
@@ -758,8 +803,13 @@ export default function QuizApp(props: QuizAppProps) {
                   ? ' Sin cronómetro oficial.'
                   : session.timerIsOfficial
                     ? ''
-                    : ' El timer es de práctica (no oficial).'}
+                    : session.timeEstimated
+                      ? ' El tiempo es estimado.'
+                      : ' El timer es de práctica (no oficial).'}
               </p>
+              {session.formatDisclaimer ? (
+                <FormatDisclaimerNote text={session.formatDisclaimer} />
+              ) : null}
               {session.examSources[0] && (
                 <p className="muted" style={{ fontSize: '0.85rem', margin: 0 }}>
                   Formato según{' '}
@@ -932,6 +982,9 @@ export default function QuizApp(props: QuizAppProps) {
             {isSimulacro ? 'Resultado del simulacro' : 'Resultado de la práctica'}
           </h1>
           <IndependenceNote />
+          {session.formatDisclaimer ? (
+            <FormatDisclaimerNote text={session.formatDisclaimer} />
+          ) : null}
 
           {summary.outcome === 'pass' && (
             <p className="result-banner result-banner--pass" role="status">

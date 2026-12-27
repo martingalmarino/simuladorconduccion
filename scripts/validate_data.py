@@ -146,7 +146,12 @@ def validate(root=None):
             options = q['options']
             ids = [o['id'] for o in options]
             texts = [o['text'].strip().lower() for o in options]
-            check(len(options) == 3 and len(set(ids)) == 3 and len(set(texts)) == 3, f'Invalid alternatives: {qid}')
+            check(
+                len(options) >= 2
+                and len(set(ids)) == len(options)
+                and len(set(texts)) == len(options),
+                f'Invalid alternatives: {qid}',
+            )
             check(ids.count(q['correctOptionId']) == 1, f'Correct option unresolved: {qid}')
             if q['correctOptionId'] in ids:
                 positions[ids.index(q['correctOptionId'])] += 1
@@ -177,7 +182,10 @@ def validate(root=None):
                             bank_status,
                             f'Missing image file for {qid}: {image_id} ({assets[image_id]["src"]})',
                         )
-        check(len(positions) == 3, f'Correct answers concentrated in one position: {j["bankId"]}')
+        check(
+            len(positions) >= 2,
+            f'Correct answers concentrated in one position: {j["bankId"]}',
+        )
         stats.append({
             'bank': j['bankId'],
             'questions': len(questions),

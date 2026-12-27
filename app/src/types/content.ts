@@ -1,4 +1,8 @@
-export type JurisdictionId = 'ar-caba' | 'ar-x-cordoba-capital' | 'ar-nacional';
+export type JurisdictionId =
+  | 'ar-caba'
+  | 'ar-x-cordoba-capital'
+  | 'ar-nacional'
+  | 'ar-santa-fe';
 
 export type ScopeKind = 'local' | 'national-framework';
 
@@ -214,6 +218,9 @@ export interface PracticeSession {
   eliminatoryNote: string | null;
   eliminatoriaRule: 'all_must_be_correct' | null;
   timerIsOfficial: boolean;
+  timeEstimated: boolean;
+  distributionEstimated: boolean;
+  formatDisclaimer: string | null;
   examSources: Array<{
     title: string;
     url: string;

@@ -61,11 +61,16 @@ export function createPracticeSession(input: {
   const random = input.random ?? Math.random;
   const startedAt = input.startedAt ?? new Date().toISOString();
 
-  const foreign = input.questions.find(
-    (q) => q.jurisdictionId !== input.jurisdiction.id,
-  );
-  if (foreign) {
-    throw new Error('Se detectaron preguntas de otra jurisdicción en el banco.');
+  const allowForeignForComposition =
+    input.mode === 'simulacro' &&
+    input.simulacro?.composition?.strategy === 'multi-block';
+  if (!allowForeignForComposition) {
+    const foreign = input.questions.find(
+      (q) => q.jurisdictionId !== input.jurisdiction.id,
+    );
+    if (foreign) {
+      throw new Error('Se detectaron preguntas de otra jurisdicción en el banco.');
+    }
   }
 
   let pool = input.questions;
@@ -94,6 +99,9 @@ export function createPracticeSession(input: {
   let eliminatoryNote: string | null = null;
   let eliminatoriaRule: PracticeSession['eliminatoriaRule'] = null;
   let timerIsOfficial = false;
+  let timeEstimated = false;
+  let distributionEstimated = false;
+  let formatDisclaimer: string | null = null;
   let examSources: PracticeSession['examSources'] = [];
   let composition = input.simulacro?.composition ?? null;
 
@@ -103,7 +111,11 @@ export function createPracticeSession(input: {
     if (!resolved) {
       throw new Error('Falta la configuración de simulacro.');
     }
-    questionCount = Math.min(resolved.questionCount, pool.length);
+    // En multi-bloque el tamaño del banco local no limita el total del examen.
+    const multiBlock = resolved.composition?.strategy === 'multi-block';
+    questionCount = multiBlock
+      ? resolved.questionCount
+      : Math.min(resolved.questionCount, pool.length);
     timeLimitSeconds = resolved.timeLimitSeconds;
     examProfileId = resolved.profileId;
     usesOfficialThreshold = resolved.usesOfficialThreshold;
@@ -115,6 +127,9 @@ export function createPracticeSession(input: {
     eliminatoryNote = resolved.eliminatoryNote;
     eliminatoriaRule = resolved.eliminatoriaRule;
     timerIsOfficial = resolved.timerIsOfficial;
+    timeEstimated = resolved.timeEstimated === true;
+    distributionEstimated = resolved.distributionEstimated === true;
+    formatDisclaimer = resolved.formatDisclaimer ?? null;
     examSources = resolved.sources.map((source) => ({ ...source }));
     composition = resolved.composition;
   } else if (modeConfig) {
@@ -237,6 +252,9 @@ export function createPracticeSession(input: {
     eliminatoryNote,
     eliminatoriaRule,
     timerIsOfficial,
+    timeEstimated,
+    distributionEstimated,
+    formatDisclaimer,
     examSources,
   };
 }

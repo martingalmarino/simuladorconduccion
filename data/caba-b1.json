@@ -3,7 +3,7 @@
   "bankId": "caba-b1",
   "title": "CABA: práctica B1 para autos",
   "coverage": "Práctica para autos en CABA. No es el temario completo del examen ni un examen oficial.",
-  "expectedQuestionCount": 50,
+  "expectedQuestionCount": 49,
   "status": "published",
   "questions": [
     {
@@ -767,51 +767,13 @@
       "version": 1
     },
     {
-      "id": "caba-b1-021",
-      "jurisdictionId": "ar-caba",
-      "licenseClasses": [
-        "B1"
-      ],
-      "topic": "alcohol",
-      "prompt": "En CABA, ¿qué implica conducir un auto particular con alcohol en sangre por encima del límite legal vigente?",
-      "options": [
-        {
-          "id": "caba-b1-021-o1",
-          "text": "Nada, si no hubo siniestro."
-        },
-        {
-          "id": "caba-b1-021-o2",
-          "text": "Configura una infracción y puede implicar sanciones conforme al régimen aplicable."
-        },
-        {
-          "id": "caba-b1-021-o3",
-          "text": "Solo una advertencia verbal sin consecuencias."
-        }
-      ],
-      "correctOptionId": "caba-b1-021-o2",
-      "explanation": "Superar el límite legal de alcoholemia es infracción. El material de estudio trata el alcohol como factor de riesgo y de responsabilidad del conductor.",
-      "imageId": null,
-      "sources": [
-        {
-          "sourceId": "caba-2148",
-          "locator": "Régimen de alcoholemia / sanciones"
-        }
-      ],
-      "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
-      "humanReviewedAt": null,
-      "humanReviewer": null,
-      "authorship": "original-editorial",
-      "version": 1
-    },
-    {
       "id": "caba-b1-022",
       "jurisdictionId": "ar-caba",
       "licenseClasses": [
         "B1"
       ],
       "topic": "alcohol",
-      "prompt": "Un control de alcoholemia en CABA te solicita el test. ¿Qué corresponde?",
+      "prompt": "Un control de alcoholemia en CABA te pide hacer la prueba. ¿Qué corresponde?",
       "options": [
         {
           "id": "caba-b1-022-o1",
@@ -819,7 +781,7 @@
         },
         {
           "id": "caba-b1-022-o2",
-          "text": "Debés someterte al control conforme a la normativa vigente."
+          "text": "Debés someterte a la prueba; negarte constituye falta y se presume alcoholemia positiva."
         },
         {
           "id": "caba-b1-022-o3",
@@ -827,16 +789,16 @@
         }
       ],
       "correctOptionId": "caba-b1-022-o2",
-      "explanation": "Los controles de alcoholemia forman parte del régimen de fiscalización. La negativa injustificada se sanciona; no es un trámite opcional según el ánimo del conductor.",
+      "explanation": "Todo conductor está obligado a someterse a las pruebas para detectar el nivel de alcohol en sangre o la presencia de otras sustancias que disminuyan su aptitud. La negativa constituye falta y, para impedir que siga conduciendo, se presume el estado de alcoholemia positiva.",
       "imageId": null,
       "sources": [
         {
           "sourceId": "caba-2148",
-          "locator": "Régimen de controles de alcoholemia"
+          "locator": "5.4.2"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -849,32 +811,32 @@
         "B1"
       ],
       "topic": "fatiga",
-      "prompt": "Notás sueño intenso mientras conducís por avenidas de CABA. ¿Cuál es la conducta más segura según el material de estudio?",
+      "prompt": "En un viaje largo, ¿cada cuánto recomienda el manual de CABA interrumpir la marcha para descansar si manejás un auto?",
       "options": [
         {
           "id": "caba-b1-023-o1",
-          "text": "Acelerar para llegar antes y descansar en destino."
+          "text": "Cada 500 kilómetros o cada cinco horas."
         },
         {
           "id": "caba-b1-023-o2",
-          "text": "Detenerte en un lugar seguro y descansar antes de continuar."
+          "text": "Cada 200 kilómetros o cada dos horas."
         },
         {
           "id": "caba-b1-023-o3",
-          "text": "Subir el volumen de la radio y seguir sin parar."
+          "text": "Solo cuando aparezcan los microsueños."
         }
       ],
       "correctOptionId": "caba-b1-023-o2",
-      "explanation": "El sueño y la fatiga degradan la atención y el tiempo de reacción. El manual insiste en no conducir en esas condiciones y detenerse a recuperarse.",
+      "explanation": "El manual recomienda, en viajes largos, dormir unas 8 horas la noche anterior e interrumpir el viaje cada 200 kilómetros o cada dos horas. Para combatir el sueño se necesita dormir; si sentís sueño intenso, detenete en un lugar seguro y descansá.",
       "imageId": null,
       "sources": [
         {
           "sourceId": "caba-manual-2023",
-          "locator": "Capítulo 4: Sueño y fatiga"
+          "locator": "Capítulo 4: Sueño y fatiga – Recomendaciones (pág. 93)"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -887,32 +849,32 @@
         "B1"
       ],
       "topic": "distracciones",
-      "prompt": "Estás manejando en CABA y te llega un mensaje al celular. ¿Qué corresponde?",
+      "prompt": "Estás manejando en CABA y te llega un mensaje al celular. ¿Qué corresponde según el manual de estudio?",
       "options": [
         {
           "id": "caba-b1-024-o1",
-          "text": "Leerlo solo en semáforos en rojo."
+          "text": "Leerlo solo en un semáforo en rojo."
         },
         {
           "id": "caba-b1-024-o2",
-          "text": "Usar el teléfono con una mano apoyada en el volante."
+          "text": "No usar el teléfono: su uso está prohibido durante la conducción porque disminuye la atención y la reacción."
         },
         {
           "id": "caba-b1-024-o3",
-          "text": "No manipular el teléfono; la distracción aumenta el riesgo de siniestro."
+          "text": "Leerlo con una mano apoyada en el volante."
         }
       ],
-      "correctOptionId": "caba-b1-024-o3",
-      "explanation": "Las distracciones, incluido el uso del teléfono, reducen la capacidad de percibir riesgos. El material de estudio las trata como factor crítico de inseguridad vial.",
+      "correctOptionId": "caba-b1-024-o2",
+      "explanation": "El manual de CABA indica que usar telefonía celular está prohibido, porque disminuye la capacidad de atención y reacción y aumenta el tiempo de respuesta. Hay que conducir con ambas manos en el volante.",
       "imageId": null,
       "sources": [
         {
           "sourceId": "caba-manual-2023",
-          "locator": "Capítulo 4: Distracciones"
+          "locator": "Capítulo 4: Distracciones – Usar telefonía celular (pág. 95)"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -925,7 +887,7 @@
         "B1"
       ],
       "topic": "luces",
-      "prompt": "Circulás de noche por una calle de CABA sin iluminación suficiente. ¿Qué luces debés usar como regla general?",
+      "prompt": "Circulás de noche por una calle de CABA sin iluminación suficiente. ¿Qué luces debés usar?",
       "options": [
         {
           "id": "caba-b1-025-o1",
@@ -933,24 +895,24 @@
         },
         {
           "id": "caba-b1-025-o2",
-          "text": "Las bajas o altas según corresponda, manteniendo visibilidad sin encandilar indebidamente."
+          "text": "Las luces bajas, junto con las de posición y las de patente."
         },
         {
           "id": "caba-b1-025-o3",
-          "text": "Balizas intermitentes de forma continua."
+          "text": "Las luces altas, porque hay poca iluminación."
         }
       ],
       "correctOptionId": "caba-b1-025-o2",
-      "explanation": "El uso correcto de luces es una norma básica de conducción: alumbrar la vía y evitar encandilar a otros cuando las condiciones lo exijan.",
+      "explanation": "Cuando la luz natural es insuficiente hay que circular con luces bajas, de posición y de patente encendidas. En CABA las luces altas solo deben utilizarse como luz de guiñada, es decir, como destello de advertencia.",
       "imageId": null,
       "sources": [
         {
-          "sourceId": "caba-manual-2023",
-          "locator": "Capítulo 3: Uso de luces"
+          "sourceId": "caba-2148",
+          "locator": "6.3.1 encabezado y b"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -963,32 +925,32 @@
         "B1"
       ],
       "topic": "luces",
-      "prompt": "En CABA, ¿cuándo corresponde encender las luces bajas durante el día?",
+      "prompt": "En CABA, ¿dónde es obligatorio circular con las luces bajas encendidas durante las 24 horas?",
       "options": [
         {
           "id": "caba-b1-026-o1",
-          "text": "Nunca: de día está prohibido usar luces."
+          "text": "En ninguna arteria: de día no hace falta usar luces."
         },
         {
           "id": "caba-b1-026-o2",
-          "text": "Cuando la visibilidad esté reducida o la norma lo exija (por ejemplo, condiciones adversas o vías específicas)."
+          "text": "En todas las autopistas y en las avenidas Intendente Cantilo, Leopoldo Lugones y General Paz."
         },
         {
           "id": "caba-b1-026-o3",
-          "text": "Solo si llueve con intensidad máxima."
+          "text": "Solo en los túneles."
         }
       ],
       "correctOptionId": "caba-b1-026-o2",
-      "explanation": "Las luces no se limitan a la noche: la normativa y el manual contemplan su uso cuando la visibilidad o el tipo de vía lo requieren.",
+      "explanation": "La Ley 2148 exige luces bajas las 24 horas en todas las autopistas y en las avenidas Intendente Cantilo, Leopoldo Lugones y General Paz. En el resto de las vías, las luces bajas, de posición y de patente se usan cuando la luz natural es insuficiente o la visibilidad o el tránsito lo requieren.",
       "imageId": null,
       "sources": [
         {
           "sourceId": "caba-2148",
-          "locator": "Normas de alumbrado / luces"
+          "locator": "6.3.1 a"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -1001,7 +963,7 @@
         "B1"
       ],
       "topic": "estacionamiento",
-      "prompt": "En CABA querés estacionar en doble fila “un minuto” frente a un comercio. ¿Es correcto?",
+      "prompt": "En CABA querés detenerte en doble fila \"un minuto\" frente a un comercio. ¿Está permitido?",
       "options": [
         {
           "id": "caba-b1-027-o1",
@@ -1009,24 +971,24 @@
         },
         {
           "id": "caba-b1-027-o2",
-          "text": "No: la doble fila obstruye la circulación y no está permitida como estacionamiento ocasional."
+          "text": "No: está prohibido detenerse y estacionar en doble fila, salvo como detención previa a la maniobra de estacionamiento."
         },
         {
           "id": "caba-b1-027-o3",
-          "text": "Sí, fuera de horario pico."
+          "text": "Sí, fuera del horario pico."
         }
       ],
       "correctOptionId": "caba-b1-027-o2",
-      "explanation": "Estacionar u ocupar la calzada en doble fila interfiere con el tránsito y está prohibido. La brevedad del detenerse no lo habilita.",
+      "explanation": "La Ley 2148 prohíbe estacionar y detenerse en doble fila, con una sola excepción: la detención previa a la maniobra de estacionamiento. La brevedad no habilita la doble fila.",
       "imageId": null,
       "sources": [
         {
           "sourceId": "caba-2148",
-          "locator": "Detención y estacionamiento"
+          "locator": "7.1.8 a"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -1047,7 +1009,7 @@
         },
         {
           "id": "caba-b1-028-o2",
-          "text": "No: la senda peatonal debe permanecer libre."
+          "text": "No: está prohibido detenerse y estacionar sobre la demarcación de sendas peatonales."
         },
         {
           "id": "caba-b1-028-o3",
@@ -1055,16 +1017,16 @@
         }
       ],
       "correctOptionId": "caba-b1-028-o2",
-      "explanation": "La senda peatonal es espacio reservado al cruce. Estacionar sobre ella pone en riesgo a quienes cruzan y viola las reglas de detención.",
+      "explanation": "La Ley 2148 prohíbe detenerse y estacionar sobre la demarcación horizontal de sendas peatonales o líneas de pare, haya o no peatones.",
       "imageId": null,
       "sources": [
         {
-          "sourceId": "caba-manual-2023",
-          "locator": "Capítulo 3: Detención y estacionamiento"
+          "sourceId": "caba-2148",
+          "locator": "7.1.8 b y d"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -1077,32 +1039,36 @@
         "B1"
       ],
       "topic": "giros",
-      "prompt": "Vas a girar a la derecha en una intersección de CABA. ¿Qué debés hacer antes?",
+      "prompt": "Vas a girar en una intersección de CABA. ¿Con cuánta anticipación debés señalizar la maniobra?",
       "options": [
         {
           "id": "caba-b1-029-o1",
-          "text": "Girar sin señalizar si no hay tránsito visible."
+          "text": "Justo al llegar a la bocacalle."
         },
         {
           "id": "caba-b1-029-o2",
-          "text": "Señalizar con anticipación, ubicar el vehículo correctamente y ceder el paso a quien corresponda."
+          "text": "30 metros antes, con la luz de giro correspondiente."
         },
         {
           "id": "caba-b1-029-o3",
-          "text": "Acelerar para completar el giro antes que el semáforo cambie."
+          "text": "No hace falta señalizar si no hay otros vehículos."
         }
       ],
       "correctOptionId": "caba-b1-029-o2",
-      "explanation": "Los giros requieren señalización, posición adecuada y respeto de prioridades. Improvisar el giro aumenta el riesgo de colisión.",
+      "explanation": "En todos los giros hay que anticipar la maniobra 30 metros antes con la luz de giro correspondiente, reducir la velocidad paulatinamente antes de girar y hacer la maniobra a marcha moderada.",
       "imageId": null,
       "sources": [
         {
           "sourceId": "caba-manual-2023",
-          "locator": "Capítulo 3: Giros en intersecciones"
+          "locator": "Capítulo 3: Giros en intersecciones (pág. 74)"
+        },
+        {
+          "sourceId": "caba-2148",
+          "locator": "6.1.14"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -1114,33 +1080,33 @@
       "licenseClasses": [
         "B1"
       ],
-      "topic": "giros",
-      "prompt": "En una intersección de CABA sin semáforo, un vehículo gira a la izquierda cruzando tu sentido. ¿Quién suele tener prioridad si ambos llegan en condiciones normales y no hay otra señal?",
+      "topic": "prioridades",
+      "prompt": "En CABA, llegás a una intersección sin semáforo entre una avenida y una calle, y no hay señales que indiquen otra cosa. ¿Quién tiene prioridad de paso?",
       "options": [
         {
           "id": "caba-b1-030-o1",
-          "text": "Siempre el que gira a la izquierda."
+          "text": "El vehículo que circula por la avenida, porque es la arteria de mayor jerarquía."
         },
         {
           "id": "caba-b1-030-o2",
-          "text": "Depende: se aplica el régimen de prioridades de la normativa local (por ejemplo, quien viene por la derecha u otras reglas específicas)."
+          "text": "Siempre el vehículo que viene por la derecha, aunque circule por la calle."
         },
         {
           "id": "caba-b1-030-o3",
-          "text": "El más grande del cruce."
+          "text": "El vehículo más grande."
         }
       ],
-      "correctOptionId": "caba-b1-030-o2",
-      "explanation": "Las prioridades en intersecciones sin semáforo se resuelven según el Código (prioridad normativa y de paso), no por el tamaño del vehículo ni por la intención de girar.",
+      "correctOptionId": "caba-b1-030-o1",
+      "explanation": "En CABA, cuando el cruce es entre arterias de distinta jerarquía, tiene prioridad quien circula por la de mayor importancia: avenida sobre calle, y calle sobre pasaje. Si las arterias son de igual jerarquía, tiene prioridad quien cruza desde la derecha, salvo excepciones como la señalización en contrario.",
       "imageId": null,
       "sources": [
         {
-          "sourceId": "caba-2148",
-          "locator": "Prioridades de paso / giros"
+          "sourceId": "caba-manual-2023",
+          "locator": "Capítulo 3: Prioridades de paso – En intersecciones no semaforizadas (págs. 62-63)"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -1153,32 +1119,36 @@
         "B1"
       ],
       "topic": "scoring",
-      "prompt": "¿Qué es el scoring en el régimen de CABA, según el material de estudio?",
+      "prompt": "¿Con cuántos puntos empieza el Sistema de Evaluación Permanente de Conductores (scoring) de CABA y qué pasa si llegás a cero puntos por primera vez?",
       "options": [
         {
           "id": "caba-b1-031-o1",
-          "text": "Un puntaje deportivo opcional para conductores."
+          "text": "Empieza con 10 puntos y solo se paga una multa."
         },
         {
           "id": "caba-b1-031-o2",
-          "text": "Un sistema de puntos vinculados a infracciones que puede afectar la habilitación para conducir."
+          "text": "Empieza con 20 puntos; al llegar a cero por primera vez, la inhabilitación es de 60 días y hay que aprobar un curso de educación vial."
         },
         {
           "id": "caba-b1-031-o3",
-          "text": "Un descuento en el seguro del auto."
+          "text": "Empieza con 100 puntos y nunca se pierden."
         }
       ],
       "correctOptionId": "caba-b1-031-o2",
-      "explanation": "El scoring forma parte del enfoque de responsabilidad del conductor: las infracciones impactan en un esquema de puntos asociado a la licencia.",
+      "explanation": "El scoring asigna 20 puntos y los descuenta según las infracciones. Si se llega a cero puntos por primera vez, corresponde una inhabilitación de 60 días y hay que aprobar el curso de educación vial.",
       "imageId": null,
       "sources": [
         {
+          "sourceId": "caba-2148",
+          "locator": "11.1.2 y 11.1.7 a"
+        },
+        {
           "sourceId": "caba-manual-2023",
-          "locator": "Capítulo 2: Scoring"
+          "locator": "Capítulo 2: Scoring (pág. 54)"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -1191,7 +1161,7 @@
         "B1"
       ],
       "topic": "documentacion",
-      "prompt": "Además de la licencia, ¿qué documentación suele exigirse al circular con un auto en CABA?",
+      "prompt": "Además de la licencia vigente de la clase correspondiente, ¿qué documentación es indispensable portar para circular con un auto en CABA?",
       "options": [
         {
           "id": "caba-b1-032-o1",
@@ -1199,7 +1169,7 @@
         },
         {
           "id": "caba-b1-032-o2",
-          "text": "Documentación del vehículo y seguros/obligaciones vigentes según la normativa (por ejemplo, cédula y seguro obligatorio cuando corresponda)."
+          "text": "El DNI, la cédula de identificación del automotor, el comprobante del seguro obligatorio vigente y el certificado de verificación técnica vigente."
         },
         {
           "id": "caba-b1-032-o3",
@@ -1207,16 +1177,16 @@
         }
       ],
       "correctOptionId": "caba-b1-032-o2",
-      "explanation": "Conducir implica portar la documentación habilitante del conductor y del vehículo. El manual detalla responsabilidades legales y documentación obligatoria.",
+      "explanation": "La Ley 2148 exige portar la licencia vigente de la clase, el DNI, la cédula del automotor, el comprobante del seguro obligatorio vigente y el certificado de verificación técnica vigente. También hay que llevar un chaleco reflectante accesible en el habitáculo.",
       "imageId": null,
       "sources": [
         {
-          "sourceId": "caba-manual-2023",
-          "locator": "Capítulo 2: Documentación obligatoria"
+          "sourceId": "caba-2148",
+          "locator": "6.1.2 a, b, c y h"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -1229,70 +1199,32 @@
         "B1"
       ],
       "topic": "incidentes",
-      "prompt": "Participás de un siniestro vial en CABA con lesionados. ¿Cuál es una conducta correcta?",
+      "prompt": "Participás de un siniestro vial en CABA y hay personas heridas. ¿A qué números hay que llamar, según el manual de estudio?",
       "options": [
         {
           "id": "caba-b1-033-o1",
-          "text": "Retirarte de inmediato para no trabar el tránsito."
+          "text": "Solo a tu compañía de seguros."
         },
         {
           "id": "caba-b1-033-o2",
-          "text": "Auxiliar según tus posibilidades, dar aviso a las autoridades y no abandonar el lugar indebidamente."
+          "text": "Primero al 107 (Emergencias Médicas) y luego al 911."
         },
         {
           "id": "caba-b1-033-o3",
-          "text": "Mover siempre todos los vehículos antes de cualquier llamado."
+          "text": "A ningún número hasta que llegue la policía."
         }
       ],
       "correctOptionId": "caba-b1-033-o2",
-      "explanation": "Ante un incidente con personas heridas priorizá la asistencia y la denuncia a la autoridad. Abandonar el lugar puede agravar la responsabilidad.",
+      "explanation": "El manual indica proteger el lugar, alertar y socorrer. Si hay heridos, hay que llamar inmediatamente al 107 y luego al 911, indicar el lugar, el tipo de incidente y la cantidad y estado de las víctimas, y no cortar hasta que lo indiquen. Además, hay que detenerse, auxiliar según las posibilidades y no abandonar el lugar.",
       "imageId": null,
       "sources": [
         {
           "sourceId": "caba-manual-2023",
-          "locator": "Capítulo 2: Obligaciones en caso de incidentes viales"
+          "locator": "Capítulo 2: Obligaciones en caso de incidentes viales (pág. 51)"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
-      "humanReviewedAt": null,
-      "humanReviewer": null,
-      "authorship": "original-editorial",
-      "version": 1
-    },
-    {
-      "id": "caba-b1-034",
-      "jurisdictionId": "ar-caba",
-      "licenseClasses": [
-        "B1"
-      ],
-      "topic": "seguridad-vehicular",
-      "prompt": "En un auto particular en CABA, ¿el uso del cinturón de seguridad es obligatorio para?",
-      "options": [
-        {
-          "id": "caba-b1-034-o1",
-          "text": "Solo el conductor en avenidas."
-        },
-        {
-          "id": "caba-b1-034-o2",
-          "text": "Conductor y ocupantes, conforme a la normativa de seguridad vial aplicable."
-        },
-        {
-          "id": "caba-b1-034-o3",
-          "text": "Solo los asientos delanteros si hay airbags."
-        }
-      ],
-      "correctOptionId": "caba-b1-034-o2",
-      "explanation": "El cinturón es un elemento de seguridad obligatorio. Su uso no se exceptúa por la presencia de airbags ni por el tipo de calle.",
-      "imageId": null,
-      "sources": [
-        {
-          "sourceId": "caba-manual-2023",
-          "locator": "Anexo II: Elementos de seguridad"
-        }
-      ],
-      "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -1305,32 +1237,36 @@
         "B1"
       ],
       "topic": "seguridad-vehicular",
-      "prompt": "Transportás a un niño pequeño en auto en CABA. ¿Qué corresponde respecto al sistema de retención?",
+      "prompt": "En CABA, ¿cómo debe viajar un menor de 12 años que mide menos de 1,50 m?",
       "options": [
         {
           "id": "caba-b1-035-o1",
-          "text": "Puede ir en brazos de un adulto en el asiento trasero."
+          "text": "En brazos de un adulto en el asiento trasero."
         },
         {
           "id": "caba-b1-035-o2",
-          "text": "Debe viajar con el sistema de retención infantil adecuado a su edad/talla, según la normativa vigente."
+          "text": "Con el sistema de retención infantil homologado correspondiente a su peso y/o altura."
         },
         {
           "id": "caba-b1-035-o3",
-          "text": "Solo necesita cinturón de adulto si el viaje es corto."
+          "text": "Solo con el cinturón de adulto si el viaje es corto."
         }
       ],
       "correctOptionId": "caba-b1-035-o2",
-      "explanation": "Los sistemas de retención infantil son obligatorios para proteger a los menores. Llevarlos en brazos o con cinturón de adulto no cumple esa protección.",
+      "explanation": "En CABA, el menor de 12 años con una altura inferior a 1,50 m debe usar el sistema de retención infantil homologado correspondiente a su peso y/o altura. Llevarlo en brazos o solo con el cinturón de adulto no cumple la norma.",
       "imageId": null,
       "sources": [
         {
+          "sourceId": "caba-2148",
+          "locator": "6.1.3 b"
+        },
+        {
           "sourceId": "caba-manual-2023",
-          "locator": "Anexo II: Elementos de seguridad / retención infantil"
+          "locator": "Anexo I: Automóviles particulares – Sistema de Retención Infantil"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -1343,32 +1279,32 @@
         "B1"
       ],
       "topic": "bicicletas",
-      "prompt": "Circulás en CABA y hay un ciclista en un carril contiguo. ¿Cuál es la conducta adecuada?",
+      "prompt": "En CABA, ¿qué distancia lateral hay que dejar al sobrepasar a una bicicleta?",
       "options": [
         {
           "id": "caba-b1-036-o1",
-          "text": "Tocarle bocina de cerca para que se aparte."
+          "text": "Medio metro, si vas despacio."
         },
         {
           "id": "caba-b1-036-o2",
-          "text": "Respetar su espacio, mantener distancia lateral segura y no invadir bicisendas indebidamente."
+          "text": "1,5 metros."
         },
         {
           "id": "caba-b1-036-o3",
-          "text": "Adelantarlo rozando el manubrio si vas con prisa."
+          "text": "No hay distancia mínima: alcanza con tocar bocina."
         }
       ],
       "correctOptionId": "caba-b1-036-o2",
-      "explanation": "La movilidad sustentable prioriza la convivencia: ciclistas y peatones requieren respeto de espacio y de la infraestructura dedicada.",
+      "explanation": "Al sobrepasar una bicicleta hay que dejar una distancia lateral de 1,5 metros. Si el ancho de la vía no lo permite, no hay que tocar bocina ni hacer maniobras temerarias: hay que esperar a que se pueda pasar con espacio suficiente.",
       "imageId": null,
       "sources": [
         {
           "sourceId": "caba-manual-2023",
-          "locator": "Capítulo 1: Bicicleta / prioridad peatonal"
+          "locator": "Anexo II: Transporte de pasajeros/as – Usuarios/as vulnerables – Distancia respecto de ciclistas (pág. 145)"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -1381,7 +1317,7 @@
         "B1"
       ],
       "topic": "peatones",
-      "prompt": "Un peatón está cruzando por la senda en CABA con semáforo peatonal en verde. ¿Qué debés hacer?",
+      "prompt": "En CABA, un peatón cruza la calzada por la senda peatonal. ¿Qué debés hacer?",
       "options": [
         {
           "id": "caba-b1-037-o1",
@@ -1389,7 +1325,7 @@
         },
         {
           "id": "caba-b1-037-o2",
-          "text": "Detenerte y permitir el cruce; el peatón tiene prioridad en esa situación."
+          "text": "Cederle el paso: todo conductor está obligado a hacerlo en cualquier circunstancia."
         },
         {
           "id": "caba-b1-037-o3",
@@ -1397,16 +1333,20 @@
         }
       ],
       "correctOptionId": "caba-b1-037-o2",
-      "explanation": "La prioridad peatonal en sendas habilitadas es central en el enfoque de movilidad de la Ciudad. Forzar el paso es riesgoso e incorrecto.",
+      "explanation": "La Ley 2148 obliga a todo conductor, en cualquier circunstancia, a ceder el paso a los peatones o personas en silla de ruedas que cruzan la calzada por la senda peatonal o en zonas destinadas a ello.",
       "imageId": null,
       "sources": [
+        {
+          "sourceId": "caba-2148",
+          "locator": "6.7.1 a"
+        },
         {
           "sourceId": "caba-manual-2023",
           "locator": "Capítulo 1: Prioridad peatonal"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -1456,71 +1396,33 @@
       "licenseClasses": [
         "B1"
       ],
-      "topic": "preventiva",
-      "prompt": "¿Qué describe mejor la conducción preventiva según el material de estudio de CABA?",
+      "topic": "conduccion-preventiva",
+      "prompt": "¿En qué premisa se basa la conducción preventiva o anticipada, según el manual de CABA?",
       "options": [
         {
           "id": "caba-b1-039-o1",
-          "text": "Conducir siempre al límite máximo permitido."
+          "text": "En \"anticiparse a todo, esperar todo, suponer todo\"."
         },
         {
           "id": "caba-b1-039-o2",
-          "text": "Anticipar riesgos, observar el entorno y ajustar la conducción para evitar siniestros."
+          "text": "En confiar en que los demás siempre respetan las normas."
         },
         {
           "id": "caba-b1-039-o3",
-          "text": "Confiar solo en los frenos ABS del vehículo."
+          "text": "En circular siempre a la velocidad máxima permitida."
         }
       ],
-      "correctOptionId": "caba-b1-039-o2",
-      "explanation": "La conducción preventiva combina actitud y técnica: mirar lejos, anticipar y decidir a tiempo. No se reduce a la tecnología del auto.",
+      "correctOptionId": "caba-b1-039-o1",
+      "explanation": "La conducción preventiva o anticipada consiste en adoptar conductas cautelosas que contemplan la responsabilidad de los actos propios y ajenos, previendo que todas las personas pueden cometer errores. Se basa en la premisa de \"anticiparse a todo, esperar todo, suponer todo\".",
       "imageId": null,
       "sources": [
         {
           "sourceId": "caba-manual-2023",
-          "locator": "Capítulo 5: Conducción preventiva y eficiente"
+          "locator": "Capítulo 5: Conducción preventiva o anticipada (pág. 100)"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
-      "humanReviewedAt": null,
-      "humanReviewer": null,
-      "authorship": "original-editorial",
-      "version": 1
-    },
-    {
-      "id": "caba-b1-040",
-      "jurisdictionId": "ar-caba",
-      "licenseClasses": [
-        "B1"
-      ],
-      "topic": "prioridades",
-      "prompt": "En una rotonda de CABA, ¿quién tiene prioridad de paso en la regla general de circulación?",
-      "options": [
-        {
-          "id": "caba-b1-040-o1",
-          "text": "Quien quiere ingresar, siempre."
-        },
-        {
-          "id": "caba-b1-040-o2",
-          "text": "Quien ya circula por la rotonda, salvo señalización en contrario."
-        },
-        {
-          "id": "caba-b1-040-o3",
-          "text": "El vehículo más rápido."
-        }
-      ],
-      "correctOptionId": "caba-b1-040-o2",
-      "explanation": "Como regla general, tiene prioridad quien circula dentro de la rotonda. Las señales locales pueden modificar el régimen; hay que observarlas.",
-      "imageId": null,
-      "sources": [
-        {
-          "sourceId": "caba-2148",
-          "locator": "Prioridades de paso: rotondas"
-        }
-      ],
-      "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -1533,32 +1435,32 @@
         "B1"
       ],
       "topic": "velocidad",
-      "prompt": "En una zona escolar de CABA debidamente señalizada, ¿cómo debés adaptar la velocidad?",
+      "prompt": "En CABA, circulás cerca de un establecimiento escolar durante el horario de ingreso o egreso. ¿Qué velocidad corresponde?",
       "options": [
         {
           "id": "caba-b1-041-o1",
-          "text": "Mantener 60 km/h si no ves niños."
+          "text": "La máxima de la arteria, si no ves chicos cruzando."
         },
         {
           "id": "caba-b1-041-o2",
-          "text": "Respetar el límite específico de la zona y extremar la atención."
+          "text": "Una velocidad precautoria igual a la mínima establecida para ese tipo de arteria."
         },
         {
           "id": "caba-b1-041-o3",
-          "text": "Acelerar para salir rápido del área."
+          "text": "Hasta 60 km/h si es una avenida."
         }
       ],
       "correctOptionId": "caba-b1-041-o2",
-      "explanation": "Las zonas escolares tienen límites y deber de precaución reforzada. La ausencia momentánea de niños no autoriza a ignorar la señalización.",
+      "explanation": "La Ley 2148 fija un límite especial en proximidad de establecimientos escolares, deportivos y de gran afluencia de público, durante los horarios de ingreso y egreso: una velocidad precautoria igual a la mínima establecida para el tipo de arteria.",
       "imageId": null,
       "sources": [
         {
           "sourceId": "caba-2148",
-          "locator": "Velocidades máximas / zonas especiales"
+          "locator": "6.2.3 d"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -1571,32 +1473,32 @@
         "B1"
       ],
       "topic": "adelantamiento",
-      "prompt": "Querés adelantar en una avenida de CABA con línea discontinua y visibilidad. ¿Qué condición es indispensable?",
+      "prompt": "Querés sobrepasar a otro auto en una avenida de CABA. ¿Por qué lado debe hacerse y qué hay que comprobar antes?",
       "options": [
         {
           "id": "caba-b1-042-o1",
-          "text": "Que el vehículo de atrás te habilite con luces."
+          "text": "Por la derecha, si el carril está libre."
         },
         {
           "id": "caba-b1-042-o2",
-          "text": "Que el adelantamiento sea seguro, esté permitido por la demarcación/señales y no ponga en riesgo a terceros."
+          "text": "Por la izquierda, comprobando que el espacio esté libre, que haya distancia suficiente y que nadie te esté sobrepasando."
         },
         {
           "id": "caba-b1-042-o3",
-          "text": "Que suenes la bocina de forma continua."
+          "text": "Por cualquier lado, avisando con la bocina."
         }
       ],
       "correctOptionId": "caba-b1-042-o2",
-      "explanation": "El adelantamiento solo procede si la vía y las condiciones lo permiten. La línea y la visibilidad no reemplazan el juicio de seguridad.",
+      "explanation": "Los adelantamientos y sobrepasos se hacen por carriles a la izquierda del vehículo a rebasar y donde la visibilidad no esté perturbada. Antes hay que constatar que el espacio a la izquierda esté libre y con distancia suficiente, y que ningún vehículo de atrás esté intentando rebasar. No se puede sobrepasar donde la delimitación de carriles es de trazo continuo.",
       "imageId": null,
       "sources": [
         {
-          "sourceId": "caba-manual-2023",
-          "locator": "Capítulo 3: Adelantamiento y sobrepaso"
+          "sourceId": "caba-2148",
+          "locator": "6.1.12 a y c"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -1647,32 +1549,32 @@
         "B1"
       ],
       "topic": "distancia",
-      "prompt": "Circulás detrás de otro auto en una avenida transitada de CABA. ¿Qué criterio de distancia es el adecuado?",
+      "prompt": "Circulás detrás de otro auto en una avenida de CABA. ¿Cuál es la separación mínima en tiempo que exige la Ley 2148 respecto del vehículo de adelante?",
       "options": [
         {
           "id": "caba-b1-044-o1",
-          "text": "Pegarte para “ahorrar espacio”."
+          "text": "Un segundo, cualquiera sea la velocidad."
         },
         {
           "id": "caba-b1-044-o2",
-          "text": "Mantener una distancia que permita frenar a tiempo ante una detención imprevista."
+          "text": "Por lo menos dos segundos, y más si la velocidad, la calzada o el clima lo requieren."
         },
         {
           "id": "caba-b1-044-o3",
-          "text": "Una distancia fija de 1 metro sin importar la velocidad."
+          "text": "No hay mínimo: alcanza con ver las luces de freno."
         }
       ],
       "correctOptionId": "caba-b1-044-o2",
-      "explanation": "La distancia de seguimiento debe crecer con la velocidad y las condiciones. Circular muy cerca anula el margen de reacción.",
+      "explanation": "Todo conductor debe dejar con el vehículo que lo precede una distancia prudencial mínima que resulte de una separación en tiempo de por lo menos dos segundos, teniendo en cuenta la velocidad y las condiciones de la calzada y del clima. Así se puede frenar a tiempo ante una detención imprevista.",
       "imageId": null,
       "sources": [
         {
-          "sourceId": "caba-manual-2023",
-          "locator": "Capítulo 3 / conducción preventiva: distancia"
+          "sourceId": "caba-2148",
+          "locator": "6.1.13"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -1685,32 +1587,32 @@
         "B1"
       ],
       "topic": "circulacion",
-      "prompt": "En CABA, ¿por qué carril conviene circular en una avenida multicarril si vas a velocidad moderada y no vas a adelantar?",
+      "prompt": "En una avenida de CABA con más de dos carriles por mano, ¿cuándo podés circular por un carril intermedio?",
       "options": [
         {
           "id": "caba-b1-045-o1",
-          "text": "Siempre el más izquierdo, aunque no adelantes."
+          "text": "Siempre, porque el carril intermedio es el de circulación normal."
         },
         {
           "id": "caba-b1-045-o2",
-          "text": "Preferentemente el derecho o el que indique la señalización, dejando libres los de adelantamiento cuando corresponda."
+          "text": "Cuando no haya a la derecha otro carril igualmente disponible."
         },
         {
           "id": "caba-b1-045-o3",
-          "text": "El del medio sin mirar la señalización."
+          "text": "Solo para adelantar."
         }
       ],
       "correctOptionId": "caba-b1-045-o2",
-      "explanation": "La circulación ordenada usa los carriles según destino y velocidad: no ocupar innecesariamente el de adelantamiento facilita el flujo.",
+      "explanation": "En las arterias de más de dos carriles por mano, excepto autopistas, se puede circular por carriles intermedios cuando no haya a la derecha otro igualmente disponible. Los carriles junto a la acera se usan para estacionar, detenerse, entrar o salir de lugares privados y girar.",
       "imageId": null,
       "sources": [
         {
           "sourceId": "caba-2148",
-          "locator": "Circulación por carriles"
+          "locator": "6.1.8 a y b"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -1761,32 +1663,32 @@
         "B1"
       ],
       "topic": "alcohol",
-      "prompt": "¿Por qué el material de estudio insiste en no combinar alcohol y conducción?",
+      "prompt": "Según el manual de CABA, ¿por qué es riesgoso manejar al día siguiente de una noche de consumo excesivo de alcohol?",
       "options": [
         {
           "id": "caba-b1-047-o1",
-          "text": "Porque el alcohol mejora los reflejos a dosis bajas."
+          "text": "Porque el alcohol se elimina en pocos minutos y no deja efectos."
         },
         {
           "id": "caba-b1-047-o2",
-          "text": "Porque altera percepción, juicio y tiempo de reacción, elevando el riesgo de siniestros."
+          "text": "Porque los efectos del alcohol se extienden hasta que el organismo lo elimina por completo, y la resaca altera la coordinación, la atención y el tiempo de reacción."
         },
         {
           "id": "caba-b1-047-o3",
-          "text": "Solo porque aumenta el consumo de combustible."
+          "text": "Porque solo es riesgoso si se vuelve a tomar alcohol esa mañana."
         }
       ],
       "correctOptionId": "caba-b1-047-o2",
-      "explanation": "El alcohol afecta capacidades críticas para conducir. El capítulo de capacidad natural lo trata como factor de riesgo, no como detalle menor.",
+      "explanation": "El manual explica que, en promedio, la concentración de alcohol sigue subiendo durante la primera hora después de dejar de tomarlo y luego baja de a poco. Los efectos se extienden hasta que se elimina todo rastro. Conducir con resaca es peligroso porque altera la coordinación, la atención y el tiempo de reacción, y es equiparable a conducir en estado de alcoholización.",
       "imageId": null,
       "sources": [
         {
           "sourceId": "caba-manual-2023",
-          "locator": "Capítulo 4: Ingesta de alcohol y drogas"
+          "locator": "Capítulo 4: Alcohol – Eliminación del alcohol del organismo y resaca (págs. 91-92)"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -1799,32 +1701,32 @@
         "B1"
       ],
       "topic": "distracciones",
-      "prompt": "Comer, maquillarte o discutir con intensidad mientras manejás en CABA se considera:",
+      "prompt": "Según el manual de CABA, ¿por qué comer, tomar mate o fumar mientras manejás es riesgoso, además de distraerte?",
       "options": [
         {
           "id": "caba-b1-048-o1",
-          "text": "Una práctica recomendada para viajes largos."
+          "text": "Porque está prohibido comer dentro de cualquier vehículo."
         },
         {
           "id": "caba-b1-048-o2",
-          "text": "Una distracción que puede reducir la atención a la vía."
+          "text": "Porque exigen manipulación y las manos no pueden estar firmes en el volante."
         },
         {
           "id": "caba-b1-048-o3",
-          "text": "Irrelevante si conocés el recorrido."
+          "text": "Porque aumentan la velocidad de reacción."
         }
       ],
       "correctOptionId": "caba-b1-048-o2",
-      "explanation": "Cualquier actividad que desvíe la atención del tránsito es una distracción. Conocer el camino no elimina ese riesgo.",
+      "explanation": "El manual señala que comer, beber, tomar mate o fumar demandan atención y, además, exigen manipulación, por lo que las manos no pueden estar firmes en el volante. Repartir la atención entre conducir y otras tareas reduce la capacidad de respuesta ante imprevistos.",
       "imageId": null,
       "sources": [
         {
           "sourceId": "caba-manual-2023",
-          "locator": "Capítulo 4: Distracciones"
+          "locator": "Capítulo 4: Distracciones – Comer, beber, tomar mate y/o fumar (pág. 94)"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -1837,7 +1739,7 @@
         "B1"
       ],
       "topic": "estacionamiento",
-      "prompt": "Encontrás una rampa de acceso para personas con movilidad reducida en CABA. ¿Podés estacionar delante “un instante”?",
+      "prompt": "Encontrás un vado o rampa para personas con discapacidad en CABA. ¿Podés estacionar delante \"un instante\"?",
       "options": [
         {
           "id": "caba-b1-049-o1",
@@ -1845,7 +1747,7 @@
         },
         {
           "id": "caba-b1-049-o2",
-          "text": "No: ese espacio debe permanecer libre."
+          "text": "No: está prohibido estacionar frente a los vados o rampas para personas con discapacidad."
         },
         {
           "id": "caba-b1-049-o3",
@@ -1853,16 +1755,16 @@
         }
       ],
       "correctOptionId": "caba-b1-049-o2",
-      "explanation": "Los espacios reservados y las rampas de accesibilidad no son estacionamiento improvisado. Obstruirlos afecta derechos de circulación peatonal.",
+      "explanation": "La Ley 2148 prohíbe estacionar frente a los vados o rampas para personas con discapacidad, aunque sea por poco tiempo.",
       "imageId": null,
       "sources": [
         {
           "sourceId": "caba-2148",
-          "locator": "Estacionamiento: restricciones y reservas"
+          "locator": "7.1.9 h"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",
@@ -1875,7 +1777,7 @@
         "B1"
       ],
       "topic": "senalizacion",
-      "prompt": "Una señal preventiva (generalmente triangular con borde rojo o fondo amarillo según el tipo) en CABA, ¿para qué sirve?",
+      "prompt": "Una señal preventiva en CABA, que por lo general es un cuadrado amarillo apoyado en un vértice con símbolo negro, ¿para qué sirve?",
       "options": [
         {
           "id": "caba-b1-050-o1",
@@ -1883,7 +1785,7 @@
         },
         {
           "id": "caba-b1-050-o2",
-          "text": "Para advertir un peligro o situación particular en la vía."
+          "text": "Para advertir un peligro o una situación particular en la vía."
         },
         {
           "id": "caba-b1-050-o3",
@@ -1891,16 +1793,92 @@
         }
       ],
       "correctOptionId": "caba-b1-050-o2",
-      "explanation": "Las señales preventivas alertan; no fijan por sí solas un límite urbano general ni habilitan estacionar. Anticipan riesgos para adaptar la conducción.",
+      "explanation": "Las señales preventivas o de advertencia anticipan riesgos para que adaptes la conducción. La forma general es un cuadrado amarillo con una diagonal vertical y borde negro; las de máximo peligro son triangulares blancas con borde rojo.",
       "imageId": null,
       "sources": [
         {
           "sourceId": "caba-manual-2023",
-          "locator": "Anexo V: Señales preventivas"
+          "locator": "Anexo IV: Señales viales – Preventivas (págs. 186-187)"
         }
       ],
       "contentStatus": "source-checked-draft",
-      "sourceCheckedAt": "2026-10-21",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1
+    },
+    {
+      "id": "caba-b1-051",
+      "jurisdictionId": "ar-caba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "seguridad-vehicular",
+      "prompt": "Además de la documentación, ¿qué elemento de seguridad exige portar la Ley 2148 en el habitáculo de un auto en CABA?",
+      "options": [
+        {
+          "id": "caba-b1-051-o1",
+          "text": "Un botiquín de primeros auxilios sellado."
+        },
+        {
+          "id": "caba-b1-051-o2",
+          "text": "Un chaleco de material reflectante ubicado en forma accesible."
+        },
+        {
+          "id": "caba-b1-051-o3",
+          "text": "Una rueda de auxilio nueva."
+        }
+      ],
+      "correctOptionId": "caba-b1-051-o2",
+      "explanation": "Entre los requisitos para circular, la Ley 2148 exige portar un chaleco de material reflectante ubicado en forma accesible en el habitáculo del vehículo.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "caba-2148",
+          "locator": "6.1.2 h"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1
+    },
+    {
+      "id": "caba-b1-052",
+      "jurisdictionId": "ar-caba",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "principiantes",
+      "prompt": "En CABA, durante los primeros seis meses, ¿qué debe hacer quien obtiene su licencia por primera vez?",
+      "options": [
+        {
+          "id": "caba-b1-052-o1",
+          "text": "Llevar visible el distintivo de principiante (letra \"P\" blanca sobre fondo verde) en el parabrisas y la luneta, y no circular por arterias donde se permitan velocidades superiores a 70 km/h."
+        },
+        {
+          "id": "caba-b1-052-o2",
+          "text": "Circular solo acompañado por un conductor con más de cinco años de licencia."
+        },
+        {
+          "id": "caba-b1-052-o3",
+          "text": "Llevar el distintivo únicamente de noche y circular por cualquier arteria."
+        }
+      ],
+      "correctOptionId": "caba-b1-052-o1",
+      "explanation": "En CABA la condición de conductor principiante dura dos años. Durante los primeros seis meses hay que llevar visible, en la parte inferior del parabrisas y en la luneta, el distintivo de 10 por 15 cm con la letra \"P\" blanca sobre fondo verde, y no se puede circular por arterias donde se permitan velocidades superiores a 70 km/h.",
+      "imageId": null,
+      "sources": [
+        {
+          "sourceId": "caba-2148",
+          "locator": "3.2.7"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
       "humanReviewedAt": null,
       "humanReviewer": null,
       "authorship": "original-editorial",

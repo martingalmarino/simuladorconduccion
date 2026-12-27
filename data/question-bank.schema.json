@@ -70,7 +70,8 @@
           "jurisdictionId": {
             "enum": [
               "ar-caba",
-              "ar-x-cordoba-capital"
+              "ar-x-cordoba-capital",
+              "ar-santa-fe"
             ]
           },
           "licenseClasses": {
@@ -93,8 +94,8 @@
           },
           "options": {
             "type": "array",
-            "minItems": 3,
-            "maxItems": 3,
+            "minItems": 2,
+            "maxItems": 4,
             "items": {
               "type": "object",
               "additionalProperties": false,
@@ -113,6 +114,18 @@
                 }
               }
             }
+          },
+          "blockId": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "scopeNote": {
+            "type": "string"
+          },
+          "eliminatoria": {
+            "type": "boolean"
           },
           "correctOptionId": {
             "type": "string",

@@ -99,7 +99,14 @@ export function resolveSimulacroConfig(
 
   if (canUseOfficial && profile) {
     const questionCount = Math.min(profile.questionCount as number, bankSize);
-    const timerIsOfficial = typeof profile.timeLimitSeconds === 'number';
+    const timeEstimated = profile.timeEstimated === true;
+    const distributionEstimated = profile.distributionEstimated === true;
+    const timerIsOfficial =
+      typeof profile.timeLimitSeconds === 'number' && !timeEstimated;
+    const estimatedFormat = timeEstimated || distributionEstimated;
+    const formatDisclaimer = estimatedFormat
+      ? 'Formato estimado, sin distribución ni tiempo oficial publicados'
+      : null;
     return {
       mode: 'official',
       profileId: profile.id,
@@ -109,7 +116,9 @@ export function resolveSimulacroConfig(
       passPercent: profile.passPercent,
       passMarkType: (profile.passMarkType ?? 'min_correct') as PassMarkType,
       passMarkText: profile.passMarkText,
-      label: 'Simulacro (formato verificado)',
+      label: estimatedFormat
+        ? 'Simulacro (formato estimado)'
+        : 'Simulacro (formato verificado)',
       sources: profile.sources as ExamProfileSource[],
       verifiedAt: profile.verifiedAt,
       usesOfficialThreshold: true,
@@ -119,6 +128,9 @@ export function resolveSimulacroConfig(
       expectedOptionCount: profile.expectedOptionCount ?? null,
       composition: profile.composition ?? null,
       timerIsOfficial,
+      timeEstimated,
+      distributionEstimated,
+      formatDisclaimer,
       notes: profile.notes ?? null,
     };
   }
@@ -144,6 +156,9 @@ export function resolveSimulacroConfig(
     expectedOptionCount: null,
     composition: profile?.composition ?? null,
     timerIsOfficial: false,
+    timeEstimated: false,
+    distributionEstimated: false,
+    formatDisclaimer: null,
     rationale: profile?.notes
       ? `${defaults.rationale} ${profile.notes}`
       : defaults.rationale,

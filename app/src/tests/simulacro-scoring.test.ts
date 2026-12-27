@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { evaluatePassFail } from '../lib/examOutcome';
 import {
   getExamProfile,
+  getExamProfilesConfig,
   isProfileUsableForOfficialThreshold,
   resolveSimulacroConfig,
 } from '../lib/examProfiles';
@@ -121,8 +122,8 @@ describe('threshold gating', () => {
     ).toBe(true);
   });
 
-  it('CABA verificado con officialExamMode usa 40/34 y 45 min', () => {
-    const resolved = resolveSimulacroConfig('ar-caba', 50, {
+  it('CABA verificado con officialExamMode usa 40/34 y 45 min (banco 49)', () => {
+    const resolved = resolveSimulacroConfig('ar-caba', 49, {
       officialExamModeEnabled: true,
     });
     expect(resolved.mode).toBe('official');
@@ -134,6 +135,26 @@ describe('threshold gating', () => {
     expect(resolved.timerIsOfficial).toBe(true);
     expect(resolved.sources.length).toBeGreaterThan(0);
     expect(resolved.sources[0].title).toMatch(/562\/DGHC\/2025/);
+  });
+
+  it('Santa Fe: 20 preguntas, 18 para aprobar, 40 min estimados, no oficial', () => {
+    const resolved = resolveSimulacroConfig('ar-santa-fe', 48, {
+      officialExamModeEnabled: true,
+    });
+    expect(resolved.mode).toBe('official');
+    expect(resolved.usesOfficialThreshold).toBe(true);
+    expect(resolved.questionCount).toBe(20);
+    expect(resolved.passMark).toBe(18);
+    expect(resolved.passPercent).toBe(90);
+    expect(resolved.timeLimitSeconds).toBe(2400);
+    expect(resolved.timeEstimated).toBe(true);
+    expect(resolved.distributionEstimated).toBe(true);
+    expect(resolved.timerIsOfficial).toBe(false);
+    expect(resolved.claimsFullOfficialEquivalence).toBe(false);
+    expect(resolved.label).toMatch(/estimado/i);
+    expect(resolved.formatDisclaimer).toMatch(/Formato estimado/);
+    expect(resolved.composition?.strategy).toBe('multi-block');
+    expect(resolved.composition?.blocks.map((b) => b.count)).toEqual([10, 10, 0]);
   });
 
   it('Nacional verificado usa 40/36 y 75 min, con caveat de eliminatorias', () => {
@@ -173,12 +194,16 @@ describe('threshold gating', () => {
     expect(evaluatePassFail(40, null, true)).toBe('none');
   });
 
-  it('perfiles de investigación PBA/Santa Fe existen pero no están enabled', () => {
-    const configProfiles = [
-      getExamProfile('ar-caba', 'B1'),
-      getExamProfile('ar-nacional', 'B1'),
-    ];
-    expect(configProfiles.every((p) => p?.verified)).toBe(true);
+  it('Santa Fe enabled; PBA sigue deshabilitada', () => {
+    const santaFe = getExamProfile('ar-santa-fe', 'B1');
+    expect(santaFe?.enabled).toBe(true);
+    expect(santaFe?.timeEstimated).toBe(true);
+    expect(santaFe?.questionCount).toBe(20);
+    expect(santaFe?.passMark).toBe(18);
+    expect(santaFe?.timeLimitSeconds).toBe(2400);
+
+    const pba = getExamProfilesConfig().profiles.find((p) => p.id === 'ar-pba-b1');
+    expect(pba?.enabled).toBe(false);
   });
 });
 

@@ -238,7 +238,6 @@ body.site-internal .jurisdiction-card::before {
 }
 
 body.site-internal .jurisdiction-card--caba::before { background: var(--amarillo); }
-body.site-internal .jurisdiction-card--cordoba-capital::before { background: var(--naranja); }
 body.site-internal .jurisdiction-card--categoria-a::before { background: var(--verde); }
 
 body.site-internal .jurisdiction-card .topic-chips {

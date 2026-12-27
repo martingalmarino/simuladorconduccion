@@ -212,10 +212,11 @@ def person_stand(x, y, s=1.0, fill=BLACK) -> str:
     )
 
 
-def person_walk_filled(x, y, s=1.0, fill=BLACK) -> str:
-    """Silueta rellena caminando hacia la derecha."""
+def person_walk_filled(x, y, s=1.0, fill=BLACK, flip: bool = False) -> str:
+    """Silueta rellena caminando; flip=True la orienta hacia la izquierda."""
+    sx = -abs(s) if flip else abs(s)
     return (
-        f'<g transform="translate({x},{y}) scale({s})" fill="{fill}">'
+        f'<g transform="translate({x},{y}) scale({sx},{abs(s)})" fill="{fill}">'
         f'<circle cx="2" cy="-36" r="9"/>'
         f'<path d="M-6 -26 L-10 4 L-20 26 L-8 28 L2 8 L10 28 L22 24 L10 2 L8 -22 L18 -8 L24 -14 L8 -28 Z"/>'
         f'<path d="M-4 -22 L-18 -6 L-12 0 L0 -16 Z"/>'
@@ -295,38 +296,36 @@ def pic_truck() -> str:
 
 
 def pic_truck_stuck_rail() -> str:
-    """P.11-1: camión largo atascado en cruce ferrovial, lateral, hacia la izquierda."""
-    # Rampa / perfil del cruce (calzada que sube y baja sobre las vías).
+    """P.11-1: camión largo + acoplado atascado en rampa con vías en perspectiva."""
+    # Rampa del cruce (perfil): sube, meseta sobre las vías, baja.
     ramp = (
-        f'<path d="M168 250 '
-        f'L210 250 L248 216 L300 216 L338 250 L472 250" '
+        f'<path d="M160 258 '
+        f'L208 258 L246 214 L318 214 L356 258 L480 258" '
         f'fill="none" stroke="{BLACK}" stroke-width="6" stroke-linejoin="round"/>'
     )
-    # Vías con durmientes, en el punto alto de la rampa.
+    # Vías en perspectiva sobre la meseta (rieles convergentes + durmientes).
     rails = (
-        f'<path d="M248 238 H338" stroke="{BLACK}" stroke-width="5"/>'
-        f'<path d="M248 254 H338" stroke="{BLACK}" stroke-width="5"/>'
+        f'<path d="M252 226 L340 232" stroke="{BLACK}" stroke-width="5"/>'
+        f'<path d="M248 246 L344 252" stroke="{BLACK}" stroke-width="5"/>'
         + "".join(
-            f'<path d="M{x} 232 V260" stroke="{BLACK}" stroke-width="4"/>'
-            for x in range(256, 336, 14)
+            f'<path d="M{252 + i * 14} {226 + i * 0.9:.1f} '
+            f'L{248 + i * 15} {246 + i * 0.9:.1f}" stroke="{BLACK}" stroke-width="4"/>'
+            for i in range(7)
         )
     )
-    # Camión + acoplado largos, cabina a la izquierda (mirando a la izquierda).
+    # Camión + acoplado, perfil, orientado a la izquierda (cabina a la izquierda).
     truck = (
-        f'<g transform="translate(320,196)">'
-        # cabina / tractor (izquierda)
-        f'<path d="M-118 16 L-100 -8 H-48 L-38 16 Z" fill="{BLACK}"/>'
-        f'<rect x="-110" y="-8" width="70" height="34" rx="3" fill="{BLACK}"/>'
-        f'<rect x="-100" y="-2" width="22" height="12" fill="{WHITE}"/>'
-        f'<circle cx="-96" cy="28" r="9" fill="{BLACK}"/>'
-        f'<circle cx="-62" cy="28" r="9" fill="{BLACK}"/>'
-        # enganche
-        f'<rect x="-42" y="6" width="18" height="8" fill="{BLACK}"/>'
-        # acoplado (derecha, detrás)
-        f'<rect x="-28" y="-16" width="130" height="40" rx="3" fill="{BLACK}"/>'
-        f'<circle cx="-4" cy="28" r="9" fill="{BLACK}"/>'
-        f'<circle cx="36" cy="28" r="9" fill="{BLACK}"/>'
-        f'<circle cx="76" cy="28" r="9" fill="{BLACK}"/>'
+        f'<g transform="translate(312,188)">'
+        f'<path d="M-122 18 L-102 -10 H-46 L-34 18 Z" fill="{BLACK}"/>'
+        f'<rect x="-114" y="-10" width="74" height="36" rx="3" fill="{BLACK}"/>'
+        f'<rect x="-104" y="-4" width="24" height="12" fill="{WHITE}"/>'
+        f'<circle cx="-100" cy="30" r="9" fill="{BLACK}"/>'
+        f'<circle cx="-64" cy="30" r="9" fill="{BLACK}"/>'
+        f'<rect x="-44" y="8" width="18" height="8" fill="{BLACK}"/>'
+        f'<rect x="-30" y="-18" width="138" height="42" rx="3" fill="{BLACK}"/>'
+        f'<circle cx="-4" cy="30" r="9" fill="{BLACK}"/>'
+        f'<circle cx="40" cy="30" r="9" fill="{BLACK}"/>'
+        f'<circle cx="84" cy="30" r="9" fill="{BLACK}"/>'
         f"</g>"
     )
     return ramp + rails + truck
@@ -741,15 +740,15 @@ def pic_curve_arrow(kind: str, fill: str = BLACK) -> str:
             f'<polygon points="252,118 292,124 268,158" fill="{fill}"/>'
         )
     if kind == "closed":
-        # Catálogo P.4 (máximo peligro): quiebre a la izquierda; el tramo
-        # inferior apunta a la izquierda y la punta superior a la derecha-arriba.
+        # Anexo L P.4: una sola flecha curvada en ángulo cerrado.
+        # El asta nace abajo a la derecha, va a la izquierda, se curva hacia
+        # atrás (gancho) y la única punta mira arriba-derecha, del lado de la curva.
         return (
-            f'<path d="M378 258 L252 236" fill="none" stroke="{fill}" stroke-width="22" '
-            f'stroke-linecap="butt"/>'
-            f'<polygon points="214,230 258,212 262,260" fill="{fill}"/>'
-            f'<path d="M256 238 L338 162" fill="none" stroke="{fill}" stroke-width="22" '
-            f'stroke-linecap="butt"/>'
-            f'<polygon points="362,142 318,156 348,196" fill="{fill}"/>'
+            f'<path d="M396 268 '
+            f'C340 268 292 250 278 210 '
+            f'C266 176 292 150 340 142" fill="none" stroke="{fill}" '
+            f'stroke-width="22" stroke-linecap="butt" stroke-linejoin="round"/>'
+            f'<polygon points="372,128 328,134 352,172" fill="{fill}"/>'
         )
     if kind == "counter":
         return (
@@ -959,23 +958,21 @@ def pic_y_fork() -> str:
 
 
 def pic_cross_rail() -> str:
-    """P.24-1: encrucijada con vías férreas legibles sobre el brazo (hacia la derecha)."""
-    # Cruce de caminos (mismo trazo grueso que P.24).
-    cross = f'<path d="M320 118 V262 M248 190 H392" stroke="{BLACK}" stroke-width="28"/>'
-    # Vías sobre el brazo derecho: rieles negros + durmientes blancos bien visibles.
+    """P.24-1: encrucijada P.24 + vía férrea vertical separada a la derecha (Anexo L)."""
+    # Cruz de encrucijada (mismo trazo que P.24); el brazo derecho no se solapa con la vía.
+    cross = f'<path d="M320 118 V262 M248 190 H372" stroke="{BLACK}" stroke-width="28"/>'
+    # Vía vertical con durmientes, separada a la derecha de la cruz.
     rails = (
-        f'<path d="M334 166 H410" stroke="{BLACK}" stroke-width="6" stroke-linecap="butt"/>'
-        f'<path d="M334 214 H410" stroke="{BLACK}" stroke-width="6" stroke-linecap="butt"/>'
+        f'<path d="M402 128 V252" stroke="{BLACK}" stroke-width="7" stroke-linecap="butt"/>'
+        f'<path d="M422 128 V252" stroke="{BLACK}" stroke-width="7" stroke-linecap="butt"/>'
         + "".join(
-            f'<path d="M{x} 158 V222" stroke="{WHITE}" stroke-width="6" stroke-linecap="butt"/>'
-            for x in range(342, 408, 11)
-        )
-        + "".join(
-            f'<path d="M{x} 162 V218" stroke="{BLACK}" stroke-width="3" stroke-linecap="butt"/>'
-            for x in range(342, 408, 11)
+            f'<path d="M394 {y} H430" stroke="{BLACK}" stroke-width="5" stroke-linecap="butt"/>'
+            for y in range(136, 252, 16)
         )
     )
-    return cross + rails
+    # Continuación de la vía más a la derecha (rectángulo negro del catálogo).
+    continuation = f'<rect x="444" y="168" width="28" height="44" fill="{BLACK}"/>'
+    return cross + rails + continuation
 
 
 def _zebra_row(y: float, h: float, x0: float, x1: float, n: int = 6) -> str:
@@ -995,14 +992,14 @@ def _zebra_row(y: float, h: float, x0: float, x1: float, n: int = 6) -> str:
 
 
 def pic_ped_crosswalk() -> str:
-    """P.5: peatón entero sobre la senda, sin pisar la orla roja del triángulo."""
+    """P.5: peatón entero sobre la senda, caminando hacia la izquierda (figura oficial)."""
     # Base interior del triángulo ≈ y=327; las franjas quedan por encima.
     stripes = (
         _zebra_row(268, 12, 248, 400)
         + _zebra_row(284, 13, 236, 412)
         + _zebra_row(301, 14, 224, 424)
     )
-    person = person_walk_filled(318, 252, 1.38, BLACK)
+    person = person_walk_filled(318, 252, 1.38, BLACK, flip=True)
     return stripes + person
 
 
@@ -1434,12 +1431,14 @@ def build() -> None:
     add(
         "p1-1-cruce-ferrovial-en-giro",
         "Cruce ferrovial en giro",
+        # Anexo L P.1-1: P.1 + placa "EN GIRO" con flecha horizontal a la derecha.
         f'<g transform="translate(320,8) scale(0.86) translate(-320,-8)">'
         + tri_max(pic_locomotive_triangle())
         + "</g>"
-        + f'<rect x="230" y="348" width="180" height="36" fill="{WHITE}" stroke="{BLACK}" stroke-width="3"/>'
+        + f'<rect x="214" y="348" width="212" height="36" fill="{WHITE}" stroke="{BLACK}" stroke-width="3"/>'
         + text(300, 373, "EN GIRO", 16)
-        + f'<polygon points="372,366 396,366 384,378" fill="{BLACK}"/>',
+        + f'<path d="M360 366 H388" stroke="{BLACK}" stroke-width="5" stroke-linecap="butt"/>'
+        + f'<polygon points="402,366 384,356 384,376" fill="{BLACK}"/>',
     )
     add(
         "p2-panel-aproximacion",

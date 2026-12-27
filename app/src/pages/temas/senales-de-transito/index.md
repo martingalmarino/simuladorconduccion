@@ -21,6 +21,7 @@ faq:
   - pregunta: "¿Dónde puedo hacer un test de señales de tránsito?"
     respuesta: "Podés practicar con las preguntas explicadas del [test de conducir de Argentina](/test-de-conducir/argentina/), que incluyen semáforos y prioridades. El test específico de señales está en preparación."
 ---
+
 Las señales de tránsito argentinas siguen el Sistema de Señalización Vial Uniforme del Anexo L del Decreto 779/95, vigente en el texto que sustituyó el Decreto 196/2025. Se agrupan en reglamentarias o prescriptivas, preventivas, informativas, demarcación horizontal, luminosas (semáforos), transitorias y carteles preventivos especiales ferroviales. Cada grupo tiene su forma, sus colores y su función.
 
 Hacer el test de señales (próximamente) · [Practicar el test de Argentina](/test-de-conducir/argentina/)
@@ -62,8 +63,7 @@ Son las que dan órdenes. El Anexo L las divide en cuatro grupos: **prohibición
 También se llaman de advertencia. Te anticipan curvas, cruces, escuelas, animales sueltos u otros cambios en la vía. La forma general es un cuadrado apoyado en una diagonal, de color amarillo con una línea negra alrededor. Las de máximo peligro, como el cruce ferrovial (P.1) o el cruce de peatones (P.5), usan un triángulo blanco con orla roja y la base hacia abajo. La cruz de San Andrés, los paneles de prevención y las flechas direccionales tienen formas especiales.
 
 <!-- SVG id: p4-curva-cerrada (/images/questions/p4-curva-cerrada.svg) -->
-<!-- requiere SVG corregido (triángulo máximo peligro); publicar en el mismo PR que la corrección o después -->
-<img src="/images/questions/p4-curva-cerrada.svg" alt="Señal de máximo peligro: triángulo blanco con orla roja y flecha de curva cerrada negra." width="640" height="400" loading="lazy" />
+<img src="/images/questions/p4-curva-cerrada.svg" alt="Señal de máximo peligro: triángulo blanco con orla roja y una sola flecha negra de curva cerrada en ángulo cerrado." width="640" height="400" loading="lazy" />
 
 <!-- SVG id: p21-rotonda (/images/questions/p21-rotonda.svg) -->
 <img src="/images/questions/p21-rotonda.svg" alt="Señal de tránsito: Rotonda." width="640" height="400" loading="lazy" />
@@ -224,3 +224,8 @@ Podés practicar con las preguntas explicadas del [test de conducir de Argentina
 - Test de señales de tránsito (próximamente)
 - [Test de conducir de Argentina](/test-de-conducir/argentina/)
 
+<!--
+Assets del hub (todos existen en data/assets.json del repo, commit d023230):
+- pare (R.27), p4-curva-cerrada, p21-rotonda, i6-7-orientacion, doble-linea-continua, semaforo-rojo, t6-hombres-trabajando, f1-ramal-ferroviario-inactivo: una por familia.
+- Tabla "Señales que aparecen en el test": los 25 imageId del banco preguntas-senales-borrador.json, citados por id.
+-->

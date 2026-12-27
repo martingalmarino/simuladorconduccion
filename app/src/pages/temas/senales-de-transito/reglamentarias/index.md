@@ -21,6 +21,7 @@ faq:
   - pregunta: "¿La señal de velocidad máxima es reglamentaria?"
     respuesta: "Sí. El límite de velocidad máxima (R.15) es una señal de restricción, dentro de las reglamentarias o prescriptivas, e indica la velocidad máxima a la que se puede circular en el tramo señalizado."
 ---
+
 Las señales reglamentarias o prescriptivas transmiten órdenes de cumplimiento obligatorio en el lugar donde están. Según el Anexo L vigente del Decreto 779/95, se dividen en cuatro grupos: prohibición (R.1 a R.10), restricción (R.11 a R.26), prioridad (R.27 a R.30) y fin de la prescripción (R.31 y R.32). En general son circulares, salvo las de prioridad, que tienen formas especiales.
 
 **En esta página:** [Prohibición](#prohibicion) · [Restricción](#restriccion) · [Prioridad](#prioridad) · [Fin de la prescripción](#fin-de-prescripcion)
@@ -348,3 +349,10 @@ Sí. El límite de velocidad máxima (R.15) es una señal de restricción, dentr
 - Semáforos y señales luminosas (próximamente)
 - Señales transitorias (próximamente)
 
+<!--
+Imágenes (reglamentarias): SVG del repo (data/assets.json, commit d023230), referenciados por id con la ruta /images/questions/<id>.svg.
+Ids usados: r1-no-avanzar, r2-contramano, r3-no-circular, r4-no-girar-izquierda, r4-no-girar-derecha, r5-no-girar-en-u, r6-no-adelantar, r7-no-ruidos-molestos, r8-no-estacionar, r9-no-estacionar-ni-detenerse, r10-prohibicion-cambiar-carril, r11-limitacion-peso, r12-limitacion-altura, r13-limitacion-ancho, r14-limitacion-largo, velocidad-maxima-40, r16-velocidad-minima, r17-estacionamiento-exclusivo, r18-circulacion-exclusiva, r19-cadenas-nieve, r20-giro-obligatorio, r21-sentido-circulacion, r22-paso-obligado, r23-transito-pesado-derecha, r24-peatones-izquierda, r25-puesto-control, r26-comienzo-doble-mano, pare, ceda-el-paso, r29-preferencia-avance, r30-barrera-ferrovial, r31-fin-prohibicion, r32-fin-imposicion, luces-bajas-cartel
+Revisar antes de publicar (no coinciden con las figuras del Anexo L del Boletín Oficial):
+- r4-no-girar-izquierda: la banda va de arriba a la izquierda hacia abajo a la derecha (NO-SE), igual que en r4-no-girar-derecha. El Anexo L (R.4) y la figura oficial muestran la banda en sentido NE-SO solo para el giro a la izquierda.
+- r10-prohibicion-cambiar-carril: muestra una flecha curva que gira a la derecha. El Anexo L (R.10) pide "una línea de carril continua con una flecha de dos curvas opuestas, en sentido del tránsito", y la figura oficial es una flecha vertical en S.
+-->

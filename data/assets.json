@@ -1121,7 +1121,7 @@
   {
     "id": "p1-1-cruce-ferrovial-en-giro",
     "src": "/images/questions/p1-1-cruce-ferrovial-en-giro.svg",
-    "alt": "Señal de máximo peligro: triángulo blanco con orla roja y locomotora negra, con placa auxiliar EN GIRO.",
+    "alt": "Señal de máximo peligro: triángulo blanco con orla roja y locomotora negra, con placa auxiliar EN GIRO y flecha horizontal a la derecha.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -1591,7 +1591,7 @@
   {
     "id": "p24-1-encrucijada-paso-a-nivel-en-giro",
     "src": "/images/questions/p24-1-encrucijada-paso-a-nivel-en-giro.svg",
-    "alt": "Señal preventiva amarilla: encrucijada con vías férreas bien visibles sobre el brazo derecho.",
+    "alt": "Señal preventiva amarilla: encrucijada con vía férrea vertical y durmientes a la derecha, más un tramo de continuación.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -1956,7 +1956,7 @@
   {
     "id": "p4-curva-cerrada",
     "src": "/images/questions/p4-curva-cerrada.svg",
-    "alt": "Señal de máximo peligro: triángulo blanco con orla roja y flecha de curva cerrada negra.",
+    "alt": "Señal de máximo peligro: triángulo blanco con orla roja y una sola flecha negra de curva cerrada en ángulo cerrado.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",
@@ -1977,7 +1977,7 @@
   {
     "id": "p5-cruce-peatones",
     "src": "/images/questions/p5-cruce-peatones.svg",
-    "alt": "Señal de máximo peligro: triángulo blanco con orla roja y peatón negro sobre senda peatonal.",
+    "alt": "Señal de máximo peligro: triángulo blanco con orla roja y peatón negro caminando hacia la izquierda sobre senda peatonal.",
     "width": 640,
     "height": 400,
     "origin": "original-vector",

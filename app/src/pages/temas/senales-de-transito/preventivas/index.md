@@ -19,6 +19,7 @@ faq:
   - pregunta: "¿Qué diferencia hay entre señales preventivas y reglamentarias?"
     respuesta: "Las reglamentarias transmiten órdenes de cumplimiento obligatorio. Las preventivas advierten la proximidad de una circunstancia o variación de la vía que puede resultar sorpresiva o peligrosa, sin impartir directivas."
 ---
+
 Las señales de tránsito preventivas, o de advertencia, avisan que más adelante hay una circunstancia o un cambio en la vía que puede ser sorpresivo o peligroso. Según el Anexo L vigente del Decreto 779/95, no imparten directivas, pero ante una advertencia hay que adoptar una conducta adecuada. La forma general es un rombo amarillo con símbolo negro.
 
 **En esta página:** [Cómo reconocerlas](#como-reconocerlas) · [Máximo peligro](#maximo-peligro) · [Características de la vía](#caracteristicas-de-la-via) · [Riesgos eventuales](#riesgos-eventuales) · [Anticipo de otros dispositivos](#anticipo) · [Fin de prevención](#fin-de-prevencion) · [Carteles ferroviarios](#carteles-ferroviarios)
@@ -51,7 +52,6 @@ Estas señales usan el triángulo de máximo peligro o las formas especiales.
 ### P.1 Cruce ferrovial
 
 <!-- SVG id: p1-cruce-ferrovial (/images/questions/p1-cruce-ferrovial.svg) -->
-<!-- requiere SVG corregido (triángulo máximo peligro); publicar en el mismo PR que la corrección o después -->
 <img src="/images/questions/p1-cruce-ferrovial.svg" alt="Señal de máximo peligro: triángulo blanco con orla roja y locomotora negra (cruce ferrovial)." width="640" height="400" loading="lazy" />
 
 Triángulo blanco con borde rojo y la figura negra de una locomotora a vapor vista de costado, orientada hacia la izquierda. Advierte la proximidad de un cruce ferrovial a nivel, por lo que se debe disminuir la velocidad y prestar atención a la posible aproximación de trenes. Se complementa con la cruz de San Andrés (P.3) y, en zona rural, con paneles de aproximación (P.2.1). <!-- errata no verificada: ver consultas-redactor/anexo-l-erratas.md -->
@@ -59,8 +59,7 @@ Triángulo blanco con borde rojo y la figura negra de una locomotora a vapor vis
 ### P.1-1 Cruce ferrovial en giro
 
 <!-- SVG id: p1-1-cruce-ferrovial-en-giro (/images/questions/p1-1-cruce-ferrovial-en-giro.svg) -->
-<!-- requiere SVG corregido (triángulo máximo peligro); publicar en el mismo PR que la corrección o después -->
-<img src="/images/questions/p1-1-cruce-ferrovial-en-giro.svg" alt="Señal de máximo peligro: triángulo blanco con orla roja y locomotora negra, con placa auxiliar EN GIRO." width="640" height="400" loading="lazy" />
+<img src="/images/questions/p1-1-cruce-ferrovial-en-giro.svg" alt="Señal de máximo peligro: triángulo blanco con orla roja y locomotora negra, con placa auxiliar EN GIRO y flecha horizontal a la derecha." width="640" height="400" loading="lazy" />
 
 Es la señal P.1 con un cartel debajo que dice "en giro" y una flecha que indica dónde está el paso a nivel. Advierte que, al girar, vas a llegar a un cruce ferrovial a nivel, por lo que hay que disminuir la velocidad y prestar atención a la posible aproximación de trenes.
 
@@ -91,23 +90,20 @@ Es una cruz con aspas terminadas en punta, blanca con borde rojo. Señala el lí
 ### P.4 Curva cerrada
 
 <!-- SVG id: p4-curva-cerrada (/images/questions/p4-curva-cerrada.svg) -->
-<!-- requiere SVG corregido (triángulo máximo peligro); publicar en el mismo PR que la corrección o después -->
-<img src="/images/questions/p4-curva-cerrada.svg" alt="Señal de máximo peligro: triángulo blanco con orla roja y flecha de curva cerrada negra." width="640" height="400" loading="lazy" />
+<img src="/images/questions/p4-curva-cerrada.svg" alt="Señal de máximo peligro: triángulo blanco con orla roja y una sola flecha negra de curva cerrada en ángulo cerrado." width="640" height="400" loading="lazy" />
 
 Triángulo de máximo peligro con una flecha curvada en ángulo cerrado, que apunta hacia el lado de la curva. Advierte la proximidad de una curva peligrosa hacia el lado que indica la flecha. Se coloca a la entrada de la curva.
 
 ### P.5 Cruce de peatones
 
 <!-- SVG id: p5-cruce-peatones (/images/questions/p5-cruce-peatones.svg) -->
-<!-- requiere SVG corregido (triángulo máximo peligro); publicar en el mismo PR que la corrección o después -->
-<img src="/images/questions/p5-cruce-peatones.svg" alt="Señal de máximo peligro: triángulo blanco con orla roja y peatón negro sobre senda peatonal." width="640" height="400" loading="lazy" />
+<img src="/images/questions/p5-cruce-peatones.svg" alt="Señal de máximo peligro: triángulo blanco con orla roja y peatón negro caminando hacia la izquierda sobre senda peatonal." width="640" height="400" loading="lazy" />
 
 Triángulo con la silueta de una persona caminando sobre una senda peatonal. Advierte la proximidad de un cruce peatonal. El Anexo L indica que su uso es exclusivo en zona rural.
 
 ### P.6 Atención
 
 <!-- SVG id: p6-atencion (/images/questions/p6-atencion.svg) -->
-<!-- requiere SVG corregido (triángulo máximo peligro); publicar en el mismo PR que la corrección o después -->
 <img src="/images/questions/p6-atencion.svg" alt="Señal de máximo peligro: triángulo blanco con orla roja y signo de exclamación negro." width="640" height="400" loading="lazy" />
 
 Triángulo de máximo peligro con un signo de admiración. Alerta sobre un mensaje especial. Se le agrega un panel con texto aclaratorio del riesgo próximo.
@@ -281,7 +277,7 @@ Indica un cruce, empalme o bifurcación de vías. Tiene tres variantes:
 ### P.24-1 Encrucijada con paso a nivel en giro
 
 <!-- SVG id: p24-1-encrucijada-paso-a-nivel-en-giro (/images/questions/p24-1-encrucijada-paso-a-nivel-en-giro.svg) -->
-<img src="/images/questions/p24-1-encrucijada-paso-a-nivel-en-giro.svg" alt="Señal preventiva amarilla: encrucijada con vías férreas bien visibles sobre el brazo derecho." width="640" height="400" loading="lazy" />
+<img src="/images/questions/p24-1-encrucijada-paso-a-nivel-en-giro.svg" alt="Señal preventiva amarilla: encrucijada con vía férrea vertical y durmientes a la derecha, más un tramo de continuación." width="640" height="400" loading="lazy" />
 
 Es igual a la P.24, pero con las vías férreas dibujadas sobre el brazo que corresponde. Indica un cruce, empalme o bifurcación y advierte dónde están las vías férreas.
 
@@ -465,3 +461,10 @@ Las reglamentarias transmiten órdenes de cumplimiento obligatorio. Las preventi
 - Semáforos y señales luminosas (próximamente)
 - Señales transitorias (próximamente)
 
+<!--
+Imágenes (preventivas): SVG del repo (data/assets.json, commit d023230), referenciados por id con la ruta /images/questions/<id>.svg.
+Ids usados: p7-curva, p1-cruce-ferrovial, p1-1-cruce-ferrovial-en-giro, p2-panel-aproximacion, p2-panel-obstaculo-rigido, p2-chevron-curva, p3-cruz-san-andres, p4-curva-cerrada, p5-cruce-peatones, p6-atencion, p8-camino-sinuoso, p9-pendiente-descendente, p9-pendiente-ascendente, p10-estrechamiento, p11-calzada-irregular, p11-baden, p11-lomada, p11-1-riesgo-atascamiento, p12-calzada-resbaladiza, p13-proyeccion-piedras, p14-derrumbes, p15-tunel, p16-puente-angosto, p17-puente-movil, p18-altura-limitada, p19-ancho-limitado, p20-principio-calzada-dividida, p20-fin-calzada-dividida, p21-rotonda, p22-incorporacion-transito-lateral, p23-inicio-doble-circulacion, p24-cruce, p24-empalme, p24-bifurcacion, p24-1-encrucijada-paso-a-nivel-en-giro, p25-escolares, p25-ninos, p26-ciclistas, p26-jinetes, p27-animales-sueltos-vaca, p27-animales-sueltos-ciervo, p28-corredor-aereo, p29-vehiculos-extranos, p30-vientos-fuertes-laterales, p31-flecha-direccional, p32-proximidad-semaforo, p33-proximidad-senal-restrictiva, p34-fin-prevencion, f1-ramal-ferroviario-inactivo, f2-cuidado-trenes-paso-peatonal, f3-cruce-sin-barreras
+Revisar antes de publicar:
+- p11-1-riesgo-atascamiento: muestra un camión sobre una línea recta, sin vías. El Anexo L (P.11-1) pide "un dibujo en negro de un camión largo atascado en un cruce ferrovial, visto desde su lateral y orientado hacia la izquierda", y la figura oficial muestra el camión con acoplado sobre la rampa y las vías.
+- p24-1-encrucijada-paso-a-nivel-en-giro: las vías sobre el brazo derecho están dibujadas con trazos finos y se leen poco. La figura oficial muestra una vía férrea con durmientes.
+-->

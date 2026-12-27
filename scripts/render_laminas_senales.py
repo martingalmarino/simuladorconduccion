@@ -180,8 +180,11 @@ def draw_correcciones_zoom(out_path: Path) -> None:
             "r10-prohibicion-cambiar-carril",
             "p11-1-riesgo-atascamiento",
             "p24-1-encrucijada-paso-a-nivel-en-giro",
+            "p4-curva-cerrada",
+            "p1-1-cruce-ferrovial-en-giro",
+            "p5-cruce-peatones",
         ],
-        "Detalle: 4 correcciones Anexo L (R.4 izq, R.10, P.11-1, P.24-1)",
+        "Detalle: 7 SVG corregidos (R.4, R.10, P.11-1, P.24-1, P.4, P.1-1, P.5)",
         out_path,
     )
 
@@ -202,7 +205,7 @@ def main() -> None:
         OUT / "lamina-preventivas.png",
     )
     draw_max_peligro_zoom(OUT / "maximo-peligro-detalle.png")
-    draw_correcciones_zoom(OUT / "correcciones-r4-r10-p11-1-p24-1.png")
+    draw_correcciones_zoom(OUT / "correcciones-7-svg.png")
 
 
 if __name__ == "__main__":

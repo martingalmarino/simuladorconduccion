@@ -7,11 +7,13 @@ import type {
   SiteConfig,
 } from '../types/content';
 import type { ResolvedSimulacroConfig } from '../types/exam';
+import type { SelectableExamQuestion } from '../types/examComposition';
 import {
   createAttemptId,
   selectQuestionIds,
   shuffleOptions,
 } from './engine';
+import { resolveExamQuestionIds } from './examComposition';
 import { emptyAnswers } from './session';
 
 /** Pregunta ya resuelta (imagen y fuentes) lista para el cliente. */
@@ -28,6 +30,18 @@ export interface PreparedQuestion {
   sourceCheckedAt: string;
   version: number;
   scopeNote?: string | null;
+  eliminatoria?: boolean;
+  blockId?: string | null;
+}
+
+function toSelectable(questions: readonly PreparedQuestion[]): SelectableExamQuestion[] {
+  return questions.map((q) => ({
+    id: q.id,
+    topic: q.topic,
+    blockId: q.blockId ?? null,
+    eliminatoria: q.eliminatoria === true,
+    optionCount: q.options.length,
+  }));
 }
 
 export function createPracticeSession(input: {
@@ -41,6 +55,8 @@ export function createPracticeSession(input: {
   topicFilter?: string | null;
   simulacro?: ResolvedSimulacroConfig | null;
   startedAt?: string;
+  /** Fuentes extra para composition multi-block (sourceRef → preguntas). */
+  compositionSources?: ReadonlyMap<string, readonly PreparedQuestion[]>;
 }): PracticeSession {
   const random = input.random ?? Math.random;
   const startedAt = input.startedAt ?? new Date().toISOString();
@@ -76,8 +92,10 @@ export function createPracticeSession(input: {
   let simulacroLabel: string | null = null;
   let claimsFullOfficialEquivalence = false;
   let eliminatoryNote: string | null = null;
+  let eliminatoriaRule: PracticeSession['eliminatoriaRule'] = null;
   let timerIsOfficial = false;
   let examSources: PracticeSession['examSources'] = [];
+  let composition = input.simulacro?.composition ?? null;
 
   if (input.mode === 'simulacro') {
     feedback = 'at-end';
@@ -95,8 +113,10 @@ export function createPracticeSession(input: {
     simulacroLabel = resolved.label;
     claimsFullOfficialEquivalence = resolved.claimsFullOfficialEquivalence;
     eliminatoryNote = resolved.eliminatoryNote;
+    eliminatoriaRule = resolved.eliminatoriaRule;
     timerIsOfficial = resolved.timerIsOfficial;
     examSources = resolved.sources.map((source) => ({ ...source }));
+    composition = resolved.composition;
   } else if (modeConfig) {
     if (!input.topicFilter && !modeConfig.questionCounts.includes(input.questionCount)) {
       throw new Error(
@@ -111,19 +131,53 @@ export function createPracticeSession(input: {
   if (questionCount < 1) {
     throw new Error('La cantidad de preguntas debe ser al menos 1.');
   }
-  if (questionCount > pool.length) {
-    throw new Error(
-      `Se pidieron ${questionCount} preguntas, pero el filtro solo tiene ${pool.length}.`,
+
+  const selectablePool = toSelectable(pool);
+  let questionIds: string[];
+
+  const canUseComposition =
+    input.mode === 'simulacro' &&
+    composition &&
+    (composition.strategy === 'multi-block' ||
+      (typeof composition.eliminatoryQuota === 'number' && composition.eliminatoryQuota > 0));
+
+  if (canUseComposition && composition) {
+    const questionsBySource = new Map<string, SelectableExamQuestion[]>();
+    questionsBySource.set(input.jurisdiction.bankId, selectablePool);
+    if (input.compositionSources) {
+      for (const [ref, qs] of input.compositionSources) {
+        questionsBySource.set(ref, toSelectable(qs));
+      }
+    }
+    // Single-bank profiles often reference their own bankId in composition.blocks.
+    questionIds = resolveExamQuestionIds({
+      questions: selectablePool,
+      questionCount,
+      composition,
+      questionsBySource,
+      random,
+    });
+    questionCount = questionIds.length;
+  } else {
+    if (questionCount > pool.length) {
+      throw new Error(
+        `Se pidieron ${questionCount} preguntas, pero el filtro solo tiene ${pool.length}.`,
+      );
+    }
+    questionIds = selectQuestionIds(
+      pool.map((q) => ({ id: q.id, topic: q.topic })),
+      questionCount,
+      random,
     );
   }
 
-  const questionIds = selectQuestionIds(
-    pool.map((q) => ({ id: q.id, topic: q.topic })),
-    questionCount,
-    random,
-  );
-
   const byId = new Map(input.questions.map((q) => [q.id, q]));
+  if (input.compositionSources) {
+    for (const qs of input.compositionSources.values()) {
+      for (const q of qs) byId.set(q.id, q);
+    }
+  }
+
   const questions: SessionQuestion[] = questionIds.map((id) => {
     const question = byId.get(id);
     if (!question) throw new Error(`Pregunta no encontrada: ${id}`);
@@ -139,6 +193,8 @@ export function createPracticeSession(input: {
       sourceCheckedAt: question.sourceCheckedAt,
       version: question.version,
       scopeNote: question.scopeNote ?? null,
+      eliminatoria: question.eliminatoria === true,
+      blockId: question.blockId ?? null,
     };
   });
 
@@ -179,6 +235,7 @@ export function createPracticeSession(input: {
     simulacroLabel,
     claimsFullOfficialEquivalence,
     eliminatoryNote,
+    eliminatoriaRule,
     timerIsOfficial,
     examSources,
   };

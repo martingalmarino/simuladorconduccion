@@ -1,6 +1,7 @@
 import type { ScoreSummary, SessionAnswerMap } from '../types/content';
+import type { EliminatoriaRule } from '../types/examComposition';
 import { computeScore, gradeAnswer } from './engine';
-import { evaluatePassFail } from './examProfiles';
+import { evaluateAttemptOutcome } from './examProfiles';
 
 export interface TopicPerformance {
   topic: string;
@@ -15,6 +16,7 @@ export interface AttemptResult extends ScoreSummary {
   outcome: 'pass' | 'fail' | 'none';
   passMark: number | null;
   usesOfficialThreshold: boolean;
+  failedEliminatoryIds: string[];
 }
 
 export function computeTopicPerformance(
@@ -57,6 +59,8 @@ export function buildAttemptResult(input: {
   topicsById: ReadonlyMap<string, string>;
   passMark: number | null;
   usesOfficialThreshold: boolean;
+  eliminatoriaRule?: EliminatoriaRule | null;
+  eliminatoryQuestionIds?: readonly string[];
 }): AttemptResult {
   const summary = computeScore(
     input.questionIds,
@@ -64,6 +68,15 @@ export function buildAttemptResult(input: {
     input.correctById,
     input.topicsById,
   );
+  const { outcome, failedEliminatoryIds } = evaluateAttemptOutcome({
+    correct: summary.correct,
+    passMark: input.passMark,
+    usesOfficialThreshold: input.usesOfficialThreshold,
+    eliminatoriaRule: input.eliminatoriaRule ?? null,
+    eliminatoryQuestionIds: input.eliminatoryQuestionIds ?? [],
+    answers: input.answers,
+    correctById: input.correctById,
+  });
   return {
     ...summary,
     topicPerformance: computeTopicPerformance(
@@ -72,12 +85,9 @@ export function buildAttemptResult(input: {
       input.correctById,
       input.topicsById,
     ),
-    outcome: evaluatePassFail(
-      summary.correct,
-      input.passMark,
-      input.usesOfficialThreshold,
-    ),
+    outcome,
     passMark: input.passMark,
     usesOfficialThreshold: input.usesOfficialThreshold,
+    failedEliminatoryIds,
   };
 }

@@ -1,8 +1,11 @@
 import type { JurisdictionId, LicenseClass } from './content';
+import type { EliminatoriaRule, ExamCompositionConfig } from './examComposition';
 
 export type PassMarkType = 'min_correct';
 
 export type EliminatoriasExisten = true | false | 'posibles' | null;
+
+export type { EliminatoriaRule, ExamCompositionConfig };
 
 export interface ExamProfileSource {
   title: string;
@@ -33,6 +36,14 @@ export interface ExamProfile {
   passMarkType: PassMarkType | null;
   passMarkText: string | null;
   eliminatorias: ExamEliminatorias | null;
+  /**
+   * Regla de scoring para eliminatorias marcadas en el banco.
+   * PBA: all_must_be_correct (+ umbral 75%).
+   */
+  eliminatoriaRule?: EliminatoriaRule | null;
+  /** Cantidad esperada de opciones (pista de UI); el motor acepta variable. */
+  expectedOptionCount?: number | null;
+  composition?: ExamCompositionConfig | null;
   claimsFullOfficialEquivalence: boolean;
   sources: ExamProfileSource[];
   verifiedAt: string | null;
@@ -71,6 +82,9 @@ export interface ResolvedSimulacroConfig {
   usesOfficialThreshold: boolean;
   claimsFullOfficialEquivalence: boolean;
   eliminatoryNote: string | null;
+  eliminatoriaRule: EliminatoriaRule | null;
+  expectedOptionCount: number | null;
+  composition: ExamCompositionConfig | null;
   timerIsOfficial: boolean;
   rationale?: string;
   notes?: string | null;

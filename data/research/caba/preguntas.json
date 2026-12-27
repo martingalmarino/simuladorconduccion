@@ -1,0 +1,1448 @@
+{
+  "jurisdiccion": "ar-caba",
+  "fecha_consulta": "2026-12-27",
+  "total": 48,
+  "formato_examen": "40 preguntas, 3 opciones, 85 %, 45 minutos",
+  "preguntas": [
+    {
+      "id": "caba-001",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "En CABA, llegás a una intersección semaforizada con luz roja. ¿Dónde debés detener el vehículo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sobre la senda peatonal, si no cruzan peatones"
+        },
+        {
+          "id": "b",
+          "texto": "Antes de la senda peatonal o de la línea demarcada a ese efecto"
+        },
+        {
+          "id": "c",
+          "texto": "Dentro de la bocacalle, dejando libre el carril transversal"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "Antes de la senda peatonal o de la línea demarcada a ese efecto",
+      "explicacion": "Con luz roja hay que detenerse antes de la senda peatonal o de la línea de detención.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.1.10 b"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "semaforos",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-002",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "Un semáforo de CABA funciona con luz amarilla intermitente. ¿Qué debés hacer?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Avanzar con prioridad sobre la otra calle"
+        },
+        {
+          "id": "b",
+          "texto": "Efectuar el cruce con precaución"
+        },
+        {
+          "id": "c",
+          "texto": "Detenerte siempre antes de cruzar"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "Efectuar el cruce con precaución",
+      "explicacion": "Con luz intermitente amarilla se efectúa el cruce con precaución.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.1.10 d"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "semaforos",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-003",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "Encontrás un semáforo con luz roja intermitente. ¿Cómo debés actuar?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Detener la marcha y reiniciarla sólo cuando tengas certeza de que no hay riesgo"
+        },
+        {
+          "id": "b",
+          "texto": "Esperar a que la luz pase a verde"
+        },
+        {
+          "id": "c",
+          "texto": "Cruzar con precaución sin detenerte"
+        }
+      ],
+      "respuesta_correcta": "a",
+      "respuesta_correcta_texto": "Detener la marcha y reiniciarla sólo cuando tengas certeza de que no hay riesgo",
+      "explicacion": "Con luz intermitente roja hay que detener la marcha y reiniciarla sólo con certeza de que no existe riesgo.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.1.10 e"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "semaforos",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-004",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "Según el manual de CABA, ¿qué indica la luz amarilla del semáforo si todavía no iniciaste el cruce?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Que podés avanzar si acelerás"
+        },
+        {
+          "id": "b",
+          "texto": "Que tenés prioridad sobre los peatones"
+        },
+        {
+          "id": "c",
+          "texto": "Que debés detenerte"
+        }
+      ],
+      "respuesta_correcta": "c",
+      "respuesta_correcta_texto": "Que debés detenerte",
+      "explicacion": "Amarillo: detenerse si aún no se ha iniciado el cruce.",
+      "fuente": {
+        "url": "https://buenosaires.gob.ar/sites/default/files/2026-11/MANUAL_Vehiculo_4Ruedas.pdf",
+        "locator": "Manual 4 ruedas, pág. 63"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "semaforos",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-005",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "En una encrucijada sin semáforo de CABA se cruzan una avenida y una calle. ¿Quién tiene prioridad?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El que llega primero a la encrucijada"
+        },
+        {
+          "id": "b",
+          "texto": "El vehículo que circula por la avenida"
+        },
+        {
+          "id": "c",
+          "texto": "El vehículo que circula por la calle"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "El vehículo que circula por la avenida",
+      "explicacion": "Entre arterias de distinta jerarquía tienen prioridad los que circulan por la de mayor importancia: avenida, calle, pasaje.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.7.2 a"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "prioridades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-006",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "En una encrucijada sin semáforo entre dos calles de igual jerarquía, sin señalización, ¿quién tiene prioridad?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El vehículo que cruza desde la izquierda"
+        },
+        {
+          "id": "b",
+          "texto": "El vehículo que cruza desde la derecha"
+        },
+        {
+          "id": "c",
+          "texto": "El vehículo de mayor tamaño"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "El vehículo que cruza desde la derecha",
+      "explicacion": "En arterias de igual jerarquía tienen prioridad los que cruzan desde la derecha, salvo excepciones.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.7.2 b"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "prioridades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-007",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Cuál es la diferencia entre las señales PARE y CEDA EL PASO según el manual de CABA?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Son equivalentes"
+        },
+        {
+          "id": "b",
+          "texto": "Ante PARE es obligatorio detener totalmente el vehículo; ante CEDA EL PASO la detención total sólo es obligatoria si hace falta para dejar pasar a quien tiene preferencia"
+        },
+        {
+          "id": "c",
+          "texto": "Ante CEDA EL PASO siempre hay que detenerse y ante PARE no"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "Ante PARE es obligatorio detener totalmente el vehículo; ante CEDA EL PASO la detención total sólo es obligatoria si hace falta para dejar pasar a quien tiene preferencia",
+      "explicacion": "Frente a PARE hay que frenar a cero antes de la senda peatonal; en CEDA EL PASO la detención total no es obligatoria salvo que facilite el paso de quienes tienen preferencia.",
+      "fuente": {
+        "url": "https://buenosaires.gob.ar/sites/default/files/2026-11/MANUAL_Vehiculo_4Ruedas.pdf",
+        "locator": "Manual 4 ruedas, pág. 63"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "prioridades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-008",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "En una rotonda de CABA, ¿quién tiene prioridad de paso?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El vehículo que viene por la derecha del que ingresa"
+        },
+        {
+          "id": "b",
+          "texto": "El que intenta ingresar a la rotonda"
+        },
+        {
+          "id": "c",
+          "texto": "El que circula alrededor de la rotonda sobre el que intenta ingresar"
+        }
+      ],
+      "respuesta_correcta": "c",
+      "respuesta_correcta_texto": "El que circula alrededor de la rotonda sobre el que intenta ingresar",
+      "explicacion": "Tiene prioridad el que circula alrededor de la rotonda sobre el que intenta ingresar, y debe cederla al que egresa, salvo señalización en contrario.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.1.15"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "prioridades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-009",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "Un vehículo estacionado quiere incorporarse a la circulación. ¿Cuándo tiene prioridad de paso?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Siempre, porque ya estaba en la calle"
+        },
+        {
+          "id": "b",
+          "texto": "Sólo si el tránsito se encuentra interrumpido por cualquier razón"
+        },
+        {
+          "id": "c",
+          "texto": "Nunca"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "Sólo si el tránsito se encuentra interrumpido por cualquier razón",
+      "explicacion": "Se cede el paso a quien se incorpora desde donde estaba estacionado o detenido sólo si el tránsito está interrumpido.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.7.2 c"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "prioridades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-010",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "En una pendiente angosta donde no pueden pasar dos vehículos a la vez, ¿quién tiene prioridad?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "El que toque bocina primero"
+        },
+        {
+          "id": "b",
+          "texto": "El vehículo que asciende"
+        },
+        {
+          "id": "c",
+          "texto": "El vehículo que desciende"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "El vehículo que asciende",
+      "explicacion": "En tramos de doble sentido con pendiente mínima de 7 % y ancho insuficiente, tiene prioridad el vehículo que circula en sentido ascendente.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.1.17"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "prioridades",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-011",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Cuál es la velocidad máxima general en las calles de CABA, si no hay señalización que indique otra?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "60 km/h"
+        },
+        {
+          "id": "b",
+          "texto": "40 km/h"
+        },
+        {
+          "id": "c",
+          "texto": "30 km/h"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "40 km/h",
+      "explicacion": "En calles y colectoras de vías rápidas el máximo es 40 km/h.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.2.2 c"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidad",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-012",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Cuál es la velocidad máxima general en las avenidas de CABA?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "40 km/h"
+        },
+        {
+          "id": "b",
+          "texto": "70 km/h"
+        },
+        {
+          "id": "c",
+          "texto": "60 km/h"
+        }
+      ],
+      "respuesta_correcta": "c",
+      "respuesta_correcta_texto": "60 km/h",
+      "explicacion": "En avenidas el máximo es 60 km/h, con excepciones señaladas en el mismo artículo (algunas avenidas a 70 km/h y un tramo de Av. Corrientes a 40 km/h).",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.2.2 b"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidad",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-013",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Cuál es la velocidad máxima en pasajes y calles de convivencia de CABA?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "20 km/h"
+        },
+        {
+          "id": "b",
+          "texto": "40 km/h"
+        },
+        {
+          "id": "c",
+          "texto": "30 km/h"
+        }
+      ],
+      "respuesta_correcta": "a",
+      "respuesta_correcta_texto": "20 km/h",
+      "explicacion": "En pasajes y calles de convivencia el máximo es 20 km/h.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.2.2 d"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidad",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-014",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "Circulás por una calle de CABA y llegás a una encrucijada sin semáforo. ¿Qué velocidad máxima especial rige para atravesarla?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "40 km/h"
+        },
+        {
+          "id": "b",
+          "texto": "20 km/h"
+        },
+        {
+          "id": "c",
+          "texto": "La velocidad precautoria, nunca superior a 30 km/h"
+        }
+      ],
+      "respuesta_correcta": "c",
+      "respuesta_correcta_texto": "La velocidad precautoria, nunca superior a 30 km/h",
+      "explicacion": "Cuando el vehículo circula por una calle, en encrucijadas sin semáforo rige la velocidad precautoria, nunca superior a 30 km/h.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.2.3 a"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidad",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-015",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Cuál es la velocidad máxima especial al atravesar un paso a nivel en CABA?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "40 km/h"
+        },
+        {
+          "id": "b",
+          "texto": "La velocidad precautoria, nunca superior a 20 km/h"
+        },
+        {
+          "id": "c",
+          "texto": "30 km/h"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "La velocidad precautoria, nunca superior a 20 km/h",
+      "explicacion": "En los pasos a nivel, velocidad precautoria nunca superior a 20 km/h.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.2.3 c"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidad",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-016",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Cómo se establecen los límites mínimos de velocidad en CABA?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "A la mitad de los límites máximos fijados para cada tipo de arteria"
+        },
+        {
+          "id": "b",
+          "texto": "No existen límites mínimos"
+        },
+        {
+          "id": "c",
+          "texto": "En 20 km/h para todas las arterias"
+        }
+      ],
+      "respuesta_correcta": "a",
+      "respuesta_correcta_texto": "A la mitad de los límites máximos fijados para cada tipo de arteria",
+      "explicacion": "Los límites mínimos son la mitad de los máximos fijados para cada tipo de arteria, salvo ciclorodados.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.2.7"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "velocidad",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-017",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "En CABA, ¿a partir de qué nivel de alcohol en sangre está prohibido conducir cualquier tipo de vehículo, como regla general?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Más de 0,8 gramos por litro de sangre"
+        },
+        {
+          "id": "b",
+          "texto": "Más de 0,5 gramos por litro de sangre"
+        },
+        {
+          "id": "c",
+          "texto": "Más de 1,0 gramo por litro de sangre"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "Más de 0,5 gramos por litro de sangre",
+      "explicacion": "Está prohibido conducir cualquier tipo de vehículo con más de 0,5 g de alcohol por litro de sangre.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 5.4.4"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "alcohol",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-018",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Cuál es el límite de alcohol en sangre para quien conduce un motovehículo en CABA?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Más de 0,2 g/l"
+        },
+        {
+          "id": "b",
+          "texto": "Más de 0,5 g/l"
+        },
+        {
+          "id": "c",
+          "texto": "Más de 0,8 g/l"
+        }
+      ],
+      "respuesta_correcta": "a",
+      "respuesta_correcta_texto": "Más de 0,2 g/l",
+      "explicacion": "Para quienes conducen motovehículos queda prohibido hacerlo con más de 0,2 g de alcohol por litro de sangre.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 5.4.4"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "alcohol",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-019",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "Un conductor principiante circula por CABA. ¿Qué límite de alcohol en sangre debe respetar?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "0,0 g/l"
+        },
+        {
+          "id": "b",
+          "texto": "0,5 g/l"
+        },
+        {
+          "id": "c",
+          "texto": "0,2 g/l"
+        }
+      ],
+      "respuesta_correcta": "a",
+      "respuesta_correcta_texto": "0,0 g/l",
+      "explicacion": "A los conductores principiantes les está prohibido conducir con más de 0,0 g de alcohol por litro de sangre.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 5.4.4"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "alcohol",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-020",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "Si un conductor se niega a realizar la prueba de alcoholemia en CABA, ¿qué ocurre?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La negativa constituye falta y se presume el estado de alcoholemia positiva"
+        },
+        {
+          "id": "b",
+          "texto": "Puede seguir conduciendo si no muestra síntomas"
+        },
+        {
+          "id": "c",
+          "texto": "Sólo se lo sanciona si tuvo un siniestro"
+        }
+      ],
+      "respuesta_correcta": "a",
+      "respuesta_correcta_texto": "La negativa constituye falta y se presume el estado de alcoholemia positiva",
+      "explicacion": "La negativa a realizar la prueba constituye falta y se presume el estado de alcoholemia positiva.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 5.4.2"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "alcohol",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-021",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Durante cuánto tiempo tiene la condición de conductor principiante quien obtiene su licencia por primera vez en CABA?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "2 años"
+        },
+        {
+          "id": "b",
+          "texto": "1 año"
+        },
+        {
+          "id": "c",
+          "texto": "6 meses"
+        }
+      ],
+      "respuesta_correcta": "a",
+      "respuesta_correcta_texto": "2 años",
+      "explicacion": "El conductor que obtiene su licencia por primera vez tiene la condición de principiante por dos años.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 3.2.7"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencias",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-022",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "Durante los primeros seis meses como principiante en CABA, ¿qué restricción de circulación se aplica?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No puede circular por avenidas"
+        },
+        {
+          "id": "b",
+          "texto": "No puede circular por arterias donde se permitan velocidades superiores a 70 km/h"
+        },
+        {
+          "id": "c",
+          "texto": "No puede circular de noche"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "No puede circular por arterias donde se permitan velocidades superiores a 70 km/h",
+      "explicacion": "En los seis primeros meses el principiante no puede circular por arterias donde se permitan velocidades superiores a 70 km/h y debe llevar el distintivo P.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 3.2.7"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencias",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-023",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Cuál es la edad mínima para obtener la licencia clase B1 (automóviles) en CABA?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "16 años"
+        },
+        {
+          "id": "b",
+          "texto": "17 años"
+        },
+        {
+          "id": "c",
+          "texto": "18 años"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "17 años",
+      "explicacion": "La edad mínima es 17 años para las clases restantes, distintas de ciclomotores (16) y profesionales (21).",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 3.2.4"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencias",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-024",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "Tu licencia de CABA venció hace más de un año. ¿Qué trámite corresponde?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Pedir un duplicado"
+        },
+        {
+          "id": "b",
+          "texto": "Renovación común"
+        },
+        {
+          "id": "c",
+          "texto": "Tramitarla como licencia nueva (otorgamiento)"
+        }
+      ],
+      "respuesta_correcta": "c",
+      "respuesta_correcta_texto": "Tramitarla como licencia nueva (otorgamiento)",
+      "explicacion": "Si transcurrió más de un año desde el vencimiento, se considera tramitación de licencia nueva.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 3.2.9 a"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "licencias",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-025",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Cuál de estos documentos NO acredita identidad, según el manual de CABA?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "La licencia de conducir"
+        },
+        {
+          "id": "b",
+          "texto": "El DNI"
+        },
+        {
+          "id": "c",
+          "texto": "El pasaporte de una persona extranjera"
+        }
+      ],
+      "respuesta_correcta": "a",
+      "respuesta_correcta_texto": "La licencia de conducir",
+      "explicacion": "La licencia de conducir no sirve como documento que acredite identidad; el DNI puede requerirse para verificar que coincida con sus datos.",
+      "fuente": {
+        "url": "https://buenosaires.gob.ar/sites/default/files/2026-11/MANUAL_Vehiculo_4Ruedas.pdf",
+        "locator": "Manual 4 ruedas, pág. 45"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "documentacion",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-026",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Qué elemento de seguridad es obligatorio llevar dentro del habitáculo del vehículo para circular en CABA?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Cadenas para nieve"
+        },
+        {
+          "id": "b",
+          "texto": "Un matafuego de 5 kg"
+        },
+        {
+          "id": "c",
+          "texto": "Un chaleco de material reflectante ubicado en forma accesible"
+        }
+      ],
+      "respuesta_correcta": "c",
+      "respuesta_correcta_texto": "Un chaleco de material reflectante ubicado en forma accesible",
+      "explicacion": "Para circular es indispensable portar un chaleco de material reflectante ubicado en forma accesible en el habitáculo.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.1.2 h"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "documentacion",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-027",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "Si te roban la cédula de identificación del automotor, ¿con qué podés reemplazarla y por cuánto tiempo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Con una fotocopia simple, sin límite de tiempo"
+        },
+        {
+          "id": "b",
+          "texto": "Con la denuncia policial y el título de propiedad, sólo durante los 15 días siguientes al hecho"
+        },
+        {
+          "id": "c",
+          "texto": "Con el comprobante del seguro"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "Con la denuncia policial y el título de propiedad, sólo durante los 15 días siguientes al hecho",
+      "explicacion": "En caso de extravío, robo o hurto, la cédula puede reemplazarse por la denuncia policial y el título de propiedad sólo durante los 15 días siguientes.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.1.2 b"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "documentacion",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-028",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "Según el manual de CABA, ¿cuándo realizan su primera VTV los automóviles particulares radicados en la Ciudad?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "A los diez años"
+        },
+        {
+          "id": "b",
+          "texto": "A partir del cuarto año de antigüedad cumplido, o a los 60.000 km, lo que suceda primero"
+        },
+        {
+          "id": "c",
+          "texto": "Al año de patentados"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "A partir del cuarto año de antigüedad cumplido, o a los 60.000 km, lo que suceda primero",
+      "explicacion": "La primera revisión se hace a partir del cuarto año de antigüedad cumplido o a los 60.000 km (tolerancia de hasta 4.000 km), lo que suceda primero.",
+      "fuente": {
+        "url": "https://buenosaires.gob.ar/sites/default/files/2026-11/MANUAL_Vehiculo_4Ruedas.pdf",
+        "locator": "Manual 4 ruedas, pág. 48"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "documentacion",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-029",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Qué distancia mínima de seguridad debe dejarse, en términos generales, con el vehículo que circula adelante?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Una separación en tiempo de por lo menos dos segundos"
+        },
+        {
+          "id": "b",
+          "texto": "Medio segundo"
+        },
+        {
+          "id": "c",
+          "texto": "Un metro por cada 10 km/h"
+        }
+      ],
+      "respuesta_correcta": "a",
+      "respuesta_correcta_texto": "Una separación en tiempo de por lo menos dos segundos",
+      "explicacion": "La distancia prudencial mínima debe resultar en una separación en tiempo de por lo menos dos segundos.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.1.13"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "circulacion",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-030",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "En una arteria de doble mano en CABA, ¿está permitido el giro en U o retome?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sí, sólo de noche"
+        },
+        {
+          "id": "b",
+          "texto": "Sí, si no vienen vehículos"
+        },
+        {
+          "id": "c",
+          "texto": "No, está prohibido"
+        }
+      ],
+      "respuesta_correcta": "c",
+      "respuesta_correcta_texto": "No, está prohibido",
+      "explicacion": "En arterias de doble mano los vehículos no deben sobrepasar el eje de la calzada y se prohíbe el giro en U o retome.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.1.6 c"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "circulacion",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-031",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "En una intersección semaforizada de arterias de doble sentido, sin señal luminosa de giro, ¿se puede girar a la izquierda?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sí, siempre que no vengan vehículos de frente"
+        },
+        {
+          "id": "b",
+          "texto": "Sí, sólo los fines de semana"
+        },
+        {
+          "id": "c",
+          "texto": "No, está prohibido, salvo que exista señal luminosa específica que lo permita"
+        }
+      ],
+      "respuesta_correcta": "c",
+      "respuesta_correcta_texto": "No, está prohibido, salvo que exista señal luminosa específica que lo permita",
+      "explicacion": "Está prohibido girar a la izquierda en esos casos, salvo señal luminosa específica; la prohibición no rige si hay separador físico de al menos 8 m entre manos.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.1.14 f"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "giros",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-032",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Con cuánta anticipación debe ubicarse el vehículo en el carril correspondiente antes de girar?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Desde 30 metros antes"
+        },
+        {
+          "id": "b",
+          "texto": "Desde 100 metros antes"
+        },
+        {
+          "id": "c",
+          "texto": "Desde 5 metros antes"
+        }
+      ],
+      "respuesta_correcta": "a",
+      "respuesta_correcta_texto": "Desde 30 metros antes",
+      "explicacion": "Hay que circular desde 30 m antes por el carril correspondiente al lado hacia el que se gira.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.1.14 a"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "giros",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-033",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Por qué lado deben realizarse, como regla, los adelantamientos y sobrepasos?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Por la banquina"
+        },
+        {
+          "id": "b",
+          "texto": "Por los carriles ubicados a la izquierda del vehículo a rebasar"
+        },
+        {
+          "id": "c",
+          "texto": "Por la derecha"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "Por los carriles ubicados a la izquierda del vehículo a rebasar",
+      "explicacion": "Adelantamientos y sobrepasos se realizan por carriles ubicados a la izquierda del vehículo a rebasar; por derecha sólo en casos excepcionales.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.1.12 a"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "adelantamiento",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-034",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "En autopistas y vías rápidas de CABA, ¿para qué debe usarse el carril del extremo izquierdo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Para detenerse ante emergencias"
+        },
+        {
+          "id": "b",
+          "texto": "Para circular a la velocidad máxima admitida en maniobras de adelantamiento"
+        },
+        {
+          "id": "c",
+          "texto": "Para circular siempre, porque es el más rápido"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "Para circular a la velocidad máxima admitida en maniobras de adelantamiento",
+      "explicacion": "El carril del extremo izquierdo se usa sólo para circular a la velocidad máxima admitida en maniobras de adelantamiento.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.1.9 a 1"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "autopistas",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-035",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿En cuáles de estas vías es obligatorio circular con luces bajas durante las 24 horas?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sólo en túneles"
+        },
+        {
+          "id": "b",
+          "texto": "En Av. Cantilo, Av. Lugones, Av. Gral. Paz y todas las autopistas"
+        },
+        {
+          "id": "c",
+          "texto": "En todas las calles de la Ciudad"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "En Av. Cantilo, Av. Lugones, Av. Gral. Paz y todas las autopistas",
+      "explicacion": "El uso de luces bajas es obligatorio las 24 horas en Av. Intendente Cantilo, Av. Leopoldo Lugones, Av. Gral. Paz y todas las autopistas.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.3.1 a"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "luces",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-036",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Cuándo está prohibido estacionar en las avenidas de CABA, como norma general y salvo señal en contrario?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sólo los fines de semana"
+        },
+        {
+          "id": "b",
+          "texto": "Nunca está prohibido"
+        },
+        {
+          "id": "c",
+          "texto": "Los días hábiles entre las 7 y las 21 horas, junto a ambas aceras"
+        }
+      ],
+      "respuesta_correcta": "c",
+      "respuesta_correcta_texto": "Los días hábiles entre las 7 y las 21 horas, junto a ambas aceras",
+      "explicacion": "Rige la prohibición general de estacionar en avenidas junto a ambas aceras los días hábiles entre las 7 y las 21 horas.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 7.1.2 a"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "estacionamiento",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-037",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "Como norma general en CABA, ¿cuándo se puede estacionar en las calles junto a ambas aceras?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sólo de noche"
+        },
+        {
+          "id": "b",
+          "texto": "Todos los días durante las 24 horas"
+        },
+        {
+          "id": "c",
+          "texto": "Sólo los días hábiles"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "Todos los días durante las 24 horas",
+      "explicacion": "Hay permiso general de estacionamiento en calles junto a ambas aceras todos los días durante las 24 horas.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 7.1.2 b"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "estacionamiento",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-038",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "Según el manual de CABA, ¿qué indica un cordón pintado de color amarillo?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Parada de taxis"
+        },
+        {
+          "id": "b",
+          "texto": "Estacionamiento exclusivo para motos"
+        },
+        {
+          "id": "c",
+          "texto": "Prohibición de estacionar durante las 24 horas"
+        }
+      ],
+      "respuesta_correcta": "c",
+      "respuesta_correcta_texto": "Prohibición de estacionar durante las 24 horas",
+      "explicacion": "Los cordones pintados de amarillo indican la prohibición de estacionar durante las 24 horas; los anaranjados, estacionamiento exclusivo de ciclorodados y motovehículos.",
+      "fuente": {
+        "url": "https://buenosaires.gob.ar/sites/default/files/2026-11/MANUAL_Vehiculo_4Ruedas.pdf",
+        "locator": "Manual 4 ruedas, pág. 59"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "senalizacion",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-039",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Puede un particular estacionar su auto en un cajón azul de CABA?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "No, los particulares no pueden estacionar en los cajones azules"
+        },
+        {
+          "id": "b",
+          "texto": "Sí, fuera del horario comercial"
+        },
+        {
+          "id": "c",
+          "texto": "Sí, por hasta 30 minutos"
+        }
+      ],
+      "respuesta_correcta": "a",
+      "respuesta_correcta_texto": "No, los particulares no pueden estacionar en los cajones azules",
+      "explicacion": "Los cajones azules son espacios exclusivos para carga y descarga; los particulares no pueden estacionar allí.",
+      "fuente": {
+        "url": "https://buenosaires.gob.ar/sites/default/files/2026-11/MANUAL_Vehiculo_4Ruedas.pdf",
+        "locator": "Manual 4 ruedas, pág. 86"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "estacionamiento",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-040",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Está permitido conducir usando auriculares en CABA?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sí, si es sólo uno"
+        },
+        {
+          "id": "b",
+          "texto": "Sí, en calles"
+        },
+        {
+          "id": "c",
+          "texto": "No, está prohibido conducir utilizando auriculares o sistemas de comunicación de operación manual continua"
+        }
+      ],
+      "respuesta_correcta": "c",
+      "respuesta_correcta_texto": "No, está prohibido conducir utilizando auriculares o sistemas de comunicación de operación manual continua",
+      "explicacion": "Está prohibido a los conductores conducir utilizando auriculares o sistemas de comunicación de operación manual continua.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 5.2.4 e"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "distracciones",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-041",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "Al circular por CABA, ¿qué niños deben usar sistema de retención infantil?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Los menores de 10 años únicamente"
+        },
+        {
+          "id": "b",
+          "texto": "Sólo los menores de 4 años"
+        },
+        {
+          "id": "c",
+          "texto": "Los menores de 12 años con altura inferior a 1,50 m"
+        }
+      ],
+      "respuesta_correcta": "c",
+      "respuesta_correcta_texto": "Los menores de 12 años con altura inferior a 1,50 m",
+      "explicacion": "Cuando el pasajero sea menor de 12 años y con altura inferior a 1,50 m debe usar el sistema de retención infantil homologado. El manual aclara que la ley nacional lo fija hasta los 10 años.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 6.1.3 b"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "seguridad",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-042",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Cuántos puntos se asignan a quien obtiene por primera vez su licencia en el sistema de Scoring de CABA?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "10 puntos"
+        },
+        {
+          "id": "b",
+          "texto": "20 puntos"
+        },
+        {
+          "id": "c",
+          "texto": "100 puntos"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "20 puntos",
+      "explicacion": "A todo conductor que obtenga por primera vez la licencia se le asignan veinte puntos.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 11.1.2"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "scoring",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-043",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "Si un conductor llega a 0 puntos por primera vez en el Scoring de CABA, ¿qué consecuencia tiene?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Se lo inhabilita para conducir por 60 días y debe hacer el curso de educación vial"
+        },
+        {
+          "id": "b",
+          "texto": "Sólo paga una multa"
+        },
+        {
+          "id": "c",
+          "texto": "Pierde la licencia para siempre"
+        }
+      ],
+      "respuesta_correcta": "a",
+      "respuesta_correcta_texto": "Se lo inhabilita para conducir por 60 días y debe hacer el curso de educación vial",
+      "explicacion": "Al alcanzar 0 puntos por primera vez se lo inhabilita por 60 días y debe realizar y aprobar el curso de educación vial.",
+      "fuente": {
+        "url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+        "locator": "Ley 2148 art. 11.1.7 a"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "scoring",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-044",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "Ante un siniestro con personas heridas, ¿a qué número de emergencias médicas indica llamar primero el manual de CABA?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "102"
+        },
+        {
+          "id": "b",
+          "texto": "147"
+        },
+        {
+          "id": "c",
+          "texto": "107"
+        }
+      ],
+      "respuesta_correcta": "c",
+      "respuesta_correcta_texto": "107",
+      "explicacion": "Si hay personas heridas, llamar inmediatamente al servicio de Emergencias Médicas 107 y luego al 911.",
+      "fuente": {
+        "url": "https://buenosaires.gob.ar/sites/default/files/2026-11/MANUAL_Vehiculo_4Ruedas.pdf",
+        "locator": "Manual 4 ruedas, pág. 51"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "incidentes",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-045",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Cómo es el examen teórico de la licencia de conducir en CABA?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Desarrollo escrito"
+        },
+        {
+          "id": "b",
+          "texto": "Multiple choice de tres opciones, con 40 preguntas elegidas al azar"
+        },
+        {
+          "id": "c",
+          "texto": "Verdadero o falso, con 20 preguntas"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "Multiple choice de tres opciones, con 40 preguntas elegidas al azar",
+      "explicacion": "Los exámenes teóricos son multiple choice de tres opciones, de las que sólo una es correcta; el sistema elige 40 preguntas al azar.",
+      "fuente": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/PE-DIS-SECGVC-DGHC-562-25-ANX-Manual_de_Procedimientos.pdf",
+        "locator": "Manual de Procedimientos DGHC abril 2025 (Disp. 562/DGHC/25), Cuerpo III, sección B, págs. 95-96"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "tramite",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-046",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Cuánto tiempo máximo tenés para rendir el examen teórico en CABA y qué porcentaje necesitás para aprobar?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "30 minutos y 90 %"
+        },
+        {
+          "id": "b",
+          "texto": "45 minutos y 85 % de respuestas correctas"
+        },
+        {
+          "id": "c",
+          "texto": "60 minutos y 70 %"
+        }
+      ],
+      "respuesta_correcta": "b",
+      "respuesta_correcta_texto": "45 minutos y 85 % de respuestas correctas",
+      "explicacion": "El aspirante tiene un máximo de 45 minutos y aprueba con un mínimo de 85 % de respuestas correctas sobre 40 preguntas.",
+      "fuente": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/PE-DIS-SECGVC-DGHC-562-25-ANX-Manual_de_Procedimientos.pdf",
+        "locator": "Manual de Procedimientos DGHC abril 2025 (Disp. 562/DGHC/25), Cuerpo III, sección B, pág. 95"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "tramite",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-047",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "¿Es válido en CABA el curso de educación vial dictado por la Agencia Nacional de Seguridad Vial para el otorgamiento de la licencia?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Sólo si se hizo presencial"
+        },
+        {
+          "id": "b",
+          "texto": "Sí, es válido en todo el país"
+        },
+        {
+          "id": "c",
+          "texto": "No, el curso dictado por la ANSV no es válido en la Ciudad de Buenos Aires"
+        }
+      ],
+      "respuesta_correcta": "c",
+      "respuesta_correcta_texto": "No, el curso dictado por la ANSV no es válido en la Ciudad de Buenos Aires",
+      "explicacion": "La página de otorgamiento indica que el curso dictado por la ANSV no es válido en la Ciudad de Buenos Aires.",
+      "fuente": {
+        "url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+        "locator": "Otorgamiento de licencia de conducir, paso 'Realizá el curso de educación vial'"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "tramite",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    },
+    {
+      "id": "caba-048",
+      "jurisdiccion": "ar-caba",
+      "pregunta": "Para renovar la licencia en CABA, ¿qué instancia de actualización hay que realizar antes de ir a la sede?",
+      "opciones": [
+        {
+          "id": "a",
+          "texto": "Un examen práctico en pista"
+        },
+        {
+          "id": "b",
+          "texto": "Ninguna"
+        },
+        {
+          "id": "c",
+          "texto": "La charla de renovación virtual, de alrededor de 50 minutos"
+        }
+      ],
+      "respuesta_correcta": "c",
+      "respuesta_correcta_texto": "La charla de renovación virtual, de alrededor de 50 minutos",
+      "explicacion": "La charla de renovación se realiza de forma virtual, dura alrededor de 50 minutos y debe estar finalizada antes de asistir a la sede.",
+      "fuente": {
+        "url": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
+        "locator": "Renovación de licencia de conducir, paso 'Realizá la charla de renovación'"
+      },
+      "fecha_consulta": "2026-12-27",
+      "categoria": "tramite",
+      "origen": "elaborada_desde_fuente",
+      "verificado": true
+    }
+  ]
+}

@@ -1,0 +1,1079 @@
+{
+  "jurisdiccion": "Ciudad Autónoma de Buenos Aires",
+  "jurisdiccion_id": "ar-caba",
+  "nivel": "ciudad_autonoma",
+  "fecha_consulta": "2026-12-27",
+  "normativa": [
+    {
+      "norma": "Ley 2148 (CABA)",
+      "descripcion": "Aprueba el Código de Tránsito y Transporte de la Ciudad Autónoma de Buenos Aires. Sancionada 16/11/2006, BOCBA 30/01/2007. Art. 2: la Ciudad declara su plena integración y participación en el Sistema Nacional de Seguridad Vial (Decreto 779/95, reglamentario de la Ley 24.449). Licencias: Título III, capítulo 3.2 (arts. 3.2.1 a 3.2.18).",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Texto actualizado publicado por argentina.gob.ar (normativa provincial); no se pudo contrastar con el digesto de CABA."
+    },
+    {
+      "norma": "Ley 6486 (CABA)",
+      "descripcion": "Modificó el Código de Tránsito y Transporte; citada en los considerandos de la Res. 508/SECTOP/23.",
+      "fuente_url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/682380",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Verificada solo como modificatoria citada; su contenido no se relevó. practicavial.com.ar afirma que antes de esta ley había que acertar 23 de 30: no verificado en fuente oficial."
+    },
+    {
+      "norma": "Ley 6546 (CABA)",
+      "descripcion": "Sustituyó el art. 7.1.2 (normas generales de estacionamiento), BOCBA 6415 del 11/07/2022.",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Resolución 301/SECTRANS/2019",
+      "descripcion": "Aprobó el Manual del Conductor de CABA (publicada 28/06/2019). Luego modificada por Res. 315/SECTRANS/19, 353/SECTOP/22 y 76/SECTOP/23.",
+      "fuente_url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/474952",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Resolución 508/SECTOP/2023",
+      "descripcion": "Aprobó la modificación del contenido del 'Manual de Conducción Vehicular Teórica' (Anexo IF-2023-32131958-GCABA-DGDEI). Sanción 29/08/2023, publicación 31/08/2023.",
+      "fuente_url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/682380",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Disposición 1194/DGHC/2023",
+      "descripcion": "Manual de Procedimientos de la DGHC (noviembre 2023). Cuerpo III sección B: examen teórico multiple choice de 3 opciones, 40 preguntas al azar, aprobación 85 %, 45 minutos, 3 oportunidades.",
+      "fuente_url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/701784",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Anexo leído desde copia archivada en web.archive.org (captura 2026-09-23), porque documentosboletinoficial.buenosaires.gob.ar cortó la conexión."
+    },
+    {
+      "norma": "Disposición 1546/DGHC/2024",
+      "descripcion": "Modificó el Manual de Procedimientos (publicada 19/11/2024). Cambios declarados: casos particulares, canje de licencias de Perú, examen práctico de camiones articulados, protocolo EPOC.",
+      "fuente_url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/764081",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Texto de la disposición verificado; anexo no accesible."
+    },
+    {
+      "norma": "Disposición 562/DGHC/2025",
+      "descripcion": "Modificó el Manual de Procedimientos de la DGHC (versión abril 2025, IF-2025-14715151-GCABA-DGHC). Sanción 08/04/2025, publicación 15/04/2025. Cuerpo III sección B (págs. 95-97): formato del examen teórico. Última versión localizada.",
+      "fuente_url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/786610",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Anexo leído desde copia en Wikimedia Commons: https://upload.wikimedia.org/wikipedia/commons/6/68/PE-DIS-SECGVC-DGHC-562-25-ANX-Manual_de_Procedimientos.pdf"
+    },
+    {
+      "norma": "Ley 6928 (CABA), Ley Tarifaria/Arancelaria 2026",
+      "descripcion": "Sancionada 27/11/2025, vigente desde 01/01/2026. Art. 21: solicitud de habilitación de conductor (otorgamiento, renovación, ampliación y canje) 36,00 UF; duplicados 20,00 UF. Art. 20: certificados de antecedentes de tránsito 8,80 UT. El archivo enlazado se llama LEY_6711_Tarifaria_VIGENTE.pdf pero contiene la Ley 6928.",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/LEY_6711_Tarifaria_VIGENTE.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "norma": "Ley 7021 (CABA), Ley Arancelaria 2027",
+      "descripcion": "Según fuente secundaria (guiadelcontador.com, 16/12/2026) se publicó en BOCBA 7515 del 16/12/2026 y rige desde 01/01/2027.",
+      "fuente_url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/ck_PL-LEY-LCABA-LCBA-7021-26-7515.pdf",
+      "fecha_consulta": "2026-12-27",
+      "verificado": false,
+      "nota": "No se pudo abrir el PDF oficial."
+    }
+  ],
+  "manual": {
+    "titulo": "Manual de conducción de vehículos urbanos de cuatro ruedas (Manual de Conducción Vehicular Teórica)",
+    "url": "https://buenosaires.gob.ar/sites/default/files/2026-11/MANUAL_Vehiculo_4Ruedas.pdf",
+    "edicion": "2023 (así lo rotula la página oficial: 'Manual para vehículos de cuatro ruedas (2023)'; aprobado como modificación por Res. 508/SECTOP/2023). PDF con fecha de modificación 14/11/2026.",
+    "pagina_oficial": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/licencias-de-conducir/material-de-estudio-para-examen-teorico",
+    "otros": [
+      {
+        "titulo": "Manual de conducción motovehicular (2023)",
+        "url": "https://buenosaires.gob.ar/sites/default/files/2026-11/MANUAL%20MOTO%202023%20SA.pdf",
+        "uso": "Examen teórico de motos"
+      },
+      {
+        "titulo": "Preguntas de examen - Categoría A4 (cuatriciclos)",
+        "url": "https://buenosaires.gob.ar/sites/default/files/2026-11/3ec8d027d176fa0bf70543b78f64e8279ad2c980.pdf",
+        "uso": "Banco oficial de preguntas A4 sin clave de respuestas publicada; 7 páginas"
+      }
+    ],
+    "fecha_consulta": "2026-12-27",
+    "verificado": true
+  },
+  "examen": {
+    "preguntas": 40,
+    "aprobacion": "85 % (mínimo 34 de 40 correctas)",
+    "aprobacion_pct": 85,
+    "tiempo_min": 45,
+    "opciones_por_pregunta": 3,
+    "modalidad": "Presencial en el aula de exámenes teóricos de la sede, en el Sistema de Evaluación Teórica (computadora). Multiple choice, 40 preguntas elegidas al azar. 3 oportunidades por clase; tras reprobar, 5 días hábiles de espera; a la tercera reprobación hay que reiniciar el trámite.",
+    "tipos": [
+      "Teórico 1: subclases A (motos)",
+      "Teórico 2: subclases A4 (cuatriciclos)",
+      "Teórico 3: subclases B",
+      "Teórico 4: subclases C y E",
+      "Teórico 5: subclases D"
+    ],
+    "fuente_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/PE-DIS-SECGVC-DGHC-562-25-ANX-Manual_de_Procedimientos.pdf",
+    "fuente_complementaria": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/licencias-de-conducir/material-de-estudio-para-examen-teorico (confirma multiple choice y 45 minutos)",
+    "verificado": true,
+    "fecha_consulta": "2026-12-27"
+  },
+  "clases": [
+    {
+      "clase": "A",
+      "subclase": "A1",
+      "descripcion": "Motovehículos de 2 ruedas hasta 50 cc o hasta 4 kW eléctrico",
+      "edad_minima": "Desde 16 años",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A",
+      "subclase": "A21",
+      "descripcion": "Motovehículos de 2 ruedas > 50 cc hasta 150 cc o > 4 kW hasta 11 kW",
+      "edad_minima": "Desde 17 años",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A",
+      "subclase": "A22",
+      "descripcion": "Motovehículos de 2 ruedas > 150 cc hasta 300 cc o > 11 kW hasta 20 kW",
+      "edad_minima": "Menores de 21: 2 años en A21",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A",
+      "subclase": "A3",
+      "descripcion": "Motovehículos de 2 ruedas de más de 300 cc o > 20 kW",
+      "edad_minima": "Menores de 21: 2 años en A22",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A",
+      "subclase": "A41",
+      "descripcion": "Motovehículos de 3 o 4 ruedas hasta 50 cc o < 4 kW eléctrico",
+      "edad_minima": "Desde 17 años",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A",
+      "subclase": "A42",
+      "descripcion": "Motovehículos de 3 o 4 ruedas > 50 cc hasta 150 cc o > 4 kW hasta 11 kW",
+      "edad_minima": "Desde 17 años",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A",
+      "subclase": "A43",
+      "descripcion": "Motovehículos de 3 o 4 ruedas > 150 cc hasta 300 cc o > 11 kW hasta 20 kW",
+      "edad_minima": "Menores de 21: 2 años en A42",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "A",
+      "subclase": "A44",
+      "descripcion": "Motovehículos de 3 o 4 ruedas de más de 300 cc o > 20 kW",
+      "edad_minima": "Menores de 21: 2 años en A43",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "B",
+      "subclase": "B1",
+      "descripcion": "Automóviles, utilitarios, camionetas. Hasta 3.500 kg",
+      "edad_minima": "Desde 17 años",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "B",
+      "subclase": "B2",
+      "descripcion": "Automóviles, camionetas y utilitarios hasta 3.500 kg, con acoplado de hasta 750 kg o casa rodante no motorizada",
+      "edad_minima": "1 año en B1",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "C",
+      "subclase": "C",
+      "descripcion": "Camiones de carga sin acoplado y casas rodantes motorizadas. Más de 3.500 kg, incluye B1",
+      "edad_minima": "1 año en clase B1 y mayor de 21",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "D",
+      "subclase": "D1",
+      "descripcion": "Transporte hasta 4 pasajeros, excluido el conductor. Incluye B1",
+      "edad_minima": "1 año de B1 y mayor de 21",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "D",
+      "subclase": "D21",
+      "descripcion": "Transporte desde 5 y hasta 20 pasajeros, excluido el conductor. Incluye B1 y D1",
+      "edad_minima": "1 año de B1 y mayor de 21",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "D",
+      "subclase": "D22",
+      "descripcion": "Transporte de más de 20 pasajeros, excluido el conductor. Incluye B1, D1, D21",
+      "edad_minima": "1 año de B1 y mayor de 21",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "E",
+      "subclase": "E1",
+      "descripcion": "Camiones articulados, con acoplado o semiacoplado. Incluye B1, B2 y C",
+      "edad_minima": "1 año de B1 y mayor de 21",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "E",
+      "subclase": "E2",
+      "descripcion": "Maquinaria especial no agrícola. Examen en ámbito donde se halle el vehículo",
+      "edad_minima": "1 año de B1 y mayor de 21",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "F",
+      "subclase": "F",
+      "descripcion": "Vehículos para titulares que por su condición física requieran adaptaciones técnicas y/o equipamiento especial",
+      "edad_minima": "No indicada en el cuadro",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "G",
+      "subclase": "G1",
+      "descripcion": "Tractores agrícolas",
+      "edad_minima": "Desde 17 años",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "clase": "G",
+      "subclase": "G2",
+      "descripcion": "Maquinaria especial agrícola",
+      "edad_minima": "Desde 17 años",
+      "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Clases%20y%20Subclases%20de%20Licencias.jpeg",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    }
+  ],
+  "vigencias": {
+    "particulares_A_B_G": {
+      "16_a_39": "10 años",
+      "40_a_49": "6 años",
+      "50_a_69": "4 años",
+      "70_o_mas": "2 años"
+    },
+    "profesionales_C_D_E": {
+      "21_a_45": "5 años",
+      "46_a_59": "4 años",
+      "60_a_69": "3 años",
+      "70_o_mas": "2 años"
+    },
+    "notas": [
+      "Extranjeros con radicación no permanente: la vigencia no excederá la fecha límite de permanencia.",
+      "Queda a criterio médico reducir la validez según el examen psicofísico.",
+      "Coincide con Ley 2148 art. 3.2.6."
+    ],
+    "fuente_url": "https://buenosaires.gob.ar/sites/default/files/2026-10/Vigencias.jpeg",
+    "fecha_consulta": "2026-12-27",
+    "verificado": true
+  },
+  "requisitos": {
+    "otorgamiento": [
+      {
+        "requisito": "Corresponde a la primera licencia o a una licencia vencida hace más de un año. La primera vez se otorga con condición de principiante.",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Usuario y clave miBA. Modalidad online o presencial. Plazo para finalizar el trámite: 180 días corridos.",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "DNI vigente con domicilio en la Ciudad de Buenos Aires (o certificado de DNI en trámite junto con pasaporte o DNI anterior).",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Saber leer (clases particulares) y escribir (clases profesionales).",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Edades mínimas (Ley 2148 art. 3.2.4): 16 años ciclomotores, 17 años restantes clases, 21 años profesionales C, D y E.",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "No tener actas de infracciones de tránsito vigentes en la Ciudad.",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Abonar el CENAT (validez 60 días una vez abonado) y llevarlo impreso el día del turno en sede.",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Curso de educación vial obligatorio (virtual o presencial en Sede Roca, 3 horas, o en academias habilitadas; validez 1 año). El curso de la ANSV no es válido en CABA.",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Elegir turno y sede; pagar la BUI dentro de las 48 h. Tolerancia de 30 minutos en el turno.",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Evaluación de aptitud psicofísica: psicología, visión, audición y médica.",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Examen teórico multiple choice.",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Examen práctico: B1 en calle con autos doble comando (manual o automático); motos en pista Roca o pista ACA; B2, C, D, E, G y F en pista de Sede Roca.",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Clase D: al menos 1 año de antigüedad en B1 y Certificado de Antecedentes Penales (validez 30 días).",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "No estar inhabilitado por el Registro de Deudores Alimentarios Morosos (Ley 269 art. 6).",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      }
+    ],
+    "renovacion": [
+      {
+        "requisito": "Licencia de CABA vigente que vence en menos de 60 días, o vencida dentro del año de gracia. Si venció hace más de un año, corresponde otorgamiento.",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Con la licencia vencida no se puede conducir.",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "DNI vigente con domicilio en CABA y usuario miBA.",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "No tener actas de infracciones vigentes en la Ciudad.",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Abonar el CENAT (validez 60 días).",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Charla de renovación virtual (alrededor de 50 minutos, videos intercalados con preguntas), validez 1 año; debe estar finalizada antes de ir a la sede.",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Elegir turno entre las 19 sedes habilitadas para renovación; pagar la BUI dentro de las 48 h.",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Exámenes de aptitud psicofísica (psicología, visión, audición y médica).",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Clase D: certificado de antecedentes penales (validez 30 días).",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      },
+      {
+        "requisito": "Ley 2148 art. 3.2.9: curso de actualización de normas de tránsito y prevención de incidentes; puntaje necesario según el Registro de Antecedentes de Tránsito.",
+        "fuente_url": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
+        "fecha_consulta": "2026-12-27",
+        "verificado": true
+      }
+    ]
+  },
+  "costos": [
+    {
+      "concepto": "Otorgamiento de licencia (BUI)",
+      "monto_ars": 42230,
+      "vigente_desde": null,
+      "fuente_url": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/licencias-de-conducir/aranceles",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Publicado al 27/12/2026. La página no indica fecha de vigencia; remite a la ley tarifaria vigente."
+    },
+    {
+      "concepto": "Renovación, renovación por cambio de jurisdicción, ampliación, licencia interjurisdiccional (BUI)",
+      "monto_ars": 42230,
+      "vigente_desde": null,
+      "fuente_url": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/licencias-de-conducir/aranceles",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Duplicado y cambio de datos (BUI)",
+      "monto_ars": 23460,
+      "vigente_desde": null,
+      "fuente_url": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/licencias-de-conducir/aranceles",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Certificado Nacional de Antecedentes de Tránsito (CENAT)",
+      "monto_ars": 10150,
+      "vigente_desde": null,
+      "fuente_url": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/licencias-de-conducir/aranceles",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Se abona aparte; validez 60 días."
+    },
+    {
+      "concepto": "Certificado de legalidad",
+      "monto_ars": 0,
+      "vigente_desde": null,
+      "fuente_url": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/licencias-de-conducir/aranceles",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Estudios complementarios",
+      "monto_ars": 0,
+      "vigente_desde": null,
+      "fuente_url": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/licencias-de-conducir/aranceles",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "concepto": "Reevaluación del examen teórico o práctico",
+      "monto_ars": 0,
+      "vigente_desde": null,
+      "fuente_url": "https://buenosaires.gob.ar/tramites/reevaluacion-del-examen-practico-o-teorico",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Gratuito."
+    }
+  ],
+  "costos_exenciones": "Exentos de la BUI (excepto duplicado y cambio de datos): jubilados o pensionados, cursantes del ISSP, veteranos de Malvinas, personas carentes de recursos y personas con CUD vigente.",
+  "turnos": {
+    "url": "https://tramitesdigitales.buenosaires.gob.ar/formulario/formularioTemplate/otorgamientolicenciadeconducir",
+    "url_renovacion": "https://tramitesdigitales.buenosaires.gob.ar/formulario/formularioTemplate/renovacionlicenciadeconducir",
+    "sistema": "Trámites digitales del GCBA con usuario miBA; la agenda de turnos llega por correo para elegir sede y fecha. BAX (https://bax.buenosaires.gob.ar/) orienta sobre qué trámite hacer.",
+    "descripcion": "Se inicia el trámite online con miBA. En otorgamiento, dentro de las 48 h llega un correo con el link del curso de educación vial; luego se envía la agenda de turnos para elegir sede y fecha, y la BUI debe pagarse dentro de las 48 h. En renovación, la charla virtual se hace en https://licenciascharlavirtual.buenosaires.gob.ar/charla. El CENAT se paga en https://boletadepago.seguridadvial.gob.ar/.",
+    "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+    "fecha_consulta": "2026-12-27",
+    "verificado": true
+  },
+  "sedes": [
+    {
+      "nombre": "Sede Central de Licencias",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Av. Coronel Roca 5252",
+      "horario": "Lunes a viernes de 8.30 a 14 h",
+      "telefono": "147",
+      "tramites": [
+        "otorgamiento",
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": null,
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Subsede Comunal 2",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Vicente López 2050, 3.° piso",
+      "horario": "Lunes a viernes de 10 a 16 h",
+      "telefono": "147",
+      "tramites": [
+        "otorgamiento",
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": null,
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Subsede Comunal 3",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Moreno 2301",
+      "horario": "Lunes a viernes de 9 a 16 h",
+      "telefono": "147",
+      "tramites": [
+        "otorgamiento",
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": null,
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Punto de Atención Ciudadana - Cruz de Malta",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Av. Martín García 464",
+      "horario": "Lunes a viernes de 8.30 a 14.30 h",
+      "telefono": "147",
+      "tramites": [
+        "otorgamiento",
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": null,
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Sede Comunal 5",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Carlos Calvo 3325",
+      "horario": "Lunes a viernes de 8 a 16 h",
+      "telefono": "147",
+      "tramites": [
+        "otorgamiento",
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": null,
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Sede Comunal 6",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Av. Patricias Argentinas 277",
+      "horario": "Lunes a viernes de 8 a 16 h",
+      "telefono": "147",
+      "tramites": [
+        "otorgamiento",
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": null,
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Sede Comunal 7",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Av. Rivadavia 7202",
+      "horario": "Lunes a viernes de 8:30 a 14:30 h",
+      "telefono": "147",
+      "tramites": [
+        "otorgamiento",
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": null,
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Subsede Comunal 9",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Av. Directorio 4360",
+      "horario": "Lunes a viernes de 8 a 15 h",
+      "telefono": "147",
+      "tramites": [
+        "otorgamiento",
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": null,
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Sede Comunal 10",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Bacacay 3968",
+      "horario": "Lunes a viernes de 8 a 15 h",
+      "telefono": "147",
+      "tramites": [
+        "otorgamiento",
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": null,
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Sede Comunal 12",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Holmberg 2548",
+      "horario": "Lunes a viernes de 8.30 a 14 h",
+      "telefono": "147",
+      "tramites": [
+        "otorgamiento",
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": null,
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Sede Comunal 13",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Av. Cabildo 3067",
+      "horario": "Lunes a viernes de 8 a 15 h",
+      "telefono": "147",
+      "tramites": [
+        "otorgamiento",
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": null,
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Sede Comunal 14",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Av. Santa Fe 4362",
+      "horario": "Lunes a viernes de 8 a 14.30 h",
+      "telefono": "147",
+      "tramites": [
+        "otorgamiento",
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": null,
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Sede Comunal 15",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Av. Córdoba 5690",
+      "horario": null,
+      "telefono": "147",
+      "tramites": [
+        "otorgamiento",
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": false,
+      "nota": "La página oficial lista la sede sin horario.",
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Sede Comunal 1",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Humberto Primo 250",
+      "horario": "Lunes a viernes de 13 a 15 h",
+      "telefono": "147",
+      "tramites": [
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Figura en la lista de sedes de renovación; no figura en la de otorgamiento.",
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Subsede Comunal 7",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Emilio Mitre 956",
+      "horario": "Lunes a viernes de 8.30 a 14 h",
+      "telefono": "147",
+      "tramites": [
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Figura en la lista de sedes de renovación; no figura en la de otorgamiento.",
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Sede Licencias - Comuna 11",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Av. Beiró 4629",
+      "horario": "Lunes a viernes de 8.30 a 14 h",
+      "telefono": "147",
+      "tramites": [
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Figura en la lista de sedes de renovación; no figura en la de otorgamiento.",
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Sede Colegio de Abogados",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Av. Corrientes 1455",
+      "horario": "Lunes a viernes de 8:30 a 14 h",
+      "telefono": "147",
+      "tramites": [
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Figura en la lista de sedes de renovación; no figura en la de otorgamiento.",
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Consejo de Ciencias Económicas",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Av. Córdoba 1532",
+      "horario": "Lunes a viernes de 8.30 a 14 h",
+      "telefono": "147",
+      "tramites": [
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Figura en la lista de sedes de renovación; no figura en la de otorgamiento.",
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Consejo de la Magistratura",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Bolívar 19",
+      "horario": "Lunes a viernes de 8.30 a 14 h",
+      "telefono": "147",
+      "tramites": [
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Figura en la lista de sedes de renovación; no figura en la de otorgamiento.",
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Sede del Automóvil Club Argentino (ACA)",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Av. Libertador 1850",
+      "horario": "Lunes a viernes de 8.30 a 14 h",
+      "telefono": "147",
+      "tramites": [
+        "renovacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/renovacion-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Figura en la lista de sedes de renovación; no figura en la de otorgamiento.",
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Subsede Comunal 11",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Ricardo Gutiérrez 3254",
+      "horario": "Lunes a viernes de 8:30 a 14:30 h",
+      "telefono": "147",
+      "tramites": [
+        "ampliacion"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/ampliacion-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true,
+      "nota": "Figura en la lista de sedes de ampliación.",
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    },
+    {
+      "nombre": "Pista ACA (examen práctico de motos)",
+      "localidad": "Ciudad Autónoma de Buenos Aires",
+      "direccion": "Av. Casares 3901",
+      "horario": null,
+      "telefono": "147",
+      "tramites": [
+        "examen práctico de motos para Sede ACA Libertador, Subsede 2 y Sede Comunal 14"
+      ],
+      "fuente_url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+      "fecha_consulta": "2026-12-27",
+      "verificado": false,
+      "nota": "Dirección oficial; horario no publicado.",
+      "nota_telefono": "147 es la línea de atención ciudadana del GCBA indicada en las páginas de licencias; no hay teléfono propio por sede."
+    }
+  ],
+  "normas_locales": [
+    {
+      "tema": "Velocidades máximas generales",
+      "detalle": "Calles y colectoras de vías rápidas: 40 km/h. Avenidas: 60 km/h, salvo Figueroa Alcorta, del Libertador, 27 de Febrero, Brig. Gral. Juan Facundo Quiroga y Costanera Rafael Obligado (70 km/h) y Av. Corrientes entre Junín y Libertad (40 km/h). Pasajes y calles de convivencia: 20 km/h. Vías rápidas: 100 km/h en Av. Cantilo, Av. Lugones, calzadas centrales de Dellepiane, Gral. Paz (entre Lugones y Au. Pascual Palazzo), AU1 25 de Mayo, AU6 Perito Moreno, AU7 Cámpora, 9 de Julio Sur e Illia; 80 km/h en calzadas centrales de Gral. Paz entre Au. Pascual Palazzo y Av. 27 de Febrero.",
+      "fuente": "Ley 2148 art. 6.2.2",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "tema": "Velocidades especiales",
+      "detalle": "Encrucijada sin semáforo: en calle, precautoria nunca superior a 30 km/h; en avenida, nunca superior a 40 km/h. Pasos a nivel: nunca superior a 20 km/h. Mínima: la mitad de la máxima de cada tipo de arteria.",
+      "fuente": "Ley 2148 arts. 6.2.3 y 6.2.7",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "tema": "Alcohol",
+      "detalle": "Prohibido conducir cualquier vehículo con más de 0,5 g/l de alcohol en sangre; motovehículos más de 0,2 g/l; transporte de pasajeros, de menores y de carga, y principiantes: más de 0,0 g/l. La negativa a la prueba es falta y se presume alcoholemia positiva.",
+      "fuente": "Ley 2148 arts. 5.4.2 y 5.4.4",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "tema": "Principiantes",
+      "detalle": "Condición de principiante por 2 años. Primeros 6 meses: distintivo 'P' blanco sobre fondo verde de 10x15 cm en parabrisas y luneta, y prohibición de circular por arterias con velocidades permitidas superiores a 70 km/h. Durante los 2 años, alcohol 0,0.",
+      "fuente": "Ley 2148 art. 3.2.7",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "tema": "Estacionamiento",
+      "detalle": "Prohibido en avenidas junto a ambas aceras los días hábiles de 7 a 21 h; permitido en calles junto a ambas aceras todos los días las 24 h; prohibido siempre junto a ambas aceras en calles y avenidas del Metrobús y junto al carril de ciclovías.",
+      "fuente": "Ley 2148 art. 7.1.2 (texto Ley 6546)",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "tema": "Luces",
+      "detalle": "Luces bajas obligatorias las 24 horas en Av. Cantilo, Av. Lugones, Av. Gral. Paz y todas las autopistas.",
+      "fuente": "Ley 2148 art. 6.3.1 a",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "tema": "Prioridades",
+      "detalle": "Ceder siempre a peatones en senda, vehículos ferroviarios, emergencias y agente de tránsito. Sin semáforo: prevalece la arteria de mayor jerarquía (avenida, calle, pasaje); igual jerarquía: prioridad de la derecha, con excepciones (señal en contrario, salida de paso a nivel, rotonda, etc.).",
+      "fuente": "Ley 2148 arts. 6.7.1 y 6.7.2",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "tema": "Giro a la izquierda",
+      "detalle": "En intersecciones semaforizadas de arterias de doble sentido está prohibido girar a la izquierda salvo señal luminosa específica; no rige si hay separador físico de al menos 8 m entre manos.",
+      "fuente": "Ley 2148 arts. 6.1.10 h y 6.1.14 f",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "tema": "Celular y auriculares",
+      "detalle": "Prohibido conducir utilizando auriculares o sistemas de comunicación de operación manual continua.",
+      "fuente": "Ley 2148 art. 5.2.4 e",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "tema": "Retención infantil",
+      "detalle": "Menores de 12 años con altura inferior a 1,50 m deben usar sistema de retención infantil homologado. El manual aclara que en CABA rige hasta los 12 años, mientras que la ley nacional lo fija hasta los 10.",
+      "fuente": "Ley 2148 art. 6.1.3 b; Manual 4 ruedas pág. 113",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "tema": "Scoring",
+      "detalle": "20 puntos al obtener la licencia por primera vez. A los 0 puntos por primera vez: inhabilitación de 60 días y curso; segunda vez 180 días y caducidad; tercera vez 2 años; cuarta y siguientes 5 años.",
+      "fuente": "Ley 2148 arts. 11.1.2 y 11.1.7",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "tema": "Documentación para circular",
+      "detalle": "Licencia vigente, DNI, cédula de identificación del automotor, comprobante de seguro obligatorio, certificado de verificación técnica vigente, placas de dominio y chaleco reflectante en el habitáculo.",
+      "fuente": "Ley 2148 art. 6.1.2",
+      "fuente_url": "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+      "fecha_consulta": "2026-12-27",
+      "verificado": true
+    },
+    {
+      "tema": "Fotomultas / control automático",
+      "detalle": "No se relevó una página oficial específica sobre fotomultas en esta pasada.",
+      "fuente": null,
+      "fuente_url": null,
+      "fecha_consulta": "2026-12-27",
+      "verificado": false
+    }
+  ],
+  "contradicciones": [
+    {
+      "tema": "Formato del examen teórico",
+      "oficial": "40 preguntas elegidas al azar, multiple choice de 3 opciones, aprobación con mínimo 85 % (34/40), 45 minutos, 3 oportunidades.",
+      "oficial_fuente": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/786610 (anexo: https://upload.wikimedia.org/wikipedia/commons/6/68/PE-DIS-SECGVC-DGHC-562-25-ANX-Manual_de_Procedimientos.pdf, págs. 95-96)",
+      "no_oficial": "Trivorio (https://www.trivorio.com/licencia/caba y https://www.trivorio.com/licencia/caba/simulador) publica 40 preguntas, 45 min y 85 % (34/40): coincide con la fuente oficial.",
+      "resultado": "Sin contradicción con Trivorio en cantidad, tiempo y aprobación. Diferencia menor: el examen oficial tiene 3 opciones por pregunta; no se verificó cuántas opciones usa el simulador de Trivorio."
+    },
+    {
+      "tema": "Formato CABA vs. nacional",
+      "oficial": "CABA: 40 preguntas, 85 %, 45 minutos, 3 opciones (Disp. 562/DGHC/2025).",
+      "oficial_fuente": "https://upload.wikimedia.org/wikipedia/commons/6/68/PE-DIS-SECGVC-DGHC-562-25-ANX-Manual_de_Procedimientos.pdf",
+      "no_oficial": "Sistema nacional (Disposición ANSV 219/2025, Anexo I, punto 7): 40 preguntas, aprobación con 90 % (36/40), tiempo máximo 1 h 15 min.",
+      "resultado": "El formato de CABA difiere del nacional vigente."
+    },
+    {
+      "tema": "Horario de la Sede Central / DGHC",
+      "oficial": "La página de material de estudio indica 'Dirección General Habilitación de Conductores, Av. Roca 5252, Lunes a viernes de 7.30 a 14:30 hs'.",
+      "oficial_fuente": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/licencias-de-conducir/material-de-estudio-para-examen-teorico",
+      "no_oficial": "Las páginas de otorgamiento y renovación indican Sede Central Av. Coronel Roca 5252, lunes a viernes de 8.30 a 14 h.",
+      "resultado": "Contradicción entre páginas oficiales. Se cargó 8.30 a 14 h (páginas de trámite) y se deja constancia."
+    },
+    {
+      "tema": "Cantidad de sedes de otorgamiento",
+      "oficial": "La página de otorgamiento dice 'elegir sede y fecha entre las 15 sedes habilitadas', pero lista 13 sedes.",
+      "oficial_fuente": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+      "no_oficial": null,
+      "resultado": "Inconsistencia interna de la página oficial."
+    },
+    {
+      "tema": "Sede Comunal 7",
+      "oficial": "Otorgamiento: 'Sede Comunal 7, Av. Rivadavia 7202, 8:30 a 14:30'. Renovación: 'Subsede Comunal 7, Emilio Mitre 956, 8.30 a 14 h'.",
+      "oficial_fuente": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+      "no_oficial": null,
+      "resultado": "Direcciones distintas según trámite; se registran ambas."
+    },
+    {
+      "tema": "Nombre del archivo de la ley tarifaria",
+      "oficial": "El enlace 'LEY_6711_Tarifaria_VIGENTE.pdf' contiene la Ley 6928 (27/11/2025), vigente desde 01/01/2026.",
+      "oficial_fuente": "https://buenosaires.gob.ar/sites/default/files/LEY_6711_Tarifaria_VIGENTE.pdf",
+      "no_oficial": null,
+      "resultado": "Nombre de archivo desactualizado; el contenido es 2026."
+    }
+  ],
+  "no_verificado": [
+    {
+      "dato": "Aranceles de licencias desde el 01/01/2027 (Ley Arancelaria 2027, Ley 7021)",
+      "motivo": "No se pudo abrir el PDF oficial en documentosboletinoficial.buenosaires.gob.ar (la conexión se corta). Los montos cargados son los publicados hoy por buenosaires.gob.ar."
+    },
+    {
+      "dato": "Modificaciones del Manual de Procedimientos DGHC posteriores a la Disp. 562/DGHC/2025",
+      "motivo": "No se encontró una versión posterior en búsquedas, pero no se pudo recorrer exhaustivamente el Boletín Oficial de CABA."
+    },
+    {
+      "dato": "Horario de Sede Comunal 15 (Av. Córdoba 5690)",
+      "motivo": "La página oficial no lo publica."
+    },
+    {
+      "dato": "Horario de la pista ACA (Av. Casares 3901)",
+      "motivo": "No publicado en las páginas consultadas."
+    },
+    {
+      "dato": "Teléfonos propios de cada sede",
+      "motivo": "Solo se publica la línea 147."
+    },
+    {
+      "dato": "Afirmación de que antes de la Ley 6486 se aprobaba con 23 de 30",
+      "motivo": "Solo aparece en practicavial.com.ar; no se verificó en fuente oficial."
+    },
+    {
+      "dato": "Fotomultas / controles automáticos de velocidad en CABA",
+      "motivo": "No relevado en fuente oficial en esta pasada."
+    },
+    {
+      "dato": "Modalidad presencial del examen teórico",
+      "motivo": "Se infiere del Manual de Procedimientos (aula de exámenes teóricos en sede, prohibición de celulares); la página de otorgamiento no dice explícitamente 'presencial' para el teórico, aunque indica que se rinde en el trámite en sede."
+    }
+  ],
+  "recomendacion_simulador": {
+    "tipo": "propio",
+    "motivo": "CABA tiene material de estudio propio y obligatorio (Manual de conducción de vehículos urbanos de cuatro ruedas 2023, Res. 508/SECTOP/23) basado en el Código de Tránsito y Transporte local (Ley 2148), con reglas propias: calles 40 km/h, avenidas 60 km/h, alcohol 0,2 g/l en motos, retención infantil hasta 12 años, estacionamiento en avenidas, scoring propio. Además el curso de la ANSV no es válido en CABA. El formato también difiere del nacional vigente: CABA 40 preguntas, 85 %, 45 minutos y 3 opciones (Disp. 562/DGHC/2025) frente a 40 preguntas, 90 % y hasta 1 h 15 min del sistema nacional (Disp. ANSV 219/2025). Por eso corresponde un simulador propio de CABA con 40 preguntas, 3 opciones, 85 % y 45 minutos, y no alcanza con el banco nacional.",
+    "fuente_url": "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/licencias-de-conducir/material-de-estudio-para-examen-teorico",
+    "fuentes_adicionales": [
+      "https://upload.wikimedia.org/wikipedia/commons/6/68/PE-DIS-SECGVC-DGHC-562-25-ANX-Manual_de_Procedimientos.pdf",
+      "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/682380",
+      "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion",
+      "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir"
+    ]
+  }
+}

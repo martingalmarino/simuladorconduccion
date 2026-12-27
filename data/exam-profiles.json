@@ -1,6 +1,6 @@
 {
-  "schemaVersion": 2,
-  "description": "Perfiles de simulacro derivados de data/formatos-examen.json (investigación normativa 2026-12-27). Solo se muestran umbral/tiempo/cantidad oficiales cuando verified=true y el campo no es null. Mapeo: nacional→ar-nacional (página argentina), caba→ar-caba. Córdoba Capital queda fuera de alcance (sin formato verificado en ese relevamiento). Santa Fe y PBA están documentadas pero sin banco en el sitio.",
+  "schemaVersion": 3,
+  "description": "Perfiles de simulacro derivados de data/formatos-examen.json (investigación normativa 2026-12-27). Solo se muestran umbral/tiempo/cantidad oficiales cuando verified=true y el campo no es null. Mapeo: nacional→ar-nacional (página argentina), caba→ar-caba. Córdoba Capital queda fuera de alcance (sin formato verificado en ese relevamiento). Santa Fe y PBA están documentadas pero sin banco en el sitio. Incluye composition (bloques), eliminatoriaRule y expectedOptionCount.",
   "sourceFile": "formatos-examen.json",
   "practiceDefaults": {
     "questionCount": 20,
@@ -42,7 +42,24 @@
         }
       ],
       "verifiedAt": "2026-12-27",
-      "notes": "Estándar SiNaLiC / ANSV. El tiempo es tope de 75 min. Cada jurisdicción puede aplicar formato propio."
+      "notes": "Estándar SiNaLiC / ANSV. El tiempo es tope de 75 min. Cada jurisdicción puede aplicar formato propio.",
+      "expectedOptionCount": null,
+      "eliminatoriaRule": null,
+      "composition": {
+        "strategy": "single-bank",
+        "total": 40,
+        "blocks": [
+          {
+            "id": "nacional",
+            "label": "Banco nacional (sitio)",
+            "sourceRef": "argentina-b1",
+            "count": 40,
+            "filter": null
+          }
+        ],
+        "eliminatoryQuota": null,
+        "notes": "Hoy usa el banco editorial argentina-b1. El banco research/nacional queda para migración futura."
+      }
     },
     {
       "id": "ar-nacional-a",
@@ -72,7 +89,10 @@
         }
       ],
       "verifiedAt": "2026-12-27",
-      "notes": "Mismo formato que B1 a nivel nacional. enabled=false: el simulacro Astro actual usa bancos B1; la categoría A del sitio tiene otro motor."
+      "notes": "Mismo formato que B1 a nivel nacional. enabled=false: el simulacro Astro actual usa bancos B1; la categoría A del sitio tiene otro motor.",
+      "expectedOptionCount": null,
+      "eliminatoriaRule": null,
+      "composition": null
     },
     {
       "id": "ar-caba-b1",
@@ -107,7 +127,24 @@
         }
       ],
       "verifiedAt": "2026-12-27",
-      "notes": "Examen oficial: multiple choice de tres opciones. Nuestro banco de práctica puede tener otra cantidad de opciones; el umbral 34/40 y los 45 min sí están verificados."
+      "notes": "Examen oficial: multiple choice de tres opciones. Nuestro banco de práctica puede tener otra cantidad de opciones; el umbral 34/40 y los 45 min sí están verificados.",
+      "expectedOptionCount": 3,
+      "eliminatoriaRule": null,
+      "composition": {
+        "strategy": "single-bank",
+        "total": 40,
+        "blocks": [
+          {
+            "id": "caba",
+            "label": "Banco CABA (sitio)",
+            "sourceRef": "caba-b1",
+            "count": 40,
+            "filter": null
+          }
+        ],
+        "eliminatoryQuota": null,
+        "notes": "Simulador propio CABA: 3 opciones. Banco research/caba disponible para ampliar sin editar prompts."
+      }
     },
     {
       "id": "ar-caba-a",
@@ -137,7 +174,10 @@
         }
       ],
       "verifiedAt": "2026-12-27",
-      "notes": "Mismo formato que B1 en CABA. enabled=false hasta cablear el banco de categoría A al simulacro."
+      "notes": "Mismo formato que B1 en CABA. enabled=false hasta cablear el banco de categoría A al simulacro.",
+      "expectedOptionCount": null,
+      "eliminatoriaRule": null,
+      "composition": null
     },
     {
       "id": "ar-x-cordoba-capital-b1",
@@ -156,7 +196,23 @@
       "claimsFullOfficialEquivalence": false,
       "sources": [],
       "verifiedAt": null,
-      "notes": "Fuera del relevamiento de formatos-examen.json (se redirige a guiadelconductor). El simulacro corre solo como práctica cronometrada no oficial, sin umbral."
+      "notes": "Fuera del relevamiento de formatos-examen.json (se redirige a guiadelconductor). El simulacro corre solo como práctica cronometrada no oficial, sin umbral.",
+      "expectedOptionCount": null,
+      "eliminatoriaRule": null,
+      "composition": {
+        "strategy": "single-bank",
+        "total": null,
+        "blocks": [
+          {
+            "id": "cordoba",
+            "label": "Banco Córdoba Capital (práctica)",
+            "sourceRef": "cordoba-capital-b1",
+            "count": null,
+            "filter": null
+          }
+        ],
+        "notes": "Sin formato oficial verificado; composition count null → practiceDefaults."
+      }
     },
     {
       "id": "ar-santa-fe-b1",
@@ -185,7 +241,42 @@
         }
       ],
       "verifiedAt": "2026-12-27",
-      "notes": "Sin banco en el sitio. tiempo_limite_min=null: no inventar timer; si se habilita, timer opcional solo como práctica no oficial."
+      "notes": "Sin banco en el sitio. tiempo_limite_min=null: no inventar timer; si se habilita, timer opcional solo como práctica no oficial.",
+      "expectedOptionCount": null,
+      "eliminatoriaRule": null,
+      "composition": {
+        "strategy": "multi-block",
+        "total": 20,
+        "blocks": [
+          {
+            "id": "nacional",
+            "label": "Bloque nacional",
+            "sourceRef": "argentina-b1",
+            "count": null,
+            "filter": null
+          },
+          {
+            "id": "provincial",
+            "label": "Bloque provincial Santa Fe",
+            "sourceRef": "research:santa-fe",
+            "count": null,
+            "filter": {
+              "alcance": "provincial"
+            }
+          },
+          {
+            "id": "rosario",
+            "label": "Bloque Rosario",
+            "sourceRef": "research:santa-fe",
+            "count": null,
+            "filter": {
+              "alcance": "municipal-rosario"
+            }
+          }
+        ],
+        "eliminatoryQuota": null,
+        "notes": "Mixto según recomendacion_simulador. Counts por bloque quedan null hasta definir el mix (total 20 / umbral 18). No inventar cantidades."
+      }
     },
     {
       "id": "ar-pba-b1",
@@ -219,7 +310,24 @@
         }
       ],
       "verifiedAt": "2026-12-27",
-      "notes": "Sin banco en el sitio. Al habilitar: mostrar umbral 30/40 con nota explícita sobre las 5 eliminatorias."
+      "notes": "Sin banco en el sitio. Al habilitar: mostrar umbral 30/40 con nota explícita sobre las 5 eliminatorias.",
+      "expectedOptionCount": null,
+      "eliminatoriaRule": "all_must_be_correct",
+      "composition": {
+        "strategy": "single-bank",
+        "total": 40,
+        "blocks": [
+          {
+            "id": "pba",
+            "label": "Batería PBA",
+            "sourceRef": "research:buenos-aires",
+            "count": 40,
+            "filter": null
+          }
+        ],
+        "eliminatoryQuota": 5,
+        "notes": "Cupo de 5 eliminatorias del formato oficial; flags vienen de eliminatoria_en_bateria en el banco research. Sin página/banco de producción aún."
+      }
     }
   ]
 }

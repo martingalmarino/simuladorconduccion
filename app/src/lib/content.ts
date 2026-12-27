@@ -189,6 +189,8 @@ export function prepareQuestionsForClient(questions: Question[]) {
     sourceCheckedAt: question.sourceCheckedAt,
     version: question.version,
     scopeNote: question.scopeNote ?? null,
+    eliminatoria: question.eliminatoria === true,
+    blockId: question.blockId ?? null,
   }));
 }
 

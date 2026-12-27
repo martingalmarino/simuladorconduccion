@@ -53,6 +53,9 @@ function resultFromSession(session: PracticeSession): AttemptResult {
     session.questions.map((q) => [q.id, q.correctOptionId]),
   );
   const topicsById = new Map(session.questions.map((q) => [q.id, q.topic]));
+  const eliminatoryQuestionIds = session.questions
+    .filter((q) => q.eliminatoria === true)
+    .map((q) => q.id);
   return buildAttemptResult({
     questionIds: session.questionIds,
     answers: session.answers,
@@ -60,6 +63,8 @@ function resultFromSession(session: PracticeSession): AttemptResult {
     topicsById,
     passMark: session.passMark,
     usesOfficialThreshold: session.usesOfficialThreshold,
+    eliminatoriaRule: session.eliminatoriaRule,
+    eliminatoryQuestionIds,
   });
 }
 
@@ -899,6 +904,14 @@ export default function QuizApp(props: QuizAppProps) {
           {session.passMarkText && summary.outcome !== 'none' && (
             <p className="muted" style={{ fontSize: '0.92rem' }}>
               {session.passMarkText}
+            </p>
+          )}
+          {summary.failedEliminatoryIds.length > 0 && (
+            <p className="result-banner result-banner--fail" role="status">
+              Fallaste {summary.failedEliminatoryIds.length} pregunta
+              {summary.failedEliminatoryIds.length === 1 ? '' : 's'} eliminatoria
+              {summary.failedEliminatoryIds.length === 1 ? '' : 's'}. Con la regla
+              oficial, eso alcanza para desaprobar aunque el puntaje numérico sea alto.
             </p>
           )}
           {session.eliminatoryNote && (

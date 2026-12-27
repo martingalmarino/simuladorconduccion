@@ -24,6 +24,7 @@ export interface Question {
   licenseClasses: LicenseClass[];
   topic: string;
   prompt: string;
+  /** Cantidad variable por pregunta (CABA/PBA research: 2–4). No asumir un fijo. */
   options: AnswerOption[];
   correctOptionId: string;
   explanation: string;
@@ -37,6 +38,10 @@ export interface Question {
   version: number;
   scopeKind?: ScopeKind;
   scopeNote?: string;
+  /** Solo si el banco lo marca (p. ej. PBA). No inventar. */
+  eliminatoria?: boolean;
+  /** Bloque de composición (p. ej. provincial / municipal-rosario). */
+  blockId?: string | null;
 }
 
 export interface QuestionBank {
@@ -159,6 +164,8 @@ export interface SessionQuestion {
   sourceCheckedAt: string;
   version: number;
   scopeNote?: string | null;
+  eliminatoria?: boolean;
+  blockId?: string | null;
 }
 
 export type SessionAnswerMap = Record<string, string | null>;
@@ -199,6 +206,7 @@ export interface PracticeSession {
   simulacroLabel: string | null;
   claimsFullOfficialEquivalence: boolean;
   eliminatoryNote: string | null;
+  eliminatoriaRule: 'all_must_be_correct' | null;
   timerIsOfficial: boolean;
   examSources: Array<{
     title: string;

@@ -177,7 +177,10 @@ export default function QuizApp(props: QuizAppProps) {
   const [topic, setTopic] = useState<string | null>(initialTopic);
   const [count, setCount] = useState(() => {
     if (initialMode === 'simulacro' && simulacroConfig) return simulacroConfig.questionCount;
-    return 10;
+    const initialModeConfig =
+      practiceModes.find((m) => m.id === initialMode) ?? practiceModes[0];
+    const counts = initialModeConfig?.questionCounts ?? [10];
+    return counts[counts.length - 1] ?? 10;
   });
   const [session, setSession] = useState<PracticeSession | null>(null);
   const [selected, setSelected] = useState<string | null>(null);
@@ -755,25 +758,32 @@ export default function QuizApp(props: QuizAppProps) {
                 : 'Cargando preguntas…'}
           </p>
 
-          <label id="mode-label">Modalidad</label>
-          <div className="mode-grid" role="group" aria-labelledby="mode-label">
-            {modesForUi.map((item) => (
-              <button
-                key={item.id}
-                type="button"
-                className="quiz-choice"
-                aria-pressed={mode === item.id}
-                onClick={() => {
-                  setMode(item.id);
-                  if (item.id === 'simulacro') setTopic(null);
-                }}
-              >
-                {item.label}
-              </button>
-            ))}
-          </div>
-          <p className="muted" style={{ marginTop: '-0.35rem', marginBottom: '1rem' }}>
+          {modesForUi.length > 1 ? (
+            <>
+              <label id="mode-label">Modalidad</label>
+              <div className="mode-grid" role="group" aria-labelledby="mode-label">
+                {modesForUi.map((item) => (
+                  <button
+                    key={item.id}
+                    type="button"
+                    className="quiz-choice"
+                    aria-pressed={mode === item.id}
+                    onClick={() => {
+                      setMode(item.id);
+                      if (item.id === 'simulacro') setTopic(null);
+                    }}
+                  >
+                    {item.label}
+                  </button>
+                ))}
+              </div>
+            </>
+          ) : null}
+          <p className="muted" style={{ marginTop: modesForUi.length > 1 ? '-0.35rem' : 0, marginBottom: '1rem' }}>
             {modeHelp(mode, simulacroConfig)}
+            {modesForUi.length === 1 && availableCounts.length === 1 && !topic
+              ? ` · ${availableCounts[0]} preguntas.`
+              : null}
           </p>
 
           {mode !== 'simulacro' && (
@@ -805,7 +815,7 @@ export default function QuizApp(props: QuizAppProps) {
             </>
           )}
 
-          {mode !== 'simulacro' && !topic && (
+          {mode !== 'simulacro' && !topic && availableCounts.length > 1 ? (
             <>
               <label id="count-label">Cantidad</label>
               <div className="count-grid" role="group" aria-labelledby="count-label">
@@ -823,7 +833,7 @@ export default function QuizApp(props: QuizAppProps) {
                 ))}
               </div>
             </>
-          )}
+          ) : null}
 
           {mode === 'simulacro' && simulacroConfig && (
             <div className="simulacro-brief">

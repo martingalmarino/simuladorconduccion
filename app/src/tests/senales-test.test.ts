@@ -51,4 +51,18 @@ describe('test de señales de tránsito', () => {
     const config = getSiteConfig();
     expect(config.topicBanks?.some((t) => t.bankId === 'senales-b1')).toBe(true);
   });
+
+  it('senales-b1 tiene un único modo learn con 25 preguntas e immediate', () => {
+    const topic = getTopicBankBySlug('senales');
+    expect(topic).toBeTruthy();
+    const modes = topic!.practiceModes ?? [];
+    expect(modes).toHaveLength(1);
+    expect(modes[0]).toMatchObject({
+      id: 'learn',
+      feedback: 'immediate',
+      questionCounts: [25],
+      timeLimitSeconds: null,
+    });
+    expect(modes.some((m) => m.id === 'practice' || m.id === 'simulacro')).toBe(false);
+  });
 });

@@ -1,0 +1,1012 @@
+{
+  "schemaVersion": "1.1.0",
+  "bankId": "senales-b1",
+  "title": "Test de señales de tránsito: 25 preguntas",
+  "coverage": "25 preguntas originales con imagen sobre señales de tránsito. Texto validado por Investigación Normativa el 27/12/2026: 23 OK y 2 referencias corregidas. No es un banco oficial ni describe el formato del examen.",
+  "scopeKind": "national-framework",
+  "scopeNote": "Texto validado por Investigación Normativa el 27/12/2026: 23 OK y 2 referencias corregidas. Marco nacional del Anexo L vigente del Decreto 779/95 y de la Ley 24.449. No certifica el formato de ningún examen.",
+  "expectedQuestionCount": 25,
+  "status": "published",
+  "questions": [
+    {
+      "id": "senales-001",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-reglamentarias",
+      "prompt": "¿Qué te indica la señal de la imagen?",
+      "options": [
+        {
+          "id": "senales-001-o1",
+          "text": "Que podés seguir si no viene nadie por la vía transversal."
+        },
+        {
+          "id": "senales-001-o2",
+          "text": "Que tenés que detener totalmente la marcha antes de la encrucijada, aunque nadie circule por la vía transversal."
+        },
+        {
+          "id": "senales-001-o3",
+          "text": "Que solo tenés que reducir la velocidad antes del cruce."
+        }
+      ],
+      "correctOptionId": "senales-001-o2",
+      "explanation": "La señal PARE (R.27) indica la obligación de detener totalmente la marcha antes de la encrucijada, sin invadir la senda peatonal. La detención es obligatoria aunque nadie circule por la transversal.",
+      "imageId": "pare",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, R.27 PARE, significado"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-002",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-reglamentarias",
+      "prompt": "La señal triangular de la imagen es CEDA EL PASO. ¿Qué significa?",
+      "options": [
+        {
+          "id": "senales-002-o1",
+          "text": "Que perdés la prioridad de paso, pero no hace falta detenerte si asegurás el paso de quien cruza por la vía transversal."
+        },
+        {
+          "id": "senales-002-o2",
+          "text": "Que tenés que detenerte siempre, aunque no venga nadie."
+        },
+        {
+          "id": "senales-002-o3",
+          "text": "Que tenés prioridad sobre quien circula por la vía transversal."
+        }
+      ],
+      "correctOptionId": "senales-002-o1",
+      "explanation": "Con CEDA EL PASO (R.28) se pierde la prioridad de paso que se tenía por regla general. No es necesario detener la marcha siempre que se asegure el paso prioritario de quien cruza por la vía transversal.",
+      "imageId": "ceda-el-paso",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, R.28 CEDA EL PASO, significado"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-003",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-reglamentarias",
+      "prompt": "¿Qué indica la señal de la imagen?",
+      "options": [
+        {
+          "id": "senales-003-o1",
+          "text": "La velocidad mínima a la que se puede circular."
+        },
+        {
+          "id": "senales-003-o2",
+          "text": "Una velocidad recomendada, que podés superar."
+        },
+        {
+          "id": "senales-003-o3",
+          "text": "La velocidad máxima a la que se puede circular en el tramo señalizado."
+        }
+      ],
+      "correctOptionId": "senales-003-o3",
+      "explanation": "El límite de velocidad máxima (R.15) es el máximo de velocidad a que se puede circular en el tramo señalizado.",
+      "imageId": "velocidad-maxima-40",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, R.15 LÍMITE DE VELOCIDAD MÁXIMA, significado"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-004",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-reglamentarias",
+      "prompt": "¿Qué indica la señal de la imagen?",
+      "options": [
+        {
+          "id": "senales-004-o1",
+          "text": "Que la vía ante la cual está tiene sentido de circulación opuesto y no se puede ingresar."
+        },
+        {
+          "id": "senales-004-o2",
+          "text": "Que la calle está cortada por una obra."
+        },
+        {
+          "id": "senales-004-o3",
+          "text": "Que empieza un tramo de doble mano."
+        }
+      ],
+      "correctOptionId": "senales-004-o1",
+      "explanation": "CONTRAMANO (R.2) indica que la vía ante la cual se encuentra tiene sentido de circulación opuesto y por lo tanto no se puede ingresar.",
+      "imageId": "r2-contramano",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, R.2 CONTRAMANO, significado"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-005",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-reglamentarias",
+      "prompt": "¿Qué indica la señal de la imagen?",
+      "options": [
+        {
+          "id": "senales-005-o1",
+          "text": "Que está prohibido cambiar de carril."
+        },
+        {
+          "id": "senales-005-o2",
+          "text": "Que está prohibido el sobrepaso."
+        },
+        {
+          "id": "senales-005-o3",
+          "text": "Que el tránsito pesado debe ir por la derecha."
+        }
+      ],
+      "correctOptionId": "senales-005-o2",
+      "explanation": "NO ADELANTAR (R.6): se encuentra prohibido el sobrepaso.",
+      "imageId": "r6-no-adelantar",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, R.6 NO ADELANTAR, significado"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-006",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-reglamentarias",
+      "prompt": "La señal de la imagen es NO ESTACIONAR NI DETENERSE. ¿Qué prohíbe?",
+      "options": [
+        {
+          "id": "senales-006-o1",
+          "text": "Solo estacionar; podés detenerte para que suban o bajen pasajeros."
+        },
+        {
+          "id": "senales-006-o2",
+          "text": "Circular por ese carril."
+        },
+        {
+          "id": "senales-006-o3",
+          "text": "Estacionar o detener el vehículo, sin admitir siquiera la detención para ascenso y descenso de pasajeros o carga y descarga."
+        }
+      ],
+      "correctOptionId": "senales-006-o3",
+      "explanation": "NO ESTACIONAR NI DETENERSE (R.9) indica la prohibición absoluta de estacionar o detener el vehículo. No se admite ni siquiera la detención para ascenso y descenso de pasajeros o carga y descarga de mercaderías.",
+      "imageId": "r9-no-estacionar-ni-detenerse",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, R.9 NO ESTACIONAR NI DETENERSE, significado y observaciones"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-007",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-preventivas",
+      "prompt": "¿Qué advierte la señal de la imagen?",
+      "options": [
+        {
+          "id": "senales-007-o1",
+          "text": "La proximidad de un cruce peatonal."
+        },
+        {
+          "id": "senales-007-o2",
+          "text": "Que está prohibido el paso de peatones."
+        },
+        {
+          "id": "senales-007-o3",
+          "text": "La proximidad de una escuela."
+        }
+      ],
+      "correctOptionId": "senales-007-o1",
+      "explanation": "CRUCE DE PEATONES (P.5) advierte la proximidad de un cruce peatonal.",
+      "imageId": "p5-cruce-peatones",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, P.5 CRUCE DE PEATONES, significado"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-008",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-preventivas",
+      "prompt": "¿Qué advierte la señal de la imagen?",
+      "options": [
+        {
+          "id": "senales-008-o1",
+          "text": "El comienzo de una doble mano."
+        },
+        {
+          "id": "senales-008-o2",
+          "text": "La proximidad de una rotonda."
+        },
+        {
+          "id": "senales-008-o3",
+          "text": "Una curva cerrada."
+        }
+      ],
+      "correctOptionId": "senales-008-o2",
+      "explanation": "ROTONDA (P.21) advierte la proximidad de una rotonda. Se circula por ella dejando la parte central, no necesariamente redonda, a la izquierda.",
+      "imageId": "p21-rotonda",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, P.21 ROTONDA, significado"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-009",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-preventivas",
+      "prompt": "¿Qué indica la señal de la imagen?",
+      "options": [
+        {
+          "id": "senales-009-o1",
+          "text": "Que está prohibido el paso de escolares."
+        },
+        {
+          "id": "senales-009-o2",
+          "text": "Un cruce obligatorio de peatones."
+        },
+        {
+          "id": "senales-009-o3",
+          "text": "Que en la zona pueden aparecer imprevistamente escolares o niños."
+        }
+      ],
+      "correctOptionId": "senales-009-o3",
+      "explanation": "ESCOLARES O NIÑOS (P.25) indica que en la zona pueden aparecer imprevistamente escolares o niños, por la existencia de escuelas, campos de juegos, etcétera.",
+      "imageId": "p25-escolares",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, P.25 ESCOLARES (a) O NIÑOS (b), significado"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-010",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-preventivas",
+      "prompt": "¿Qué advierte la señal de la imagen?",
+      "options": [
+        {
+          "id": "senales-010-o1",
+          "text": "La presencia de una calzada que puede tornarse resbaladiza."
+        },
+        {
+          "id": "senales-010-o2",
+          "text": "La proximidad de un badén."
+        },
+        {
+          "id": "senales-010-o3",
+          "text": "Que hay piedras que pueden ser proyectadas."
+        }
+      ],
+      "correctOptionId": "senales-010-o1",
+      "explanation": "CALZADA RESBALADIZA (P.12) advierte la presencia de una calzada que puede tornarse resbaladiza por defecto de superficie o por elementos extraños, como agua, aceites o polvo.",
+      "imageId": "p12-calzada-resbaladiza",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, P.12 CALZADA RESBALADIZA, significado"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-011",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-preventivas",
+      "prompt": "¿Qué advierte la señal de la imagen?",
+      "options": [
+        {
+          "id": "senales-011-o1",
+          "text": "Que el semáforo está fuera de servicio."
+        },
+        {
+          "id": "senales-011-o2",
+          "text": "La proximidad de una intersección con semáforo."
+        },
+        {
+          "id": "senales-011-o3",
+          "text": "Que tenés que detenerte ante el semáforo."
+        }
+      ],
+      "correctOptionId": "senales-011-o2",
+      "explanation": "PROXIMIDAD DE SEMÁFORO (P.32) advierte la proximidad de una intersección con semaforización.",
+      "imageId": "p32-proximidad-semaforo",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, P.32 PROXIMIDAD DE SEMÁFORO, significado"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-012",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-informativas",
+      "prompt": "¿Qué indica la señal de la imagen?",
+      "options": [
+        {
+          "id": "senales-012-o1",
+          "text": "Que la calle está cortada por una obra."
+        },
+        {
+          "id": "senales-012-o2",
+          "text": "Un desvío obligatorio."
+        },
+        {
+          "id": "senales-012-o3",
+          "text": "La finalización de la calle o camino."
+        }
+      ],
+      "correctOptionId": "senales-012-o3",
+      "explanation": "La señal de camino o calle sin salida indica la finalización de la calle o camino: sobre la vía en que está la señal, o en la vía lateral indicada en el cartel, según la variante.",
+      "imageId": "i15-calle-sin-salida",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, capítulo V, I.15 CAMINO O CALLE SIN SALIDA, significado"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-013",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-informativas",
+      "prompt": "La señal de servicio de la imagen muestra una bomba de combustible. ¿Qué indica?",
+      "options": [
+        {
+          "id": "senales-013-o1",
+          "text": "La existencia de un lugar de aprovisionamiento de combustible y estación de servicios para el automotor."
+        },
+        {
+          "id": "senales-013-o2",
+          "text": "La existencia de un taller de reparación."
+        },
+        {
+          "id": "senales-013-o3",
+          "text": "La existencia de una gomería."
+        }
+      ],
+      "correctOptionId": "senales-013-o1",
+      "explanation": "La señal de estación de servicio indica la existencia de un lugar de aprovisionamiento de combustible y estación de servicios para el automotor.",
+      "imageId": "i-servicio-estacion",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, capítulo V, punto 24, ESTACIÓN DE SERVICIO, significado"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-014",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-informativas",
+      "prompt": "¿Qué identifica la señal de la imagen, con el número de ruta sobre un pentágono blanco?",
+      "options": [
+        {
+          "id": "senales-014-o1",
+          "text": "Una ruta provincial."
+        },
+        {
+          "id": "senales-014-o2",
+          "text": "Una ruta de la red nacional de caminos."
+        },
+        {
+          "id": "senales-014-o3",
+          "text": "El comienzo de una autopista."
+        }
+      ],
+      "correctOptionId": "senales-014-o2",
+      "explanation": "La señal de ruta nacional identifica a la ruta como perteneciente a la red nacional de caminos e informa la denominación de la vía por la que se circula.",
+      "imageId": "i-ruta-nacional",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, capítulo V, RUTA NACIONAL, significado"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-015",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-horizontal",
+      "prompt": "¿Qué indican las dos líneas amarillas continuas de la imagen?",
+      "options": [
+        {
+          "id": "senales-015-o1",
+          "text": "Que se puede traspasar para adelantar si no viene nadie."
+        },
+        {
+          "id": "senales-015-o2",
+          "text": "El borde de la calzada."
+        },
+        {
+          "id": "senales-015-o3",
+          "text": "Una separación de sentidos opuestos que no se puede cruzar ni circular sobre ella."
+        }
+      ],
+      "correctOptionId": "senales-015-o3",
+      "explanation": "La doble línea continua refuerza que no debe ser traspasada ni se debe circular sobre ella, y establece una separación mínima entre ambos sentidos. La línea de separación de sentidos opuestos no se puede cruzar en ningún sentido ni circular sobre ella. La doble línea amarilla se usa donde el sobrepaso está prohibido.",
+      "imageId": "doble-linea-continua",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, punto 26.c.2 y H.1, significado y observaciones"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-016",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-horizontal",
+      "prompt": "¿Qué indica la línea blanca continua transversal de la imagen?",
+      "options": [
+        {
+          "id": "senales-016-o1",
+          "text": "La obligación de detener el vehículo antes de cruzarla, cuando así lo indica la autoridad, un semáforo o una señal, ante un cruce peatonal o ferroviario, o si la bocacalle está ocupada."
+        },
+        {
+          "id": "senales-016-o2",
+          "text": "El lugar donde los peatones deben esperar."
+        },
+        {
+          "id": "senales-016-o3",
+          "text": "Que se puede estacionar sobre ella."
+        }
+      ],
+      "correctOptionId": "senales-016-o1",
+      "explanation": "La línea de detención (H.4) indica la obligación de detener el vehículo antes de ser transpuesta, por indicación de la autoridad competente, señalización luminosa o vertical, cruce de peatones o ferrovial, o si la bocacalle está ocupada.",
+      "imageId": "h4-linea-detencion",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, H.4 LÍNEA DE DETENCIÓN, significado"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-017",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-horizontal",
+      "prompt": "¿Qué indica la senda peatonal de la imagen?",
+      "options": [
+        {
+          "id": "senales-017-o1",
+          "text": "Una zona donde los vehículos tienen prioridad."
+        },
+        {
+          "id": "senales-017-o2",
+          "text": "La zona autorizada para que los peatones crucen la calzada, donde tienen prioridad sobre los vehículos salvo que un semáforo o la autoridad indique lo contrario."
+        },
+        {
+          "id": "senales-017-o3",
+          "text": "Un carril exclusivo para bicicletas."
+        }
+      ],
+      "correctOptionId": "senales-017-o2",
+      "explanation": "La senda peatonal (H.5) es la zona autorizada para que los peatones crucen la calzada, sobre la que tienen prioridad respecto de los vehículos, salvo cuando existe semáforo o autoridad competente que indica lo contrario. Los vehículos no deben estacionar ni detenerse sobre ella.",
+      "imageId": "h5-senda-peatonal",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, H.5 SENDA PEATONAL, significado"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-018",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-horizontal",
+      "prompt": "¿Qué indica el cordón pintado de rojo de la imagen?",
+      "options": [
+        {
+          "id": "senales-018-o1",
+          "text": "Que se permite estacionar."
+        },
+        {
+          "id": "senales-018-o2",
+          "text": "Que solo se prohíbe estacionar, pero se puede detener para carga o pasajeros."
+        },
+        {
+          "id": "senales-018-o3",
+          "text": "Prohibición de estacionar o detenerse al costado de la acera."
+        }
+      ],
+      "correctOptionId": "senales-018-o3",
+      "explanation": "El cordón rojo (H.15) indica prohibición de estacionar o detenerse al costado de la acera. El amarillo prohíbe solo estacionar.",
+      "imageId": "h15-cordon-pintado",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, H.15 CORDONES PINTADOS, significado"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-019",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-semaforos",
+      "prompt": "El semáforo de la imagen está en rojo. ¿Qué tenés que hacer?",
+      "options": [
+        {
+          "id": "senales-019-o1",
+          "text": "Detenerte antes de la línea marcada o de la senda peatonal, y no hacer luego ningún movimiento."
+        },
+        {
+          "id": "senales-019-o2",
+          "text": "Avanzar con precaución si no vienen vehículos."
+        },
+        {
+          "id": "senales-019-o3",
+          "text": "Detenerte solo si hay peatones cruzando."
+        }
+      ],
+      "correctOptionId": "senales-019-o1",
+      "explanation": "Con la luz roja, los vehículos deben detenerse antes de la línea marcada a tal efecto o de la senda peatonal, evitando luego cualquier movimiento.",
+      "imageId": "semaforo-rojo",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, punto 32.a.2; Ley 24.449, art. 44.a.2"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-020",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-semaforos",
+      "prompt": "El semáforo de la imagen tiene la luz amarilla intermitente. ¿Qué indica?",
+      "options": [
+        {
+          "id": "senales-020-o1",
+          "text": "Que tenés que detenerte y esperar la luz verde."
+        },
+        {
+          "id": "senales-020-o2",
+          "text": "Que tenés que circular con precaución."
+        },
+        {
+          "id": "senales-020-o3",
+          "text": "Que el paso está prohibido."
+        }
+      ],
+      "correctOptionId": "senales-020-o2",
+      "explanation": "Con la luz amarilla intermitente, los vehículos deben circular con precaución. La Ley 24.449 indica que advierte la presencia de un cruce riesgoso y que hay que cruzarlo con precaución.",
+      "imageId": "semaforo-amarillo-intermitente",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, punto 32.a.4; Ley 24.449, art. 44.a.4"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-021",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-semaforos",
+      "prompt": "El semáforo de la imagen tiene la luz roja intermitente. Según la Ley 24.449, ¿qué tenés que hacer?",
+      "options": [
+        {
+          "id": "senales-021-o1",
+          "text": "Seguir con precaución, sin detenerte."
+        },
+        {
+          "id": "senales-021-o2",
+          "text": "Esperar a que la luz pase a verde."
+        },
+        {
+          "id": "senales-021-o3",
+          "text": "Detener la marcha y reiniciarla solo cuando observes que no existe riesgo alguno."
+        }
+      ],
+      "correctOptionId": "senales-021-o3",
+      "explanation": "La luz roja intermitente advierte la presencia de un cruce peligroso: hay que detener la marcha y reiniciarla solo cuando se observe que no existe riesgo alguno.",
+      "imageId": "semaforo-rojo-intermitente",
+      "sources": [
+        {
+          "sourceId": "ar-ley-24449",
+          "locator": "Ley 24.449, art. 44.a.5"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-022",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-semaforos",
+      "prompt": "El semáforo de carril de la imagen muestra una X roja sobre ese carril. ¿Qué significa?",
+      "options": [
+        {
+          "id": "senales-022-o1",
+          "text": "Prohibición de avanzar por el carril sobre el que está."
+        },
+        {
+          "id": "senales-022-o2",
+          "text": "Que el carril está habilitado."
+        },
+        {
+          "id": "senales-022-o3",
+          "text": "Que el carril va a cambiar pronto de sentido."
+        }
+      ],
+      "correctOptionId": "senales-022-o1",
+      "explanation": "En los semáforos para carriles reversibles, la X roja significa prohibición de avanzar por el carril sobre el que está. La flecha verde habilita a circular, y si titila anuncia el cambio inminente de sentido.",
+      "imageId": "semaforo-carril-reversible",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, punto 36.d) PARA CARRILES REVERSIBLES, 2) SIGNIFICADO"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-023",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-transitorias",
+      "prompt": "¿Qué indica la señal naranja de la imagen?",
+      "options": [
+        {
+          "id": "senales-023-o1",
+          "text": "La proximidad de una zona escolar."
+        },
+        {
+          "id": "senales-023-o2",
+          "text": "Que hay trabajadores en la calzada o cerca de ella, a quienes la señal busca asegurar y proteger."
+        },
+        {
+          "id": "senales-023-o3",
+          "text": "El fin de una zona de obra."
+        }
+      ],
+      "correctOptionId": "senales-023-o2",
+      "explanation": "HOMBRES TRABAJANDO (T.6) asegura y protege a los trabajadores en la calzada o cerca de ella.",
+      "imageId": "t6-hombres-trabajando",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, T.6 HOMBRES TRABAJANDO, significado"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-024",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-transitorias",
+      "prompt": "La señal naranja de la imagen dice DESVÍO. ¿Qué anticipa?",
+      "options": [
+        {
+          "id": "senales-024-o1",
+          "text": "El fin de la construcción."
+        },
+        {
+          "id": "senales-024-o2",
+          "text": "Un estrechamiento de la calzada."
+        },
+        {
+          "id": "senales-024-o3",
+          "text": "El punto donde el tránsito tiene que desviarse por una calzada o vía temporal."
+        }
+      ],
+      "correctOptionId": "senales-024-o3",
+      "explanation": "DESVÍO (T.2) anticipa el punto donde el tránsito tiene que desviarse por una calzada o vía temporal.",
+      "imageId": "t2-desvio",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, T.2 DESVÍO, significado"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    },
+    {
+      "id": "senales-025",
+      "jurisdictionId": "ar-nacional",
+      "licenseClasses": [
+        "B1"
+      ],
+      "topic": "senales-transitorias",
+      "prompt": "¿Qué anticipa la señal naranja de la imagen, con la figura de una persona con una bandera?",
+      "options": [
+        {
+          "id": "senales-025-o1",
+          "text": "La presencia de un banderillero que regula el tránsito en el tramo donde se hacen trabajos de construcción o mantenimiento."
+        },
+        {
+          "id": "senales-025-o2",
+          "text": "Un cruce de peatones."
+        },
+        {
+          "id": "senales-025-o3",
+          "text": "Un puesto de control."
+        }
+      ],
+      "correctOptionId": "senales-025-o1",
+      "explanation": "BANDERILLERO (T.5) anticipa la presencia de una persona con una bandera, para regular el tránsito en el tramo donde se estén realizando trabajos de construcción o mantenimiento.",
+      "imageId": "t5-banderillero",
+      "sources": [
+        {
+          "sourceId": "ar-anexo-l-decreto-196-2025",
+          "locator": "Anexo L, T.5 BANDERILLERO, significado"
+        }
+      ],
+      "contentStatus": "source-checked-draft",
+      "sourceCheckedAt": "2026-12-27",
+      "humanReviewedAt": null,
+      "humanReviewer": null,
+      "authorship": "original-editorial",
+      "version": 1,
+      "scopeKind": "national-framework",
+      "scopeNote": "Pregunta de práctica sobre señales del Anexo L vigente. Texto validado por Investigación Normativa el 27/12/2026. No es el examen oficial."
+    }
+  ]
+}

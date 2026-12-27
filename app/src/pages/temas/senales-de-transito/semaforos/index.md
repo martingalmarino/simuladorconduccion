@@ -130,7 +130,7 @@ En una línea: las indicaciones de la autoridad prevalecen sobre las señales, i
 
 ## Practicá lo que aprendiste
 
-- Test de señales de tránsito (próximamente): preguntas con imagen sobre cada tipo de señal.
+- [Test de señales de tránsito](/temas/senales-de-transito/test/): preguntas con imagen sobre cada tipo de señal.
 - [Test de conducir de Argentina](/test-de-conducir/argentina/): incluye preguntas sobre semáforos con imagen.
 - [Práctica de Argentina](/practicar/argentina/): sesiones interactivas de 10, 20 o 50 preguntas.
 - [Test teórico de moto, categoría A](/test-de-conducir/categoria-a/).

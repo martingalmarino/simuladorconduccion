@@ -194,7 +194,118 @@ export function validateContentBundle(input: {
     }
   }
 
-  const activeBankIds = new Set(input.siteConfig.jurisdictions.map((j) => j.bankId));
+  for (const topicBank of input.siteConfig.topicBanks ?? []) {
+    const bank = bankById.get(topicBank.bankId);
+    if (!bank) {
+      errors.push(`Banco temático ausente: ${topicBank.bankId}`);
+      continue;
+    }
+    const bankStatus = bank.status === 'draft' ? 'draft' : 'published';
+    const reportMissingImage = (message: string) => {
+      if (bankStatus === 'draft') return;
+      errors.push(message);
+    };
+    if (!['1.0.0', '1.1.0'].includes(bank.schemaVersion)) {
+      errors.push(`Schema desconocido en ${bank.bankId}: ${bank.schemaVersion}`);
+    }
+    if (bank.questions.length < 1) {
+      errors.push(`El banco ${bank.bankId} no tiene preguntas.`);
+    }
+    if (
+      typeof bank.expectedQuestionCount !== 'number' ||
+      bank.expectedQuestionCount < 1
+    ) {
+      errors.push(`Falta expectedQuestionCount en ${bank.bankId}.`);
+    } else if (bank.questions.length !== bank.expectedQuestionCount) {
+      errors.push(
+        `Cantidad de preguntas distinta a la configurada en ${bank.bankId}: esperaba ${bank.expectedQuestionCount}, hay ${bank.questions.length}.`,
+      );
+    }
+    if (
+      typeof topicBank.expectedQuestionCount === 'number' &&
+      topicBank.expectedQuestionCount !== bank.questions.length
+    ) {
+      errors.push(
+        `Cantidad distinta a topicBanks.expectedQuestionCount en ${bank.bankId}: esperaba ${topicBank.expectedQuestionCount}, hay ${bank.questions.length}.`,
+      );
+    }
+    if (bank.status !== 'published' && bank.status !== 'draft') {
+      errors.push(`Estado de banco inválido en ${bank.bankId}.`);
+    }
+    if (bank.bankId === 'senales-b1') {
+      if (bank.schemaVersion !== '1.1.0') {
+        errors.push('El banco de señales debe usar schema 1.1.0.');
+      }
+      if (bank.scopeKind !== 'national-framework') {
+        errors.push('El banco de señales debe declarar scopeKind national-framework.');
+      }
+      if (bank.expectedQuestionCount !== 25) {
+        errors.push('El banco de señales debe declarar expectedQuestionCount 25.');
+      }
+    }
+    for (const question of bank.questions) {
+      if (allQuestionIds.has(question.id)) {
+        errors.push(`ID de pregunta duplicado: ${question.id}`);
+      }
+      allQuestionIds.add(question.id);
+
+      if (question.jurisdictionId !== topicBank.jurisdictionId) {
+        errors.push(`Pregunta de otra jurisdicción: ${question.id}`);
+      }
+
+      const optionIds = question.options.map((o) => o.id);
+      if (new Set(optionIds).size !== optionIds.length) {
+        errors.push(`Opciones duplicadas: ${question.id}`);
+      }
+      if (!optionIds.includes(question.correctOptionId)) {
+        errors.push(`correctOptionId no resuelve en ${question.id}`);
+      }
+
+      if (bank.schemaVersion === '1.1.0') {
+        if (question.scopeKind !== 'national-framework') {
+          errors.push(`Falta scopeKind en ${question.id}`);
+        }
+        if (!question.scopeNote?.trim()) {
+          errors.push(`Falta scopeNote en ${question.id}`);
+        }
+      }
+
+      for (const ref of question.sources) {
+        const source = sourceById.get(ref.sourceId);
+        if (!source) {
+          errors.push(`Fuente inexistente ${ref.sourceId} en ${question.id}`);
+        } else if (source.jurisdictionId !== topicBank.jurisdictionId) {
+          errors.push(`Fuente de otra jurisdicción en ${question.id}`);
+        }
+        if (!ref.locator.trim()) {
+          errors.push(`Localizador vacío en ${question.id}`);
+        }
+      }
+
+      if (bank.bankId === 'senales-b1' && !question.imageId) {
+        errors.push(`Pregunta de señales sin imageId: ${question.id}`);
+      }
+
+      if (question.imageId) {
+        if (!assetById.has(question.imageId)) {
+          reportMissingImage(`Imagen desconocida ${question.imageId} en ${question.id}`);
+        } else {
+          usedAssets.add(question.imageId);
+          if (missingAssetFiles.has(question.imageId)) {
+            const asset = assetById.get(question.imageId)!;
+            reportMissingImage(
+              `Falta el archivo de imagen: ${question.imageId} (${asset.src}) en ${question.id}`,
+            );
+          }
+        }
+      }
+    }
+  }
+
+  const activeBankIds = new Set([
+    ...input.siteConfig.jurisdictions.map((j) => j.bankId),
+    ...(input.siteConfig.topicBanks ?? []).map((t) => t.bankId),
+  ]);
   for (const archived of input.siteConfig.archivedBanks ?? []) {
     if (activeBankIds.has(archived.bankId)) {
       errors.push(`Banco archivado todavía activo: ${archived.bankId}`);

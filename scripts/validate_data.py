@@ -485,6 +485,137 @@ def validate(root=None):
             'schema': schema,
         })
 
+    # Bancos temáticos (p. ej. señales): no son jurisdicción del launcher, pero se validan igual.
+    topic_bank_ids = set()
+    for tb in config.get('topicBanks', []):
+        bank_id = tb.get('bankId')
+        jurisdiction_id = tb.get('jurisdictionId')
+        check(isinstance(bank_id, str) and bank_id, 'topicBanks entry missing bankId')
+        check(isinstance(jurisdiction_id, str) and jurisdiction_id, f'topicBanks missing jurisdictionId: {bank_id}')
+        if not isinstance(bank_id, str) or not bank_id:
+            continue
+        check(bank_id not in topic_bank_ids, f'Duplicate topic bank: {bank_id}')
+        topic_bank_ids.add(bank_id)
+        active_jurisdiction_banks = {j['bankId'] for j in config['jurisdictions']}
+        check(bank_id not in active_jurisdiction_banks, f'topicBank also listed as jurisdiction bank: {bank_id}')
+
+        bank = read_json(root, 'data/' + bank_id + '.json')
+        check(bank['bankId'] == bank_id, f'Topic bank ID mismatch: {bank_id}')
+        schema = bank.get('schemaVersion')
+        check(schema in ('1.0.0', '1.1.0'), f'Unknown schema version: {bank_id}')
+        questions = bank['questions']
+        check(len(questions) >= 1, f'Empty bank: {bank_id}')
+
+        expected = bank.get('expectedQuestionCount')
+        check(
+            isinstance(expected, int) and expected >= 1,
+            f'Bank missing expectedQuestionCount: {bank_id}',
+        )
+        if isinstance(expected, int) and expected >= 1:
+            check(
+                len(questions) == expected,
+                f'Question count mismatch for {bank_id}: expected {expected}, got {len(questions)}',
+            )
+        # Conteo opcional desde config (además del campo del banco).
+        cfg_expected = tb.get('expectedQuestionCount')
+        if cfg_expected is not None:
+            check(
+                cfg_expected == len(questions),
+                f'topicBanks expectedQuestionCount mismatch for {bank_id}: expected {cfg_expected}, got {len(questions)}',
+            )
+
+        status = bank.get('status')
+        check(status in ALLOWED_BANK_STATUSES, f'Bank missing or invalid status: {bank_id}')
+        bank_status = status if status in ALLOWED_BANK_STATUSES else 'published'
+
+        if bank_id == 'senales-b1':
+            check(schema == '1.1.0', 'Signals bank must use schema 1.1.0')
+            check(bank.get('scopeKind') == 'national-framework', 'Signals bank missing scopeKind')
+            check(bool(str(bank.get('scopeNote', '')).strip()), 'Signals bank missing scopeNote')
+            check(expected == 25, f'Signals expectedQuestionCount must be 25, got {expected}')
+
+        prompts = set()
+        positions = Counter()
+        for q in questions:
+            qid = q['id']
+            check(qid not in all_ids, f'Duplicate question ID: {qid}')
+            all_ids.add(qid)
+            check(q['jurisdictionId'] == jurisdiction_id, f'Cross-jurisdiction question: {qid}')
+            check(q['licenseClasses'] == ['B1'], f'Unexpected class scope: {qid}')
+            normalized = re.sub(r'\s+', ' ', q['prompt'].strip().lower())
+            # En bancos con imagen (señales) el enunciado puede repetirse: distingue la figura.
+            if bank_id == 'senales-b1':
+                image_key = q.get('imageId') or ''
+                prompt_key = f'{normalized}::{image_key}'
+                check(prompt_key not in prompts, f'Duplicate prompt+image: {qid}')
+                prompts.add(prompt_key)
+            else:
+                check(normalized not in prompts, f'Duplicate prompt: {qid}')
+                prompts.add(normalized)
+            options = q['options']
+            ids = [o['id'] for o in options]
+            texts = [o['text'].strip().lower() for o in options]
+            check(
+                len(options) >= 2
+                and len(set(ids)) == len(options)
+                and len(set(texts)) == len(options),
+                f'Invalid alternatives: {qid}',
+            )
+            check(ids.count(q['correctOptionId']) == 1, f'Correct option unresolved: {qid}')
+            if q['correctOptionId'] in ids:
+                positions[ids.index(q['correctOptionId'])] += 1
+            for field in ['prompt', 'explanation', 'topic']:
+                check(bool(q[field].strip()), f'Empty {field}: {qid}')
+            check(q['authorship'] == 'original-editorial', f'Unexpected authorship: {qid}')
+            check(q['contentStatus'] == 'source-checked-draft', f'Unexpected review status: {qid}')
+            check(q['humanReviewedAt'] is None and q['humanReviewer'] is None, f'Unverified human review: {qid}')
+            check(valid_date(q['sourceCheckedAt']), f'Invalid check date: {qid}')
+            check(q['version'] >= 1, f'Invalid version: {qid}')
+            check(bool(q['sources']), f'No source: {qid}')
+            if schema == '1.1.0':
+                check(q.get('scopeKind') == 'national-framework', f'Missing question scopeKind: {qid}')
+                check(bool(str(q.get('scopeNote', '')).strip()), f'Missing question scopeNote: {qid}')
+            for ref in q['sources']:
+                check(ref['sourceId'] in sources, f'Missing source: {qid}')
+                check(bool(ref['locator'].strip()), f'Missing source locator: {qid}')
+                if ref['sourceId'] in sources:
+                    check(
+                        sources[ref['sourceId']]['jurisdictionId'] == jurisdiction_id,
+                        f'Source jurisdiction mismatch: {qid}',
+                    )
+            if bank_id == 'senales-b1':
+                check(q.get('imageId'), f'Signals question missing imageId: {qid}')
+                # SVG también debe existir bajo app/public (ruta de deploy Astro).
+                if q.get('imageId') and q['imageId'] in assets:
+                    app_svg = (
+                        root / 'app' / 'public' / assets[q['imageId']]['src'].lstrip('/')
+                    ).resolve()
+                    check(app_svg.is_file(), f'Missing app/public SVG for {qid}: {q["imageId"]}')
+            if q.get('imageId') is not None:
+                image_id = q['imageId']
+                if image_id not in assets:
+                    report_missing_image(bank_status, f'Missing image asset for {qid}: {image_id}')
+                else:
+                    used_assets.add(image_id)
+                    if asset_file_missing(root, assets[image_id]):
+                        report_missing_image(
+                            bank_status,
+                            f'Missing image file for {qid}: {image_id} ({assets[image_id]["src"]})',
+                        )
+        check(
+            len(positions) >= 2,
+            f'Correct answers concentrated in one position: {bank_id}',
+        )
+        stats.append({
+            'bank': bank_id,
+            'questions': len(questions),
+            'expectedQuestionCount': expected,
+            'status': bank_status,
+            'illustratedQuestions': sum(q['imageId'] is not None for q in questions),
+            'topics': len(set(q['topic'] for q in questions)),
+            'schema': schema,
+        })
+
     # PBA exam profile: pool explícito de 10, sin elaboradas, pba-018 excluida
     try:
         exam_profiles = read_json(root, 'data/exam-profiles.json')

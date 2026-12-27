@@ -10,6 +10,7 @@ const ALLOWED_PATHS = [
   '/temas/senales-de-transito/demarcacion-horizontal/',
   '/temas/senales-de-transito/semaforos/',
   '/temas/senales-de-transito/transitorias/',
+  '/temas/senales-de-transito/test/',
 ] as const;
 
 type AllowedPath = (typeof ALLOWED_PATHS)[number];
@@ -48,7 +49,9 @@ function sourceFileForPath(temasRoot: string, path: AllowedPath): string {
     return join(temasRoot, 'index.md');
   }
   const slug = path.replace('/temas/senales-de-transito/', '').replace(/\/$/, '');
-  return join(temasRoot, slug, 'index.md');
+  const md = join(temasRoot, slug, 'index.md');
+  if (existsSync(md)) return md;
+  return join(temasRoot, slug, 'index.astro');
 }
 
 /** Ids explícitos (`id="…"` / `<a id="…">`) y slugs típicos de headings markdown. */
@@ -85,7 +88,7 @@ function idsInHtml(html: string): Set<string> {
 describe('temas/senales-de-transito hrefs', () => {
   const temasRoot = resolve(process.cwd(), 'src/pages/temas/senales-de-transito');
 
-  it('en fuentes markdown/astro solo enlaza a las siete guías publicadas (y anclas)', () => {
+  it('en fuentes markdown/astro solo enlaza a las ocho rutas publicadas (y anclas)', () => {
     const files = collectMarkdownFiles(temasRoot);
     expect(files.length).toBeGreaterThan(0);
     const bad: string[] = [];
@@ -100,7 +103,7 @@ describe('temas/senales-de-transito hrefs', () => {
     expect(bad).toEqual([]);
   });
 
-  it('cada enlace con #ancla entre las 7 páginas apunta a un id declarado en el destino', () => {
+  it('cada enlace con #ancla entre las páginas publicadas apunta a un id declarado en el destino', () => {
     const files = collectMarkdownFiles(temasRoot);
     const idsByPath = new Map<AllowedPath, Set<string>>();
     for (const path of ALLOWED_PATHS) {
@@ -136,7 +139,7 @@ describe('temas/senales-de-transito hrefs', () => {
     expect(missing).toEqual([]);
   });
 
-  it('en dist/ (si existe) las siete páginas solo enlazan a rutas permitidas y las anclas existen', () => {
+  it('en dist/ (si existe) las páginas de señales solo enlazan a rutas permitidas y las anclas existen', () => {
     const distRoot = resolve(process.cwd(), 'dist');
     if (!existsSync(distRoot)) return;
 

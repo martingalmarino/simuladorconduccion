@@ -44,6 +44,9 @@ function loadBundle() {
   const banksList = siteConfig.jurisdictions.map((j) =>
     readJson<QuestionBank>(`${j.bankId}.json`),
   );
+  const topicBanksList = (siteConfig.topicBanks ?? []).map((entry) =>
+    readJson<QuestionBank>(`${entry.bankId}.json`),
+  );
   const archivedBanksList = (siteConfig.archivedBanks ?? []).map((entry) =>
     readJson<QuestionBank>(`${entry.bankId}.json`),
   );
@@ -52,15 +55,17 @@ function loadBundle() {
     siteConfig,
     sources,
     assets,
-    banks: [...banksList, ...archivedBanksList],
+    banks: [...banksList, ...topicBanksList, ...archivedBanksList],
   });
 
-  // Solo los bancos activos se exponen a la app; los archivados solo pasan validación.
-  const banks = new Map(banksList.map((b) => [b.bankId, b]));
+  // Bancos activos (jurisdicciones + temáticos); los archivados solo pasan validación.
+  const banks = new Map(
+    [...banksList, ...topicBanksList].map((b) => [b.bankId, b]),
+  );
   const sourceById = new Map(sources.map((s) => [s.id, s]));
   const assetById = new Map(assets.map((a) => [a.id, a]));
 
-  const versionParts = banksList.flatMap((bank) =>
+  const versionParts = [...banksList, ...topicBanksList].flatMap((bank) =>
     bank.questions.map((q) => `${q.id}:${q.version}`),
   );
   versionParts.sort();
@@ -133,6 +138,42 @@ export function getBankForSlug(slug: string): QuestionBank {
 
 export function getQuestionsForSlug(slug: string): Question[] {
   return getBankForSlug(slug).questions;
+}
+
+export function getTopicBankBySlug(slug: string) {
+  return getSiteConfig().topicBanks?.find((entry) => entry.slug === slug);
+}
+
+export function requireTopicBank(slug: string) {
+  const entry = getTopicBankBySlug(slug);
+  if (!entry) {
+    throw new Error(`Banco temático desconocido: ${slug}`);
+  }
+  return entry;
+}
+
+/** JurisdictionConfig sintético para QuizApp sobre un banco temático. */
+export function topicBankAsJurisdiction(slug: string): JurisdictionConfig {
+  const entry = requireTopicBank(slug);
+  return {
+    id: entry.jurisdictionId,
+    label: entry.label,
+    slug: entry.slug,
+    bankId: entry.bankId,
+    geographicScope: entry.geographicScope,
+    licenseClasses: entry.licenseClasses,
+    fullSyllabus: false,
+    scopeKind: 'national-framework',
+    notice: entry.notice,
+    practiceModes: entry.practiceModes,
+  };
+}
+
+export function getPracticeModesForTopicBank(slug: string): SiteConfig['practiceModes'] {
+  const entry = requireTopicBank(slug);
+  return entry.practiceModes?.length
+    ? entry.practiceModes
+    : getSiteConfig().practiceModes.filter((mode) => mode.id !== 'simulacro');
 }
 
 export function getAsset(imageId: string | null): Asset | null {

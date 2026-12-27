@@ -71,9 +71,24 @@ export const TOPIC_GUIDES: TopicGuideMeta[] = [
       {
         pregunta: '¿Dónde puedo hacer un test de señales de tránsito?',
         respuesta:
-          'Podés practicar con las preguntas explicadas del [test de conducir de Argentina](/test-de-conducir/argentina/), que incluyen semáforos y prioridades. El test específico de señales está en preparación.',
+          'Podés hacer el [test de señales de tránsito](/temas/senales-de-transito/test/) con 25 preguntas con imagen y respuestas explicadas. También podés practicar con el [test de conducir de Argentina](/test-de-conducir/argentina/), que incluye semáforos y prioridades.',
       },
     ],
+  },
+  {
+    id: 'senales-test',
+    pathname: '/temas/senales-de-transito/test/',
+    title: 'Test de señales de tránsito: 25 preguntas con imagen',
+    description:
+      'Test de señales de tránsito: 25 preguntas con imagen de reglamentarias, preventivas, informativas, demarcación, semáforos y transitorias, con explicación.',
+    h1: 'Test de señales de tránsito: practicá con 25 preguntas con imagen',
+    dateModified: '2026-12-27',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Señales de tránsito', href: '/temas/senales-de-transito/' },
+      { label: 'Test' },
+    ],
+    faq: [],
   },
   {
     id: 'senales-reglamentarias',

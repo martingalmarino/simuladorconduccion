@@ -252,6 +252,11 @@ body.site-internal .jurisdiction-card--buenos-aires-quilmes::before,
 body.site-internal .jurisdiction-card--buenos-aires-lomas-de-zamora::before,
 body.site-internal .jurisdiction-card--buenos-aires-lanus::before { background: var(--naranja); }
 body.site-internal .jurisdiction-card--categoria-a::before { background: var(--naranja); }
+body.site-internal .jurisdiction-card--mendoza::before { background: var(--verde); }
+body.site-internal .jurisdiction-card--salta::before { background: var(--amarillo); }
+body.site-internal .jurisdiction-card--neuquen::before { background: var(--azul); }
+body.site-internal .jurisdiction-card--tucuman::before { background: var(--naranja); }
+body.site-internal .jurisdiction-card--corrientes::before { background: var(--azul-osc); }
 
 body.site-internal .jurisdiction-card .topic-chips {
   display: grid;

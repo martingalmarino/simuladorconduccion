@@ -220,7 +220,7 @@ def validate(root=None):
     check(used_assets == set(assets), 'Unreferenced assets')
     if config['officialExamMode']['enabled'] is True:
         try:
-            exam_profiles = read('data/exam-profiles.json')
+            exam_profiles = read_json(root, 'data/exam-profiles.json')
         except (OSError, ValueError, json.JSONDecodeError) as exc:
             check(False, f'Could not read data/exam-profiles.json: {exc}')
             exam_profiles = {}

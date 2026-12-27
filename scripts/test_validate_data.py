@@ -233,6 +233,41 @@ class ValidateDataTests(unittest.TestCase):
             self.assertEqual(bank['status'], 'published')
             self.assertEqual(bank['questions'], bank['expectedQuestionCount'])
 
+    def test_official_mode_requires_verified_exam_profiles(self):
+        self._write_fixture()
+        config_path = self.tmp / 'data' / 'site-config.json'
+        config = json.loads(config_path.read_text(encoding='utf-8'))
+        config['officialExamMode'] = {
+            'enabled': True,
+            'reason': 'test',
+            'profiles': ['ar-caba-b1'],
+        }
+        config_path.write_text(json.dumps(config, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+        errors, _, _ = validate(self.tmp)
+        self.assertTrue(
+            any('Official mode enabled without verification' in e or 'Could not read data/exam-profiles.json' in e for e in errors),
+            errors,
+        )
+
+        _write_json(
+            self.tmp / 'data' / 'exam-profiles.json',
+            {
+                'profiles': [
+                    {
+                        'id': 'ar-caba-b1',
+                        'jurisdictionId': 'ar-caba',
+                        'enabled': True,
+                        'verified': True,
+                        'questionCount': 40,
+                        'passMark': 34,
+                    }
+                ]
+            },
+        )
+        errors, _, payload = validate(self.tmp)
+        self.assertEqual(errors, [], errors)
+        self.assertEqual(payload['status'], 'PASS')
+
 
 if __name__ == '__main__':
     unittest.main()

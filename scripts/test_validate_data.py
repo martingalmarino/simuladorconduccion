@@ -1,0 +1,238 @@
+#!/usr/bin/env python3
+"""Tests for scripts/validate_data.py (stdlib unittest)."""
+from __future__ import annotations
+
+import json
+import shutil
+import tempfile
+import unittest
+from pathlib import Path
+
+from validate_data import validate
+
+REPO_ROOT = Path(__file__).resolve().parents[1]
+
+
+def _minimal_question(qid: str, jurisdiction_id: str, *, image_id=None, source_id: str):
+    return {
+        'id': qid,
+        'jurisdictionId': jurisdiction_id,
+        'licenseClasses': ['B1'],
+        'topic': 'senales',
+        'prompt': f'Enunciado único {qid}',
+        'options': [
+            {'id': f'{qid}-o1', 'text': 'Opción A'},
+            {'id': f'{qid}-o2', 'text': 'Opción B'},
+            {'id': f'{qid}-o3', 'text': 'Opción C'},
+        ],
+        'correctOptionId': f'{qid}-o1',
+        'explanation': 'Explicación de prueba.',
+        'imageId': image_id,
+        'sources': [{'sourceId': source_id, 'locator': 'art. 1'}],
+        'contentStatus': 'source-checked-draft',
+        'sourceCheckedAt': '2026-10-20',
+        'humanReviewedAt': None,
+        'humanReviewer': None,
+        'authorship': 'original-editorial',
+        'version': 1,
+    }
+
+
+def _write_json(path: Path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+
+class ValidateDataTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp(prefix='validate-data-'))
+        self.addCleanup(shutil.rmtree, self.tmp, ignore_errors=True)
+        (self.tmp / 'data').mkdir()
+        (self.tmp / 'public' / 'images' / 'questions').mkdir(parents=True)
+        # Copy a real SVG so dimension checks pass when the file exists.
+        src_svg = REPO_ROOT / 'public' / 'images' / 'questions' / 'pare.svg'
+        shutil.copy(src_svg, self.tmp / 'public' / 'images' / 'questions' / 'pare.svg')
+
+    def _base_sources(self, include_anexo_l=True):
+        sources = [
+            {
+                'id': 'caba-2148',
+                'title': 'Ley 2148',
+                'publisher': 'Test',
+                'jurisdictionId': 'ar-caba',
+                'url': 'https://example.com/caba',
+                'type': 'legislation',
+                'accessedAt': '2026-10-20',
+            }
+        ]
+        if include_anexo_l:
+            sources.append(
+                {
+                    'id': 'ar-anexo-l-decreto-196-2025',
+                    'title': 'Anexo L vigente (Decreto 196/2025)',
+                    'publisher': 'InfoLEG',
+                    'jurisdictionId': 'ar-nacional',
+                    'url': 'https://servicios.infoleg.gob.ar/infolegInternet/anexos/30000-34999/30389/texactdto779-1995-anexoL.htm',
+                    'type': 'legislation',
+                    'accessedAt': '2026-12-27',
+                }
+            )
+        return sources
+
+    def _site_config(self, bank_id='caba-b1', jurisdiction_id='ar-caba'):
+        return {
+            'siteName': 'Práctica Vial',
+            'locale': 'es-AR',
+            'siteUrl': 'https://www.practicavial.com.ar',
+            'indexableProduction': True,
+            'officialExamMode': {'enabled': False, 'reason': 'test', 'profiles': []},
+            'practiceModes': [],
+            'jurisdictions': [
+                {
+                    'id': jurisdiction_id,
+                    'label': 'CABA',
+                    'slug': 'caba',
+                    'bankId': bank_id,
+                    'geographicScope': 'CABA',
+                    'licenseClasses': ['B1'],
+                    'fullSyllabus': False,
+                }
+            ],
+            'plannedClasses': [],
+            'upcomingTests': [],
+            'notice': 'test',
+            'launchReview': {'humanContentReviewComplete': False, 'note': 'test'},
+        }
+
+    def _assets(self, *, mode='present'):
+        """mode: present | missing | both"""
+        present = {
+            'id': 'pare',
+            'src': '/images/questions/pare.svg',
+            'alt': 'Señal PARE.',
+            'width': 640,
+            'height': 400,
+            'origin': 'original-vector',
+            'createdAt': '2026-10-20',
+        }
+        missing = {
+            'id': 'faltante',
+            'src': '/images/questions/no-existe.svg',
+            'alt': 'Imagen ausente.',
+            'width': 640,
+            'height': 400,
+            'origin': 'original-vector',
+            'createdAt': '2026-10-20',
+        }
+        if mode == 'missing':
+            return [missing]
+        if mode == 'both':
+            return [present, missing]
+        return [present]
+
+    def _write_fixture(
+        self,
+        *,
+        question_count=3,
+        expected_count=3,
+        status='published',
+        image_id='pare',
+        include_anexo_l=True,
+        assets_mode='present',
+        correct_option_spread=True,
+    ):
+        questions = []
+        for i in range(question_count):
+            # Spread correct answers across positions when requested.
+            qid = f'caba-b1-{i+1:03d}'
+            q = _minimal_question(
+                qid,
+                'ar-caba',
+                image_id=image_id if i == 0 else None,
+                source_id='caba-2148',
+            )
+            if correct_option_spread:
+                correct_idx = i % 3
+                q['correctOptionId'] = q['options'][correct_idx]['id']
+            questions.append(q)
+
+        bank = {
+            'schemaVersion': '1.0.0',
+            'bankId': 'caba-b1',
+            'title': 'CABA test',
+            'coverage': 'Fixture de prueba',
+            'expectedQuestionCount': expected_count,
+            'status': status,
+            'questions': questions,
+        }
+        _write_json(self.tmp / 'data' / 'sources.json', self._base_sources(include_anexo_l))
+        _write_json(self.tmp / 'data' / 'assets.json', self._assets(mode=assets_mode))
+        _write_json(self.tmp / 'data' / 'site-config.json', self._site_config())
+        _write_json(self.tmp / 'data' / 'caba-b1.json', bank)
+
+    def test_question_count_matches_expected_config(self):
+        self._write_fixture(question_count=3, expected_count=3, status='published')
+        errors, warnings, payload = validate(self.tmp)
+        self.assertEqual(errors, [])
+        self.assertEqual(warnings, [])
+        self.assertEqual(payload['banks'][0]['expectedQuestionCount'], 3)
+
+    def test_question_count_mismatch_fails(self):
+        self._write_fixture(question_count=2, expected_count=25, status='published')
+        errors, _, _ = validate(self.tmp)
+        self.assertTrue(
+            any('Question count mismatch for caba-b1: expected 25, got 2' in e for e in errors),
+            errors,
+        )
+
+    def test_missing_anexo_l_source_fails(self):
+        self._write_fixture(include_anexo_l=False)
+        errors, _, _ = validate(self.tmp)
+        self.assertTrue(
+            any('Missing required source: ar-anexo-l-decreto-196-2025' in e for e in errors),
+            errors,
+        )
+
+    def test_missing_image_fails_on_published_bank(self):
+        self._write_fixture(
+            status='published',
+            image_id='faltante',
+            assets_mode='missing',
+        )
+        errors, warnings, _ = validate(self.tmp)
+        self.assertTrue(any('Missing image file' in e for e in errors), errors)
+        self.assertFalse(any('Missing image file' in w for w in warnings), warnings)
+
+    def test_missing_image_warns_on_draft_bank(self):
+        self._write_fixture(
+            status='draft',
+            image_id='faltante',
+            assets_mode='missing',
+        )
+        errors, warnings, _ = validate(self.tmp)
+        self.assertFalse(any('Missing image file' in e for e in errors), errors)
+        self.assertTrue(any('Missing image file' in w for w in warnings), warnings)
+
+    def test_unknown_image_id_warns_on_draft_bank(self):
+        self._write_fixture(status='draft', image_id='no-registrada')
+        # Still need the registered asset to be referenced somehow, or unreferenced fails.
+        # First question uses unknown image; add a second illustrated question with real asset.
+        bank_path = self.tmp / 'data' / 'caba-b1.json'
+        bank = json.loads(bank_path.read_text(encoding='utf-8'))
+        bank['questions'][1]['imageId'] = 'pare'
+        bank_path.write_text(json.dumps(bank, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+        errors, warnings, _ = validate(self.tmp)
+        self.assertFalse(any('Missing image asset' in e for e in errors), errors)
+        self.assertTrue(any('Missing image asset' in w for w in warnings), warnings)
+
+    def test_repo_main_data_passes(self):
+        errors, warnings, payload = validate(REPO_ROOT)
+        self.assertEqual(errors, [], errors)
+        self.assertEqual(payload['status'], 'PASS')
+        for bank in payload['banks']:
+            self.assertEqual(bank['status'], 'published')
+            self.assertEqual(bank['questions'], bank['expectedQuestionCount'])
+
+
+if __name__ == '__main__':
+    unittest.main()

@@ -18,4 +18,4 @@ Para renovar las clases A, B y G, el marco nacional pide DNI, la licencia físic
 - Si la licencia A, B o G está vencida, cada jurisdicción informa el plazo local para renovar sin rendir los exámenes de una licencia nueva. Vencido ese plazo, se rinden todos, y mientras tanto no podés conducir.
 - La renovación se puede iniciar en forma remota en la [plataforma de la Licencia Nacional de Conducir](https://lncargentina.seguridadvial.gob.ar/) con usuario Mi Argentina. La licencia digital se emite al finalizar, y la física se pide en el centro emisor.
 
-Los plazos concretos para renovar están en cada guía: [CABA](/licencia/caba/), [Provincia de Buenos Aires](/licencia/buenos-aires/), [Santa Fe](/licencia/santa-fe/) y [Rosario](/licencia/santa-fe/rosario/).
+Los plazos concretos para renovar están en cada guía: [CABA](/licencia/caba/), [Provincia de Buenos Aires](/licencia/buenos-aires/), [Santa Fe](/licencia/santa-fe/), [Rosario](/licencia/santa-fe/rosario/), [Mendoza](/licencia/mendoza/), [Neuquén](/licencia/neuquen/) y [Corrientes](/licencia/corrientes/). En Tucumán, la renovación no está publicada por la Municipalidad de San Miguel de Tucumán al 27/12/2026.

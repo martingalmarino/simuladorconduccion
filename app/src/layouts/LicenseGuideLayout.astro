@@ -15,6 +15,8 @@ interface Frontmatter {
   h1: string;
   url: string;
   fecha_actualizacion?: string;
+  /** Alcance de costos/sedes (capital u otra sede de referencia). */
+  scopeNote?: string;
   faq?: LicenseFaq[];
 }
 
@@ -23,6 +25,7 @@ const pathname = fm.url.endsWith('/') ? fm.url : `${fm.url}/`;
 const guide = getLicenseGuideByPath(pathname);
 const faq = fm.faq ?? guide.faq;
 const dateModified = fm.fecha_actualizacion ?? guide.dateModified;
+const scopeNote = fm.scopeNote ?? guide.scopeNote;
 const title = fm.title;
 const description = fm.description;
 const h1 = fm.h1;
@@ -34,6 +37,7 @@ const jsonLd = licenseGuideJsonLd({
   title,
   description,
   dateModified,
+  scopeNote,
   faq,
 });
 ---
@@ -101,6 +105,14 @@ const jsonLd = licenseGuideJsonLd({
             ))}
           </div>
         </section>
+      )
+    }
+
+    {
+      scopeNote && (
+        <p class="license-guide__scope muted" role="note">
+          {scopeNote}
+        </p>
       )
     }
 

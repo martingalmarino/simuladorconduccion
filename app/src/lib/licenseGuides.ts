@@ -27,6 +27,11 @@ export interface LicenseGuideMeta {
   /** Resumen de una línea para el hub, tomado del intro de cada guía. */
   hubSummary: string;
   hubLabel: string;
+  /**
+   * Alcance editorial (opcional): p. ej. costos/sedes de la capital solamente.
+   * Coincide con `scopeNote` del front matter cuando la guía lo declara.
+   */
+  scopeNote?: string;
   breadcrumbs: LicenseCrumb[];
   practice: LicensePracticeLink[];
   faq: LicenseFaq[];
@@ -152,6 +157,121 @@ export const LICENSE_GUIDES: LicenseGuideMeta[] = [
       },
     ],
     faq: LICENSE_FAQS['santa-fe-rosario'],
+  },
+  {
+    id: 'mendoza',
+    pathname: '/licencia/mendoza/',
+    title: 'Licencia de conducir Mendoza: requisitos, turnos y costos',
+    description:
+      'Cómo sacar la licencia en Mendoza: quién la emite, turnos en Ciudad de Mendoza, curso presencial, costos, edades y la licencia de 17 años.',
+    h1: 'Licencia de conducir en Mendoza: cómo tramitarla paso a paso',
+    dateModified: '2026-12-27',
+    hubLabel: 'Mendoza',
+    hubSummary:
+      'Trámite en el municipio del domicilio; en Capital, Centro Emisor en 9 de Julio 500 con turno por teléfono, CAM o chatbot.',
+    scopeNote:
+      'Marco normativo de la provincia de Mendoza. Los costos, sedes, turnos y requisitos municipales son de la Ciudad de Mendoza y no valen para el resto de la provincia.',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: 'Mendoza' },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS.mendoza,
+  },
+  {
+    id: 'salta',
+    pathname: '/licencia/salta/',
+    title: 'Licencia de conducir Salta: requisitos, turnos y costos',
+    description:
+      'Cómo sacar la licencia en Salta Capital: inicio online, centros emisores, curso, licencia desde los 17, costos, alcohol cero y reglas de principiante.',
+    h1: 'Licencia de conducir en Salta: cómo tramitarla paso a paso',
+    dateModified: '2026-12-27',
+    hubLabel: 'Salta',
+    hubSummary:
+      'En Salta Capital el trámite de principiante empieza online; hay licencia desde los 17 y rige alcohol cero.',
+    scopeNote:
+      'Marco normativo de la provincia de Salta. Los costos, sedes, turnos y requisitos municipales son de la Ciudad de Salta y no valen para el resto de la provincia.',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: 'Salta' },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS.salta,
+  },
+  {
+    id: 'neuquen',
+    pathname: '/licencia/neuquen/',
+    title: 'Licencia de conducir Neuquén: examen teórico y requisitos',
+    description:
+      'Cómo sacar la licencia en Neuquén Capital: examen teórico de 50 preguntas, turnos por MUNI EXPRESS, delegaciones, edades y costos 2027.',
+    h1: 'Licencia de conducir en Neuquén: examen teórico, requisitos y costos',
+    dateModified: '2026-12-27',
+    hubLabel: 'Neuquén',
+    hubSummary:
+      'En Neuquén Capital, turno por MUNI EXPRESS y teórico propio (50 preguntas A/B); rige alcohol cero.',
+    scopeNote:
+      'Marco normativo de la provincia del Neuquén. Los costos, sedes, turnos, requisitos municipales y el formato del examen teórico son de Neuquén Capital y no valen para el resto de la provincia.',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: 'Neuquén' },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS.neuquen,
+  },
+  {
+    id: 'tucuman',
+    pathname: '/licencia/tucuman/',
+    title: 'Licencia de conducir Tucumán: requisitos, turnos y costos',
+    description:
+      'Cómo sacar la licencia en San Miguel de Tucumán: turno por Ciudadano Digital, oficinas del trámite, requisitos, edades desde 16 y 17 años y costos.',
+    h1: 'Licencia de conducir en Tucumán: cómo tramitarla en San Miguel de Tucumán',
+    dateModified: '2026-12-27',
+    hubLabel: 'Tucumán',
+    hubSummary:
+      'En San Miguel de Tucumán, turno online como Ciudadano Digital; rige alcohol cero provincial.',
+    scopeNote:
+      'Marco normativo de la provincia de Tucumán. Los costos, la sede, los turnos y los requisitos municipales son de San Miguel de Tucumán y no valen para el resto de la provincia.',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: 'Tucumán' },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS.tucuman,
+  },
+  {
+    id: 'corrientes',
+    pathname: '/licencia/corrientes/',
+    title: 'Licencia de conducir Corrientes: requisitos, turnos y costos',
+    description:
+      'Cómo sacar la licencia en la Ciudad de Corrientes: curso de Seguridad Vial gratis, inicio online o turno, CEL de Av. Raúl Alfonsín y costos.',
+    h1: 'Licencia de conducir en Corrientes: cómo tramitarla paso a paso',
+    dateModified: '2026-12-27',
+    hubLabel: 'Corrientes',
+    hubSummary:
+      'En la Ciudad de Corrientes, curso de Seguridad Vial gratuito y trámite online o con turno en el CEL.',
+    scopeNote:
+      'Marco normativo de la provincia de Corrientes. Los costos, la sede, los turnos y los requisitos municipales son de la Ciudad de Corrientes y no valen para el resto de la provincia.',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: 'Corrientes' },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS.corrientes,
   },
   {
     id: 'buenos-aires-mar-del-plata',

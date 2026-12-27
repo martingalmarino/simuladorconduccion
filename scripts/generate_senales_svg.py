@@ -14,6 +14,12 @@ OUT_DIRS = [
 ]
 INVENTORY = Path("/cursor/stores/bot/practicavial-datos/svg-pendientes-senales.md")
 MISSING_PATH = Path("/tmp/senales-missing.txt")
+# Coordinator-owned pictograms: never overwrite these files.
+PROTECTED_SVGS = {
+    "t5-banderillero",
+    "t6-hombres-trabajando",
+    "h15-cordon-pintado",
+}
 
 RED = "#c51f32"
 YELLOW = "#f5d000"
@@ -281,6 +287,16 @@ def pic_e() -> str:
     return text(CX, CY + 28, "E", 118, BLACK)
 
 
+def pic_e_block() -> str:
+    """Large block E so R.9 stays readable under the red X."""
+    return (
+        f'<rect x="246" y="108" width="32" height="164" fill="{BLACK}"/>'
+        f'<rect x="246" y="108" width="148" height="32" fill="{BLACK}"/>'
+        f'<rect x="246" y="174" width="124" height="32" fill="{BLACK}"/>'
+        f'<rect x="246" y="240" width="148" height="32" fill="{BLACK}"/>'
+    )
+
+
 def pic_lane_change() -> str:
     return (
         f'<path d="M292 250 V150" stroke="{BLACK}" stroke-width="16"/>'
@@ -293,7 +309,7 @@ def pic_lane_change() -> str:
 
 
 def pic_two_cars_overtake() -> str:
-    return car_side(248, 168, 1.05) + car_side(318, 198, 1.05)
+    return car_rear(286, 200, 0.92) + car_rear(356, 176, 0.92)
 
 
 def pic_headlight() -> str:
@@ -442,9 +458,9 @@ def pic_roundabout() -> str:
 
 def pic_skid() -> str:
     return (
-        car_rear(320, 168, 1.15, BLACK, -18)
-        + f'<path d="M268 250 Q290 268 272 286 Q254 304 276 322" fill="none" stroke="{BLACK}" stroke-width="7"/>'
-        + f'<path d="M348 246 Q370 264 352 282 Q334 300 356 318" fill="none" stroke="{BLACK}" stroke-width="7"/>'
+        car_rear(320, 162, 1.05, BLACK, -18)
+        + f'<path d="M286 242 Q302 256 288 270 Q274 284 290 298" fill="none" stroke="{BLACK}" stroke-width="7"/>'
+        + f'<path d="M338 240 Q354 254 340 268 Q326 282 342 296" fill="none" stroke="{BLACK}" stroke-width="7"/>'
     )
 
 
@@ -730,14 +746,60 @@ def pic_shoulder_work() -> str:
     return pic_digger() + f'<path d="M268 286 H392" stroke="{BLACK}" stroke-width="8"/>'
 
 
+def _clip_poly_rect(points, x0, y0, x1, y1):
+    """Sutherland–Hodgman clip of a polygon to an axis-aligned rectangle."""
+
+    def clip_edge(poly, inside, intersect):
+        if not poly:
+            return []
+        out = []
+        prev = poly[-1]
+        prev_in = inside(prev)
+        for cur in poly:
+            cur_in = inside(cur)
+            if cur_in:
+                if not prev_in:
+                    out.append(intersect(prev, cur))
+                out.append(cur)
+            elif prev_in:
+                out.append(intersect(prev, cur))
+            prev, prev_in = cur, cur_in
+        return out
+
+    def ix(p, q, x):
+        dx = q[0] - p[0]
+        t = 0 if dx == 0 else (x - p[0]) / dx
+        return (x, p[1] + t * (q[1] - p[1]))
+
+    def iy(p, q, y):
+        dy = q[1] - p[1]
+        t = 0 if dy == 0 else (y - p[1]) / dy
+        return (p[0] + t * (q[0] - p[0]), y)
+
+    poly = list(points)
+    poly = clip_edge(poly, lambda p: p[0] >= x0, lambda p, q: ix(p, q, x0))
+    poly = clip_edge(poly, lambda p: p[0] <= x1, lambda p, q: ix(p, q, x1))
+    poly = clip_edge(poly, lambda p: p[1] >= y0, lambda p, q: iy(p, q, y0))
+    poly = clip_edge(poly, lambda p: p[1] <= y1, lambda p, q: iy(p, q, y1))
+    return poly
+
+
 def stripe_band(x, y, w, h) -> str:
     parts = [f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{WHITE}"/>']
     step = 22
     i = -h
+    x1, y1 = x + w, y + h
     while i < w + h:
-        parts.append(
-            f'<polygon points="{x + i},{y} {x + i + 12},{y} {x + i + 12 - h},{y + h} {x + i - h},{y + h}" fill="{ORANGE}"/>'
-        )
+        raw = [
+            (x + i, y),
+            (x + i + 12, y),
+            (x + i + 12 - h, y + h),
+            (x + i - h, y + h),
+        ]
+        clipped = _clip_poly_rect(raw, x, y, x1, y1)
+        if len(clipped) >= 3:
+            pts = " ".join(f"{px:.1f},{py:.1f}" for px, py in clipped)
+            parts.append(f'<polygon points="{pts}" fill="{ORANGE}"/>')
         i += step
     parts.append(
         f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="none" stroke="{BLACK}" stroke-width="3"/>'
@@ -835,7 +897,7 @@ def build() -> None:
     add(
         "r9-no-estacionar-ni-detenerse",
         "No estacionar ni detenerse",
-        circ_white(pic_e() + slash(232, 102, 408, 278, 20) + slash(408, 102, 232, 278, 20)),
+        circ_white(pic_e_block() + slash(232, 102, 408, 278, 20) + slash(408, 102, 232, 278, 20)),
     )
     add("r10-prohibicion-cambiar-carril", "Prohibición de cambiar de carril", prohib(pic_lane_change()))
 
@@ -1584,6 +1646,8 @@ def parse_inventory_ids() -> list[str]:
 
 
 def write_svg(sid: str, content: str) -> None:
+    if sid in PROTECTED_SVGS:
+        return
     for d in OUT_DIRS:
         d.mkdir(parents=True, exist_ok=True)
         (d / f"{sid}.svg").write_text(content, encoding="utf-8")

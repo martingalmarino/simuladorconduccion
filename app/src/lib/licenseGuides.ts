@@ -30,6 +30,8 @@ export interface LicenseGuideMeta {
   breadcrumbs: LicenseCrumb[];
   practice: LicensePracticeLink[];
   faq: LicenseFaq[];
+  /** Subguías de ciudad a listar en grilla (p. ej. en la guía provincial). */
+  childGuideIds?: string[];
 }
 
 /**
@@ -82,6 +84,14 @@ export const LICENSE_GUIDES: LicenseGuideMeta[] = [
       { label: 'Simulacro de la Provincia', soon: true },
     ],
     faq: LICENSE_FAQS['buenos-aires'],
+    childGuideIds: [
+      'buenos-aires-mar-del-plata',
+      'buenos-aires-san-isidro',
+      'buenos-aires-moron',
+      'buenos-aires-quilmes',
+      'buenos-aires-lomas-de-zamora',
+      'buenos-aires-lanus',
+    ],
   },
   {
     id: 'santa-fe',
@@ -137,6 +147,144 @@ export const LICENSE_GUIDES: LicenseGuideMeta[] = [
       },
     ],
     faq: LICENSE_FAQS['santa-fe-rosario'],
+  },
+  {
+    id: 'buenos-aires-mar-del-plata',
+    pathname: '/licencia/buenos-aires/mar-del-plata/',
+    title: 'Licencia de conducir Mar del Plata: turnos, sedes y costos',
+    description:
+      'Cómo sacar la licencia de conducir en Mar del Plata: turno por MDQ Digital, las 7 sedes del listado oficial, dos charlas obligatorias, examen y costos.',
+    h1: 'Licencia de conducir en Mar del Plata: cómo tramitarla paso a paso',
+    dateModified: '2026-12-27',
+    hubLabel: 'Mar del Plata',
+    hubSummary:
+      'Turnos por MDQ Digital, sedes municipales y dos charlas obligatorias de educación vial.',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: 'Buenos Aires', href: '/licencia/buenos-aires/' },
+      { label: 'Mar del Plata' },
+    ],
+    practice: [
+      { label: 'Test de conducir de la Provincia', soon: true },
+      { label: 'Simulacro de la Provincia', soon: true },
+    ],
+    faq: LICENSE_FAQS['buenos-aires-mar-del-plata'],
+  },
+  {
+    id: 'buenos-aires-san-isidro',
+    pathname: '/licencia/buenos-aires/san-isidro/',
+    title: 'Licencia de conducir San Isidro: turnos en TESI y costos',
+    description:
+      'Cómo sacar la licencia de conducir en San Isidro: turno prepago en TESI, sede de Dardo Rocha 3444 en Martínez, práctico en el Hipódromo, examen y costos.',
+    h1: 'Licencia de conducir en San Isidro: cómo tramitarla paso a paso',
+    dateModified: '2026-12-27',
+    hubLabel: 'San Isidro',
+    hubSummary:
+      'Turno prepago en TESI, sede en Dardo Rocha 3444 (Martínez) y práctico en el Hipódromo.',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: 'Buenos Aires', href: '/licencia/buenos-aires/' },
+      { label: 'San Isidro' },
+    ],
+    practice: [
+      { label: 'Test de conducir de la Provincia', soon: true },
+      { label: 'Simulacro de la Provincia', soon: true },
+    ],
+    faq: LICENSE_FAQS['buenos-aires-san-isidro'],
+  },
+  {
+    id: 'buenos-aires-moron',
+    pathname: '/licencia/buenos-aires/moron/',
+    title: 'Licencia de conducir Morón: turnos, requisitos y costos',
+    description:
+      'Cómo sacar la licencia de conducir en Morón: turno en el portal municipal, sede de Rivadavia 17399, curso de los martes y costos desde el 01/10/2026.',
+    h1: 'Licencia de conducir en Morón: cómo tramitarla paso a paso',
+    dateModified: '2026-12-27',
+    hubLabel: 'Morón',
+    hubSummary:
+      'Turno en el portal municipal y trámite en Rivadavia 17399, con curso los martes.',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: 'Buenos Aires', href: '/licencia/buenos-aires/' },
+      { label: 'Morón' },
+    ],
+    practice: [
+      { label: 'Test de conducir de la Provincia', soon: true },
+      { label: 'Simulacro de la Provincia', soon: true },
+    ],
+    faq: LICENSE_FAQS['buenos-aires-moron'],
+  },
+  {
+    id: 'buenos-aires-quilmes',
+    pathname: '/licencia/buenos-aires/quilmes/',
+    title: 'Licencia de conducir Quilmes: sede, turnos y costos',
+    description:
+      'Cómo sacar la licencia de conducir en Quilmes: turno en Mi Quilmes Digital, sede de Av. Calchaquí 3049, curso presencial de 2 horas y costos.',
+    h1: 'Licencia de conducir en Quilmes: cómo tramitarla paso a paso',
+    dateModified: '2026-12-27',
+    hubLabel: 'Quilmes',
+    hubSummary:
+      'Turno en Mi Quilmes Digital y sede en Av. Calchaquí 3049, Quilmes Oeste.',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: 'Buenos Aires', href: '/licencia/buenos-aires/' },
+      { label: 'Quilmes' },
+    ],
+    practice: [
+      { label: 'Test de conducir de la Provincia', soon: true },
+      { label: 'Simulacro de la Provincia', soon: true },
+    ],
+    faq: LICENSE_FAQS['buenos-aires-quilmes'],
+  },
+  {
+    id: 'buenos-aires-lomas-de-zamora',
+    pathname: '/licencia/buenos-aires/lomas-de-zamora/',
+    title: 'Licencia de conducir Lomas de Zamora: turnos y costos',
+    description:
+      'Cómo sacar la licencia de conducir en Lomas de Zamora: turno online en Comunidad Lomas, Polo Vial de Las Heras 2200, curso en el Teatro Municipal y costos.',
+    h1: 'Licencia de conducir en Lomas de Zamora: cómo tramitarla paso a paso',
+    dateModified: '2026-12-27',
+    hubLabel: 'Lomas de Zamora',
+    hubSummary:
+      'Turno en Comunidad Lomas y trámite en el Polo Vial de Las Heras 2200.',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: 'Buenos Aires', href: '/licencia/buenos-aires/' },
+      { label: 'Lomas de Zamora' },
+    ],
+    practice: [
+      { label: 'Test de conducir de la Provincia', soon: true },
+      { label: 'Simulacro de la Provincia', soon: true },
+    ],
+    faq: LICENSE_FAQS['buenos-aires-lomas-de-zamora'],
+  },
+  {
+    id: 'buenos-aires-lanus',
+    pathname: '/licencia/buenos-aires/lanus/',
+    title: 'Licencia de conducir Lanús: turnos, requisitos y costos',
+    description:
+      'Cómo sacar la licencia de conducir en Lanús: turno por Lanús Digital o en la sede de 29 de Septiembre 3130, curso online y costos 2026 y 2027.',
+    h1: 'Licencia de conducir en Lanús: cómo tramitarla paso a paso',
+    dateModified: '2026-12-27',
+    hubLabel: 'Lanús',
+    hubSummary:
+      'Turno por Lanús Digital o en 29 de Septiembre 3130, con sellados en la sede.',
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: 'Buenos Aires', href: '/licencia/buenos-aires/' },
+      { label: 'Lanús' },
+    ],
+    practice: [
+      { label: 'Test de conducir de la Provincia', soon: true },
+      { label: 'Simulacro de la Provincia', soon: true },
+    ],
+    faq: LICENSE_FAQS['buenos-aires-lanus'],
   },
 ];
 

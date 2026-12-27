@@ -41,6 +41,9 @@ fuentes:
   - nombre: "San Isidro: Se moderniza el trámite de licencias"
     url: "https://www.sanisidro.gob.ar/novedades/se-moderniza-tramite-licencias-se-reduce-espera-hora"
     fecha_consulta: "2026-12-27"
+  - nombre: "Ley 15.558: Ley Impositiva 2026, arts. 53 y 61"
+    url: "https://normas.gba.gob.ar/documentos/Bd5moXfD.html"
+    fecha_consulta: "2026-12-27"
   - nombre: "Seguridad Vial PBA: Licencias de conducir"
     url: "https://gba.gob.ar/seguridadvial/licencias_de_conducir"
     fecha_consulta: "2026-12-27"
@@ -110,6 +113,8 @@ El municipio no publica el horario de atención de Dardo Rocha 3444. Para consul
 | Certificado de legalidad | Monto publicado por la [Municipalidad de San Isidro](https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/certificado-legalidad) al 27/12/2026: $31.852,50 |
 
 El total de $59.307,50 se compone de la tasa municipal ($43.400), la provincial con CEPAT ($5.747,50) y el CENAT ($10.150).
+
+La tasa provincial y el CEPAT surgen de la [Ley 15.558](https://normas.gba.gob.ar/documentos/Bd5moXfD.html), la Ley Impositiva 2026 (art. 61).
 
 **Exenciones en la renovación:** solo en la renovación, el arancel municipal está exento para personas con discapacidad (CUD), excombatientes de Malvinas y jubilados con haber mínimo.
 
@@ -200,5 +205,6 @@ La página de primera vez pide el certificado de aprobación del curso de Educac
 - [San Isidro: reemplazo](https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/reemplazo). Consultado el 27/12/2026.
 - [San Isidro: Manual de Educación Vial (marzo 2026)](https://sanisidro.gob.ar/sites/default/files/documentos/2026/08/manual_educacion_vial.pdf). Consultado el 27/12/2026.
 - [San Isidro: Se moderniza el trámite de licencias](https://www.sanisidro.gob.ar/novedades/se-moderniza-tramite-licencias-se-reduce-espera-hora). Consultado el 27/12/2026.
+- [Ley 15.558: Ley Impositiva 2026, arts. 53 y 61](https://normas.gba.gob.ar/documentos/Bd5moXfD.html). Consultado el 27/12/2026.
 - [Seguridad Vial PBA: Licencias de conducir](https://gba.gob.ar/seguridadvial/licencias_de_conducir). Consultado el 27/12/2026.
 - [Ley provincial 15.402: alcohol cero](https://normas.gba.gob.ar/ar-b/ley/2023/15402/334888). Consultado el 27/12/2026.

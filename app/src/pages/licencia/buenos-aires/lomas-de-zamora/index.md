@@ -35,6 +35,9 @@ fuentes:
   - nombre: "Lomas de Zamora: Ordenanza Impositiva 2026 (Ord. 19.467)"
     url: "https://formularios.lomasdezamora.gov.ar/descargas/tasas/Ordenanza-Impositiva-2026.pdf"
     fecha_consulta: "2026-12-27"
+  - nombre: "Ley 15.558: Ley Impositiva 2026, arts. 53 y 61"
+    url: "https://normas.gba.gob.ar/documentos/Bd5moXfD.html"
+    fecha_consulta: "2026-12-27"
   - nombre: "Seguridad Vial PBA: Licencias de conducir"
     url: "https://gba.gob.ar/seguridadvial/licencias_de_conducir"
     fecha_consulta: "2026-12-27"
@@ -104,6 +107,8 @@ El municipio no publica el horario de apertura de lunes a viernes del Polo Vial.
 | Duplicado por 5 años | Monto publicado por la [Municipalidad de Lomas de Zamora](https://lomasdezamora.eregulations.org/procedure/print/332/167/step/0?showRecourses=true&showCertification=false&l=es) al 27/12/2026: $58.029,50 |
 
 El original por 5 años se compone de la tasa municipal ($52.560), el CENAT ($10.150) y la tasa provincial con CEPAT ($5.747,50). La guía de trámites advierte que los costos pueden modificarse.
+
+La tasa provincial y el CEPAT surgen de la [Ley 15.558](https://normas.gba.gob.ar/documentos/Bd5moXfD.html), la Ley Impositiva 2026 (art. 61).
 
 ## Cómo es el examen teórico en Lomas de Zamora
 
@@ -196,4 +201,5 @@ Por la demora de insumos, a las 48 horas del trámite se entrega una constancia 
 - [Lomas de Zamora: guía de trámites, reemplazo](https://lomasdezamora.eregulations.org/procedure/print/407/397/step/0?showRecourses=true&showCertification=false&l=es). Consultado el 27/12/2026.
 - [Lomas de Zamora: Licencias de conducir](https://lomasdezamora.gov.ar/tramites/licencias-de-conducir). Consultado el 27/12/2026.
 - [Lomas de Zamora: Ordenanza Impositiva 2026 (Ord. 19.467)](https://formularios.lomasdezamora.gov.ar/descargas/tasas/Ordenanza-Impositiva-2026.pdf). Consultado el 27/12/2026.
+- [Ley 15.558: Ley Impositiva 2026, arts. 53 y 61](https://normas.gba.gob.ar/documentos/Bd5moXfD.html). Consultado el 27/12/2026.
 - [Seguridad Vial PBA: Licencias de conducir](https://gba.gob.ar/seguridadvial/licencias_de_conducir). Consultado el 27/12/2026.

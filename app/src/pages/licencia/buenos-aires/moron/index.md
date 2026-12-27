@@ -29,6 +29,9 @@ fuentes:
   - nombre: "Boletín Especial N° 4, septiembre 2026 (Decreto 1855/2026)"
     url: "https://www.moron.gob.ar/wp-content/uploads/Boletin-Especial-N%C2%B0-4-Septiembre-2026.pdf"
     fecha_consulta: "2026-12-27"
+  - nombre: "Ley 15.558: Ley Impositiva 2026, arts. 53 y 61"
+    url: "https://normas.gba.gob.ar/documentos/Bd5moXfD.html"
+    fecha_consulta: "2026-12-27"
   - nombre: "Seguridad Vial PBA: Licencias de conducir"
     url: "https://gba.gob.ar/seguridadvial/licencias_de_conducir"
     fecha_consulta: "2026-12-27"
@@ -117,6 +120,8 @@ Los valores rigen **desde el 01/10/2026**.
 
 El original por 5 años se compone de la tasa municipal ($33.331), el CENAT ($10.150) y la tasa provincial con CEPAT ($5.747,50).
 
+La tasa provincial y el CEPAT surgen de la [Ley 15.558](https://normas.gba.gob.ar/documentos/Bd5moXfD.html), la Ley Impositiva 2026 (art. 61).
+
 **Medios de pago:** en las cajas BAPRO se puede pagar en efectivo, con débito o con QR. No se aceptan tarjetas de crédito, y el débito no incluye CABAL ni Maestro.
 
 ## Cómo es el examen teórico en Morón
@@ -200,4 +205,5 @@ No. Según el portal municipal, los días de lluvia no hay examen práctico.
 - [Municipalidad de Morón: solicitud de turno](https://apps.moron.gob.ar/licwebv2/sacarTurno/0). Consultado el 27/12/2026.
 - [Municipalidad de Morón: Manual de Educación Vial 2026](https://apps.moron.gob.ar/licwebv2/ManualConductor). Consultado el 27/12/2026.
 - [Boletín Especial N° 4, septiembre 2026 (Decreto 1855/2026)](https://www.moron.gob.ar/wp-content/uploads/Boletin-Especial-N%C2%B0-4-Septiembre-2026.pdf). Consultado el 27/12/2026.
+- [Ley 15.558: Ley Impositiva 2026, arts. 53 y 61](https://normas.gba.gob.ar/documentos/Bd5moXfD.html). Consultado el 27/12/2026.
 - [Seguridad Vial PBA: Licencias de conducir](https://gba.gob.ar/seguridadvial/licencias_de_conducir). Consultado el 27/12/2026.

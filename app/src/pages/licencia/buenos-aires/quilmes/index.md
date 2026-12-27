@@ -32,6 +32,9 @@ fuentes:
   - nombre: "Ordenanza 14.427/2025: Código Tributario de Quilmes 2026"
     url: "https://sibom.slyt.gba.gob.ar/bulletins/14123/contents/2326096"
     fecha_consulta: "2026-12-27"
+  - nombre: "Ley 15.558: Ley Impositiva 2026, arts. 53 y 61"
+    url: "https://normas.gba.gob.ar/documentos/Bd5moXfD.html"
+    fecha_consulta: "2026-12-27"
   - nombre: "Seguridad Vial PBA: Licencias de conducir"
     url: "https://gba.gob.ar/seguridadvial/licencias_de_conducir"
     fecha_consulta: "2026-12-27"
@@ -120,6 +123,8 @@ El municipio publica manuales del curso para [auto](https://www.quilmes.gov.ar/s
 
 El total de $45.595,50 se compone de la tasa municipal ($29.698), la provincial con CEPAT ($5.747,50) y el CENAT ($10.150).
 
+La tasa provincial y el CEPAT surgen de la [Ley 15.558](https://normas.gba.gob.ar/documentos/Bd5moXfD.html), la Ley Impositiva 2026 (art. 61).
+
 - **Exenciones:** según la Ordenanza 14.427/2025, están exentas de la tasa municipal las personas de 70 años en adelante, los bomberos voluntarios de Quilmes y el personal de las Policías de la Provincia con domicilio en Quilmes. Por eso pagan solo la parte provincial y el CENAT.
 - **Moto:** la ordenanza dice que la clase A incrementa la tasa un 30 %, pero el total con moto publicado en Mi Quilmes Digital no coincide con ese porcentaje. Tomá como referencia el total publicado.
 - **Medios de pago:** según la página general, solo efectivo y débito del Banco Provincia.
@@ -199,5 +204,6 @@ Tenés 90 días para retirar la licencia. Si no la retirás, caduca.
 - [Quilmes: Duplicado](https://www.quilmes.gov.ar/servicios/licencia-de-conducir-duplicado.php). Consultado el 27/12/2026.
 - [Quilmes: Ampliación](https://www.quilmes.gov.ar/servicios/licencia-de-conducir-ampliacion.php). Consultado el 27/12/2026.
 - [Ordenanza 14.427/2025: Código Tributario de Quilmes 2026](https://sibom.slyt.gba.gob.ar/bulletins/14123/contents/2326096). Consultado el 27/12/2026.
+- [Ley 15.558: Ley Impositiva 2026, arts. 53 y 61](https://normas.gba.gob.ar/documentos/Bd5moXfD.html). Consultado el 27/12/2026.
 - [Seguridad Vial PBA: Licencias de conducir](https://gba.gob.ar/seguridadvial/licencias_de_conducir). Consultado el 27/12/2026.
 - [Ley provincial 15.402: alcohol cero](https://normas.gba.gob.ar/ar-b/ley/2023/15402/334888). Consultado el 27/12/2026.

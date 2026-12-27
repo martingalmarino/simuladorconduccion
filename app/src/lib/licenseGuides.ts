@@ -389,6 +389,236 @@ export const LICENSE_GUIDES: LicenseGuideMeta[] = [
     faq: LICENSE_FAQS['santiago-del-estero'],
   },
   {
+    id: 'entre-rios',
+    pathname: '/licencia/entre-rios/',
+    title: "Licencia de conducir Entre Ríos: requisitos, turnos y costos",
+    description:
+      "Cómo sacar la licencia en Entre Ríos: trámite en Paraná, Concordia, Gualeguaychú, Concepción del Uruguay y Colón, turnos, costos en UTR y alcohol cero.",
+    h1: "Licencia de conducir en Entre Ríos: cómo tramitarla en cada municipio",
+    dateModified: '2026-12-27',
+    hubLabel: "Entre Ríos",
+    hubSummary:
+      "En Paraná, el trámite se inicia en línea en Mi Paraná; de 16 a 21 años, curso virtual Mi Primera Licencia; rige alcohol cero.",
+    scopeNote:
+      "Marco normativo de la provincia de Entre Ríos (alcohol cero por la Ley 10.460). Los costos, sedes, turnos y requisitos son municipales: se relevan Paraná (capital), Concordia, Gualeguaychú, Concepción del Uruguay y Colón, y cada uno vale solo para su municipio. Los montos de Paraná se expresan en UTR porque el valor en pesos no está verificado.",
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: "Entre Ríos" },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS['entre-rios'],
+  },
+  {
+    id: 'misiones',
+    pathname: '/licencia/misiones/',
+    title: "Licencia de conducir Misiones: requisitos, costos y edades",
+    description:
+      "Cómo sacar la licencia en Misiones: trámite en los CAV de Posadas y en Oberá, requisitos, costos, edades desde 16 y 17 años, vigencias y alcohol cero.",
+    h1: "Licencia de conducir en Misiones: cómo tramitarla en Posadas y Oberá",
+    dateModified: '2026-12-27',
+    hubLabel: "Misiones",
+    hubSummary:
+      "En Posadas, trámite presencial en los CAV; licencia A1.1 desde los 16 y B1 desde los 17; alcohol cero municipal.",
+    scopeNote:
+      "Marco general de la provincia de Misiones. Los costos, sedes, requisitos, edades y vigencias son municipales: se relevan Posadas (capital) y Oberá, y cada uno vale solo para su municipio. El alcohol cero citado es municipal de Posadas. Los montos de Oberá se expresan en U.T. porque el valor en pesos no está verificado.",
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: "Misiones" },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS.misiones,
+  },
+  {
+    id: 'la-pampa',
+    pathname: '/licencia/la-pampa/',
+    title: "Licencia de conducir La Pampa: requisitos, turnos y costos",
+    description:
+      "Cómo sacar la licencia en La Pampa: formación virtual en Santa Rosa, turnos, examen en General Pico con 90 % o 100 %, costos en MTM y alcohol cero.",
+    h1: "Licencia de conducir en La Pampa: cómo tramitarla en Santa Rosa y General Pico",
+    dateModified: '2026-12-27',
+    hubLabel: "La Pampa",
+    hubSummary:
+      "En Santa Rosa, formación 100 % virtual para primera licencia y teórico presencial; principiante con letrero verde 6 meses.",
+    scopeNote:
+      "Marco normativo de la provincia de La Pampa (adhesión a la Ley 24.449 por la Ley 1713 y alcohol cero). Los costos, sedes, turnos y requisitos son municipales: se relevan Santa Rosa (capital) y General Pico, y cada uno vale solo para su municipio. El umbral de aprobación del examen teórico (90 %, 100 % profesionales) es solo de General Pico. Los costos de Santa Rosa se expresan en MTM porque el municipio no publica el monto en pesos.",
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: "La Pampa" },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS['la-pampa'],
+  },
+  {
+    id: 'la-rioja',
+    pathname: '/licencia/la-rioja/',
+    title: "Licencia de conducir La Rioja: requisitos, Cepar y costos",
+    description:
+      "Cómo sacar la licencia en la Ciudad de La Rioja: Cepar Norte y Sur, curso presencial, requisitos, costos en UTM, principiante, renovación y alcohol cero.",
+    h1: "Licencia de conducir en La Rioja: cómo tramitarla en la Ciudad de La Rioja",
+    dateModified: '2026-12-27',
+    hubLabel: "La Rioja",
+    hubSummary:
+      "En la Ciudad de La Rioja, Cepar Norte o Sur con curso presencial; hasta los 21 años solo A y B; rige alcohol cero.",
+    scopeNote:
+      "Marco normativo de la provincia de La Rioja (alcohol cero por la Ley 10.579). Los costos, sedes, turnos, requisitos y reglas de la Ordenanza 6706 son de la Ciudad de La Rioja (capital) y no valen para el resto de la provincia. Los costos se expresan en UTM porque el municipio no publica el monto en pesos.",
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: "La Rioja" },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS['la-rioja'],
+  },
+  {
+    id: 'san-juan',
+    pathname: '/licencia/san-juan/',
+    title: "Licencia de conducir San Juan: requisitos, turnos y costos",
+    description:
+      "Cómo sacar la licencia en San Juan con Emicar: curso online obligatorio, turno, sede en Rawson, requisitos, costos con el CENAT incluido y vigencias.",
+    h1: "Licencia de conducir en San Juan: cómo tramitarla con Emicar",
+    dateModified: '2026-12-27',
+    hubLabel: "San Juan",
+    hubSummary:
+      "La emite Emicar S.A. (no los municipios), con sede en Rawson; curso obligatorio en línea; CENAT incluido en el total.",
+    scopeNote:
+      "Provincia de San Juan. A diferencia de otras provincias, la licencia no la emiten los municipios: la emite la empresa concesionaria Emicar S.A., con sede central en Rawson (Gran San Juan) y operativos temporarios del Ministerio de Gobierno en otros departamentos. Los costos son el tarifario provincial de Emicar. Por el spam de apuestas en el sitio de Emicar, las fuentes de Emicar se enlazan a copias archivadas cuando existen; el tarifario y la tabla de clases son imágenes incluidas en la página Licencia común, y se enlazan a la copia archivada de esa página.",
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: "San Juan" },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS['san-juan'],
+  },
+  {
+    id: 'san-luis',
+    pathname: '/licencia/san-luis/',
+    title: "Licencia de conducir San Luis: requisitos, examen y costos",
+    description:
+      "Cómo sacar la licencia en San Luis: centros CIPE 4.0, turno por WhatsApp, examen teórico de 30 preguntas, derecho de carnet en U.M.M. y renovación.",
+    h1: "Licencia de conducir en San Luis: cómo tramitarla paso a paso",
+    dateModified: '2026-12-27',
+    hubLabel: "San Luis",
+    hubSummary:
+      "La emite la CIPE 4.0; turno por WhatsApp; teórico de 30 preguntas al 80 % en 30 minutos; rige alcohol cero.",
+    scopeNote:
+      "Marco de la provincia de San Luis: la licencia la emite la CIPE 4.0 en centros de distintas localidades. Los derechos de carnet en U.M.M. son de la Ciudad de San Luis; el derecho de carnet de Villa Mercedes no está publicado.",
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: "San Luis" },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS['san-luis'],
+  },
+  {
+    id: 'rio-negro',
+    pathname: '/licencia/rio-negro/',
+    title: "Licencia de conducir Río Negro: requisitos, examen y costos",
+    description:
+      "Cómo sacar la licencia en Río Negro: Viedma y Bariloche, requisitos, turnos, el 90 % que publica Bariloche, costos en módulos fiscales y alcohol.",
+    h1: "Licencia de conducir en Río Negro: cómo tramitarla en Viedma y Bariloche",
+    dateModified: '2026-12-27',
+    hubLabel: "Río Negro",
+    hubSummary:
+      "La emiten los municipios; en Bariloche el teórico se aprueba con el 90 %; costos en módulos fiscales.",
+    scopeNote:
+      "Marco normativo de la provincia de Río Negro. La licencia la emiten los municipios. Los requisitos, sedes y costos municipales son de Viedma (capital) y de San Carlos de Bariloche, y no valen para el resto de la provincia. Los costos en módulos fiscales son de Bariloche; los de Viedma no están publicados.",
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: "Río Negro" },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS['rio-negro'],
+  },
+  {
+    id: 'chubut',
+    pathname: '/licencia/chubut/',
+    title: "Licencia de conducir Chubut: requisitos, examen y costos",
+    description:
+      "Cómo sacar la licencia en Chubut: Rawson, Trelew, Puerto Madryn, Comodoro y Esquel, el examen de Trelew, costos, turnos y renovación.",
+    h1: "Licencia de conducir en Chubut: cómo tramitarla en cada municipio",
+    dateModified: '2026-12-27',
+    hubLabel: "Chubut",
+    hubSummary:
+      "La emiten los municipios; Trelew publica 25 preguntas con hasta 4 errores; rige alcohol cero.",
+    scopeNote:
+      "Marco normativo de la provincia del Chubut. La licencia la emiten los municipios. Los requisitos, sedes, turnos y costos municipales son de Rawson (capital), Trelew, Puerto Madryn, Comodoro Rivadavia y Esquel, y no valen para el resto de la provincia. El formato del examen teórico publicado es solo el de Trelew.",
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: "Chubut" },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS.chubut,
+  },
+  {
+    id: 'santa-cruz',
+    pathname: '/licencia/santa-cruz/',
+    title: "Licencia de conducir Santa Cruz: requisitos, examen y costos",
+    description:
+      "Cómo sacar la licencia en Santa Cruz: Río Gallegos y El Calafate, requisitos, turnos, aranceles 2026 con descuento por buena conducta y renovación.",
+    h1: "Licencia de conducir en Santa Cruz: cómo tramitarla en Río Gallegos y El Calafate",
+    dateModified: '2026-12-27',
+    hubLabel: "Santa Cruz",
+    hubSummary:
+      "En Río Gallegos, descuento del 30 % por buena conducta; etapas curso, teórico, psicofísico y práctico.",
+    scopeNote:
+      "Marco normativo de la provincia de Santa Cruz. La licencia nacional la otorgan los municipios adheridos. Los requisitos, sedes, turnos y costos municipales son de Río Gallegos (capital) y de El Calafate, y no valen para el resto de la provincia. Los aranceles publicados son de Río Gallegos; los de El Calafate no están publicados.",
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: "Santa Cruz" },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS['santa-cruz'],
+  },
+  {
+    id: 'tierra-del-fuego',
+    pathname: '/licencia/tierra-del-fuego/',
+    title: "Licencia de conducir Tierra del Fuego: requisitos y costos",
+    description:
+      "Cómo sacar la licencia en Tierra del Fuego: Ushuaia, Río Grande y Tolhuin, requisitos, turnos, costos municipales, examen y renovación.",
+    h1: "Licencia de conducir en Tierra del Fuego: cómo tramitarla en Ushuaia, Río Grande y Tolhuin",
+    dateModified: '2026-12-27',
+    hubLabel: "Tierra del Fuego",
+    hubSummary:
+      "Se emite en Ushuaia, Río Grande y Tolhuin; caducidad a los 89/90 días del vencimiento; rige alcohol cero.",
+    scopeNote:
+      "Marco normativo de la provincia de Tierra del Fuego, Antártida e Islas del Atlántico Sur. La licencia se emite en los municipios. Los requisitos, sedes, turnos y costos municipales son de Ushuaia (capital), Río Grande y Tolhuin. Los costos publicados son de Ushuaia y Río Grande; los de Tolhuin no están publicados.",
+    breadcrumbs: [
+      { label: 'Inicio', href: '/' },
+      { label: 'Licencia', href: '/licencia/' },
+      { label: "Tierra del Fuego" },
+    ],
+    practice: [
+      { label: 'Test de conducir de Argentina', href: '/test-de-conducir/argentina/' },
+    ],
+    faq: LICENSE_FAQS['tierra-del-fuego'],
+  },
+  {
     id: 'buenos-aires-mar-del-plata',
     pathname: '/licencia/buenos-aires/mar-del-plata/',
     title: 'Licencia de conducir Mar del Plata: turnos, sedes y costos',

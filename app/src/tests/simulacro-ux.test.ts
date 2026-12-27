@@ -121,6 +121,8 @@ function makeSimulacroSession(overrides?: {
   startedAt?: string;
   timeLimitSeconds?: number;
   answers?: Record<string, string | null>;
+  /** Seed del RNG; distinto evita attemptId colisionando si Date.now() no avanza. */
+  seed?: number;
 }): { session: PracticeSession; questions: PreparedQuestion[] } {
   const questions = Array.from({ length: 40 }, (_, i) =>
     makePrepared({ id: `q-${i}`, topic: `t-${i % 4}` }),
@@ -136,7 +138,7 @@ function makeSimulacroSession(overrides?: {
     contentVersion: 'v1',
     practiceModes,
     simulacro,
-    random: seededRandom(21),
+    random: seededRandom(overrides?.seed ?? 21),
     startedAt: overrides?.startedAt,
   });
   if (overrides?.answers) {
@@ -474,6 +476,7 @@ describe('resultado persistente tras finish / timeout', () => {
 
     const { session: next } = makeSimulacroSession({
       startedAt: '2026-01-02T10:00:00.000Z',
+      seed: 22,
     });
     saveSession(next);
     const decision = reloadDecision(questions, Date.parse(next.startedAt) + 1_000);

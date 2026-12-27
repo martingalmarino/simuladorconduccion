@@ -308,19 +308,13 @@ export default function QuizApp(props: QuizAppProps) {
           <IndependenceNote />
           <p className="muted">{notice}</p>
           {questionsError && <p className="storage-note">{questionsError}</p>}
-          {!questions && !questionsError && (
-            <p className="muted" role="status">
-              Cargando preguntas…
-            </p>
-          )}
-          {questions && (
-          <p className="muted">
-            Hay {questions.length} preguntas disponibles. Si elegís {questions.length}, practicás
-            todas (no se generan {questions.length} nuevas cada vez).
+          <p className="muted" role="status">
+            {questions
+              ? `Hay ${questions.length} preguntas disponibles. Si elegís ${questions.length}, practicás todas (no se generan ${questions.length} nuevas cada vez).`
+              : questionsError
+                ? null
+                : 'Cargando preguntas…'}
           </p>
-          )}
-          {questions && (
-          <>
 
           <label id="mode-label">Modalidad</label>
           <div className="mode-grid" role="group" aria-labelledby="mode-label">
@@ -353,14 +347,19 @@ export default function QuizApp(props: QuizAppProps) {
                 onClick={() => setCount(n)}
               >
                 {n} preguntas
-                {n === questions.length ? ' (todas)' : ''}
+                {questions && n === questions.length ? ' (todas)' : ''}
               </button>
             ))}
           </div>
 
           <div className="btn-row">
-            <button type="button" className="btn btn--primary" onClick={startNew}>
-              Empezar a practicar
+            <button
+              type="button"
+              className="btn btn--primary"
+              onClick={startNew}
+              disabled={!questions?.length}
+            >
+              {questions ? 'Empezar a practicar' : 'Cargando…'}
             </button>
             <a className="btn btn--secondary" href={`/test-de-conducir/${jurisdiction.slug}/`}>
               Estudiar las preguntas
@@ -385,8 +384,6 @@ export default function QuizApp(props: QuizAppProps) {
                 Borrar historial local
               </button>
             </div>
-          )}
-          </>
           )}
         </section>
       )}

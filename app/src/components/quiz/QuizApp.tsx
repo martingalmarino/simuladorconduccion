@@ -803,13 +803,19 @@ export default function QuizApp(props: QuizAppProps) {
                 {session.timeLimitSeconds == null
                   ? ' Sin cronómetro oficial.'
                   : session.timerIsOfficial
-                    ? ''
+                    ? ` Tiempo máximo: ${Math.round(session.timeLimitSeconds / 60)} min.`
                     : session.timeEstimated
                       ? ' El tiempo es estimado.'
                       : ' El timer es de práctica (no oficial).'}
               </p>
               {session.formatDisclaimer ? (
                 <FormatDisclaimerNote text={session.formatDisclaimer} />
+              ) : null}
+              {session.eliminatoryNote ? (
+                <p className="storage-note" role="note" style={{ marginTop: '0.5rem' }}>
+                  {session.eliminatoryNote}{' '}
+                  <a href="/fuentes-y-metodologia/">Fuentes y metodología</a>.
+                </p>
               ) : null}
               {session.examSources[0] && (
                 <p className="muted" style={{ fontSize: '0.85rem', margin: 0 }}>

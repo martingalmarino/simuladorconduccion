@@ -107,6 +107,22 @@ def main():
                 used_assets.add(q['imageId'])
         check(len(positions) == 3, f'Correct answers concentrated in one position: {j["bankId"]}')
         stats.append({'bank':j['bankId'],'questions':len(questions),'illustratedQuestions':sum(q['imageId'] is not None for q in questions),'topics':len(set(q['topic'] for q in questions)),'schema':schema})
+    active_bank_ids = {j['bankId'] for j in config['jurisdictions']}
+    for archived in config.get('archivedBanks', []):
+        bank_id = archived.get('bankId')
+        check(isinstance(bank_id, str) and bank_id, 'archivedBanks entry missing bankId')
+        if not isinstance(bank_id, str) or not bank_id:
+            continue
+        check(bank_id not in active_bank_ids, f'Archived bank still active: {bank_id}')
+        bank_path = ROOT / 'data' / f'{bank_id}.json'
+        check(bank_path.is_file(), f'Missing archived bank: {bank_id}')
+        if not bank_path.is_file():
+            continue
+        bank = read(f'data/{bank_id}.json')
+        for q in bank.get('questions', []):
+            if q.get('imageId') is not None:
+                check(q['imageId'] in assets, f'Unknown archived image: {q.get("id")}')
+                used_assets.add(q['imageId'])
     check(used_assets == set(assets), 'Unreferenced assets')
     check(config['officialExamMode']['enabled'] is False, 'Official mode enabled without verification')
     site_url = config.get('siteUrl')

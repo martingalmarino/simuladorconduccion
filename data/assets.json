@@ -7,7 +7,14 @@
     "height": 400,
     "origin": "original-vector",
     "createdAt": "2026-10-20",
-    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación."
+    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación.",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "semaforo-amarillo-intermitente",
@@ -17,7 +24,13 @@
     "height": 400,
     "origin": "original-vector",
     "createdAt": "2026-10-20",
-    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación."
+    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación.",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "semaforo-rojo-intermitente",
@@ -27,7 +40,14 @@
     "height": 400,
     "origin": "original-vector",
     "createdAt": "2026-10-20",
-    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación."
+    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación.",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "doble-linea-continua",
@@ -37,7 +57,14 @@
     "height": 400,
     "origin": "original-vector",
     "createdAt": "2026-10-20",
-    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación."
+    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación.",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "white",
+      "asphalt"
+    ]
   },
   {
     "id": "pare",
@@ -47,7 +74,13 @@
     "height": 400,
     "origin": "original-vector",
     "createdAt": "2026-10-20",
-    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación."
+    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación.",
+    "signFamily": "R",
+    "shape": "octagon",
+    "colors": [
+      "white",
+      "red"
+    ]
   },
   {
     "id": "ceda-el-paso",
@@ -57,7 +90,14 @@
     "height": 400,
     "origin": "original-vector",
     "createdAt": "2026-10-20",
-    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación."
+    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación.",
+    "signFamily": "R",
+    "shape": "inverted-triangle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "velocidad-maxima-40",
@@ -67,7 +107,14 @@
     "height": 400,
     "origin": "original-vector",
     "createdAt": "2026-10-20",
-    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación."
+    "note": "Ilustración educativa simplificada; no es un plano técnico de fabricación.",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "ar50-semaforo-rojo",
@@ -79,7 +126,14 @@
     "createdAt": "2026-10-21",
     "sourceId": "ar-ley-24449",
     "locator": "Artículo 44 a.2 a a.5",
-    "note": "Ilustración educativa original; la intermitencia se indica con texto, sin animación."
+    "note": "Ilustración educativa original; la intermitencia se indica con texto, sin animación.",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "ar50-semaforo-amarillo",
@@ -91,7 +145,13 @@
     "createdAt": "2026-10-21",
     "sourceId": "ar-ley-24449",
     "locator": "Artículo 44 a.2 a a.5",
-    "note": "Ilustración educativa original; la intermitencia se indica con texto, sin animación."
+    "note": "Ilustración educativa original; la intermitencia se indica con texto, sin animación.",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "ar50-semaforo-amarillo-intermitente",
@@ -103,7 +163,13 @@
     "createdAt": "2026-10-21",
     "sourceId": "ar-ley-24449",
     "locator": "Artículo 44 a.2 a a.5",
-    "note": "Ilustración educativa original; la intermitencia se indica con texto, sin animación."
+    "note": "Ilustración educativa original; la intermitencia se indica con texto, sin animación.",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "ar50-semaforo-rojo-intermitente",
@@ -115,7 +181,14 @@
     "createdAt": "2026-10-21",
     "sourceId": "ar-ley-24449",
     "locator": "Artículo 44 a.2 a a.5",
-    "note": "Ilustración educativa original; la intermitencia se indica con texto, sin animación."
+    "note": "Ilustración educativa original; la intermitencia se indica con texto, sin animación.",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "f1-ramal-ferroviario-inactivo",
@@ -129,7 +202,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "F",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black"
+    ]
   },
   {
     "id": "f2-cuidado-trenes-paso-peatonal",
@@ -143,7 +222,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "F",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "f3-cruce-sin-barreras",
@@ -157,7 +243,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "F",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "h1-separacion-sentidos",
@@ -171,7 +264,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "white",
+      "asphalt"
+    ]
   },
   {
     "id": "h10-inscripcion-pare",
@@ -185,7 +285,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "white",
+      "asphalt"
+    ]
   },
   {
     "id": "h11-estacionamiento",
@@ -199,7 +305,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "white",
+      "asphalt"
+    ]
   },
   {
     "id": "h12-inscripcion-ceda-el-paso",
@@ -213,7 +325,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "white",
+      "asphalt"
+    ]
   },
   {
     "id": "h13-cruce-ferroviario",
@@ -227,7 +345,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "white",
+      "asphalt"
+    ]
   },
   {
     "id": "h14-separador-transito",
@@ -241,7 +365,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "black",
+      "asphalt"
+    ]
   },
   {
     "id": "h15-cordon-pintado",
@@ -255,7 +386,16 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "white",
+      "red",
+      "gray",
+      "asphalt"
+    ]
   },
   {
     "id": "h16-tachas",
@@ -269,7 +409,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "black",
+      "asphalt"
+    ]
   },
   {
     "id": "h17-delineadores",
@@ -283,7 +430,15 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "white",
+      "orange",
+      "asphalt"
+    ]
   },
   {
     "id": "h18-marcas-niebla",
@@ -297,7 +452,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "white",
+      "asphalt"
+    ]
   },
   {
     "id": "h2-linea-carril",
@@ -311,7 +473,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "white",
+      "asphalt"
+    ]
   },
   {
     "id": "h3-borde-calzada",
@@ -325,7 +493,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "white",
+      "asphalt"
+    ]
   },
   {
     "id": "h4-linea-detencion",
@@ -339,7 +513,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "white",
+      "asphalt"
+    ]
   },
   {
     "id": "h5-senda-peatonal",
@@ -353,7 +534,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "white",
+      "asphalt"
+    ]
   },
   {
     "id": "h6-senda-ciclistas",
@@ -367,7 +554,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "white",
+      "black",
+      "asphalt"
+    ]
   },
   {
     "id": "h7-lineas-reduccion-velocidad",
@@ -381,7 +575,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "white",
+      "asphalt"
+    ]
   },
   {
     "id": "h8-marcas-canalizadoras",
@@ -395,7 +596,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "yellow",
+      "white",
+      "asphalt"
+    ]
   },
   {
     "id": "h9-flechas",
@@ -409,7 +617,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "H",
+    "shape": "road-marking",
+    "colors": [
+      "white",
+      "asphalt"
+    ]
   },
   {
     "id": "i-camino-paso-transitable",
@@ -423,7 +637,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "i-comienzo-autopista",
@@ -437,7 +658,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "blue"
+    ]
   },
   {
     "id": "i-comienzo-fin-zona-urbana",
@@ -451,7 +678,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "green"
+    ]
   },
   {
     "id": "i-desvio-cambio-sentido",
@@ -465,7 +698,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "red",
+      "blue"
+    ]
   },
   {
     "id": "i-direcciones-permitidas",
@@ -479,7 +719,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "blue"
+    ]
   },
   {
     "id": "i-educativa-respete-las-senales",
@@ -493,7 +739,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black"
+    ]
   },
   {
     "id": "i-esquema-recorrido",
@@ -507,7 +759,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "green"
+    ]
   },
   {
     "id": "i-estacionamiento-permitido",
@@ -521,7 +779,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "blue"
+    ]
   },
   {
     "id": "i-fin-autopista",
@@ -535,7 +799,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "red",
+      "blue"
+    ]
   },
   {
     "id": "i-jurisdiccion-accidente-geografico",
@@ -549,7 +820,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "green"
+    ]
   },
   {
     "id": "i-mojon-kilometrico",
@@ -563,7 +840,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "post",
+    "colors": [
+      "white",
+      "black"
+    ]
   },
   {
     "id": "i-nomenclatura-autopista",
@@ -577,7 +860,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "blue"
+    ]
   },
   {
     "id": "i-nomenclatura-urbana",
@@ -591,7 +880,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black"
+    ]
   },
   {
     "id": "i-permitido-girar",
@@ -605,7 +900,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "blue"
+    ]
   },
   {
     "id": "i-ruta-nacional",
@@ -619,7 +920,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "shield",
+    "colors": [
+      "white",
+      "black"
+    ]
   },
   {
     "id": "i-ruta-panamericana",
@@ -633,7 +940,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "shield",
+    "colors": [
+      "white",
+      "black"
+    ]
   },
   {
     "id": "i-ruta-provincial",
@@ -647,7 +960,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black"
+    ]
   },
   {
     "id": "i-servicio-estacion",
@@ -661,7 +980,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "blue"
+    ]
   },
   {
     "id": "i-utilizacion-carriles",
@@ -675,7 +1001,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "green"
+    ]
   },
   {
     "id": "i-velocidades-maximas-permitidas",
@@ -689,7 +1021,15 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "red",
+      "blue"
+    ]
   },
   {
     "id": "i15-calle-sin-salida",
@@ -703,7 +1043,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "red",
+      "blue"
+    ]
   },
   {
     "id": "i5-identificacion-localidades",
@@ -717,7 +1064,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "green"
+    ]
   },
   {
     "id": "i6-7-orientacion",
@@ -731,7 +1085,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "I",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "green"
+    ]
   },
   {
     "id": "luces-bajas-cartel",
@@ -745,7 +1105,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "p1-1-cruce-ferrovial-en-giro",
@@ -759,7 +1126,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
   },
   {
     "id": "p1-cruce-ferrovial",
@@ -773,7 +1147,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
   },
   {
     "id": "p10-estrechamiento",
@@ -787,7 +1168,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p11-1-riesgo-atascamiento",
@@ -801,7 +1188,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
   },
   {
     "id": "p11-baden",
@@ -815,7 +1209,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p11-calzada-irregular",
@@ -829,7 +1229,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p11-lomada",
@@ -843,7 +1249,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p12-calzada-resbaladiza",
@@ -857,7 +1269,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
   },
   {
     "id": "p13-proyeccion-piedras",
@@ -871,7 +1290,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
   },
   {
     "id": "p14-derrumbes",
@@ -885,7 +1311,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
   },
   {
     "id": "p15-tunel",
@@ -899,7 +1332,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
   },
   {
     "id": "p16-puente-angosto",
@@ -913,7 +1353,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p17-puente-movil",
@@ -927,7 +1373,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p18-altura-limitada",
@@ -941,7 +1393,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p19-ancho-limitado",
@@ -955,7 +1413,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p2-chevron-curva",
@@ -969,7 +1433,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "p2-panel-aproximacion",
@@ -983,7 +1454,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "p2-panel-obstaculo-rigido",
@@ -997,7 +1475,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "p20-fin-calzada-dividida",
@@ -1011,7 +1496,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p20-principio-calzada-dividida",
@@ -1025,7 +1516,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p21-rotonda",
@@ -1039,7 +1536,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p22-incorporacion-transito-lateral",
@@ -1053,7 +1556,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p23-inicio-doble-circulacion",
@@ -1067,7 +1576,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p24-1-encrucijada-paso-a-nivel-en-giro",
@@ -1081,7 +1596,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p24-bifurcacion",
@@ -1095,7 +1616,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p24-cruce",
@@ -1109,7 +1636,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p24-empalme",
@@ -1123,7 +1656,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p25-escolares",
@@ -1137,7 +1676,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p25-ninos",
@@ -1151,7 +1696,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p26-ciclistas",
@@ -1165,7 +1716,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p26-jinetes",
@@ -1179,7 +1736,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p27-animales-sueltos-ciervo",
@@ -1193,7 +1756,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p27-animales-sueltos-vaca",
@@ -1207,7 +1776,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p28-corredor-aereo",
@@ -1221,7 +1796,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p29-vehiculos-extranos",
@@ -1235,7 +1816,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p3-cruz-san-andres",
@@ -1249,7 +1836,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "cross",
+    "colors": [
+      "white",
+      "red"
+    ]
   },
   {
     "id": "p30-vientos-fuertes-laterales",
@@ -1263,7 +1856,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p31-flecha-direccional",
@@ -1277,7 +1876,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "rectangle",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p32-proximidad-semaforo",
@@ -1291,7 +1896,15 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black",
+      "red",
+      "green"
+    ]
   },
   {
     "id": "p33-proximidad-senal-restrictiva",
@@ -1305,7 +1918,15 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "p34-fin-prevencion",
@@ -1319,7 +1940,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "white",
+      "black",
+      "gray"
+    ]
   },
   {
     "id": "p4-curva-cerrada",
@@ -1333,7 +1961,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p5-cruce-peatones",
@@ -1347,7 +1981,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p6-atencion",
@@ -1361,7 +2001,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p7-curva",
@@ -1375,7 +2021,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p8-camino-sinuoso",
@@ -1389,7 +2041,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "p9-pendiente-ascendente",
@@ -1403,7 +2061,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
   },
   {
     "id": "p9-pendiente-descendente",
@@ -1417,7 +2082,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "P",
+    "shape": "diamond",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
   },
   {
     "id": "r1-no-avanzar",
@@ -1431,7 +2103,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r10-prohibicion-cambiar-carril",
@@ -1445,7 +2124,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r11-limitacion-peso",
@@ -1459,7 +2145,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r12-limitacion-altura",
@@ -1473,7 +2166,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r13-limitacion-ancho",
@@ -1487,7 +2187,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r14-limitacion-largo",
@@ -1501,7 +2208,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r16-velocidad-minima",
@@ -1515,7 +2229,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "red",
+      "blue"
+    ]
   },
   {
     "id": "r17-estacionamiento-exclusivo",
@@ -1529,7 +2250,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "red",
+      "blue"
+    ]
   },
   {
     "id": "r18-circulacion-exclusiva",
@@ -1543,7 +2271,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "red",
+      "blue"
+    ]
   },
   {
     "id": "r19-cadenas-nieve",
@@ -1557,7 +2292,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r2-contramano",
@@ -1571,7 +2313,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "red"
+    ]
   },
   {
     "id": "r20-giro-obligatorio",
@@ -1585,7 +2333,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r21-sentido-circulacion",
@@ -1599,7 +2354,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r22-paso-obligado",
@@ -1613,7 +2375,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r23-transito-pesado-derecha",
@@ -1627,7 +2396,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r24-peatones-izquierda",
@@ -1641,7 +2417,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r25-puesto-control",
@@ -1655,7 +2438,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r26-comienzo-doble-mano",
@@ -1669,7 +2459,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r29-preferencia-avance",
@@ -1683,7 +2480,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r3-no-circular",
@@ -1697,7 +2501,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r30-barrera-ferrovial",
@@ -1711,7 +2522,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "device",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r31-fin-prohibicion",
@@ -1725,7 +2543,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "gray"
+    ]
   },
   {
     "id": "r32-fin-imposicion",
@@ -1739,7 +2563,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "red",
+      "blue"
+    ]
   },
   {
     "id": "r4-no-girar-derecha",
@@ -1753,7 +2584,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r4-no-girar-izquierda",
@@ -1767,7 +2605,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r5-no-girar-en-u",
@@ -1781,7 +2626,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r6-no-adelantar",
@@ -1795,7 +2647,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r7-no-ruidos-molestos",
@@ -1809,7 +2668,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r8-no-estacionar",
@@ -1823,7 +2689,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "r9-no-estacionar-ni-detenerse",
@@ -1837,7 +2710,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "R",
+    "shape": "circle",
+    "colors": [
+      "white",
+      "black",
+      "red"
+    ]
   },
   {
     "id": "semaforo-amarillo",
@@ -1851,7 +2731,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black"
+    ]
   },
   {
     "id": "semaforo-carril-reversible",
@@ -1865,7 +2751,15 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black",
+      "red",
+      "green"
+    ]
   },
   {
     "id": "semaforo-cruce-ferrovial",
@@ -1879,7 +2773,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "black",
+      "red"
+    ]
   },
   {
     "id": "semaforo-flecha-direccional",
@@ -1893,7 +2793,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black",
+      "green"
+    ]
   },
   {
     "id": "semaforo-peatonal",
@@ -1907,7 +2814,15 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "white",
+      "black",
+      "orange"
+    ]
   },
   {
     "id": "semaforo-peatonal-ferroviario",
@@ -1921,7 +2836,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "white",
+      "black"
+    ]
   },
   {
     "id": "semaforo-verde",
@@ -1935,7 +2857,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "S",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "black",
+      "green"
+    ]
   },
   {
     "id": "senales-resumen-grupos",
@@ -1949,7 +2878,19 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "group",
+    "shape": "device",
+    "colors": [
+      "yellow",
+      "white",
+      "black",
+      "red",
+      "blue",
+      "green",
+      "orange",
+      "asphalt"
+    ]
   },
   {
     "id": "t1-carretera-en-construccion",
@@ -1963,7 +2904,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "orange"
+    ]
   },
   {
     "id": "t10-longitud-construccion",
@@ -1977,7 +2925,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "orange"
+    ]
   },
   {
     "id": "t11-fin-construccion",
@@ -1991,7 +2946,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "rectangle",
+    "colors": [
+      "black",
+      "orange"
+    ]
   },
   {
     "id": "t2-desvio",
@@ -2005,7 +2966,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "orange"
+    ]
   },
   {
     "id": "t3-un-solo-carril",
@@ -2019,7 +2987,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "orange"
+    ]
   },
   {
     "id": "t4-estrechamiento-calzada",
@@ -2033,7 +3008,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "diamond",
+    "colors": [
+      "black",
+      "orange"
+    ]
   },
   {
     "id": "t5-banderillero",
@@ -2047,7 +3028,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "diamond",
+    "colors": [
+      "black",
+      "orange"
+    ]
   },
   {
     "id": "t6-hombres-trabajando",
@@ -2061,7 +3048,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "diamond",
+    "colors": [
+      "black",
+      "orange"
+    ]
   },
   {
     "id": "t7-equipo-pesado",
@@ -2075,7 +3068,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "diamond",
+    "colors": [
+      "black",
+      "orange"
+    ]
   },
   {
     "id": "t8-trabajos-banquina",
@@ -2089,7 +3088,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "diamond",
+    "colors": [
+      "black",
+      "orange"
+    ]
   },
   {
     "id": "t9-zona-explosivos",
@@ -2103,7 +3108,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "rectangle",
+    "colors": [
+      "white",
+      "black",
+      "orange"
+    ]
   },
   {
     "id": "transitoria-cono",
@@ -2117,7 +3129,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "device",
+    "colors": [
+      "white",
+      "orange"
+    ]
   },
   {
     "id": "transitoria-tambor",
@@ -2131,7 +3149,14 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "device",
+    "colors": [
+      "white",
+      "black",
+      "orange"
+    ]
   },
   {
     "id": "transitoria-valla",
@@ -2145,6 +3170,13 @@
     "sourceId": "ansv-catalogo-senaletica",
     "locator": "Catálogo visual Anexo L (ANSV)",
     "license": "CC-BY-4.0",
-    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen)."
+    "note": "Reproducción vectorial original de Práctica Vial basada en el catálogo ANSV; redibujada como SVG (cambios respecto del material de origen).",
+    "signFamily": "T",
+    "shape": "device",
+    "colors": [
+      "white",
+      "black",
+      "orange"
+    ]
   }
 ]

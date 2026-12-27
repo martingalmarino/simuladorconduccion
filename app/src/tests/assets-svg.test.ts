@@ -48,6 +48,9 @@ describe('assets SVG', () => {
       expect(asset.src.startsWith('/images/questions/')).toBe(true);
       expect(asset.origin).toBe('original-vector');
       expect(asset.alt.trim().length).toBeGreaterThan(0);
+      expect(asset.signFamily, `falta signFamily: ${asset.id}`).toBeTruthy();
+      expect(asset.shape, `falta shape: ${asset.id}`).toBeTruthy();
+      expect(asset.colors?.length, `faltan colors: ${asset.id}`).toBeGreaterThan(0);
 
       const appPath = path.join(PUBLIC_ROOT, asset.src.replace(/^\//, ''));
       const repoPath = path.join(REPO_PUBLIC, asset.src.replace(/^\//, ''));

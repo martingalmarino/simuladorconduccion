@@ -114,6 +114,9 @@ class ValidateDataTests(unittest.TestCase):
             'height': 400,
             'origin': 'original-vector',
             'createdAt': '2026-10-20',
+            'signFamily': 'R',
+            'shape': 'octagon',
+            'colors': ['white', 'red'],
         }
         missing = {
             'id': 'faltante',
@@ -123,6 +126,9 @@ class ValidateDataTests(unittest.TestCase):
             'height': 400,
             'origin': 'original-vector',
             'createdAt': '2026-10-20',
+            'signFamily': 'R',
+            'shape': 'circle',
+            'colors': ['white', 'red'],
         }
         if mode == 'missing':
             return [missing]
@@ -230,7 +236,7 @@ class ValidateDataTests(unittest.TestCase):
         assets_path = self.tmp / 'data' / 'assets.json'
         assets = json.loads(assets_path.read_text(encoding='utf-8'))
         catalog_svg = self.tmp / 'public' / 'images' / 'questions' / 'r2-contramano.svg'
-        shutil.copy(self.tmp / 'public' / 'images' / 'questions' / 'pare.svg', catalog_svg)
+        shutil.copy(REPO_ROOT / 'public' / 'images' / 'questions' / 'r2-contramano.svg', catalog_svg)
         assets.append(
             {
                 'id': 'r2-contramano',
@@ -243,6 +249,9 @@ class ValidateDataTests(unittest.TestCase):
                 'usageStatus': 'catalog',
                 'sourceId': 'ansv-catalogo-senaletica',
                 'license': 'CC-BY-4.0',
+                'signFamily': 'R',
+                'shape': 'circle',
+                'colors': ['white', 'red'],
             }
         )
         assets_path.write_text(json.dumps(assets, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
@@ -255,7 +264,7 @@ class ValidateDataTests(unittest.TestCase):
         assets_path = self.tmp / 'data' / 'assets.json'
         assets = json.loads(assets_path.read_text(encoding='utf-8'))
         catalog_svg = self.tmp / 'public' / 'images' / 'questions' / 'r2-contramano.svg'
-        shutil.copy(self.tmp / 'public' / 'images' / 'questions' / 'pare.svg', catalog_svg)
+        shutil.copy(REPO_ROOT / 'public' / 'images' / 'questions' / 'r2-contramano.svg', catalog_svg)
         assets.append(
             {
                 'id': 'r2-contramano',
@@ -266,6 +275,9 @@ class ValidateDataTests(unittest.TestCase):
                 'origin': 'original-vector',
                 'createdAt': '2026-12-27',
                 'usageStatus': 'catalog',
+                'signFamily': 'R',
+                'shape': 'circle',
+                'colors': ['white', 'red'],
             }
         )
         assets_path.write_text(json.dumps(assets, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
@@ -321,6 +333,79 @@ class ValidateDataTests(unittest.TestCase):
         errors, _, payload = validate(self.tmp)
         self.assertEqual(errors, [], errors)
         self.assertEqual(payload['status'], 'PASS')
+
+    def _write_p_asset(self, *, shape='diamond', svg=None, colors=None):
+        self._write_fixture()
+        svg_path = self.tmp / 'public' / 'images' / 'questions' / 'p7-curva.svg'
+        svg_path.write_text(
+            svg
+            or (
+                '<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400">'
+                '<rect width="640" height="400" fill="#f5f7fb"/>'
+                '<polygon points="320,26 512,190 320,354 128,190" fill="#f5d000" '
+                'stroke="#121212" stroke-width="8"/>'
+                '</svg>'
+            ),
+            encoding='utf-8',
+        )
+        assets_path = self.tmp / 'data' / 'assets.json'
+        assets = json.loads(assets_path.read_text(encoding='utf-8'))
+        assets.append(
+            {
+                'id': 'p7-curva',
+                'src': '/images/questions/p7-curva.svg',
+                'alt': 'Curva.',
+                'width': 640,
+                'height': 400,
+                'origin': 'original-vector',
+                'createdAt': '2026-12-27',
+                'usageStatus': 'catalog',
+                'signFamily': 'P',
+                'shape': shape,
+                'colors': colors or ['yellow', 'black'],
+            }
+        )
+        assets_path.write_text(json.dumps(assets, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+    def test_p_family_diamond_passes(self):
+        self._write_p_asset()
+        errors, _, payload = validate(self.tmp)
+        self.assertEqual(errors, [], errors)
+        self.assertEqual(payload['status'], 'PASS')
+
+    def test_p_family_triangle_declaration_fails(self):
+        self._write_p_asset(shape='triangle')
+        errors, _, _ = validate(self.tmp)
+        self.assertTrue(
+            any('P family shape must be diamond: p7-curva declared triangle' in e for e in errors),
+            errors,
+        )
+
+    def test_p_family_triangle_svg_fails(self):
+        triangle_svg = (
+            '<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400">'
+            '<rect width="640" height="400" fill="#f5f7fb"/>'
+            '<polygon points="320,40 560,340 80,340" fill="#fff" stroke="#c51f32" stroke-width="16"/>'
+            '</svg>'
+        )
+        self._write_p_asset(svg=triangle_svg, colors=['white', 'red'])
+        errors, _, _ = validate(self.tmp)
+        self.assertTrue(
+            any('SVG shape does not match declared diamond: p7-curva' in e for e in errors),
+            errors,
+        )
+        self.assertTrue(
+            any('P diamond must declare yellow and black: p7-curva' in e for e in errors),
+            errors,
+        )
+
+    def test_repo_assets_declare_family_shape_and_colors(self):
+        assets = json.loads((REPO_ROOT / 'data' / 'assets.json').read_text(encoding='utf-8'))
+        self.assertEqual(len(assets), 156)
+        for asset in assets:
+            self.assertIn(asset.get('signFamily'), ('P', 'R', 'I', 'H', 'S', 'T', 'F', 'group'), asset['id'])
+            self.assertTrue(asset.get('shape'), asset['id'])
+            self.assertTrue(asset.get('colors'), asset['id'])
 
 
 if __name__ == '__main__':

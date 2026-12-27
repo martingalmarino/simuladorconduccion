@@ -3,6 +3,7 @@ import Layout from '../components/Layout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import IndependenceNote from '../components/IndependenceNote.astro';
 import {
+  getLicenseGuide,
   getLicenseGuideByPath,
   licenseGuideJsonLd,
   type LicenseFaq,
@@ -26,6 +27,7 @@ const title = fm.title;
 const description = fm.description;
 const h1 = fm.h1;
 const updatedLabel = dateModified.split('-').reverse().join('/');
+const childGuides = (guide.childGuideIds ?? []).map((id) => getLicenseGuide(id));
 
 const jsonLd = licenseGuideJsonLd({
   ...guide,
@@ -72,6 +74,33 @@ const jsonLd = licenseGuideJsonLd({
             ))}
           </ul>
         </nav>
+      )
+    }
+
+    {
+      childGuides.length > 0 && (
+        <section class="license-hub__guides license-guide__cities" aria-labelledby="guias-ciudades">
+          <h2 id="guias-ciudades">Guías por ciudad</h2>
+          <p class="license-guide__cities-lead">
+            El trámite se hace en el Centro Emisor de tu municipio. Estas guías detallan turnos, sedes y costos locales:
+          </p>
+          <div class="card-grid license-hub__grid">
+            {childGuides.map((child) => (
+              <article
+                class:list={['card', 'jurisdiction-card', 'jurisdiction-card--buenos-aires', `jurisdiction-card--${child.id}`]}
+              >
+                <p class="kicker">Guía</p>
+                <h3>{child.hubLabel}</h3>
+                <p class="jurisdiction-card__coverage">{child.hubSummary}</p>
+                <div class="btn-row">
+                  <a class="btn btn--primary" href={child.pathname}>
+                    Leer la guía
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
       )
     }
 

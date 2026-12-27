@@ -1,0 +1,474 @@
+{
+  "generado": "2026-12-27",
+  "descripcion": "Formato oficial verificado del examen teórico de licencia de conducir, por jurisdicción y categoría (B1 y A), para el modo simulacro de practicavial.com.ar. null = dato no publicado en fuente oficial. Fuentes no oficiales (Trivorio) solo se usan en contradicciones[].",
+  "jurisdicciones": [
+    {
+      "jurisdiccion": "Nacional (ANSV - Licencia Nacional de Conducir)",
+      "jurisdiccion_id": "nacional",
+      "categorias": {
+        "B1": {
+          "cantidad_preguntas": 40,
+          "tiempo_limite_min": 75,
+          "aprobacion": {
+            "tipo": "porcentaje_y_minimo_correctas",
+            "porcentaje": 90,
+            "minimo_correctas": 36,
+            "sobre": 40,
+            "texto": "Calificación igual o superior al 90 %, es decir 36 de 40 preguntas correctas, además de responder correctamente las preguntas de carácter eliminatorio."
+          },
+          "eliminatorias": {
+            "existen": "posibles",
+            "cantidad": null,
+            "detalle": "La norma dice que el examen 'podrá tener algunas preguntas de carácter eliminatorio', cuyo desconocimiento implica la no aprobación. No fija cuántas son."
+          },
+          "modalidad": "Opción múltiple (multiple choice), con posible inclusión de una pregunta a desarrollar (caso práctico). Digital; en papel si el centro emisor no tiene la infraestructura o si el postulante lo pide. Preguntas seleccionadas al azar por tema, según la clase de licencia. Puede rendirse en forma remota o presencial (Decreto 779/95, Anexo 1, art. 14 a.5, según Decreto 196/2025).",
+          "notas": "Aplica a las clases A, B y G: el mismo Título III regula el examen teórico de las clases A, B y G, así que B1 y las demás clases de ese grupo tienen el mismo formato. El tiempo es 'preestablecido por el evaluador', depende de la categoría y no puede superar 1 h 15 min (75 min); la norma no publica un tiempo distinto por clase. Es el estándar para los centros emisores del Sistema Nacional de Licencias (SiNaLiC); cada jurisdicción puede aplicar un formato propio (ver CABA, Santa Fe y PBA). Si se desaprueba, nuevo turno después de 15 días. El examen aprobado vale 12 meses. Vigencia: el Anexo I de la Disp. 219/2025 rige desde el 29/10/2025 (Disp. 220/2025) y dejó sin efecto el Anexo I de la Disp. 54/2025, que tenía el mismo formato (40 preguntas, 90 %, 1 h 15).",
+          "fuente_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024",
+          "referencia": "Disposición ANSV 219/2025, Anexo I (DI-2025-117746460-APN-ANSV#MEC), Capítulo 2, Título III 'Examen teórico ... Clases A, B y G', puntos 7 y 8 (págs. 58-59 del anexo)",
+          "fecha_consulta": "2026-12-27",
+          "verificado": true,
+          "fuentes_adicionales": [
+            "https://www.argentina.gob.ar/normativa/nacional/norma-419407/texto (Disp. ANSV 220/2025, vigencia)"
+          ]
+        },
+        "A": {
+          "cantidad_preguntas": 40,
+          "tiempo_limite_min": 75,
+          "aprobacion": {
+            "tipo": "porcentaje_y_minimo_correctas",
+            "porcentaje": 90,
+            "minimo_correctas": 36,
+            "sobre": 40,
+            "texto": "Calificación igual o superior al 90 %, es decir 36 de 40 preguntas correctas, además de responder correctamente las preguntas de carácter eliminatorio."
+          },
+          "eliminatorias": {
+            "existen": "posibles",
+            "cantidad": null,
+            "detalle": "La norma dice que el examen 'podrá tener algunas preguntas de carácter eliminatorio', cuyo desconocimiento implica la no aprobación. No fija cuántas son."
+          },
+          "modalidad": "Opción múltiple (multiple choice), con posible inclusión de una pregunta a desarrollar (caso práctico). Digital; en papel si el centro emisor no tiene la infraestructura o si el postulante lo pide. Preguntas seleccionadas al azar por tema, según la clase de licencia. Puede rendirse en forma remota o presencial (Decreto 779/95, Anexo 1, art. 14 a.5, según Decreto 196/2025).",
+          "notas": "Aplica a las clases A, B y G: el mismo Título III regula el examen teórico de las clases A, B y G, así que A y las demás clases de ese grupo tienen el mismo formato. El tiempo es 'preestablecido por el evaluador', depende de la categoría y no puede superar 1 h 15 min (75 min); la norma no publica un tiempo distinto por clase. Es el estándar para los centros emisores del Sistema Nacional de Licencias (SiNaLiC); cada jurisdicción puede aplicar un formato propio (ver CABA, Santa Fe y PBA). Si se desaprueba, nuevo turno después de 15 días. El examen aprobado vale 12 meses. Vigencia: el Anexo I de la Disp. 219/2025 rige desde el 29/10/2025 (Disp. 220/2025) y dejó sin efecto el Anexo I de la Disp. 54/2025, que tenía el mismo formato (40 preguntas, 90 %, 1 h 15).",
+          "fuente_url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024",
+          "referencia": "Disposición ANSV 219/2025, Anexo I (DI-2025-117746460-APN-ANSV#MEC), Capítulo 2, Título III 'Examen teórico ... Clases A, B y G', puntos 7 y 8 (págs. 58-59 del anexo)",
+          "fecha_consulta": "2026-12-27",
+          "verificado": true,
+          "fuentes_adicionales": [
+            "https://www.argentina.gob.ar/normativa/nacional/norma-419407/texto (Disp. ANSV 220/2025, vigencia)"
+          ]
+        }
+      },
+      "variaciones_municipales": [],
+      "contradicciones": [
+        {
+          "tema": "Quién define el formato",
+          "no_oficial": "Trivorio (https://www.trivorio.com/licencia y su simulador de motos) dice que 'no hay un formato nacional' y que la cantidad de preguntas, el tiempo y el mínimo para aprobar los decide cada centro de emisión.",
+          "oficial": "El Anexo I de la Disp. ANSV 219/2025 fija para las clases A, B y G 40 preguntas, 90 % (36/40) y hasta 1 h 15 min. Las jurisdicciones pueden tener formatos propios (CABA, Santa Fe, PBA), pero existe un estándar nacional.",
+          "fuente_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024"
+        },
+        {
+          "tema": "Simulador de motos de Trivorio",
+          "no_oficial": "El simulador de motos de Trivorio (https://www.trivorio.com/licencia/motos/simulador) usa 40 preguntas, 45 min y 75 % (30/40).",
+          "oficial": "Para la clase A, el estándar nacional es 40 preguntas, 90 % (36/40) y hasta 1 h 15 min. El 75 % es el umbral de la Provincia de Buenos Aires, no el nacional.",
+          "fuente_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024"
+        },
+        {
+          "tema": "Norma de referencia",
+          "no_oficial": null,
+          "oficial": "El plan de trabajo cita la Disp. 54/2025, pero su Anexo I fue dejado sin efecto por la Disp. 219/2025. El formato no cambió entre ambas.",
+          "fuente_oficial": "https://www.boletinoficial.gob.ar/detalleAviso/primera/333382/20251024"
+        }
+      ]
+    },
+    {
+      "jurisdiccion": "Ciudad Autónoma de Buenos Aires (CABA)",
+      "jurisdiccion_id": "caba",
+      "categorias": {
+        "B1": {
+          "cantidad_preguntas": 40,
+          "tiempo_limite_min": 45,
+          "aprobacion": {
+            "tipo": "porcentaje",
+            "porcentaje": 85,
+            "minimo_correctas": 34,
+            "sobre": 40,
+            "texto": "Mínimo de 85 % de respuestas correctas sobre 40 preguntas. El 85 % de 40 es 34, así que equivale a 34/40; el manual expresa el umbral como porcentaje."
+          },
+          "eliminatorias": {
+            "existen": null,
+            "cantidad": null,
+            "detalle": "El Manual de Procedimientos no menciona preguntas eliminatorias para el examen teórico."
+          },
+          "modalidad": "Presencial, en computadora (Sistema de Evaluación Teórica). Multiple choice de tres opciones, una sola correcta; 40 preguntas elegidas al azar en cada presentación.",
+          "notas": "El formato está en la sección 'B. Examen Teórico', punto 2 'Características', que rige para todos los tipos de examen teórico. B1 corresponde al 'Teórico 3: correspondiente a todas las subclases B'. Tres oportunidades por clase nueva; si se reprueba, hay que esperar 5 días hábiles; a la tercera reprobación se pierde la solicitud dentro del mismo trámite. Material de estudio: Manual para vehículos de cuatro ruedas (2023). Fuente del anexo: el enlace oficial del anexo (https://documentosboletinoficial.buenosaires.gob.ar/publico/PE-DIS-SECGVC-DGHC-562-25-ANX.pdf) cortó la conexión desde el entorno de trabajo; se leyó la copia del mismo anexo publicada en Wikimedia Commons (https://upload.wikimedia.org/wikipedia/commons/6/68/PE-DIS-SECGVC-DGHC-562-25-ANX-Manual_de_Procedimientos.pdf), que lleva el identificador oficial IF-2025-14715151-GCABA-DGHC citado en la Disp. 562/DGHC/2025. El mismo texto figura en el Manual de Procedimientos anterior (Disp. 1194/DGHC/2023). La página oficial de material de estudio confirma multiple choice y 45 minutos. No se encontró una disposición posterior a la 562/2025 que modifique este punto.",
+          "fuente_url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/786610",
+          "referencia": "Disposición 562/DGHC/2025 (BOCBA 15/04/2025), Anexo I Manual de Procedimientos DGHC (IF-2025-14715151-GCABA-DGHC), 'B. Examen Teórico', puntos 2 y 3, págs. 95-96",
+          "fecha_consulta": "2026-12-27",
+          "verificado": true,
+          "fuentes_adicionales": [
+            "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/licencias-de-conducir/material-de-estudio-para-examen-teorico",
+            "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/701784 (Disp. 1194/DGHC/2023, mismo texto)"
+          ]
+        },
+        "A": {
+          "cantidad_preguntas": 40,
+          "tiempo_limite_min": 45,
+          "aprobacion": {
+            "tipo": "porcentaje",
+            "porcentaje": 85,
+            "minimo_correctas": 34,
+            "sobre": 40,
+            "texto": "Mínimo de 85 % de respuestas correctas sobre 40 preguntas. El 85 % de 40 es 34, así que equivale a 34/40; el manual expresa el umbral como porcentaje."
+          },
+          "eliminatorias": {
+            "existen": null,
+            "cantidad": null,
+            "detalle": "El Manual de Procedimientos no menciona preguntas eliminatorias para el examen teórico."
+          },
+          "modalidad": "Presencial, en computadora (Sistema de Evaluación Teórica). Multiple choice de tres opciones, una sola correcta; 40 preguntas elegidas al azar en cada presentación.",
+          "notas": "El formato está en la sección 'B. Examen Teórico', punto 2 'Características', que rige para todos los tipos de examen teórico. A (motos) corresponde al 'Teórico 1: correspondiente a todas las subclases A (motos)'; los cuatriciclos A4 tienen un teórico aparte ('Teórico 2'). Tres oportunidades por clase nueva; si se reprueba, hay que esperar 5 días hábiles; a la tercera reprobación se pierde la solicitud dentro del mismo trámite. Material de estudio propio: Manual para motocicletas (2023), https://buenosaires.gob.ar/sites/default/files/2026-11/MANUAL%20MOTO%202023%20SA.pdf. El contenido cambia, el formato no. Fuente del anexo: el enlace oficial del anexo (https://documentosboletinoficial.buenosaires.gob.ar/publico/PE-DIS-SECGVC-DGHC-562-25-ANX.pdf) cortó la conexión desde el entorno de trabajo; se leyó la copia del mismo anexo publicada en Wikimedia Commons (https://upload.wikimedia.org/wikipedia/commons/6/68/PE-DIS-SECGVC-DGHC-562-25-ANX-Manual_de_Procedimientos.pdf), que lleva el identificador oficial IF-2025-14715151-GCABA-DGHC citado en la Disp. 562/DGHC/2025. El mismo texto figura en el Manual de Procedimientos anterior (Disp. 1194/DGHC/2023). La página oficial de material de estudio confirma multiple choice y 45 minutos. No se encontró una disposición posterior a la 562/2025 que modifique este punto.",
+          "fuente_url": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/786610",
+          "referencia": "Disposición 562/DGHC/2025 (BOCBA 15/04/2025), Anexo I Manual de Procedimientos DGHC (IF-2025-14715151-GCABA-DGHC), 'B. Examen Teórico', puntos 2 y 3, págs. 95-96",
+          "fecha_consulta": "2026-12-27",
+          "verificado": true,
+          "fuentes_adicionales": [
+            "https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/licencias-de-conducir/material-de-estudio-para-examen-teorico",
+            "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/701784 (Disp. 1194/DGHC/2023, mismo texto)"
+          ]
+        }
+      },
+      "variaciones_municipales": [],
+      "contradicciones": [
+        {
+          "tema": "Formato del examen",
+          "no_oficial": "Trivorio (https://www.trivorio.com/licencia/caba/simulador y simulador de motos CABA): 40 preguntas, 45 min, 85 % (34/40).",
+          "oficial": "Coincide con la Disp. 562/DGHC/2025. Única diferencia: el examen oficial tiene 3 opciones por pregunta.",
+          "fuente_oficial": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/786610"
+        },
+        {
+          "tema": "CABA frente al estándar nacional",
+          "no_oficial": null,
+          "oficial": "CABA: 40 preguntas, 85 %, 45 min. Nacional (Disp. ANSV 219/2025): 40 preguntas, 90 %, hasta 1 h 15 min. CABA aplica formato propio.",
+          "fuente_oficial": "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/786610"
+        }
+      ]
+    },
+    {
+      "jurisdiccion": "Provincia de Santa Fe",
+      "jurisdiccion_id": "santa-fe",
+      "categorias": {
+        "B1": {
+          "cantidad_preguntas": 20,
+          "tiempo_limite_min": null,
+          "aprobacion": {
+            "tipo": "minimo_correctas",
+            "porcentaje": 90,
+            "minimo_correctas": 18,
+            "sobre": 20,
+            "texto": "Hasta 2 errores permitidos: mínimo 18 de 20 correctas, equivalente al 90 %. Rosario y Funes lo expresan como 'hasta 2 errores'; Rafaela como '18 correctas sobre 20'; Alcorta como '90 %'."
+          },
+          "eliminatorias": {
+            "existen": null,
+            "cantidad": null,
+            "detalle": "Ninguna fuente oficial consultada menciona preguntas eliminatorias."
+          },
+          "modalidad": "Presencial, informatizado (PC del Centro de Habilitación de Conductores), opción múltiple, corrección automática, en la plataforma de la APSV con contenidos unificados para toda la provincia.",
+          "notas": "No hay una norma provincial publicada que fije cantidad de preguntas ni tiempo: el Decreto 2570/2015 (reglamentario de la Ley 13.133) delega en la APSV los contenidos unificados, la modalidad y los aplicativos del examen teórico informatizado (punto 4.2). El formato surge de páginas municipales oficiales coincidentes: Rosario (20 preguntas aleatorias, hasta 2 errores), Rafaela (18 correctas sobre 20), Funes (20 preguntas, aprobado hasta con 2 errores) y Alcorta (90 %). tiempo_limite_min = null: ninguna fuente oficial consultada publica el tiempo del examen. Ojo: el simulador oficial de la APSV dice que 'la cantidad de preguntas dependerá de la clase de examen seleccionado' y ofrece cuestionarios por clase (A21, A22, A3, B1, B2, ...); no se pudo ver cuántas preguntas tiene cada clase por el captcha. B1: la página de Rosario 'Licencia de conducir particular' (autos particulares, motos o maquinaria agrícola) dice 20 preguntas aleatorias con hasta 2 errores.",
+          "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+          "referencia": "Página municipal 'Licencia de conducir particular' (Rosario), sección de examen teórico; coincide con Rafaela, Funes (instructivo 02/2026) y Alcorta",
+          "fecha_consulta": "2026-12-27",
+          "verificado": true,
+          "fuentes_adicionales": [
+            "https://www.rafaela.gob.ar/tramitesenlinea/Tramite.aspx?c=89&t=29",
+            "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+            "https://www.alcorta.gob.ar/archivos/Instructivo%20Licencia%20De%20Conducir.pdf",
+            "https://www.santafe.gob.ar/examenlicencia/examenETLC/listarCuestionarios.php",
+            "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf (manual de Rosario 2026: plataforma APSV con los mismos exámenes en todo el territorio provincial)"
+          ]
+        },
+        "A": {
+          "cantidad_preguntas": 20,
+          "tiempo_limite_min": null,
+          "aprobacion": {
+            "tipo": "minimo_correctas",
+            "porcentaje": 90,
+            "minimo_correctas": 18,
+            "sobre": 20,
+            "texto": "Hasta 2 errores permitidos: mínimo 18 de 20 correctas, equivalente al 90 %. Rosario y Funes lo expresan como 'hasta 2 errores'; Rafaela como '18 correctas sobre 20'; Alcorta como '90 %'."
+          },
+          "eliminatorias": {
+            "existen": null,
+            "cantidad": null,
+            "detalle": "Ninguna fuente oficial consultada menciona preguntas eliminatorias."
+          },
+          "modalidad": "Presencial, informatizado (PC del Centro de Habilitación de Conductores), opción múltiple, corrección automática, en la plataforma de la APSV con contenidos unificados para toda la provincia.",
+          "notas": "No hay una norma provincial publicada que fije cantidad de preguntas ni tiempo: el Decreto 2570/2015 (reglamentario de la Ley 13.133) delega en la APSV los contenidos unificados, la modalidad y los aplicativos del examen teórico informatizado (punto 4.2). El formato surge de páginas municipales oficiales coincidentes: Rosario (20 preguntas aleatorias, hasta 2 errores), Rafaela (18 correctas sobre 20), Funes (20 preguntas, aprobado hasta con 2 errores) y Alcorta (90 %). tiempo_limite_min = null: ninguna fuente oficial consultada publica el tiempo del examen. Ojo: el simulador oficial de la APSV dice que 'la cantidad de preguntas dependerá de la clase de examen seleccionado' y ofrece cuestionarios por clase (A21, A22, A3, B1, B2, ...); no se pudo ver cuántas preguntas tiene cada clase por el captcha. A: misma página de Rosario, que cubre motos, con el mismo formato de 20 preguntas y hasta 2 errores; Rafaela publica 18/20 para 'licencias A1, A21, A22, A3 y A4, B1 y B2'. No se encontró un formato distinto para motos, salvo la advertencia del simulador de la APSV sobre la cantidad por clase.",
+          "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+          "referencia": "Página municipal 'Licencia de conducir particular' (Rosario), sección de examen teórico; coincide con Rafaela, Funes (instructivo 02/2026) y Alcorta",
+          "fecha_consulta": "2026-12-27",
+          "verificado": true,
+          "fuentes_adicionales": [
+            "https://www.rafaela.gob.ar/tramitesenlinea/Tramite.aspx?c=89&t=29",
+            "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+            "https://www.alcorta.gob.ar/archivos/Instructivo%20Licencia%20De%20Conducir.pdf",
+            "https://www.santafe.gob.ar/examenlicencia/examenETLC/listarCuestionarios.php",
+            "https://www.rosario.gob.ar/inicio/archivos/manual-de-movilidad-.pdf (manual de Rosario 2026: plataforma APSV con los mismos exámenes en todo el territorio provincial)"
+          ]
+        }
+      },
+      "variaciones_municipales": [
+        {
+          "municipio": "Rosario",
+          "cantidad_preguntas": 20,
+          "aprobacion": "hasta 2 errores (18/20)",
+          "tiempo_limite_min": null,
+          "modalidad": "Presencial, plataforma APSV",
+          "fuente_url": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular",
+          "fecha_consulta": "2026-12-27",
+          "verificado": true,
+          "nota": "Licencia particular (autos, motos, maquinaria agrícola). La página de licencia profesional también dice 20 preguntas aleatorias con hasta 2 errores."
+        },
+        {
+          "municipio": "Rafaela",
+          "cantidad_preguntas": 20,
+          "aprobacion": "18 correctas sobre 20",
+          "tiempo_limite_min": null,
+          "modalidad": "Examen teórico electrónico",
+          "fuente_url": "https://www.rafaela.gob.ar/tramitesenlinea/Tramite.aspx?c=89&t=29",
+          "fecha_consulta": "2026-12-27",
+          "verificado": true,
+          "nota": "Aplica a clases A1, A21, A22, A3, A4, B1 y B2."
+        },
+        {
+          "municipio": "Funes",
+          "cantidad_preguntas": 20,
+          "aprobacion": "margen de error 10 %, aprobado hasta con 2 errores",
+          "tiempo_limite_min": null,
+          "modalidad": "Presencial, digital",
+          "fuente_url": "https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_02_2026.pdf",
+          "fecha_consulta": "2026-12-27",
+          "verificado": true,
+          "nota": "Instructivo de febrero de 2026, para automóvil y/o motocicleta."
+        },
+        {
+          "municipio": "Alcorta",
+          "cantidad_preguntas": null,
+          "aprobacion": "90 % de respuestas correctas",
+          "tiempo_limite_min": null,
+          "modalidad": "Informatizado en PC del Centro, opción múltiple",
+          "fuente_url": "https://www.alcorta.gob.ar/archivos/Instructivo%20Licencia%20De%20Conducir.pdf",
+          "fecha_consulta": "2026-12-27",
+          "verificado": true,
+          "nota": "No publica la cantidad de preguntas."
+        },
+        {
+          "municipio": "Santa Fe capital",
+          "cantidad_preguntas": null,
+          "aprobacion": null,
+          "tiempo_limite_min": null,
+          "modalidad": null,
+          "fuente_url": "https://santafeciudad.gov.ar/licencia-de-conducir/",
+          "fecha_consulta": "2026-12-27",
+          "verificado": false,
+          "nota": "La página municipal no publica cantidad de preguntas, aprobación ni tiempo; enlaza el simulador provincial de la APSV. Se presume el formato provincial unificado."
+        },
+        {
+          "municipio": "Venado Tuerto",
+          "cantidad_preguntas": null,
+          "aprobacion": null,
+          "tiempo_limite_min": null,
+          "modalidad": null,
+          "fuente_url": "https://venadotuerto.gob.ar/tramites-y-servicios/licencia-de-conducir/original/",
+          "fecha_consulta": "2026-12-27",
+          "verificado": false,
+          "nota": "No publica el formato (dato tomado del relevamiento de la ficha de Santa Fe)."
+        },
+        {
+          "municipio": "Reconquista",
+          "cantidad_preguntas": null,
+          "aprobacion": null,
+          "tiempo_limite_min": null,
+          "modalidad": null,
+          "fuente_url": "https://reconquista.gob.ar/licencia-de-conducir-servicio/",
+          "fecha_consulta": "2026-12-27",
+          "verificado": false,
+          "nota": "No publica el formato (dato tomado del relevamiento de la ficha de Santa Fe)."
+        }
+      ],
+      "contradicciones": [
+        {
+          "tema": "Tiempo del examen",
+          "no_oficial": "Trivorio (https://www.trivorio.com/licencia/santa-fe, Rosario y simulador) publica '30 minutos' de duración.",
+          "oficial": "Ninguna fuente oficial consultada (APSV, Rosario, Rafaela, Funes, Alcorta, Santa Fe capital) publica un tiempo límite. Por eso tiempo_limite_min queda en null.",
+          "fuente_oficial": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular"
+        },
+        {
+          "tema": "Cantidad de preguntas y aprobación",
+          "no_oficial": "Trivorio: 20 preguntas, 18 para aprobar (90 %).",
+          "oficial": "Coincide con Rosario, Rafaela y Funes.",
+          "fuente_oficial": "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular"
+        },
+        {
+          "tema": "Cantidad por clase",
+          "no_oficial": null,
+          "oficial": "El simulador oficial de la APSV dice que la cantidad de preguntas depende de la clase elegida; las páginas municipales publican 20 para licencias particulares (autos y motos). No se pudo confirmar si alguna clase tiene otra cantidad.",
+          "fuente_oficial": "https://www.santafe.gob.ar/examenlicencia/examenETLC/listarCuestionarios.php"
+        }
+      ]
+    },
+    {
+      "jurisdiccion": "Provincia de Buenos Aires",
+      "jurisdiccion_id": "buenos-aires",
+      "categorias": {
+        "B1": {
+          "cantidad_preguntas": 40,
+          "tiempo_limite_min": 120,
+          "aprobacion": {
+            "tipo": "porcentaje",
+            "porcentaje": 75,
+            "minimo_correctas": 30,
+            "sobre": 40,
+            "texto": "Calificación igual o superior al 75 %, y además haber contestado correctamente las 5 preguntas eliminatorias. Sobre 40 preguntas, el 75 % equivale a 30 correctas."
+          },
+          "eliminatorias": {
+            "existen": true,
+            "cantidad": 5,
+            "detalle": "5 preguntas de contenido básico y fundamental, de carácter eliminatorio; si se desconoce alguna, el examen no se aprueba. La batería oficial marca cuáles son eliminatorias."
+          },
+          "modalidad": "Escrita o con herramientas digitales. Preguntas a desarrollar, de opción múltiple o combinadas. Preguntas clasificadas por clase de licencia; los modelos se renuevan mensualmente y cada municipio puede tener modelos distintos y sumar preguntas sobre normas locales.",
+          "notas": "La página provincial dice '40 preguntas'; el Manual para la Emisión y Tramitación dice 'una batería de al menos 40 (cuarenta) preguntas'. Se carga 40 como mínimo oficial. Duración máxima de 2 horas (120 min); al cumplirse, se evalúan las preguntas contestadas. No hay diferencia de formato para la categoría A: la norma habla de preguntas 'clasificadas por tipo de clases' y la batería oficial tiene un bloque 'Preguntas para la clase de motos', pero la cantidad, las eliminatorias, el 75 % y las 2 horas son iguales para todas las clases. 3 oportunidades por año, con al menos 30 días corridos entre exámenes; el aprobado vale 30 días.",
+          "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+          "referencia": "Página provincial 'Licencias de conducir', sección 'C) Examen Teórico'; Manual para la Emisión y Tramitación de Licencias de Conducir (IF-2019-33102019-GDEBA-DPPYSVMGGP), Paso 7, puntos b), c) y d), págs. 10-11; ambos aprobados como de uso obligatorio por la Disposición DPPYSV 46/19 (arts. 2 y 3)",
+          "fecha_consulta": "2026-12-27",
+          "verificado": true,
+          "fuentes_adicionales": [
+            "https://www.gba.gob.ar/static/seguridadvial/docs/manual_tramitacion.pdf",
+            "https://www.gba.gob.ar/static/seguridadvial/docs/dispo_manuales.pdf (Disp. DPPYSV 46/19)",
+            "https://www.gba.gob.ar/static/seguridadvial/docs/cuestionario.pdf (batería oficial)"
+          ]
+        },
+        "A": {
+          "cantidad_preguntas": 40,
+          "tiempo_limite_min": 120,
+          "aprobacion": {
+            "tipo": "porcentaje",
+            "porcentaje": 75,
+            "minimo_correctas": 30,
+            "sobre": 40,
+            "texto": "Calificación igual o superior al 75 %, y además haber contestado correctamente las 5 preguntas eliminatorias. Sobre 40 preguntas, el 75 % equivale a 30 correctas."
+          },
+          "eliminatorias": {
+            "existen": true,
+            "cantidad": 5,
+            "detalle": "5 preguntas de contenido básico y fundamental, de carácter eliminatorio; si se desconoce alguna, el examen no se aprueba. La batería oficial marca cuáles son eliminatorias."
+          },
+          "modalidad": "Escrita o con herramientas digitales. Preguntas a desarrollar, de opción múltiple o combinadas. Preguntas clasificadas por clase de licencia; los modelos se renuevan mensualmente y cada municipio puede tener modelos distintos y sumar preguntas sobre normas locales.",
+          "notas": "La página provincial dice '40 preguntas'; el Manual para la Emisión y Tramitación dice 'una batería de al menos 40 (cuarenta) preguntas'. Se carga 40 como mínimo oficial. Duración máxima de 2 horas (120 min); al cumplirse, se evalúan las preguntas contestadas. No hay diferencia de formato para la categoría A: la norma habla de preguntas 'clasificadas por tipo de clases' y la batería oficial tiene un bloque 'Preguntas para la clase de motos', pero la cantidad, las eliminatorias, el 75 % y las 2 horas son iguales para todas las clases. 3 oportunidades por año, con al menos 30 días corridos entre exámenes; el aprobado vale 30 días.",
+          "fuente_url": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+          "referencia": "Página provincial 'Licencias de conducir', sección 'C) Examen Teórico'; Manual para la Emisión y Tramitación de Licencias de Conducir (IF-2019-33102019-GDEBA-DPPYSVMGGP), Paso 7, puntos b), c) y d), págs. 10-11; ambos aprobados como de uso obligatorio por la Disposición DPPYSV 46/19 (arts. 2 y 3)",
+          "fecha_consulta": "2026-12-27",
+          "verificado": true,
+          "fuentes_adicionales": [
+            "https://www.gba.gob.ar/static/seguridadvial/docs/manual_tramitacion.pdf",
+            "https://www.gba.gob.ar/static/seguridadvial/docs/dispo_manuales.pdf (Disp. DPPYSV 46/19)",
+            "https://www.gba.gob.ar/static/seguridadvial/docs/cuestionario.pdf (batería oficial)"
+          ]
+        }
+      },
+      "variaciones_municipales": [
+        {
+          "municipio": "San Isidro",
+          "cantidad_preguntas": 40,
+          "aprobacion": "al menos 75 % de respuestas correctas",
+          "tiempo_limite_min": null,
+          "modalidad": null,
+          "fuente_url": "https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/licencias-conducir-primera-vez",
+          "fecha_consulta": "2026-12-27",
+          "verificado": true,
+          "nota": "Coincide con la Provincia en 40 preguntas y 75 %. No menciona las 5 eliminatorias ni el tiempo. Publica tres intentos con intervalo mínimo de 7 días, contra los 30 días corridos provinciales."
+        },
+        {
+          "municipio": "General Pueyrredón (Mar del Plata)",
+          "cantidad_preguntas": null,
+          "aprobacion": null,
+          "tiempo_limite_min": null,
+          "modalidad": "Opción múltiple, examen totalmente digitalizado; examen distinto según el caso (original, D1/D3, categoría C)",
+          "fuente_url": "https://www.mardelplata.gob.ar/licencia-de-conducir/examenes",
+          "fecha_consulta": "2026-12-27",
+          "verificado": true,
+          "nota": "No publica cantidad de preguntas, aprobación ni tiempo."
+        },
+        {
+          "municipio": "Lomas de Zamora",
+          "cantidad_preguntas": null,
+          "aprobacion": null,
+          "tiempo_limite_min": null,
+          "modalidad": null,
+          "fuente_url": "https://lomasdezamora.eregulations.org/procedure/print/331/32/step/0?showRecourses=true&showCertification=false&l=es",
+          "fecha_consulta": "2026-12-27",
+          "verificado": true,
+          "nota": "No publica el formato. Para licencias profesionales agrega un examen teórico adicional sobre ubicaciones de la ciudad."
+        },
+        {
+          "municipio": "Quilmes",
+          "cantidad_preguntas": null,
+          "aprobacion": null,
+          "tiempo_limite_min": null,
+          "modalidad": "Menciona examen teórico y examen oral sobre señalización",
+          "fuente_url": "https://quilmes.gov.ar/pdf/licencia-de-conducir-general.php",
+          "fecha_consulta": "2026-12-27",
+          "verificado": false,
+          "nota": "Página aparentemente desactualizada (aranceles 2017)."
+        },
+        {
+          "municipio": "Lanús",
+          "cantidad_preguntas": null,
+          "aprobacion": null,
+          "tiempo_limite_min": null,
+          "modalidad": "Examen teórico sobre el 'Manual de Preguntas Teóricas' según la categoría",
+          "fuente_url": "https://www.lanus.gob.ar/fichas/3574-licencias",
+          "fecha_consulta": "2026-12-27",
+          "verificado": false,
+          "nota": "PDF municipal de 2018, posiblemente desactualizado."
+        },
+        {
+          "municipio": "Morón",
+          "cantidad_preguntas": null,
+          "aprobacion": null,
+          "tiempo_limite_min": null,
+          "modalidad": null,
+          "fuente_url": null,
+          "fecha_consulta": "2026-12-27",
+          "verificado": false,
+          "nota": "Sin relevar; queda para la ola 2."
+        }
+      ],
+      "contradicciones": [
+        {
+          "tema": "Duración del examen",
+          "no_oficial": "Trivorio, página provincial (https://www.trivorio.com/licencia/buenos-aires): '30 minutos Duración' en el resumen.",
+          "oficial": "Duración máxima de 2 horas.",
+          "fuente_oficial": "https://gba.gob.ar/seguridadvial/licencias_de_conducir",
+          "nota": "En sus simuladores Trivorio aclara que el máximo provincial es de 2 horas y que los 30 minutos son del simulacro."
+        },
+        {
+          "tema": "Formato de preguntas",
+          "no_oficial": "Trivorio presenta el examen como 'múltiple opción'.",
+          "oficial": "Puede tener preguntas a desarrollar, de opción múltiple o combinadas, en papel o digital.",
+          "fuente_oficial": "https://www.gba.gob.ar/static/seguridadvial/docs/manual_tramitacion.pdf"
+        },
+        {
+          "tema": "Cantidad de preguntas y aprobación",
+          "no_oficial": "Trivorio: 40 preguntas, 30 para aprobar (75 %), 5 eliminatorias.",
+          "oficial": "Coincide con la Provincia.",
+          "fuente_oficial": "https://gba.gob.ar/seguridadvial/licencias_de_conducir"
+        },
+        {
+          "tema": "Intervalo entre intentos (San Isidro)",
+          "no_oficial": null,
+          "oficial": "San Isidro: 7 días entre intentos. Provincia: al menos 30 días corridos. No afecta el formato del simulacro.",
+          "fuente_oficial": "https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/licencias-conducir-primera-vez"
+        }
+      ]
+    }
+  ]
+}

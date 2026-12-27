@@ -4,9 +4,9 @@
   "siteUrl": "https://www.practicavial.com.ar",
   "indexableProduction": true,
   "officialExamMode": {
-    "enabled": false,
-    "reason": "Formato, duración y umbral oficial no verificados por jurisdicción.",
-    "profiles": []
+    "enabled": true,
+    "reason": "Perfiles B1 verificados para nacional (ANSV) y CABA en data/exam-profiles.json (fuente: formatos-examen.json). Córdoba sin formato verificado; Santa Fe/PBA sin banco en el sitio.",
+    "profiles": ["ar-nacional-b1", "ar-caba-b1"]
   },
   "practiceModes": [
     {

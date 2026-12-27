@@ -194,7 +194,18 @@ export interface PracticeSession {
   examProfileId: string | null;
   usesOfficialThreshold: boolean;
   passMark: number | null;
+  passPercent: number | null;
+  passMarkText: string | null;
   simulacroLabel: string | null;
+  claimsFullOfficialEquivalence: boolean;
+  eliminatoryNote: string | null;
+  timerIsOfficial: boolean;
+  examSources: Array<{
+    title: string;
+    url: string;
+    locator?: string;
+    accessedAt?: string;
+  }>;
 }
 
 export interface PracticeHistoryEntry {

@@ -83,7 +83,10 @@ function modeHelp(
     return 'Sin tiempo. Corrección al final. Es práctica, no un examen oficial.';
   }
   if (simulacroConfig?.usesOfficialThreshold) {
-    return `Con tiempo. No se revela si acertaste hasta el final. Umbral verificado: ${simulacroConfig.passMark} correctas de ${simulacroConfig.questionCount}.`;
+    const timeBit = simulacroConfig.timerIsOfficial
+      ? `Tiempo oficial: ${Math.round((simulacroConfig.timeLimitSeconds ?? 0) / 60)} min.`
+      : 'Sin tiempo límite oficial publicado: el intento corre sin cronómetro obligatorio.';
+    return `No se revela si acertaste hasta el final. Umbral verificado: ${simulacroConfig.passMark} correctas de ${simulacroConfig.questionCount}${simulacroConfig.passPercent ? ` (${simulacroConfig.passPercent}%)` : ''}. ${timeBit}`;
   }
   return (
     simulacroConfig?.rationale ??
@@ -576,15 +579,41 @@ export default function QuizApp(props: QuizAppProps) {
           )}
 
           {mode === 'simulacro' && simulacroConfig && (
-            <p className="muted">
-              {simulacroConfig.questionCount} preguntas
-              {simulacroConfig.timeLimitSeconds
-                ? ` · ${Math.round(simulacroConfig.timeLimitSeconds / 60)} min`
-                : ' · sin límite de tiempo en los datos'}
-              {simulacroConfig.usesOfficialThreshold
-                ? ` · umbral ${simulacroConfig.passMark}`
-                : ' · sin umbral oficial (datos no verificados)'}
-            </p>
+            <div className="simulacro-brief">
+              <p className="muted" style={{ marginBottom: '0.5rem' }}>
+                {simulacroConfig.questionCount} preguntas
+                {simulacroConfig.timeLimitSeconds != null
+                  ? ` · ${Math.round(simulacroConfig.timeLimitSeconds / 60)} min${simulacroConfig.timerIsOfficial ? '' : ' (timer de práctica, no oficial)'}`
+                  : ' · sin cronómetro (no hay tiempo oficial publicado)'}
+                {simulacroConfig.usesOfficialThreshold
+                  ? ` · umbral ${simulacroConfig.passMark}/${simulacroConfig.questionCount}`
+                  : ' · sin umbral oficial'}
+              </p>
+              {simulacroConfig.passMarkText && (
+                <p className="muted" style={{ fontSize: '0.92rem' }}>
+                  {simulacroConfig.passMarkText}
+                </p>
+              )}
+              {simulacroConfig.eliminatoryNote && (
+                <p className="storage-note" style={{ marginTop: '0.75rem' }}>
+                  {simulacroConfig.eliminatoryNote}
+                </p>
+              )}
+              {simulacroConfig.sources.length > 0 && (
+                <ul className="source-list" style={{ marginTop: '0.75rem' }}>
+                  {simulacroConfig.sources.map((source) => (
+                    <li key={`${source.url}-${source.title}`}>
+                      <a href={source.url} rel="noopener noreferrer" target="_blank">
+                        {source.title}
+                      </a>
+                      {source.locator ? (
+                        <span className="muted"> ({source.locator})</span>
+                      ) : null}
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
           )}
 
           <div className="btn-row">
@@ -658,9 +687,28 @@ export default function QuizApp(props: QuizAppProps) {
           </div>
 
           {isSimulacro && (
-            <p className="muted" style={{ fontSize: '0.92rem' }}>
-              Durante el simulacro no mostramos si acertaste. Podés terminar antes cuando quieras.
-            </p>
+            <div style={{ marginBottom: '0.75rem' }}>
+              <p className="muted" style={{ fontSize: '0.92rem', margin: '0 0 0.35rem' }}>
+                Durante el simulacro no mostramos si acertaste. Podés terminar antes cuando quieras.
+                {session.usesOfficialThreshold
+                  ? ` Umbral: ${session.passMark}/${session.questionCount}${session.passPercent ? ` (${session.passPercent}%)` : ''}.`
+                  : ' Sin umbral oficial.'}
+                {session.timeLimitSeconds == null
+                  ? ' Sin cronómetro oficial.'
+                  : session.timerIsOfficial
+                    ? ''
+                    : ' El timer es de práctica (no oficial).'}
+              </p>
+              {session.examSources[0] && (
+                <p className="muted" style={{ fontSize: '0.85rem', margin: 0 }}>
+                  Formato según{' '}
+                  <a href={session.examSources[0].url} rel="noopener noreferrer" target="_blank">
+                    {session.examSources[0].title}
+                  </a>
+                  .
+                </p>
+              )}
+            </div>
           )}
 
           <h2 id={headingId} tabIndex={-1} ref={questionHeadingRef}>
@@ -826,13 +874,18 @@ export default function QuizApp(props: QuizAppProps) {
 
           {summary.outcome === 'pass' && (
             <p className="result-banner result-banner--pass" role="status">
-              Alcanzaste el umbral verificado ({summary.correct} ≥ {summary.passMark}).
+              Alcanzaste el umbral verificado ({summary.correct} ≥ {summary.passMark}
+              {session.passPercent ? ` · ${session.passPercent}%` : ''}).
+              {!session.claimsFullOfficialEquivalence
+                ? ' Ojo: no equivale al veredicto oficial completo.'
+                : ''}
             </p>
           )}
           {summary.outcome === 'fail' && (
             <p className="result-banner result-banner--fail" role="status">
               No alcanzaste el umbral verificado ({summary.correct} de {summary.passMark}{' '}
-              necesarias).
+              necesarias
+              {session.passPercent ? `, ${session.passPercent}%` : ''}).
             </p>
           )}
           {summary.outcome === 'none' && (
@@ -840,8 +893,31 @@ export default function QuizApp(props: QuizAppProps) {
               {session.timedOut ? 'Se acabó el tiempo. ' : ''}
               Esto es un ejercicio de repaso
               {isSimulacro ? ' cronometrado' : ''}. No usamos un umbral de “aprobado” porque el
-              formato oficial aún no está verificado en nuestros datos.
+              formato oficial aún no está verificado para este banco.
             </p>
+          )}
+          {session.passMarkText && summary.outcome !== 'none' && (
+            <p className="muted" style={{ fontSize: '0.92rem' }}>
+              {session.passMarkText}
+            </p>
+          )}
+          {session.eliminatoryNote && (
+            <p className="storage-note">{session.eliminatoryNote}</p>
+          )}
+          {session.examSources.length > 0 && (
+            <div style={{ marginTop: '0.75rem' }}>
+              <h2 style={{ fontSize: '1.05rem' }}>Fuente del formato</h2>
+              <ul className="source-list">
+                {session.examSources.map((source) => (
+                  <li key={`${source.url}-${source.title}`}>
+                    <a href={source.url} rel="noopener noreferrer" target="_blank">
+                      {source.title}
+                    </a>
+                    {source.locator ? <span className="muted"> ({source.locator})</span> : null}
+                  </li>
+                ))}
+              </ul>
+            </div>
           )}
 
           <dl>

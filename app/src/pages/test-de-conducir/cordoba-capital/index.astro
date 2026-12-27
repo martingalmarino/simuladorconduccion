@@ -117,9 +117,21 @@ const jsonLd = studyGraph({
 
   <div class="btn-row">
     <a class="btn btn--primary" href={`/practicar/${slug}/`}>Empezar a practicar</a>
-    <a class="btn btn--secondary" href={`/simulacro/${slug}/`}>Simulacro cronometrado</a>
+    <a class="btn btn--secondary" href={`/simulacro/${slug}/`}>Práctica cronometrada</a>
+    <a
+      class="btn btn--secondary"
+      href="https://www.guiadelconductor.ar/guia-del-buen-conductor-cordoba"
+      rel="noopener noreferrer"
+      target="_blank"
+    >
+      Formato oficial (guía Córdoba)
+    </a>
     <a class="btn btn--secondary" href="#banco-completo">Ver las {bank.questions.length} preguntas</a>
   </div>
+  <p class="muted" style="margin-top: 0.75rem;">
+    El simulacro de Córdoba Capital corre como práctica cronometrada no oficial: el relevamiento de
+    formatos verificados no cubre esta ciudad (se remite a la guía del conductor).
+  </p>
     </div>
     <RoadSigns />
   </div>

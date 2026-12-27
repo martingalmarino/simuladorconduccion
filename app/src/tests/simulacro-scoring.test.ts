@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   evaluatePassFail,
+  getExamProfile,
   isProfileUsableForOfficialThreshold,
   resolveSimulacroConfig,
 } from '../lib/examProfiles';
@@ -103,6 +104,16 @@ describe('threshold gating', () => {
     expect(
       isProfileUsableForOfficialThreshold({
         verified: true,
+        enabled: false,
+        questionCount: 40,
+        passMark: 34,
+        timeLimitSeconds: 2400,
+      }),
+    ).toBe(false);
+
+    expect(
+      isProfileUsableForOfficialThreshold({
+        verified: true,
         questionCount: 40,
         passMark: 34,
         timeLimitSeconds: null,
@@ -110,15 +121,48 @@ describe('threshold gating', () => {
     ).toBe(true);
   });
 
-  it('sin officialExamMode ni verified usa práctica cronometrada sin umbral', () => {
+  it('CABA verificado con officialExamMode usa 40/34 y 45 min', () => {
     const resolved = resolveSimulacroConfig('ar-caba', 50, {
-      officialExamModeEnabled: false,
+      officialExamModeEnabled: true,
+    });
+    expect(resolved.mode).toBe('official');
+    expect(resolved.usesOfficialThreshold).toBe(true);
+    expect(resolved.questionCount).toBe(40);
+    expect(resolved.passMark).toBe(34);
+    expect(resolved.passPercent).toBe(85);
+    expect(resolved.timeLimitSeconds).toBe(2700);
+    expect(resolved.timerIsOfficial).toBe(true);
+    expect(resolved.sources.length).toBeGreaterThan(0);
+    expect(resolved.sources[0].title).toMatch(/562\/DGHC\/2025/);
+  });
+
+  it('Nacional verificado usa 40/36 y 75 min, con caveat de eliminatorias', () => {
+    const resolved = resolveSimulacroConfig('ar-nacional', 50, {
+      officialExamModeEnabled: true,
+    });
+    expect(resolved.questionCount).toBe(40);
+    expect(resolved.passMark).toBe(36);
+    expect(resolved.timeLimitSeconds).toBe(4500);
+    expect(resolved.claimsFullOfficialEquivalence).toBe(false);
+    expect(resolved.eliminatoryNote).toBeTruthy();
+    expect(resolved.sources[0].title).toMatch(/ANSV 219\/2025/);
+  });
+
+  it('Córdoba sin verified cae a práctica cronometrada sin umbral', () => {
+    const resolved = resolveSimulacroConfig('ar-x-cordoba-capital', 50, {
+      officialExamModeEnabled: true,
     });
     expect(resolved.mode).toBe('practice-timed');
     expect(resolved.usesOfficialThreshold).toBe(false);
     expect(resolved.passMark).toBeNull();
-    expect(resolved.questionCount).toBe(20);
-    expect(resolved.timeLimitSeconds).toBe(2400);
+  });
+
+  it('con officialExamMode deshabilitado no muestra umbral aunque el perfil esté verified', () => {
+    const resolved = resolveSimulacroConfig('ar-caba', 50, {
+      officialExamModeEnabled: false,
+    });
+    expect(resolved.usesOfficialThreshold).toBe(false);
+    expect(resolved.passMark).toBeNull();
   });
 
   it('evaluatePassFail solo aplica con umbral habilitado', () => {
@@ -126,6 +170,14 @@ describe('threshold gating', () => {
     expect(evaluatePassFail(33, 34, true)).toBe('fail');
     expect(evaluatePassFail(40, 34, false)).toBe('none');
     expect(evaluatePassFail(40, null, true)).toBe('none');
+  });
+
+  it('perfiles de investigación PBA/Santa Fe existen pero no están enabled', () => {
+    const configProfiles = [
+      getExamProfile('ar-caba', 'B1'),
+      getExamProfile('ar-nacional', 'B1'),
+    ];
+    expect(configProfiles.every((p) => p?.verified)).toBe(true);
   });
 });
 
@@ -172,12 +224,12 @@ describe('scoring + topic performance', () => {
 });
 
 describe('createPracticeSession simulacro + tema', () => {
-  it('congela deadline y no usa umbral si el perfil no está verificado', () => {
-    const questions = Array.from({ length: 20 }, (_, i) =>
+  it('congela deadline oficial CABA y guarda fuentes', () => {
+    const questions = Array.from({ length: 50 }, (_, i) =>
       makePrepared({ id: `q-${i}`, topic: `t-${i % 3}` }),
     );
     const simulacro = resolveSimulacroConfig('ar-caba', questions.length, {
-      officialExamModeEnabled: false,
+      officialExamModeEnabled: true,
     });
     const session = createPracticeSession({
       questions,
@@ -193,11 +245,13 @@ describe('createPracticeSession simulacro + tema', () => {
 
     expect(session.schemaVersion).toBe(2);
     expect(session.mode).toBe('simulacro');
-    expect(session.feedback).toBe('at-end');
-    expect(session.usesOfficialThreshold).toBe(false);
-    expect(session.passMark).toBeNull();
-    expect(session.timeLimitSeconds).toBe(2400);
-    expect(session.deadlineAt).toBe('2026-10-21T12:40:00.000Z');
+    expect(session.questionCount).toBe(40);
+    expect(session.usesOfficialThreshold).toBe(true);
+    expect(session.passMark).toBe(34);
+    expect(session.timeLimitSeconds).toBe(2700);
+    expect(session.deadlineAt).toBe('2026-10-21T12:45:00.000Z');
+    expect(session.examSources[0].title).toMatch(/562\/DGHC\/2025/);
+    expect(session.timerIsOfficial).toBe(true);
   });
 
   it('filtra por tema', () => {

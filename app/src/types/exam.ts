@@ -2,6 +2,8 @@ import type { JurisdictionId, LicenseClass } from './content';
 
 export type PassMarkType = 'min_correct';
 
+export type EliminatoriasExisten = true | false | 'posibles' | null;
+
 export interface ExamProfileSource {
   title: string;
   url: string;
@@ -9,15 +11,29 @@ export interface ExamProfileSource {
   accessedAt?: string;
 }
 
+export interface ExamEliminatorias {
+  existen: EliminatoriasExisten;
+  cantidad: number | null;
+  detalle: string | null;
+}
+
 export interface ExamProfile {
   id: string;
-  jurisdictionId: JurisdictionId;
-  licenseClass: LicenseClass;
+  /** null cuando la jurisdicción aún no tiene banco/página en el sitio. */
+  jurisdictionId: JurisdictionId | null;
+  researchJurisdictionId?: string | null;
+  licenseClass: LicenseClass | 'A';
+  /** Si false, no se ofrece simulacro cableado aunque esté verified. */
+  enabled: boolean;
   verified: boolean;
   questionCount: number | null;
   timeLimitSeconds: number | null;
   passMark: number | null;
+  passPercent: number | null;
   passMarkType: PassMarkType | null;
+  passMarkText: string | null;
+  eliminatorias: ExamEliminatorias | null;
+  claimsFullOfficialEquivalence: boolean;
   sources: ExamProfileSource[];
   verifiedAt: string | null;
   notes?: string;
@@ -33,6 +49,7 @@ export interface ExamPracticeDefaults {
 export interface ExamProfilesConfig {
   schemaVersion: number;
   description?: string;
+  sourceFile?: string;
   practiceDefaults: ExamPracticeDefaults;
   profiles: ExamProfile[];
 }
@@ -45,10 +62,16 @@ export interface ResolvedSimulacroConfig {
   questionCount: number;
   timeLimitSeconds: number | null;
   passMark: number | null;
+  passPercent: number | null;
   passMarkType: PassMarkType | null;
+  passMarkText: string | null;
   label: string;
   sources: ExamProfileSource[];
   verifiedAt: string | null;
   usesOfficialThreshold: boolean;
+  claimsFullOfficialEquivalence: boolean;
+  eliminatoryNote: string | null;
+  timerIsOfficial: boolean;
   rationale?: string;
+  notes?: string | null;
 }

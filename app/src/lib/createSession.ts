@@ -71,7 +71,13 @@ export function createPracticeSession(input: {
   let examProfileId: string | null = null;
   let usesOfficialThreshold = false;
   let passMark: number | null = null;
+  let passPercent: number | null = null;
+  let passMarkText: string | null = null;
   let simulacroLabel: string | null = null;
+  let claimsFullOfficialEquivalence = false;
+  let eliminatoryNote: string | null = null;
+  let timerIsOfficial = false;
+  let examSources: PracticeSession['examSources'] = [];
 
   if (input.mode === 'simulacro') {
     feedback = 'at-end';
@@ -84,7 +90,13 @@ export function createPracticeSession(input: {
     examProfileId = resolved.profileId;
     usesOfficialThreshold = resolved.usesOfficialThreshold;
     passMark = resolved.passMark;
+    passPercent = resolved.passPercent;
+    passMarkText = resolved.passMarkText;
     simulacroLabel = resolved.label;
+    claimsFullOfficialEquivalence = resolved.claimsFullOfficialEquivalence;
+    eliminatoryNote = resolved.eliminatoryNote;
+    timerIsOfficial = resolved.timerIsOfficial;
+    examSources = resolved.sources.map((source) => ({ ...source }));
   } else if (modeConfig) {
     if (!input.topicFilter && !modeConfig.questionCounts.includes(input.questionCount)) {
       throw new Error(
@@ -162,6 +174,12 @@ export function createPracticeSession(input: {
     examProfileId,
     usesOfficialThreshold,
     passMark,
+    passPercent,
+    passMarkText,
     simulacroLabel,
+    claimsFullOfficialEquivalence,
+    eliminatoryNote,
+    timerIsOfficial,
+    examSources,
   };
 }

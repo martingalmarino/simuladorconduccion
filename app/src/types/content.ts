@@ -68,6 +68,8 @@ export interface Question {
   nota_contradiccion?: string | null;
   /** Fuentes del aviso de contradicción (no hardcodear en el componente). */
   fuentes_contradiccion?: ContradictionSource[] | null;
+  /** Fecha de consulta del aviso de contradicción (texto para la UI). */
+  fecha_consulta_contradiccion?: string | null;
 }
 
 export type BankPublicationStatus = 'published' | 'draft';
@@ -202,6 +204,7 @@ export interface SessionQuestion {
   contradiccion_fuente?: boolean;
   nota_contradiccion?: string | null;
   fuentes_contradiccion?: ContradictionSource[] | null;
+  fecha_consulta_contradiccion?: string | null;
 }
 
 export type SessionAnswerMap = Record<string, string | null>;

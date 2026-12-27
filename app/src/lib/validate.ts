@@ -164,6 +164,9 @@ export function validateContentBundle(input: {
         if (!question.fuentes_contradiccion?.length) {
           errors.push(`Faltan fuentes_contradiccion en ${question.id}`);
         }
+        if (!question.fecha_consulta_contradiccion?.trim()) {
+          errors.push(`Falta fecha_consulta_contradiccion en ${question.id}`);
+        }
       }
 
       if (

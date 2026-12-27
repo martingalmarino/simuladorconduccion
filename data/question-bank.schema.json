@@ -173,6 +173,12 @@
               }
             }
           },
+          "fecha_consulta_contradiccion": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
           "correctOptionId": {
             "type": "string",
             "minLength": 1

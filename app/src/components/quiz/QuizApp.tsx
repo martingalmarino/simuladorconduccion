@@ -918,9 +918,11 @@ export default function QuizApp(props: QuizAppProps) {
                       </li>
                     ))}
                   </ul>
-                  <p className="muted" style={{ margin: '0.75rem 0 0', fontSize: '0.9rem' }}>
-                    Fecha de consulta: 27/12/2026
-                  </p>
+                  {current.fecha_consulta_contradiccion ? (
+                    <p className="muted" style={{ margin: '0.75rem 0 0', fontSize: '0.9rem' }}>
+                      Fecha de consulta: {current.fecha_consulta_contradiccion}
+                    </p>
+                  ) : null}
                 </div>
               ) : null}
               <p className="muted" style={{ fontSize: '0.9rem' }}>

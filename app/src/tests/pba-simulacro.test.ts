@@ -249,8 +249,22 @@ describe('PBA bank invariants', () => {
     const p18 = bank.questions.find((q) => q.id === 'pba-018');
     expect(p18?.verificado).toBe(false);
     expect(p18?.contradiccion_fuente).toBe(true);
-    expect(p18?.nota_contradiccion).toMatch(/10 km\/h/);
-    expect(p18?.fuentes_contradiccion?.length).toBeGreaterThanOrEqual(2);
+    expect(p18?.nota_contradiccion).toBe(
+      "Atención: la batería oficial de la Provincia de Buenos Aires marca como correcta 'a no más de 10 km/h' (pregunta 96, de carácter eliminatorio). Sin embargo, la misma batería indica 30 km/h en la pregunta 134, y la Ley Nacional de Tránsito 24.449 (art. 51, inc. e, punto 1) fija 30 km/h como velocidad máxima en esta situación. Es una contradicción de la fuente oficial: la ley vigente dice 30 km/h. Si te toca en el examen, consultá en tu centro emisor qué respuesta toman como válida.",
+    );
+    expect(p18?.fecha_consulta_contradiccion).toBe('27/12/2026');
+    expect(p18?.fuentes_contradiccion).toEqual([
+      {
+        title: 'Cuestionario oficial de PBA',
+        url: 'https://www.gba.gob.ar/static/seguridadvial/docs/cuestionario.pdf',
+        locator: 'preguntas 96 y 134',
+      },
+      {
+        title: 'Ley 24.449, art. 51',
+        url: 'https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/818/texact.htm',
+        locator: 'art. 51, inc. e, punto 1',
+      },
+    ]);
     for (const id of PBA_POOL) {
       const q = bank.questions.find((item) => item.id === id);
       expect(q?.origen).toBe('oficial');

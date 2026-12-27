@@ -215,6 +215,10 @@ def validate(root=None):
                         isinstance(fuentes_c, list) and len(fuentes_c) >= 1,
                         f'contradiccion_fuente requires fuentes_contradiccion: {q["id"]}',
                     )
+                    check(
+                        bool(str(q.get('fecha_consulta_contradiccion') or '').strip()),
+                        f'contradiccion_fuente requires fecha_consulta_contradiccion: {q["id"]}',
+                    )
                 elif q.get('contradiccion_fuente') not in (False, None):
                     check(False, f'Invalid contradiccion_fuente on {q["id"]}')
 

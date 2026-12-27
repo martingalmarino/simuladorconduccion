@@ -79,9 +79,11 @@ const origen = origenLabel(question.origen);
                 </li>
               ))}
             </ul>
-            <p class="muted" style="margin:0.75rem 0 0; font-size:0.9rem;">
-              Fecha de consulta: 27/12/2026
-            </p>
+            {question.fecha_consulta_contradiccion ? (
+              <p class="muted" style="margin:0.75rem 0 0; font-size:0.9rem;">
+                Fecha de consulta: {question.fecha_consulta_contradiccion}
+              </p>
+            ) : null}
           </div>
         )
       }

@@ -205,6 +205,7 @@ export function prepareQuestionsForClient(questions: Question[]) {
     contradiccion_fuente: question.contradiccion_fuente === true,
     nota_contradiccion: question.nota_contradiccion ?? null,
     fuentes_contradiccion: question.fuentes_contradiccion ?? null,
+    fecha_consulta_contradiccion: question.fecha_consulta_contradiccion ?? null,
   }));
 }
 

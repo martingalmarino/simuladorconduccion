@@ -36,6 +36,7 @@ export interface PreparedQuestion {
   contradiccion_fuente?: boolean;
   nota_contradiccion?: string | null;
   fuentes_contradiccion?: Array<{ title: string; url: string; locator?: string }> | null;
+  fecha_consulta_contradiccion?: string | null;
 }
 
 function toSelectable(questions: readonly PreparedQuestion[]): SelectableExamQuestion[] {
@@ -222,6 +223,7 @@ export function createPracticeSession(input: {
       contradiccion_fuente: question.contradiccion_fuente === true,
       nota_contradiccion: question.nota_contradiccion ?? null,
       fuentes_contradiccion: question.fuentes_contradiccion ?? null,
+      fecha_consulta_contradiccion: question.fecha_consulta_contradiccion ?? null,
     };
   });
 

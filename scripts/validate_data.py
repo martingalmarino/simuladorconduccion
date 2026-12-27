@@ -188,6 +188,35 @@ def validate(root=None):
             'schema': schema,
         })
 
+    active_bank_ids = {j['bankId'] for j in config['jurisdictions']}
+    for archived in config.get('archivedBanks', []):
+        bank_id = archived.get('bankId')
+        check(isinstance(bank_id, str) and bank_id, 'archivedBanks entry missing bankId')
+        if not isinstance(bank_id, str) or not bank_id:
+            continue
+        check(bank_id not in active_bank_ids, f'Archived bank still active: {bank_id}')
+        bank_path = root / 'data' / f'{bank_id}.json'
+        check(bank_path.is_file(), f'Missing archived bank: {bank_id}')
+        if not bank_path.is_file():
+            continue
+        bank = read_json(root, f'data/{bank_id}.json')
+        archived_status = bank.get('status') if bank.get('status') in ALLOWED_BANK_STATUSES else 'published'
+        for q in bank.get('questions', []):
+            image_id = q.get('imageId')
+            if image_id is None:
+                continue
+            if image_id not in assets:
+                report_missing_image(
+                    archived_status,
+                    f'Missing image asset for archived {q.get("id")}: {image_id}',
+                )
+            else:
+                used_assets.add(image_id)
+                if asset_file_missing(root, assets[image_id]):
+                    report_missing_image(
+                        archived_status,
+                        f'Missing image file for archived {q.get("id")}: {image_id} ({assets[image_id]["src"]})',
+                    )
     check(used_assets == set(assets), 'Unreferenced assets')
     check(config['officialExamMode']['enabled'] is False, 'Official mode enabled without verification')
     site_url = config.get('siteUrl')

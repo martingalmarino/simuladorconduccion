@@ -90,18 +90,6 @@
       ],
       "fullSyllabus": false,
       "scopeKind": "local"
-    },
-    {
-      "id": "ar-x-cordoba-capital",
-      "label": "Córdoba Capital",
-      "slug": "cordoba-capital",
-      "bankId": "cordoba-capital-b1",
-      "geographicScope": "Ciudad de Córdoba; no toda la provincia",
-      "licenseClasses": [
-        "B1"
-      ],
-      "fullSyllabus": false,
-      "scopeKind": "local"
     }
   ],
   "plannedClasses": [
@@ -110,6 +98,12 @@
     "E"
   ],
   "upcomingTests": [],
+  "archivedBanks": [
+    {
+      "bankId": "cordoba-capital-b1",
+      "reason": "Córdoba Capital se atiende en guiadelconductor.ar; el banco queda archivado en el repo."
+    }
+  ],
   "notice": "Práctica independiente del teórico. No es un examen oficial ni garantiza la aprobación.",
   "launchReview": {
     "humanContentReviewComplete": false,

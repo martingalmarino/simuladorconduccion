@@ -3,6 +3,7 @@ import Layout from '../../components/Layout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import JurisdictionCard from '../../components/JurisdictionCard.astro';
 import CategoriaACard from '../../components/CategoriaACard.astro';
+import CordobaSisterSite from '../../components/CordobaSisterSite.astro';
 import RoadSigns from '../../components/ui/RoadSigns.astro';
 import bancoCategoriaA from '../../data/preguntas-categoria-a.json';
 import { getBank, getSiteConfig } from '../../lib/content';
@@ -23,7 +24,7 @@ const jsonLd = [
     name: 'Elegí dónde vas a rendir',
     inLanguage: runtime.locale,
     description:
-      'Directorio de práctica: marco nacional, CABA, Córdoba Capital y motos (categoría A).',
+      'Directorio de práctica: marco nacional, CABA y motos (categoría A).',
     ...(pageUrl ? { url: pageUrl } : {}),
   },
   {
@@ -65,8 +66,8 @@ const jsonLd = [
       <p class="kicker">Directorio de práctica</p>
       <h1>Elegí dónde vas a rendir</h1>
       <p class="lede">
-        Hay un banco de práctica general sobre el marco nacional y bancos locales para CABA y Córdoba
-        Capital. No mezclamos normas entre ellos. También está el test de motos (categoría A).
+        Hay un banco de práctica general sobre el marco nacional y un banco local para CABA. No
+        mezclamos normas entre ellos. También está el test de motos (categoría A).
       </p>
     </div>
     <RoadSigns />
@@ -80,6 +81,8 @@ const jsonLd = [
     }
     <CategoriaACard questionCount={bancoCategoriaA.preguntas.length} />
   </div>
+
+  <CordobaSisterSite />
 
   <section class="section notice callout">
     <p style="margin:0;">

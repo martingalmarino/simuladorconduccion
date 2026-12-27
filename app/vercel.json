@@ -1,0 +1,34 @@
+{
+  "redirects": [
+    {
+      "source": "/test-de-conducir/cordoba-capital",
+      "destination": "https://www.guiadelconductor.ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/test-de-conducir/cordoba-capital/",
+      "destination": "https://www.guiadelconductor.ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/test-de-conducir/cordoba-capital/index.html",
+      "destination": "https://www.guiadelconductor.ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practicar/cordoba-capital",
+      "destination": "https://www.guiadelconductor.ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practicar/cordoba-capital/",
+      "destination": "https://www.guiadelconductor.ar/",
+      "statusCode": 301
+    },
+    {
+      "source": "/practicar/cordoba-capital/index.html",
+      "destination": "https://www.guiadelconductor.ar/",
+      "statusCode": 301
+    }
+  ]
+}

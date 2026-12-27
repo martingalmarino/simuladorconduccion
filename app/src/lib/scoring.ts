@@ -1,7 +1,7 @@
 import type { ScoreSummary, SessionAnswerMap } from '../types/content';
 import type { EliminatoriaRule } from '../types/examComposition';
 import { computeScore, gradeAnswer } from './engine';
-import { evaluateAttemptOutcome } from './examProfiles';
+import { evaluateAttemptOutcome } from './examOutcome';
 
 export interface TopicPerformance {
   topic: string;

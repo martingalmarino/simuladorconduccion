@@ -11,7 +11,7 @@ import {
   adaptResearchBank,
   type ResearchBankFile,
 } from '../lib/researchBankAdapter';
-import { evaluateAttemptOutcome } from '../lib/examProfiles';
+import { evaluateAttemptOutcome } from '../lib/examOutcome';
 import { gradeAnswer, shuffleOptions } from '../lib/engine';
 import { buildAttemptResult } from '../lib/scoring';
 import type { SelectableExamQuestion } from '../types/examComposition';

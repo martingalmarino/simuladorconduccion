@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
+import { evaluatePassFail } from '../lib/examOutcome';
 import {
-  evaluatePassFail,
   getExamProfile,
   isProfileUsableForOfficialThreshold,
   resolveSimulacroConfig,

@@ -762,7 +762,7 @@ body.site-internal .license-guide__scope {
 body.site-internal .license-guide__body {
   display: grid;
   gap: 12px;
-  overflow-x: auto;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 body.site-internal .license-guide__body > *:first-child {
@@ -786,7 +786,7 @@ body.site-internal .license-guide__body ol {
 
 body.site-internal .license-guide__body table {
   width: 100%;
-  min-width: 32rem;
+  min-width: 0;
   border-collapse: collapse;
   margin: 12px 0 20px;
   font-size: 15px;

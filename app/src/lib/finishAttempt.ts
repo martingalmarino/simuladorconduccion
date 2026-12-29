@@ -16,6 +16,7 @@ export function markSessionFinished(
 }
 
 export type FinishedAttemptSummary = {
+  topicPerformance?: PracticeHistoryEntry['topicPerformance'];
   correct: number;
   unanswered: number;
   percentage: number;
@@ -39,6 +40,7 @@ export function persistFinishedAttempt(
     jurisdictionLabel: finished.jurisdictionLabel,
     mode: finished.mode,
     questionCount: finished.questionCount,
+    topicPerformance: summary.topicPerformance,
     correctCount: summary.correct,
     unansweredCount: summary.unanswered,
     percentage: summary.percentage,

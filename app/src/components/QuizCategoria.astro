@@ -65,6 +65,9 @@ const datos = JSON.stringify(
 <script is:inline type="application/json" id="quiz-categoria-a-data" set:html={datos} />
 
 <script>
+  import { appendHistory } from '../lib/session';
+  import { loadErrorQueue, removeAnsweredFromQueue, saveErrorQueue, upsertMissedQuestions } from '../lib/errorQueue';
+  import { computeTopicPerformance } from '../lib/scoring';
   const dataEl = document.getElementById('quiz-categoria-a-data');
   const root = document.querySelector('[data-quiz-categoria]');
   if (dataEl && root && dataEl.textContent) {
@@ -75,6 +78,8 @@ const datos = JSON.stringify(
     const filterButtons = [...root.querySelectorAll('[data-tema]')];
 
     const identidad = () => bank.map((_, index) => index);
+    const answers = new Map<number, number>();
+    const flags = new Set<number>();
     let tema = 'todos';
     let orden = identidad();
     let cursor = 0;
@@ -123,12 +128,41 @@ const datos = JSON.stringify(
     };
 
     const renderResultado = (total) => {
+      const list = visibles();
+      const ids = list.map(i => 'moto-'+bank[i].id);
+      if (!repaso) {
+        appendHistory({
+          attemptId:'moto-'+Date.now(),bankId:'categoria-a',jurisdictionLabel:'Motos',mode:'learn',
+          correctCount:aciertos, questionCount:total, unansweredCount:0, percentage:Math.round(100*aciertos/total),
+          finishedAt:new Date().toISOString(),
+          topicPerformance:computeTopicPerformance(ids,
+            Object.fromEntries(list.map((i,n)=>[ids[n],String(answers.get(i))])),
+            new Map(list.map((i,n)=>[ids[n],String(bank[i].correcta)])),
+            new Map(list.map((i,n)=>[ids[n],bank[i].tema]))),
+        });
+      }
+      const queue = loadErrorQueue();
+      if (queue.ok) {
+        let store = queue.value;
+        if (repaso) for (const i of list) {
+          if (!pendientes.includes(i)) store = removeAnsweredFromQueue(store,'moto-'+bank[i].id);
+        }
+        saveErrorQueue(upsertMissedQuestions(store, pendientes.map(i => ({
+          questionId:'moto-'+bank[i].id,bankId:'categoria-a',jurisdictionId:'ar-nacional' as const,
+          jurisdictionSlug:'categoria-a',topic:bank[i].tema,
+        }))));
+      }
       const heading = el('h3', { id: 'quiz-resultado', className: 'quiz-question', tabindex: '-1' }, [
         'Resultado',
       ]);
       const section = el('section', { className: 'card results-summary', 'aria-labelledby': 'quiz-resultado' }, [
         heading,
         el('p', {}, [`Acertaste ${aciertos} de ${total} (${Math.round(100 * aciertos / total)} %).`]),
+        el('p',{},[el('a',{href:'/repaso/#progreso'},['Ver mi progreso'])]),
+        flags.size > 0 && el('details',{},[
+          el('summary',{},['Marcadas ('+flags.size+')']),
+          ...list.filter(i=>flags.has(i)).map(i=>el('p',{},[bank[i].pregunta+' · '+bank[i].opciones[bank[i].correcta]]))
+        ]),
         pendientes.length > 0 && el(
           'button',
           { type: 'button', className: 'btn btn--primary', onClick: () => {
@@ -243,6 +277,23 @@ const datos = JSON.stringify(
             [fill],
           ),
         ]),
+        el('div',{className:'pv-tools'},[
+          el('details',{},[
+            el('summary',{},['Preguntas · '+flags.size+' ★']),
+            el('p',{},['Azul claro = respondida · ★ = marcada · Respondé para avanzar']),
+            el('div',{className:'pv-map'},lista.map((i,n)=>el('button',{
+              type:'button','aria-current':n===cursor?'step':null,disabled:n>answers.size,
+              'data-answered':String(answers.has(i)),onClick:()=>ir(n),
+            },[String(n+1)+(flags.has(i)?'★':'')]))),
+          ]),
+          el('button',{type:'button','aria-pressed':String(flags.has(lista[cursor])),onClick:()=>{
+            const id=lista[cursor];
+            if(flags.has(id)) flags.delete(id); else flags.add(id);
+            enfocar=false;
+            render();
+            stage.querySelector('.pv-tools > button')?.focus({preventScroll:true});
+          }},[flags.has(lista[cursor])?'★ Marcada':'☆ Marcar']),
+        ]),
         el('p', { className: 'muted' }, [pregunta.tema]),
         heading,
         el('div', { className: 'quiz-options', role: 'group', 'aria-label': 'Opciones' }, opciones),
@@ -268,6 +319,7 @@ const datos = JSON.stringify(
     function elegir(index) {
       if (respondida) return;
       const pregunta = bank[visibles()[cursor]];
+      answers.set(visibles()[cursor],index);
       elegida = index;
       respondida = true;
       const ok = index === pregunta.correcta;
@@ -282,20 +334,25 @@ const datos = JSON.stringify(
       render();
     }
 
+    function ir(n:number) {
+      cursor=n;
+      elegida=answers.get(visibles()[cursor]) ?? null;
+      respondida=elegida !== null;
+      enfocar=true;
+      render();
+    }
+
     function siguiente() {
       if (!respondida) return;
-      const total = visibles().length;
-      if (cursor >= total - 1) fase = 'resultado';
-      else {
-        cursor += 1;
-        respondida = false;
-        elegida = null;
-      }
+      if (cursor < visibles().length - 1) return ir(cursor+1);
+      fase = 'resultado';
       enfocar = true;
       render();
     }
 
     function reiniciar(moverFoco = true, soloErrores = false) {
+      answers.clear();
+      flags.clear();
       pendientes = [];
       if (!soloErrores) repaso = null;
       cursor = 0;

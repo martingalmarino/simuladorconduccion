@@ -264,6 +264,7 @@ export interface PracticeSession {
   questionIds: string[];
   questions: SessionQuestion[];
   answers: SessionAnswerMap;
+  flaggedIds?: string[];
   submittedLearn: Record<string, boolean>;
   currentIndex: number;
   startedAt: string;
@@ -299,6 +300,7 @@ export interface PracticeSession {
 }
 
 export interface PracticeHistoryEntry {
+  topicPerformance?: import('../lib/scoring').TopicPerformance[];
   attemptId: string;
   bankId: string;
   jurisdictionLabel: string;

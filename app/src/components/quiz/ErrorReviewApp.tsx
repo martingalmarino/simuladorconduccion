@@ -1,3 +1,5 @@
+import ProgressPanel from './ProgressPanel';
+import { practiceList } from '../../lib/progress';
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import type { PreparedQuestion } from '../../lib/createSession';
 import {
@@ -37,15 +39,17 @@ export default function ErrorReviewApp({ questions }: Props) {
 
   const byId = useMemo(() => new Map(questions.map((q) => [q.id, q])), [questions]);
 
+  const [selection,setSelection] = useState<string[] | null>(null);
   const activeQuestions = useMemo(() => {
-    return queueItems
+    const pending = practiceList(queueItems);
+    return (selection ? pending.filter(i => selection.includes(i.questionId)) : pending)
       .map((item) => {
         const q = byId.get(item.questionId);
         if (!q) return null;
         return { item, question: q };
       })
       .filter((row): row is { item: ErrorQueueItem; question: ReviewQuestion } => row != null);
-  }, [queueItems, byId]);
+  }, [queueItems, byId, selection]);
 
   const phase: Phase =
     activeQuestions.length === 0 ? (completed ? 'done' : 'empty') : 'active';
@@ -82,7 +86,6 @@ export default function ErrorReviewApp({ questions }: Props) {
         [current.question.id]: shuffleOptions(current.question.options).map((o) => o.id),
       };
     });
-    headingRef.current?.focus();
   }, [current?.question.id]);
 
   const options = useMemo(() => {
@@ -115,6 +118,19 @@ export default function ErrorReviewApp({ questions }: Props) {
 
   const solved = submitted && !!current && selected === current.question.correctOptionId;
   const remaining = activeQuestions.length - (solved ? 1 : 0);
+  const available = solved ? queueItems.filter(i=>i.questionId !== current.question.id) : queueItems;
+  const start = (ids:string[] | null) => {
+    setQueueItems(available);
+    setSelection(ids);
+    setIndex(0);
+    setSelected(null);
+    setSubmitted(false);
+    setCompleted(false);
+    requestAnimationFrame(() => {
+      headingRef.current?.focus({preventScroll:true});
+      headingRef.current?.closest('section')?.scrollIntoView({block:'start'});
+    });
+  };
   const advance = () => {
     if (!current) return;
     if (solved) {
@@ -133,12 +149,17 @@ export default function ErrorReviewApp({ questions }: Props) {
     const ok = window.confirm('¿Borrás toda la cola de errores de este dispositivo?');
     if (!ok) return;
     clearErrorQueue();
+    setSelection(null);
     setQueueItems([]);
     setAnnounce('Cola de errores vaciada.');
   };
 
   return (
     <div className="quiz-app">
+      <ProgressPanel items={available} start={start} />
+      {selection && <button type="button" className="btn btn--secondary" onClick={()=>start(null)}>
+        Volver a todos los errores ({available.length})
+      </button>}
       <div className="quiz-meta" aria-live="polite">
         <span>Repaso de errores</span>
         <span>{remaining} en cola</span>
@@ -150,9 +171,9 @@ export default function ErrorReviewApp({ questions }: Props) {
 
       {phase === 'empty' && (
         <section className="card quiz-setup" aria-labelledby={headingId}>
-          <h1 id={headingId} style={{ maxWidth: 'none', fontSize: '1.6rem' }}>
+          <h2 id={headingId} style={{ maxWidth: 'none', fontSize: '1.6rem' }}>
             No hay errores guardados
-          </h1>
+          </h2>
           <p className="muted">
             Cuando falles o dejes sin responder en una práctica o simulacro, las preguntas quedan
             acá en este dispositivo para repasarlas.
@@ -167,11 +188,11 @@ export default function ErrorReviewApp({ questions }: Props) {
 
       {phase === 'done' && (
         <section className="card quiz-setup" aria-labelledby={headingId}>
-          <h1 id={headingId} style={{ maxWidth: 'none', fontSize: '1.6rem' }}>
+          <h2 id={headingId} style={{ maxWidth: 'none', fontSize: '1.6rem' }}>
             Completaste el repaso
-          </h1>
+          </h2>
           <p className="muted">
-            Resolviste todas las preguntas pendientes.
+            Resolviste todas las preguntas de esta práctica.
           </p>
           <div className="btn-row">
             <a className="btn btn--primary" href="/test-de-conducir/">

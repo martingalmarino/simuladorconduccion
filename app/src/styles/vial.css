@@ -27,6 +27,7 @@ body .site-header .brand {
   order: 2;
 }
 .site-header .nav-toggle {
+  margin-right: 0;
   order: 3;
 }
 body .site-header .nav a:not(.btn) {
@@ -346,4 +347,32 @@ body.site-internal .quiz-setup .count-grid {
   body.site-internal .quiz-app .count-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* El ancho mínimo de las tablas nunca debe propagarse al texto de la guía. */
+.license-guide__body > *, .fact-grid > *, .card-grid > *, .quiz-options {
+  min-width: 0;
+}
+.site-main { overflow-wrap: anywhere; }
+.site-main :is(img, svg) { max-width: 100%; }
+body.site-internal .license-guide__body table:has(tr > :nth-child(4)) {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-wrap: normal;
+  overscroll-behavior-x: contain;
+}
+body.site-internal .license-guide__body table:has(tr > :nth-child(4)) :is(td,th) {
+  min-width: 8rem;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 600px) {
+  body.site-internal .license-guide__body :is(th,td) { padding: 9px 7px; }
+  body.site-internal .license-guide__body :is(ol,ul) { padding-inline-start: 1.45em; }
+  body.site-internal .license-guide__body h2 { font-size: 25px; }
+  .site-header .site-header__inner { gap: 6px; }
+  body .site-header .pv-launch { padding-inline: 9px; }
+  .site-header .pv-logo { font-size: 19px; }
+  .site-header .nav-toggle { flex: 0 0 44px; }
+  .quiz-app :is(button,select) { max-width: 100%; }
 }

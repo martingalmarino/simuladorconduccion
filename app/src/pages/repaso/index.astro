@@ -4,11 +4,18 @@ import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import ErrorReviewApp from '../../components/quiz/ErrorReviewApp';
 import { getAllPreparedQuestionsForClient } from '../../lib/content';
 
-const questions = getAllPreparedQuestionsForClient();
+import motos from '../../data/preguntas-categoria-a.json';
+
+const questions = [...getAllPreparedQuestionsForClient(), ...motos.preguntas.map(q => ({
+  id: 'moto-'+q.id, bankId:'categoria-a', jurisdictionLabel:'Motos', jurisdictionSlug:'categoria-a',
+  jurisdictionId:'ar-nacional', topic:q.tema, prompt:q.pregunta,
+  options:q.opciones.map((text,i)=>({id:String(i),text})), correctOptionId:String(q.correcta),
+  explanation:q.explicacion, image:null, sources:[], sourceCheckedAt:'', version:1,
+}))];
 ---
 
 <Layout
-  title="Repaso de errores"
+  title="Mi progreso y repaso de errores"
   description="Repasá en este dispositivo las preguntas que fallaste. No indexable."
   pathname="/repaso/"
   noindex={true}

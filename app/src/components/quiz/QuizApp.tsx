@@ -190,6 +190,7 @@ export default function QuizApp(props: QuizAppProps) {
   const [selected, setSelected] = useState<string | null>(null);
   const [storageMessage, setStorageMessage] = useState<string | null>(null);
   const [history, setHistory] = useState<PracticeHistoryEntry[]>([]);
+  const [onlyFlags, setOnlyFlags] = useState(false);
   const [onlyMisses, setOnlyMisses] = useState(false);
   const [announce, setAnnounce] = useState('');
   const [timerAnnounce, setTimerAnnounce] = useState('');
@@ -391,6 +392,7 @@ export default function QuizApp(props: QuizAppProps) {
     const committed = persistFinishedAttempt(finished, {
       correct: summary.correct,
       unanswered: summary.unanswered,
+      topicPerformance: summary.topicPerformance,
       percentage: summary.percentage,
     });
     if (!committed.save.ok && !storageMessage) {
@@ -448,6 +450,7 @@ export default function QuizApp(props: QuizAppProps) {
     clearSession(jurisdiction.slug);
     finishingRef.current = false;
     persist(next);
+    setOnlyFlags(false);
     setOnlyMisses(false);
     setSelected(null);
     setPhase('active');
@@ -590,9 +593,9 @@ export default function QuizApp(props: QuizAppProps) {
 
   const goTo = (index: number) => {
     const currentSession = sessionRef.current;
-    if (!currentSession || index < 0 || index >= currentSession.questionCount) return;
+    if (!currentSession || index === currentSession.currentIndex || index < 0 || index >= currentSession.questionCount) return;
     if (currentSession.feedback === 'immediate' && index > currentSession.currentIndex &&
-        !currentSession.submittedLearn[currentSession.questionIds[currentSession.currentIndex]]) {
+        currentSession.questionIds.slice(0, index).some(id => !currentSession.submittedLearn[id])) {
       setAnnounce('Confirmá la respuesta para avanzar.');
       return;
     }
@@ -709,6 +712,8 @@ export default function QuizApp(props: QuizAppProps) {
     [session, phase],
   );
 
+  const flags = session?.flaggedIds ?? [];
+  const firstOpen = session?.questionIds.findIndex(id => !session.submittedLearn[id]) ?? -1;
   const pending = session?.questionIds.flatMap((id, index) =>
     session.answers[id] == null ? [index] : [],
   ) ?? [];
@@ -939,6 +944,7 @@ export default function QuizApp(props: QuizAppProps) {
           {history.length > 0 && (
             <div style={{ marginTop: '1.5rem' }}>
               <h2 style={{ fontSize: '1.1rem' }}>Historial en este dispositivo</h2>
+              <a href="/repaso/#progreso">Ver mi progreso</a>
               <ul className="muted" style={{ paddingLeft: '1.1rem' }}>
                 {history
                   .filter((h) => h.bankId === jurisdiction.bankId)
@@ -1042,6 +1048,32 @@ export default function QuizApp(props: QuizAppProps) {
             </div>
           </div>
 
+          <div className="pv-tools">
+            <details key={session.currentIndex}>
+              <summary>Preguntas · {flags.length} ★</summary>
+              <p>Azul claro = respondida · ★ = marcada{isLearn && ' · Confirmá para avanzar'}</p>
+              <div className="pv-map">
+                {session.questionIds.map((id,i) => {
+                  const answered = isLearn ? session.submittedLearn[id] : session.answers[id] != null;
+                  const marked = flags.includes(id);
+                  return <button type="button" key={id} data-answered={!!answered}
+                    aria-label={`Pregunta ${i+1}, ${answered ? 'respondida' : 'sin responder'}${marked ? ', marcada' : ''}`}
+                    aria-current={i === session.currentIndex ? 'step' : undefined}
+                    disabled={isLearn && firstOpen >= 0 && i > firstOpen}
+                    onClick={event => {
+                      event.currentTarget.closest('details')!.open = false;
+                      goTo(i);
+                      questionHeadingRef.current?.focus({preventScroll:true});
+                    }}>{i+1}{marked && '★'}</button>;
+                })}
+              </div>
+            </details>
+            <button type="button" aria-pressed={flags.includes(current.id)}
+              onClick={() => persist({...session, flaggedIds: flags.includes(current.id)
+                ? flags.filter(id => id !== current.id) : [...flags,current.id]})}>
+              {flags.includes(current.id) ? '★ Marcada' : '☆ Marcar'}
+            </button>
+          </div>
           {!isLearn && (
             <div className="pv-pending">
               <span role="status">{pending.length ? `Sin responder: ${pending.length}` : 'Todas respondidas'}</span>
@@ -1420,6 +1452,7 @@ export default function QuizApp(props: QuizAppProps) {
                 Repasar mis errores ({errorQueueCount})
               </a>
             )}
+            <a className="btn btn--secondary" href="/repaso/#progreso">Ver mi progreso</a>
             {showTopicContinueLink && session.topicFilter && !autostart && (
               <button
                 type="button"
@@ -1462,10 +1495,15 @@ export default function QuizApp(props: QuizAppProps) {
             {summary.correct < summary.total && summary.correct > 0 && (
               <label className="pv-misses">
                 <input type="checkbox" checked={onlyMisses}
-                  onChange={event => setOnlyMisses(event.target.checked)} />
+                  onChange={event => {setOnlyFlags(false); setOnlyMisses(event.target.checked)}} />
                 Solo errores y preguntas sin responder ({summary.total - summary.correct})
               </label>
             )}
+            {flags.length > 0 && <label className="pv-misses">
+              <input type="checkbox" checked={onlyFlags}
+                onChange={event => {setOnlyMisses(false); setOnlyFlags(event.target.checked)}} />
+              Solo marcadas ({flags.length})
+            </label>}
             <ul className="review-list">
               {session.questionIds.map((id, index) => {
                 const q = session.questions.find((item) => item.id === id);
@@ -1473,12 +1511,12 @@ export default function QuizApp(props: QuizAppProps) {
                 const answered = session.answers[id];
                 const unanswered = answered == null;
                 const correct = !unanswered && gradeAnswer(answered, q.correctOptionId);
-                if (onlyMisses && correct) return null;
+                if ((onlyMisses && correct) || (onlyFlags && !flags.includes(id))) return null;
                 const origen = origenLabel(q.origen);
                 return (
                   <li key={id} className="card" style={{ boxShadow: 'none' }}>
                     <p className="muted" style={{ margin: '0 0 0.35rem', fontSize: '0.85rem' }}>
-                      #{index + 1} ·{' '}
+                      #{index + 1} · {flags.includes(id) && '★ Marcada · '}
                       {unanswered ? 'Sin responder' : correct ? 'Correcta' : 'Incorrecta'} ·{' '}
                       {topicLabel(q.topic)}
                       {q.eliminatoria ? (

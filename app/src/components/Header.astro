@@ -1,4 +1,5 @@
 ---
+import Wordmark from './Wordmark.astro';
 import { getSiteConfig } from '../lib/content';
 
 const config = getSiteConfig();
@@ -10,28 +11,9 @@ const isHome = path === '/';
 <header class:list={['site-header', isHome && 'site-header--home']}>
   <div class="site-header__inner">
     <a class="brand" href="/" aria-label={`${config.siteName} · practicavial.com.ar`}>
-      {
-        isHome ? (
-          <img
-            class="home-logo"
-            src="/brand/practicavial-logo.svg"
-            alt="Practicavial"
-            width="190"
-            height="44"
-            style="aspect-ratio: 190 / 44"
-          />
-        ) : (
-          <img
-            class="internal-logo"
-            src="/brand/practicavial-logo.svg"
-            alt="Practicavial"
-            width="190"
-            height="44"
-            style="aspect-ratio: 190 / 44"
-          />
-        )
-      }
+      <Wordmark />
     </a>
+    <a class="btn btn--primary pv-launch" href="/#empezar">Empezar test <span aria-hidden="true">→</span></a>
     <button
       class="nav-toggle"
       type="button"
@@ -42,31 +24,14 @@ const isHome = path === '/';
       <span class="nav-toggle__icon" aria-hidden="true"></span>
     </button>
     <nav id="menu-principal" class="nav" aria-label="Principal">
-      <a
-        href="/test-de-conducir/"
-        aria-current={path.startsWith('/test-de-conducir') ? 'page' : undefined}
-      >
-        Tests
-      </a>
-      <a
-        href="/licencia/"
-        aria-current={path.startsWith('/licencia') ? 'page' : undefined}
-      >
-        Licencia
-      </a>
-      <a href="/#como-practicar">Cómo practicar</a>
-      <a
-        href="/fuentes-y-metodologia/"
-        aria-current={path.startsWith('/fuentes-y-metodologia') ? 'page' : undefined}
-      >
-        Fuentes
-      </a>
-      <a
-        class:list={['btn', 'btn--primary', 'nav__cta', isHome && 'home-nav-cta']}
-        href="/#empezar"
-      >
-        Empezar test
-      </a>
+      {[
+        ['/test-de-conducir/', 'Tests'],
+        ['/temas/senales-de-transito/', 'Señales'],
+        ['/licencia/', 'Guías de licencia'],
+        ['/repaso/', 'Mi repaso'],
+      ].map(([href, label]) => (
+        <a href={href} aria-current={path === href ? 'page' : path.startsWith(href) ? 'location' : undefined}>{label}</a>
+      ))}
     </nav>
   </div>
 </header>

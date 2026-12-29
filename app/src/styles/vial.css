@@ -1,0 +1,349 @@
+[hidden] {
+  display: none !important;
+}
+html {
+  scroll-padding-top: 90px;
+}
+.pv-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 24px;
+  letter-spacing: -1.2px;
+  font-weight: 730;
+  color: #10284b;
+}
+.pv-logo span span {
+  color: #154ee1;
+}
+body .site-header {
+  background: white;
+  border-bottom: 1px solid #d7e0e9;
+}
+body .site-header .brand {
+  text-decoration: none;
+}
+.site-header .pv-launch {
+  order: 2;
+}
+.site-header .nav-toggle {
+  order: 3;
+}
+body .site-header .nav a:not(.btn) {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: normal;
+  text-transform: none;
+  color: #10284b;
+}
+body .site-header .nav a:not(.btn):is(:hover, [aria-current]) {
+  color: #154ee1;
+}
+body .btn,
+body.site-internal .btn:is(a, button):any-link,
+body.site-internal button.btn {
+  border-radius: 11px;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: normal;
+}
+body .site-header .btn,
+body .pv-home .btn,
+body .pv-hero .btn {
+  background: #154ee1;
+  color: white;
+  text-decoration: none;
+  border: none;
+  box-shadow: none;
+}
+body .site-header .btn:hover,
+body .pv-home .btn:hover,
+body .pv-hero .btn:hover {
+  background: #103bb2;
+}
+body .site-header .pv-launch {
+  font-size: 15px;
+  padding: 11px 19px;
+}
+body .site-footer .pv-logo img {
+  filter: brightness(0) invert(1);
+}
+body .site-footer .pv-logo {
+  color: white;
+}
+body .site-footer .pv-logo span span {
+  color: #96c3ff;
+}
+body .site-footer,
+body.site-internal .site-footer {
+  background: #10284b;
+  color: #fff;
+}
+body .site-footer :is(p, h3, a) {
+  color: white;
+}
+@media (max-width: 940px) {
+  .site-header .nav {
+    gap: 12px;
+  }
+  .pv-logo {
+    font-size: 20px;
+    gap: 6px;
+  }
+  .pv-logo img {
+    height: 32px;
+    width: 32px;
+  }
+  body .site-header .pv-launch {
+    font-size: 13px;
+    padding: 10px;
+    margin-left: auto;
+  }
+  .pv-launch span {
+    display: none;
+  }
+}
+@media (max-width: 359px) {
+  .site-header .pv-launch {
+    display: none;
+  }
+}
+body.site-internal .site-main {
+  padding-top: 24px;
+}
+body.site-internal .card,
+body.site-internal .fact-card {
+  box-shadow: 0 2px 6px #10284b06;
+  border-radius: 16px;
+}
+body.site-internal .guide-hero,
+body.site-internal .license-guide__header,
+body.site-internal .not-found {
+  background: #e8f3ff;
+  border-radius: 20px;
+  padding: clamp(20px, 3vw, 40px);
+  margin-block: 12px 32px;
+}
+body.site-internal .jurisdiction-card::before {
+  display: none;
+}
+body.site-internal .jurisdiction-card :is(h2, h3) {
+  min-height: 0;
+  margin: 8px 0 12px;
+  font-size: 25px;
+}
+body.site-internal .jurisdiction-card .btn-row {
+  display: flex;
+  flex-flow: row wrap;
+}
+body.site-internal .jurisdiction-card .btn-row .btn {
+  width: auto;
+  flex: auto;
+  padding: 10px 14px;
+}
+body.site-internal .pv-directory .jurisdiction-card .topic-chips {
+  display: none;
+}
+body.site-internal
+  .pv-directory
+  .jurisdiction-card
+  .jurisdiction-card__count
+  strong {
+  font-size: 19px;
+}
+body.site-internal .pv-directory .jurisdiction-card .muted {
+  min-height: 0;
+}
+body.site-internal .license-guide,
+body.site-internal .legal-page {
+  margin-inline: auto;
+  overflow-wrap: anywhere;
+}
+body.site-internal .legal-page {
+  background: white;
+  border-radius: 16px;
+  padding: clamp(18px, 3vw, 40px);
+  border: 1px solid var(--td-line);
+}
+body.site-internal .license-hub {
+  max-width: 100%;
+}
+.license-hub .license-guide__body {
+  max-width: 760px;
+  margin: 40px auto;
+}
+.pv-filter {
+  display: block;
+  margin: 16px 0;
+  font-weight: 700;
+}
+.pv-filter :is(select, input) {
+  display: block;
+  font: inherit;
+  font-weight: 500;
+  color: var(--td-ink);
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px;
+  background: #fff;
+  border: 1px solid #a7bbd5;
+  border-radius: 10px;
+  min-height: 50px;
+}
+.pv-filter select {
+  cursor: pointer;
+}
+.pv-signs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin: 24px 0;
+}
+.pv-signs a,
+.guide-index {
+  border: 1px solid var(--td-line);
+  padding: 16px;
+  background: white;
+  border-radius: 14px;
+}
+.pv-signs a {
+  min-width: 0;
+  text-align: center;
+  font-weight: 700;
+  text-decoration: none;
+}
+.pv-signs img {
+  display: block;
+  width: 100%;
+  max-width: 144px;
+  height: auto;
+  margin: auto auto 10px;
+}
+.pv-signs a:hover {
+  border-color: var(--td-blue);
+}
+.guide-index {
+  margin: 24px 0;
+}
+.guide-index summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.guide-index a {
+  display: block;
+  margin-top: 10px;
+}
+.sign-zoom {
+  display: block;
+  color: var(--td-blue);
+  background: transparent;
+  border: 0;
+  font: inherit;
+  font-size: 14px;
+  cursor: zoom-in;
+  margin: 16px auto;
+  max-width: 100%;
+}
+.pv-zoom {
+  width: min(90vw, 720px);
+  border: 0;
+  border-radius: 16px;
+  text-align: center;
+  color: inherit;
+}
+.pv-zoom form {
+  text-align: right;
+}
+.pv-zoom::backdrop {
+  background: #10284bbd;
+}
+.pv-zoom img {
+  width: 100%;
+  max-height: 65vh;
+  object-fit: contain;
+}
+.pv-zoom figure {
+  margin: 12px;
+}
+.pv-letter {
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #edf3ff;
+  font-weight: 700;
+  flex: 0 0 34px;
+  height: 34px;
+}
+.quiz-option[data-selected="true"] .pv-letter {
+  background: var(--td-blue);
+  color: #fff;
+}
+.pv-score {
+  background: #e0e7f3;
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 20px 0;
+}
+.pv-score span {
+  display: block;
+  height: 12px;
+  background: #087552;
+}
+body.site-internal .quiz-app .quiz-card h2 {
+  font-size: clamp(22px, 2vw, 28px);
+  line-height: 1.28;
+}
+body.site-internal .quiz-app .card {
+  padding: clamp(16px, 3vw, 30px);
+}
+body.site-internal:has(.quiz-card)
+  :is(.site-header .nav, .pv-launch, .nav-toggle) {
+  display: none;
+}
+@media (max-width: 680px) {
+  .pv-signs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .pv-signs a {
+    padding: 10px 6px;
+    font-size: 14px;
+  }
+  body.site-internal .site-main {
+    padding-top: 14px;
+  }
+  body.site-internal .guide-hero {
+    grid-template-columns: 1fr;
+  }
+  body.site-internal .guide-hero > :nth-child(2) {
+    display: none;
+  }
+  body.site-internal .quiz-app .quiz-choice {
+    padding: 10px 6px;
+    font-size: 14px;
+  }
+}
+body.site-internal .license-hub .license-hub__grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+}
+body.site-internal .license-hub .license-hub__grid .jurisdiction-card {
+  padding: 20px;
+}
+body.site-internal .license-hub .license-hub__grid .kicker {
+  display: none;
+}
+body.site-internal .license-guide__body table {
+  max-width: 100%;
+  overflow-x: auto;
+}
+body.site-internal .quiz-setup .count-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 145px), 1fr));
+}
+@media (max-width: 680px) {
+  body.site-internal .card-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body.site-internal .quiz-app .count-grid {
+    grid-template-columns: 1fr;
+  }
+}

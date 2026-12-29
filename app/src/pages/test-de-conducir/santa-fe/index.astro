@@ -1,4 +1,5 @@
 ---
+import StudyFilter from '../../../components/StudyFilter.astro';
 import Layout from '../../../components/Layout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import FactCards from '../../../components/FactCards.astro';
@@ -157,6 +158,7 @@ const jsonLd = studyGraph({
 
   <section id="banco-completo" class="section" aria-labelledby="banco-sf-titulo">
     <h2 id="banco-sf-titulo">{bankQuestionCount} preguntas de práctica de Santa Fe con respuestas</h2>
+    <StudyFilter />
     <p class="muted">
       Cada pregunta incluye la respuesta correcta, la explicación y la fuente. El simulacro también
       usa el banco nacional existente.

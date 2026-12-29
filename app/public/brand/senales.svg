@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="start-art" viewBox="0 0 200 128" aria-hidden="true" fill="none" stroke="#10294d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="100" cy="66" r="56" fill="#ffe6a4" stroke="none"/>
+<ellipse cx="100" cy="111" rx="77" ry="6" stroke="none" fill="#132d50" opacity=".12"/>
+<path d="M60 109V62h8v47Zm68 0V49h8v60Z" fill="#9ebbd6"/>
+<path d="M42 110h44m25 0h42"/>
+<g transform="translate(132 47) rotate(45)"><rect x="-29" y="-29" width="58" height="58" rx="5" fill="#ffcd39"/><rect x="-24" y="-24" width="48" height="48" rx="2" stroke-width="1.8"/></g>
+<path d="M128 65v-7q0-6 8-10t-4-13" stroke-width="7"/><path d="M122 28l3 15 12-12Z" fill="#10294d"/>
+<path d="M32 46l19-19h26l19 19v26L77 91H51L32 72Z" fill="#f34a3c"/>
+<path d="M37 48l16-16h22l16 16v22L75 86H53L37 70Z" stroke="#fff" stroke-width="2.5"/>
+<text x="64" y="66" text-anchor="middle" fill="#fff" stroke="none" font-family="Arial, sans-serif" font-weight="700" font-size="20" letter-spacing="-.8">PARE</text>
+<path d="M26 109l-5-8m12 7v-9m134 10 8-8m-15 8 1-12" stroke="#168274" stroke-width="4"/></svg>

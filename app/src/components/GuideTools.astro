@@ -1,0 +1,38 @@
+<details class="guide-index" hidden>
+  <summary>En esta guía</summary>
+  <nav aria-label="Índice de la guía"></nav>
+</details>
+<dialog class="pv-zoom" aria-label="Señal ampliada">
+  <form method="dialog"><button class="btn btn--secondary" autofocus>Cerrar ×</button></form>
+  <figure><img alt="" /><figcaption></figcaption></figure>
+</dialog>
+<script>
+  const body = document.querySelector('.license-guide__body');
+  const index = document.querySelector<HTMLDetailsElement>('.guide-index')!;
+  body?.querySelectorAll('h2').forEach((heading, i) => {
+    heading.id ||= 'apartado-' + i;
+    const a = document.createElement('a');
+    a.href = '#' + heading.id;
+    a.textContent = heading.textContent;
+    index.querySelector('nav')!.append(a);
+    index.hidden = false;
+  });
+  const zoom = document.querySelector<HTMLDialogElement>('.pv-zoom')!;
+  body?.querySelectorAll<HTMLImageElement>('img[src^="/images/questions/"]').forEach(image => {
+    if (image.closest('a,button')) return;
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'sign-zoom';
+    button.setAttribute('aria-label', 'Ampliar ' + image.alt);
+    image.replaceWith(button);
+    button.append(image, 'Ampliar +');
+    button.onclick = () => {
+      const large = zoom.querySelector('img')!;
+      large.src = image.src;
+      large.alt = image.alt;
+      zoom.querySelector('figcaption')!.textContent = image.alt;
+      zoom.showModal();
+    };
+  });
+  zoom.onclick = e => { if (e.target === zoom) zoom.close(); };
+</script>

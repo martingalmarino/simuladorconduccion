@@ -84,25 +84,13 @@ function formatConsulta(fecha: string): string {
       <p class="muted license-guide__updated">Actualizado: {updatedLabel}</p>
     </header>
 
-    <div class="license-guide__body">
-      <HubTop />
-      <HubBottom />
-
-      <section aria-labelledby="faq-hub">
-        <h2 id="faq-hub">Preguntas frecuentes</h2>
-        {
-          faq.map((item) => (
-            <>
-              <h3>{item.pregunta}</h3>
-              <p>{item.respuesta}</p>
-            </>
-          ))
-        }
-      </section>
-    </div>
-
     <section class="license-hub__guides" aria-labelledby="guias-jurisdiccion">
       <h2 id="guias-jurisdiccion">Guías por jurisdicción</h2>
+      <label class="pv-filter" hidden>
+        Buscá tu localidad
+        <input type="search" placeholder="Provincia o ciudad" id="buscar-guia" />
+      </label>
+      <p class="muted" role="status" id="total-guias"></p>
       <div class="card-grid license-hub__grid">
         {
           LICENSE_GUIDES.map((guide) => (
@@ -122,17 +110,30 @@ function formatConsulta(fecha: string): string {
                       {item.label.includes('Simulacro') ? 'Simulacro' : 'Test'}
                     </a>
                   ))}
-                {guide.practice.every((item) => item.soon || !item.href) && (
-                  <span class="btn btn--secondary is-disabled" aria-disabled="true">
-                    Práctica próximamente
-                  </span>
-                )}
+
               </div>
             </article>
           ))
         }
       </div>
     </section>
+
+    <div class="license-guide__body">
+      <HubTop />
+      <HubBottom />
+
+      <section aria-labelledby="faq-hub">
+        <h2 id="faq-hub">Preguntas frecuentes</h2>
+        {
+          faq.map((item) => (
+            <>
+              <h3>{item.pregunta}</h3>
+              <p>{item.respuesta}</p>
+            </>
+          ))
+        }
+      </section>
+    </div>
 
     <div class="license-guide__body">
       <section aria-labelledby="fuentes-hub">
@@ -153,3 +154,23 @@ function formatConsulta(fecha: string): string {
     </div>
   </article>
 </Layout>
+
+<script>
+  const field = document.querySelector<HTMLInputElement>('#buscar-guia')!;
+  const cards = document.querySelectorAll<HTMLElement>('.license-hub__grid article');
+  const normalize = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+  function search() {
+    let total = 0;
+    for (const card of cards) {
+      card.hidden = !normalize(card.querySelector('h3')?.textContent ?? '').includes(normalize(field.value));
+      if (!card.hidden) total++;
+    }
+    document.querySelector('#total-guias')!.textContent = total
+      ? total === 1 ? '1 guía' : total + ' guías'
+      : 'Sin coincidencias. Probá con otro nombre o buscá tu provincia.';
+  }
+  field.closest('label')!.hidden = false;
+  field.oninput = search;
+  window.addEventListener('pageshow', search);
+  search();
+</script>

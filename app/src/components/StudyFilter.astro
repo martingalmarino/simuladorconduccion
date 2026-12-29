@@ -1,0 +1,27 @@
+<label class="pv-filter" hidden>
+  Filtrar por tema
+  <select><option value="">Todos los temas</option></select>
+</label>
+<script>
+  const filter = document.querySelector<HTMLLabelElement>('.pv-filter')!;
+  const select = filter.querySelector('select')!;
+  const groups = [...document.querySelectorAll<HTMLElement>('#banco-completo > .stack')];
+  groups.forEach((group, i) => {
+    const label = group.querySelector('h3')?.textContent ?? '';
+    select.add(new Option(label, String(i)));
+  });
+  filter.hidden = groups.length < 2;
+  function update() {
+    groups.forEach((group, i) => group.hidden = !!select.value && select.value !== String(i));
+  }
+  select.onchange = update;
+  window.addEventListener('pageshow', update);
+  window.addEventListener('hashchange', () => {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target?.closest('.stack[hidden]')) {
+      select.value = '';
+      update();
+      target.scrollIntoView();
+    }
+  });
+</script>

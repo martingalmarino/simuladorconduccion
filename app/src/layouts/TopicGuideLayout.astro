@@ -1,4 +1,5 @@
 ---
+import GuideTools from '../components/GuideTools.astro';
 import Layout from '../components/Layout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import IndependenceNote from '../components/IndependenceNote.astro';
@@ -54,6 +55,28 @@ const jsonLd = topicGuideJsonLd({
       <p class="muted license-guide__updated">Actualizado: {updatedLabel}</p>
     </header>
 
+    <div class="btn-row">
+      <a class="btn btn--primary" href="/temas/senales-de-transito/test/">Practicar señales →</a>
+      {!isHub && <a href="/temas/senales-de-transito/">Todas las familias</a>}
+    </div>
+    {isHub && (
+      <nav class="pv-signs" aria-label="Familias de señales">
+        {[
+          ['reglamentarias','Reglamentarias','pare'],
+          ['preventivas','Preventivas','p7-curva'],
+          ['informativas','Informativas','i5-identificacion-localidades'],
+          ['demarcacion-horizontal','Demarcación horizontal','h5-senda-peatonal'],
+          ['semaforos','Semáforos','semaforo-verde'],
+          ['transitorias','Transitorias','t1-carretera-en-construccion'],
+        ].map(([slug,name,image]) => (
+          <a href={`/temas/senales-de-transito/${slug}/`}>
+            <img src={`/images/questions/${image}.svg`} alt="" width="144" height="90" />
+            {name}
+          </a>
+        ))}
+      </nav>
+    )}
+    <GuideTools />
     <div class="license-guide__body">
       <slot />
     </div>

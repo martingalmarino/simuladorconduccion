@@ -1,4 +1,5 @@
 ---
+import StudyFilter from '../../../components/StudyFilter.astro';
 import Layout from '../../../components/Layout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import FactCards from '../../../components/FactCards.astro';
@@ -159,6 +160,7 @@ const jsonLd = studyGraph({
 
   <section id="banco-completo" class="section" aria-labelledby="banco-pba-titulo">
     <h2 id="banco-pba-titulo">{bankQuestionCount} preguntas de práctica de PBA con respuestas</h2>
+    <StudyFilter />
     <p class="muted">
       Cada pregunta indica si es oficial (IF-2019-33101289) o elaborada, con la respuesta correcta,
       la explicación y la fuente.

@@ -65,6 +65,7 @@ const datos = JSON.stringify(
 <script is:inline type="application/json" id="quiz-categoria-a-data" set:html={datos} />
 
 <script>
+  import { recallCue } from '../lib/lesson';
   import { appendHistory } from '../lib/session';
   import { loadErrorQueue, removeAnsweredFromQueue, saveErrorQueue, upsertMissedQuestions } from '../lib/errorQueue';
   import { computeTopicPerformance } from '../lib/scoring';
@@ -248,7 +249,14 @@ const datos = JSON.stringify(
               el('p', {}, [
                 el('strong', {}, [elegida === pregunta.correcta ? 'Correcto' : 'Incorrecto']),
               ]),
-              el('p', {}, [pregunta.explicacion]),
+              elegida === pregunta.correcta ? el('p', {}, [pregunta.explicacion]) :
+                el('div', {className:'pv-lesson'}, [
+                  el('p',{},[el('b',{},['Tu respuesta']),pregunta.opciones[elegida]]),
+                  el('p',{className:'pv-key'},[el('b',{},['Respuesta correcta']),pregunta.opciones[pregunta.correcta]]),
+                  el('p',{},[el('b',{},['Por qué']),pregunta.explicacion]),
+                  el('p',{className:'pv-cue'},[el('b',{},['Para recordarlo']),
+                    recallCue('moto-'+pregunta.id,pregunta.tema,pregunta.opciones[elegida])]),
+                ]),
               el('p', {}, [
                 'Fuente: ',
                 el(

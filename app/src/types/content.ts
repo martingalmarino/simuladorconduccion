@@ -300,6 +300,15 @@ export interface PracticeSession {
 }
 
 export interface PracticeHistoryEntry {
+  exam?: {
+    profile: string | null;
+    minimum: number;
+    passed: boolean;
+    failedEliminatory: number;
+    eliminatoryRule: PracticeSession['eliminatoriaRule'];
+    timedOut: boolean;
+    timeLimit: number | null;
+  };
   topicPerformance?: import('../lib/scoring').TopicPerformance[];
   attemptId: string;
   bankId: string;

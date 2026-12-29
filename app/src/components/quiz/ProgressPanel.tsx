@@ -1,3 +1,4 @@
+import Readiness from './Readiness';
 import { useEffect, useState } from 'react';
 import { loadHistory, clearHistory } from '../../lib/session';
 import type { PracticeHistoryEntry } from '../../types/content';
@@ -32,6 +33,7 @@ export default function ProgressPanel({ items, start }: {
         {[...banks].map(([id,name]) => <option key={id} value={id}>{name}</option>)}
       </select>
     </label>}
+    <Readiness entries={entries} bank={bank} />
     {total > 0 ? <>
       <p><strong>{Math.round(100*correct/total)}% de aciertos</strong> · {correct} de {total} preguntas · {unanswered} sin responder</p>
       <h2>Evolución por intento</h2>

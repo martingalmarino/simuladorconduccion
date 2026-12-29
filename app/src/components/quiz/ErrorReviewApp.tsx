@@ -1,3 +1,4 @@
+import Lesson from './Lesson';
 import ProgressPanel from './ProgressPanel';
 import { practiceList } from '../../lib/progress';
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
@@ -269,7 +270,10 @@ export default function ErrorReviewApp({ questions }: Props) {
                     : 'Incorrecto — sigue en la cola'}
                 </strong>
               </p>
-              <p>{current.question.explanation}</p>
+              {solved ? <p>{current.question.explanation}</p>
+                : <Lesson question={current.question} answer={selected} />}
+              {current.question.scopeNote && <p>{current.question.scopeNote}</p>}
+              {current.question.nota_contradiccion && <p>{current.question.nota_contradiccion}</p>}
             </div>
           )}
 

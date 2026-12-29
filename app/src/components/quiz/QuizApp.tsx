@@ -45,7 +45,7 @@ import {
   fallbackQuestionCount,
 } from '../../lib/practiceCount';
 import { origenLabel, topicLabel } from '../../lib/topics';
-import { topicSlug } from '../../lib/topicSlug';
+
 import './quiz.css';
 
 export interface QuizAppProps {
@@ -168,6 +168,7 @@ export default function QuizApp(props: QuizAppProps) {
   const [compositionSources, setCompositionSources] = useState<
     ReadonlyMap<string, readonly PreparedQuestion[]>
   >(new Map());
+  const [loadAttempt, setLoadAttempt] = useState(0);
   const [questionsError, setQuestionsError] = useState<string | null>(null);
 
   const topicOptions = useMemo(() => {
@@ -189,6 +190,7 @@ export default function QuizApp(props: QuizAppProps) {
   const [selected, setSelected] = useState<string | null>(null);
   const [storageMessage, setStorageMessage] = useState<string | null>(null);
   const [history, setHistory] = useState<PracticeHistoryEntry[]>([]);
+  const [onlyMisses, setOnlyMisses] = useState(false);
   const [announce, setAnnounce] = useState('');
   const [timerAnnounce, setTimerAnnounce] = useState('');
   const [remainingSeconds, setRemainingSeconds] = useState<number | null>(null);
@@ -248,6 +250,8 @@ export default function QuizApp(props: QuizAppProps) {
       })
       .then((data) => {
         if (cancelled) return;
+        const bank = Array.isArray(data) ? data : data.questions;
+        if (!Array.isArray(bank) || !bank.length) throw new Error('Banco vacío');
         if (Array.isArray(data)) {
           setQuestions(data);
           setCompositionSources(new Map());
@@ -268,7 +272,7 @@ export default function QuizApp(props: QuizAppProps) {
     return () => {
       cancelled = true;
     };
-  }, [questionsUrl]);
+  }, [questionsUrl, loadAttempt]);
 
   useEffect(() => {
     if (autostart) return;
@@ -444,6 +448,7 @@ export default function QuizApp(props: QuizAppProps) {
     clearSession(jurisdiction.slug);
     finishingRef.current = false;
     persist(next);
+    setOnlyMisses(false);
     setSelected(null);
     setPhase('active');
     setMode(nextMode);
@@ -508,7 +513,9 @@ export default function QuizApp(props: QuizAppProps) {
       setSelected(currentQ ? restored.answers[currentQ.id] : null);
       setAnnounce(
         decision.action === 'resume'
-          ? 'Simulacro reanudado. Las respuestas no se corrigen hasta el final.'
+          ? restored.mode === 'simulacro'
+            ? 'Simulacro reanudado. Las respuestas se corrigen al final.'
+            : 'Práctica reanudada.'
           : '',
       );
       if (decision.action === 'timeout') {
@@ -555,11 +562,17 @@ export default function QuizApp(props: QuizAppProps) {
 
   useEffect(() => {
     if (phase === 'active' && questionHeadingRef.current) {
-      questionHeadingRef.current.focus({ preventScroll: false });
-      questionHeadingRef.current.scrollIntoView({ block: 'start', behavior: 'auto' });
+      questionHeadingRef.current.focus({ preventScroll: true });
+      const card = questionHeadingRef.current.closest('.quiz-card');
+      (card ?? questionHeadingRef.current).scrollIntoView({ block: 'start', behavior: 'instant' });
       return;
     }
     if (phase === 'results') {
+      if (embedded) {
+        resultsHeadingRef.current?.focus({ preventScroll: true });
+        resultsHeadingRef.current?.scrollIntoView({ block: 'start' });
+        return;
+      }
       // Ir al tope del documento (no scrollIntoView del h1: deja el banner a media altura).
       const goTop = () => {
         window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
@@ -573,11 +586,16 @@ export default function QuizApp(props: QuizAppProps) {
         window.clearTimeout(t);
       };
     }
-  }, [phase, session?.currentIndex, session?.attemptId, session?.timedOut]);
+  }, [embedded, phase, session?.currentIndex, session?.attemptId, session?.timedOut]);
 
   const goTo = (index: number) => {
     const currentSession = sessionRef.current;
-    if (!currentSession) return;
+    if (!currentSession || index < 0 || index >= currentSession.questionCount) return;
+    if (currentSession.feedback === 'immediate' && index > currentSession.currentIndex &&
+        !currentSession.submittedLearn[currentSession.questionIds[currentSession.currentIndex]]) {
+      setAnnounce('Confirmá la respuesta para avanzar.');
+      return;
+    }
     const next = { ...currentSession, currentIndex: index };
     persist(next);
     const q = next.questions[index];
@@ -589,6 +607,7 @@ export default function QuizApp(props: QuizAppProps) {
     const onKey = (event: KeyboardEvent) => {
       const currentSession = sessionRef.current;
       if (!currentSession) return;
+      if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
       const target = event.target as HTMLElement | null;
       if (target && ['INPUT', 'TEXTAREA', 'SELECT'].includes(target.tagName)) return;
       if (event.key === 'ArrowLeft' && currentSession.currentIndex > 0) {
@@ -676,6 +695,7 @@ export default function QuizApp(props: QuizAppProps) {
       return;
     }
     setPhase('setup');
+    requestAnimationFrame(() => document.getElementById(headingId)?.scrollIntoView({ block: 'start' }));
     setAnnounce('Listo para un nuevo intento.');
   };
 
@@ -689,12 +709,30 @@ export default function QuizApp(props: QuizAppProps) {
     [session, phase],
   );
 
+  const pending = session?.questionIds.flatMap((id, index) =>
+    session.answers[id] == null ? [index] : [],
+  ) ?? [];
+  // Priorizar las que el usuario ya dejó atrás, sin duplicar el botón Siguiente.
+  const nextPending = pending.find(i => i < (session?.currentIndex ?? 0));
+
   const confirmFinishEarly = () => {
     const ok = window.confirm(
-      '¿Terminás el simulacro ahora? Las preguntas sin responder cuentan como no acertadas.',
+      pending.length
+        ? `Te quedan ${pending.length} sin responder. Cuentan como incorrectas. ¿Terminás el simulacro?`
+        : '¿Entregás el simulacro para ver tu resultado?',
     );
     if (ok) finish(true, false);
   };
+
+  const loadError = questionsError && (
+    <div role="alert" className="storage-note">
+      <p>{questionsError}</p>
+      <button className="btn btn--secondary" type="button"
+        onClick={() => setLoadAttempt(previous => previous + 1)}>
+        Reintentar carga
+      </button>
+    </div>
+  );
 
   const reserveExamSpace = autostart && initialMode === 'simulacro';
 
@@ -725,11 +763,6 @@ export default function QuizApp(props: QuizAppProps) {
             preguntas
           </span>
         ) : null}
-        {remainingSeconds != null && (
-          <span className="quiz-timer" aria-hidden="true">
-            Tiempo {formatTimer(remainingSeconds)}
-          </span>
-        )}
       </div>
 
       {storageMessage && <p className="storage-note">{storageMessage}</p>}
@@ -753,7 +786,7 @@ export default function QuizApp(props: QuizAppProps) {
           )}
           {!embedded && <IndependenceNote />}
           {(embedded || !notice.startsWith("Práctica independiente del teórico.")) && <p className="muted">{notice}</p>}
-          {questionsError && <p className="storage-note">{questionsError}</p>}
+          {loadError}
           <p className="muted" role="status">
             {questions
               ? `Banco de ${questions.length} preguntas.`
@@ -771,9 +804,13 @@ export default function QuizApp(props: QuizAppProps) {
                     key={item.id}
                     type="button"
                     className="quiz-choice"
+                    disabled={!questions?.length}
                     aria-pressed={mode === item.id}
                     onClick={() => {
                       setMode(item.id);
+                      if (!item.questionCounts.includes(count)) {
+                        setCount(defaultQuestionCount(item.questionCounts));
+                      }
                       if (item.id === 'simulacro') setTopic(null);
                     }}
                   >
@@ -794,7 +831,7 @@ export default function QuizApp(props: QuizAppProps) {
             <>
               <label className="pv-filter">
                 {topicFilterLabel}
-                <select value={topic ?? ''} onChange={(event) => setTopic(event.target.value || null)}>
+                <select disabled={!questions?.length} value={topic ?? ''} onChange={(event) => setTopic(event.target.value || null)}>
                   <option value="">{topicFilterLabel.toLowerCase().includes('familia')
                     ? 'Todas las familias' : 'Todos los temas'}</option>
                   {topicOptions.map((item) => (
@@ -814,6 +851,7 @@ export default function QuizApp(props: QuizAppProps) {
                     key={n}
                     type="button"
                     className="quiz-choice"
+                    disabled={!questions?.length}
                     aria-pressed={count === n}
                     onClick={() => setCount(n)}
                   >
@@ -881,7 +919,7 @@ export default function QuizApp(props: QuizAppProps) {
               disabled={!questions?.length}
             >
               {!questions
-                ? 'Cargando…'
+                ? questionsError ? 'Preguntas no disponibles' : 'Cargando…'
                 : mode === 'simulacro'
                   ? 'Empezar simulacro'
                   : 'Empezar a practicar'}
@@ -960,9 +998,7 @@ export default function QuizApp(props: QuizAppProps) {
               <h1 id={headingId} style={{ maxWidth: 'none', fontSize: '1.6rem' }}>
                 {questionsError ? 'No se pudo iniciar' : 'Preparando práctica…'}
               </h1>
-              {questionsError ? (
-                <p className="storage-note">{questionsError}</p>
-              ) : (
+              {questionsError ? loadError : (
                 <p className="muted" role="status">
                   Cargando preguntas…
                 </p>
@@ -973,7 +1009,7 @@ export default function QuizApp(props: QuizAppProps) {
       )}
 
       {phase === 'active' && session && current && (
-        <section className="card quiz-card" aria-labelledby={headingId}>
+        <section className="card quiz-card" data-active-test aria-labelledby={headingId}>
           <div className="quiz-progress">
             <div className="quiz-progress__row">
               <p className="muted" style={{ margin: '0 0 0.4rem' }}>
@@ -983,7 +1019,7 @@ export default function QuizApp(props: QuizAppProps) {
               {remainingSeconds != null && (
                 <p
                   className={`quiz-timer-badge${remainingSeconds <= 60 ? ' quiz-timer-badge--warn' : ''}`}
-                  aria-hidden="true"
+                  role="timer" aria-label="Tiempo restante"
                 >
                   {formatTimer(remainingSeconds)}
                 </p>
@@ -1006,8 +1042,19 @@ export default function QuizApp(props: QuizAppProps) {
             </div>
           </div>
 
+          {!isLearn && (
+            <div className="pv-pending">
+              <span role="status">{pending.length ? `Sin responder: ${pending.length}` : 'Todas respondidas'}</span>
+              {nextPending != null && (
+                <button type="button" onClick={() => goTo(nextPending)}>
+                  Volver a la {nextPending + 1} →
+                </button>
+              )}
+            </div>
+          )}
           {isSimulacro && (
-            <div style={{ marginBottom: '0.75rem' }}>
+            <details className="pv-rules">
+              <summary>{session.timeEstimated ? 'Tiempo estimado · ' : ''}Reglas y formato del simulacro</summary>
               <p className="muted" style={{ fontSize: '0.92rem', margin: '0 0 0.35rem' }}>
                 Durante el simulacro no mostramos si acertaste. Podés terminar antes cuando quieras.
                 {session.usesOfficialThreshold
@@ -1039,7 +1086,7 @@ export default function QuizApp(props: QuizAppProps) {
                   .
                 </p>
               )}
-            </div>
+            </details>
           )}
 
           <h2 id={headingId} tabIndex={-1} ref={questionHeadingRef}>
@@ -1158,6 +1205,12 @@ export default function QuizApp(props: QuizAppProps) {
             </div>
           )}
 
+          {isLearn && session.currentIndex === session.questionCount - 1 && learnSubmitted &&
+            nextPending != null && (
+              <button className="btn btn--secondary" type="button" onClick={() => goTo(nextPending)}>
+                Volver a la pregunta pendiente {nextPending + 1}
+              </button>
+            )}
           <div className="quiz-nav">
             <button
               type="button"
@@ -1190,7 +1243,7 @@ export default function QuizApp(props: QuizAppProps) {
             )}
 
             {isLearn && learnSubmitted && session.currentIndex === session.questionCount - 1 && (
-              <button type="button" className="btn btn--primary" onClick={() => finish(true)}>
+              <button type="button" className="btn btn--primary" onClick={() => finish(false)}>
                 Ver resultados
               </button>
             )}
@@ -1208,7 +1261,7 @@ export default function QuizApp(props: QuizAppProps) {
             {!isLearn && (
               <button
                 type="button"
-                className="btn btn--secondary"
+                className={session.currentIndex === session.questionCount - 1 ? 'btn btn--primary' : 'btn btn--secondary'}
                 onClick={() => (isSimulacro ? confirmFinishEarly() : finish(false))}
               >
                 {isSimulacro ? 'Terminar simulacro' : 'Terminar práctica'}
@@ -1358,6 +1411,37 @@ export default function QuizApp(props: QuizAppProps) {
             )}
           </dl>
 
+          <div className="btn-row" style={{ marginTop: '1.25rem' }}>
+            <button type="button" className="btn btn--primary" onClick={resetAttempt}>
+              {autostart ? 'Nuevo intento' : 'Configurar otra práctica'}
+            </button>
+            {errorQueueCount > 0 && (
+              <a className="btn btn--secondary" href="/repaso/">
+                Repasar mis errores ({errorQueueCount})
+              </a>
+            )}
+            {showTopicContinueLink && session.topicFilter && !autostart && (
+              <button
+                type="button"
+                className="btn btn--secondary"
+                disabled={!questions?.length}
+                onClick={() => startNew({ mode: 'learn', topic: session.topicFilter })}
+              >
+                Repetir este tema
+              </button>
+            )}
+            {studyHref ? (
+              <a className="btn btn--secondary" href={studyHref}>
+                {embedded ? 'Volver a la guía de señales' : 'Estudiar las preguntas'}
+              </a>
+            ) : null}
+            {showSimulacroLink && !isSimulacro ? (
+              <a className="btn btn--ghost" href={`/simulacro/${jurisdiction.slug}/`}>
+                Ir al simulacro
+              </a>
+            ) : null}
+          </div>
+
           {summary.topicPerformance.length > 0 && (
             <div style={{ marginTop: '1.25rem' }}>
               <h2 style={{ fontSize: '1.1rem' }}>Desempeño por tema</h2>
@@ -1375,6 +1459,13 @@ export default function QuizApp(props: QuizAppProps) {
 
           <div style={{ marginTop: '1.25rem' }}>
             <h2 style={{ fontSize: '1.1rem' }}>Detalle por pregunta</h2>
+            {summary.correct < summary.total && summary.correct > 0 && (
+              <label className="pv-misses">
+                <input type="checkbox" checked={onlyMisses}
+                  onChange={event => setOnlyMisses(event.target.checked)} />
+                Solo errores y preguntas sin responder ({summary.total - summary.correct})
+              </label>
+            )}
             <ul className="review-list">
               {session.questionIds.map((id, index) => {
                 const q = session.questions.find((item) => item.id === id);
@@ -1382,6 +1473,7 @@ export default function QuizApp(props: QuizAppProps) {
                 const answered = session.answers[id];
                 const unanswered = answered == null;
                 const correct = !unanswered && gradeAnswer(answered, q.correctOptionId);
+                if (onlyMisses && correct) return null;
                 const origen = origenLabel(q.origen);
                 return (
                   <li key={id} className="card" style={{ boxShadow: 'none' }}>
@@ -1398,8 +1490,15 @@ export default function QuizApp(props: QuizAppProps) {
                       {origen ? ` · ${origen}` : ''}
                     </p>
                     <p style={{ margin: '0 0 0.5rem', fontWeight: 600 }}>{q.prompt}</p>
+                    {q.image && (
+                      <img src={q.image.src} alt={q.image.alt} loading="lazy"
+                        style={{ width: 'min(100%, 220px)', height: 'auto' }} />
+                    )}
                     {!correct && (
                       <>
+                        {!unanswered && (
+                          <p><strong>Tu respuesta:</strong> {q.options.find(o => o.id === answered)?.text}</p>
+                        )}
                         <p>
                           <strong>Correcta:</strong>{' '}
                           {q.options.find((o) => o.id === q.correctOptionId)?.text}
@@ -1419,42 +1518,13 @@ export default function QuizApp(props: QuizAppProps) {
                     )}
                     {correct && (
                       <p className="muted" style={{ margin: 0 }}>
-                        Respuesta correcta.
+                        Respuesta correcta: {q.options.find(o => o.id === q.correctOptionId)?.text}
                       </p>
                     )}
                   </li>
                 );
               })}
             </ul>
-          </div>
-
-          <div className="btn-row" style={{ marginTop: '1.25rem' }}>
-            <button type="button" className="btn btn--primary" onClick={resetAttempt}>
-              Nuevo intento
-            </button>
-            {errorQueueCount > 0 && (
-              <a className="btn btn--secondary" href="/repaso/">
-                Repasar mis errores ({errorQueueCount})
-              </a>
-            )}
-            {showTopicContinueLink && session.topicFilter && (
-              <a
-                className="btn btn--secondary"
-                href={`/practicar/${jurisdiction.slug}/tema/${topicSlug(session.topicFilter)}/`}
-              >
-                Seguir con este tema
-              </a>
-            )}
-            {studyHref ? (
-              <a className="btn btn--secondary" href={studyHref}>
-                {embedded ? 'Volver a la guía de señales' : 'Estudiar las preguntas'}
-              </a>
-            ) : null}
-            {showSimulacroLink ? (
-              <a className="btn btn--ghost" href={`/simulacro/${jurisdiction.slug}/`}>
-                Ir al simulacro
-              </a>
-            ) : null}
           </div>
         </section>
       )}

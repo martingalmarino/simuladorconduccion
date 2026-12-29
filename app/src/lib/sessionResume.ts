@@ -119,6 +119,15 @@ export function decideSessionResume(input: {
 
   const session = loaded.value;
 
+  if (
+    input.topicFilter !== undefined &&
+    input.topicFilter != null &&
+    session.topicFilter !== input.topicFilter
+  ) {
+    clear(input.jurisdictionSlug);
+    return { action: 'fresh', reason: 'topic-mismatch' };
+  }
+
   if (session.status === 'finished') {
     // Resultado persistido hasta “Nuevo intento” o hasta vencer el TTL de 24 h.
     if (
@@ -166,15 +175,6 @@ export function decideSessionResume(input: {
   if (input.expectedMode != null && session.mode !== input.expectedMode) {
     clear(input.jurisdictionSlug);
     return { action: 'fresh', reason: 'mode-mismatch' };
-  }
-
-  if (
-    input.topicFilter !== undefined &&
-    input.topicFilter != null &&
-    session.topicFilter !== input.topicFilter
-  ) {
-    clear(input.jurisdictionSlug);
-    return { action: 'fresh', reason: 'topic-mismatch' };
   }
 
   if (!sessionHasValidQuestionIds(session, input.availableQuestionIds)) {

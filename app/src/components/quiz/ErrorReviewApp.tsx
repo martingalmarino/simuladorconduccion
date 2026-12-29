@@ -26,6 +26,7 @@ type Phase = 'empty' | 'active' | 'done';
 export default function ErrorReviewApp({ questions }: Props) {
   const [queueItems, setQueueItems] = useState<ErrorQueueItem[]>([]);
   const [storageMessage, setStorageMessage] = useState<string | null>(null);
+  const [completed, setCompleted] = useState(false);
   const [index, setIndex] = useState(0);
   const [selected, setSelected] = useState<string | null>(null);
   const [submitted, setSubmitted] = useState(false);
@@ -47,7 +48,7 @@ export default function ErrorReviewApp({ questions }: Props) {
   }, [queueItems, byId]);
 
   const phase: Phase =
-    activeQuestions.length === 0 ? (queueItems.length === 0 ? 'empty' : 'done') : 'active';
+    activeQuestions.length === 0 ? (completed ? 'done' : 'empty') : 'active';
 
   const current = activeQuestions[index] ?? activeQuestions[0];
 
@@ -101,16 +102,31 @@ export default function ErrorReviewApp({ questions }: Props) {
       const loaded = loadErrorQueue();
       if (loaded.ok) {
         const next = removeAnsweredFromQueue(loaded.value, current.question.id);
-        saveErrorQueue(next);
-        setQueueItems(next.items);
+        if (!saveErrorQueue(next).ok) setStorageMessage('No se pudo guardar el avance en este dispositivo.');
       } else {
-        setQueueItems((items) => items.filter((i) => i.questionId !== current.question.id));
+        setStorageMessage('No se pudo guardar el avance en este dispositivo.');
       }
       setAnnounce('Correcto. Sacamos esta pregunta de tu cola de errores.');
-      setIndex(0);
+
     } else {
       setAnnounce('Incorrecto. La pregunta sigue en tu cola de errores.');
     }
+  };
+
+  const solved = submitted && !!current && selected === current.question.correctOptionId;
+  const remaining = activeQuestions.length - (solved ? 1 : 0);
+  const advance = () => {
+    if (!current) return;
+    if (solved) {
+      setQueueItems(items => items.filter(item => item.questionId !== current.question.id));
+      setIndex(index < remaining ? index : 0);
+      if (!remaining) setCompleted(true);
+    } else {
+      setIndex((index + 1) % activeQuestions.length);
+    }
+    setSelected(null);
+    setSubmitted(false);
+    headingRef.current?.focus();
   };
 
   const onClear = () => {
@@ -125,7 +141,7 @@ export default function ErrorReviewApp({ questions }: Props) {
     <div className="quiz-app">
       <div className="quiz-meta" aria-live="polite">
         <span>Repaso de errores</span>
-        <span>{activeQuestions.length} en cola</span>
+        <span>{remaining} en cola</span>
       </div>
       {storageMessage && <p className="storage-note">{storageMessage}</p>}
       <p className="sr-only" aria-live="polite">
@@ -155,7 +171,7 @@ export default function ErrorReviewApp({ questions }: Props) {
             Completaste el repaso
           </h1>
           <p className="muted">
-            Algunas preguntas de la cola ya no están en el banco actual y se descartaron.
+            Resolviste todas las preguntas pendientes.
           </p>
           <div className="btn-row">
             <a className="btn btn--primary" href="/test-de-conducir/">
@@ -189,7 +205,7 @@ export default function ErrorReviewApp({ questions }: Props) {
 
           <fieldset className="quiz-options">
             <legend>Elegí una opción</legend>
-            {options.map((option) => {
+            {options.map((option, i) => {
               const isSelected = selected === option.id;
               let state: 'correct' | 'incorrect' | undefined;
               if (submitted) {
@@ -209,7 +225,7 @@ export default function ErrorReviewApp({ questions }: Props) {
                     if (!submitted) setSelected(option.id);
                   }}
                 >
-                  <span className="quiz-option__marker" aria-hidden="true" />
+                  <span className="pv-letter" aria-hidden="true">{String.fromCharCode(65 + i)}</span>
                   <span>{option.text}</span>
                 </button>
               );
@@ -251,13 +267,9 @@ export default function ErrorReviewApp({ questions }: Props) {
               <button
                 type="button"
                 className="btn btn--primary"
-                onClick={() => {
-                  setIndex((value) =>
-                    activeQuestions.length <= 1 ? 0 : (value + 1) % activeQuestions.length,
-                  );
-                }}
+                onClick={advance}
               >
-                Siguiente error
+                {!remaining ? 'Finalizar repaso' : !solved && remaining === 1 ? 'Reintentar' : 'Siguiente error'}
               </button>
             )}
             <button type="button" className="btn btn--ghost" onClick={onClear}>

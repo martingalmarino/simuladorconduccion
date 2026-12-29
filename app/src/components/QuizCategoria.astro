@@ -79,6 +79,8 @@ const datos = JSON.stringify(
     let orden = identidad();
     let cursor = 0;
     let aciertos = 0;
+    let pendientes: number[] = [];
+    let repaso: number[] | null = null;
     let respondida = false;
     let elegida = null;
     let fase = 'pregunta';
@@ -110,7 +112,7 @@ const datos = JSON.stringify(
     };
 
     const visibles = () =>
-      tema === 'todos' ? orden.slice() : orden.filter((index) => bank[index].tema === tema);
+      repaso ?? (tema === 'todos' ? orden.slice() : orden.filter((index) => bank[index].tema === tema));
 
     const anunciar = (texto) => {
       if (!live) return;
@@ -126,12 +128,20 @@ const datos = JSON.stringify(
       ]);
       const section = el('section', { className: 'card results-summary', 'aria-labelledby': 'quiz-resultado' }, [
         heading,
-        el('p', {}, [`Acertaste ${aciertos} de ${total}.`]),
+        el('p', {}, [`Acertaste ${aciertos} de ${total} (${Math.round(100 * aciertos / total)} %).`]),
+        pendientes.length > 0 && el(
+          'button',
+          { type: 'button', className: 'btn btn--primary', onClick: () => {
+            repaso = pendientes.slice();
+            reiniciar(true, true);
+          } },
+          [`Repasar errores (${pendientes.length})`],
+        ),
         el('div', { className: 'quiz-nav' }, [
           el(
             'button',
             { type: 'button', className: 'btn btn--primary', onClick: () => reiniciar(true) },
-            ['Reiniciar'],
+            [repaso ? 'Volver al test original' : 'Reiniciar'],
           ),
         ]),
       ]);
@@ -180,7 +190,7 @@ const datos = JSON.stringify(
             onClick: () => elegir(index),
           },
           [
-            el('span', { className: 'quiz-option__marker', 'aria-hidden': 'true' }),
+            el('span', { className: 'pv-letter', 'aria-hidden': 'true' }, [String.fromCharCode(65 + index)]),
             el('span', {}, [
               texto,
               respondida && index === pregunta.correcta
@@ -246,7 +256,7 @@ const datos = JSON.stringify(
               disabled: !respondida,
               onClick: siguiente,
             },
-            ['Siguiente'],
+            [numero === total ? 'Ver resultados' : 'Siguiente'],
           ),
         ]),
       ]);
@@ -262,6 +272,7 @@ const datos = JSON.stringify(
       respondida = true;
       const ok = index === pregunta.correcta;
       if (ok) aciertos += 1;
+      else pendientes.push(visibles()[cursor]);
       anunciar(
         ok
           ? `Respuesta correcta. ${pregunta.explicacion} Fuente: ${pregunta.norma}.`
@@ -284,7 +295,9 @@ const datos = JSON.stringify(
       render();
     }
 
-    function reiniciar(moverFoco = true) {
+    function reiniciar(moverFoco = true, soloErrores = false) {
+      pendientes = [];
+      if (!soloErrores) repaso = null;
       cursor = 0;
       aciertos = 0;
       respondida = false;
@@ -294,8 +307,14 @@ const datos = JSON.stringify(
       render();
     }
 
+    const puedeReiniciar = () =>
+      (cursor === 0 && !respondida) || fase === 'resultado' ||
+      window.confirm('Este cambio reinicia el test de motos. ¿Querés continuar?');
+
     for (const button of filterButtons) {
       button.addEventListener('click', () => {
+        if (button.getAttribute('data-tema') === tema && !repaso) return;
+        if (!puedeReiniciar()) return;
         tema = button.getAttribute('data-tema') || 'todos';
         for (const other of filterButtons) {
           other.setAttribute('aria-pressed', other === button ? 'true' : 'false');
@@ -306,6 +325,7 @@ const datos = JSON.stringify(
 
     if (shuffleBtn) {
       shuffleBtn.addEventListener('click', () => {
+        if (!puedeReiniciar()) return;
         const activo = shuffleBtn.getAttribute('aria-pressed') !== 'true';
         shuffleBtn.setAttribute('aria-pressed', activo ? 'true' : 'false');
         orden = activo ? barajar(identidad()) : identidad();

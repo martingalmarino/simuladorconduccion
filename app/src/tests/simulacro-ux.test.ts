@@ -666,3 +666,21 @@ describe('TTL 24 h del resultado finished', () => {
     }
   });
 });
+
+describe('Práctica por tema al volver desde resultados', () => {
+  it('conserva el resultado al recargar y abre una práctica al cambiar el tema', () => {
+    stubStorage();
+    const { questions } = makeSimulacroSession();
+    const attempt = createPracticeSession({
+      questions, jurisdiction: cabaJurisdiction, mode: 'learn', topicFilter: 't-0',
+      questionCount: 10, contentVersion: 'v1', practiceModes,
+    });
+    saveSession(markSessionFinished(attempt, false));
+    const resume = (topicFilter: string) => decideSessionResume({
+      jurisdictionSlug: 'caba', contentVersion: 'v1', topicFilter,
+      availableQuestionIds: collectAvailableQuestionIds(questions), expectedMode: 'learn',
+    });
+    expect(resume('t-0').action).toBe('show-results');
+    expect(resume('t-1')).toEqual({ action: 'fresh', reason: 'topic-mismatch' });
+  });
+});

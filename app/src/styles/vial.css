@@ -65,6 +65,9 @@ body .site-header .pv-launch {
   font-size: 15px;
   padding: 11px 19px;
 }
+body .site-footer .pv-logo img {
+  filter: brightness(0) invert(1);
+}
 body .site-footer .pv-logo {
   color: white;
 }
@@ -87,7 +90,8 @@ body .site-footer :is(p, h3, a) {
     font-size: 20px;
     gap: 6px;
   }
-  .pv-logo svg {
+  .pv-logo img {
+    height: 32px;
     width: 32px;
   }
   body .site-header .pv-launch {

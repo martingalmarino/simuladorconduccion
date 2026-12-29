@@ -18,14 +18,12 @@
 <path d="M445 340C445 321 299 307 399 292" stroke="#ffdc74" stroke-dasharray="10 7" stroke-width="2" fill="none"/>
 <use href="#post" transform="translate(244 369) scale(.8)"/><use href="#post" transform="translate(332 349) scale(.4)"/><use href="#post" transform="translate(513 373) scale(.62)"/><use href="#post" transform="translate(703 425) scale(1.15)"/>
 <path d="M615 228V402" stroke="#143357" stroke-width="16"/><path d="M611 230V401" stroke="#91afc1" stroke-width="6"/>
-<g id="camino-sinuoso" transform="translate(615 216)">
+<g id="curva-izquierda" transform="translate(615 216)">
   <g transform="rotate(45)" stroke="#10284b">
     <rect x="-73" y="-73" width="146" height="146" rx="12" fill="#ffcb32" stroke-width="5"/>
     <rect x="-65" y="-65" width="130" height="130" rx="6" fill="none" stroke-width="3"/>
   </g>
-  <path d="M0 58V50 C0 35 25 37 25 21 C25 5 -25 6 -25 -10 C-25 -24 0 -21 0 -34 V-42"
-        fill="none" stroke="#10284b" stroke-width="14"/>
-  <path d="M0 -69 L21 -37 H-21 Z" fill="#10284b"/>
+  <path transform="translate(4 2)" fill="#10284b" d="M8 45V13A29 29 0 0 0 -21 -16H-22V-3L-56 -26L-22 -49V-36H-21A49 49 0 0 1 28 13V45Z"/>
 </g>
 <path class="mist" fill="url(#fade)" d="M0 150H302V500H0Z"/>
 <path d="M345 84q10-2 16 6q4-9 15-10m6-25q9 0 13 6q4-7 12-7" stroke="#244570" stroke-width="3" fill="none"/>

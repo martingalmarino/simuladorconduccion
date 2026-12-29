@@ -1,4 +1,5 @@
 ---
+import StudyFilter from '../../../components/StudyFilter.astro';
 import Layout from '../../../components/Layout.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import FactCards from '../../../components/FactCards.astro';
@@ -210,6 +211,7 @@ const jsonLd = studyGraph({
 
   <section id="banco-completo" class="section" aria-labelledby="banco-caba-titulo">
     <h2 id="banco-caba-titulo">{bankQuestionCount} preguntas del examen de conducir de CABA con respuestas</h2>
+    <StudyFilter />
     <p class="muted">
       Cada pregunta incluye la respuesta correcta, la explicación y la fuente.
     </p>

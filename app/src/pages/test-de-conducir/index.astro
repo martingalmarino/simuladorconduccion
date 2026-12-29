@@ -74,13 +74,22 @@ const jsonLd = [
     <RoadSigns />
   </div>
 
-  <div class="card-grid">
+  <div class="card-grid pv-directory">
     {
       cards.map(({ jurisdiction, bank }) => (
         <JurisdictionCard jurisdiction={jurisdiction} bank={bank} />
       ))
     }
     <CategoriaACard questionCount={bancoCategoriaA.preguntas.length} />
+    <article class="card jurisdiction-card">
+      <p class="kicker">Test con imágenes</p>
+      <h2>Señales de tránsito</h2>
+      <p>Identificá las señales y repasá sus significados por familia.</p>
+      <div class="btn-row">
+        <a class="btn btn--primary" href="/temas/senales-de-transito/test/">Empezar a practicar</a>
+        <a class="btn btn--secondary" href="/temas/senales-de-transito/">Estudiar</a>
+      </div>
+    </article>
   </div>
 
   <CordobaSisterSite />

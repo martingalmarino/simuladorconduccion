@@ -752,11 +752,11 @@ export default function QuizApp(props: QuizAppProps) {
             </h1>
           )}
           {!embedded && <IndependenceNote />}
-          <p className="muted">{notice}</p>
+          {(embedded || !notice.startsWith("Práctica independiente del teórico.")) && <p className="muted">{notice}</p>}
           {questionsError && <p className="storage-note">{questionsError}</p>}
           <p className="muted" role="status">
             {questions
-              ? `Hay ${questions.length} preguntas disponibles. Si elegís ${questions.length}, practicás todas (no se generan ${questions.length} nuevas cada vez).`
+              ? `Banco de ${questions.length} preguntas.`
               : questionsError
                 ? null
                 : 'Cargando preguntas…'}
@@ -792,30 +792,16 @@ export default function QuizApp(props: QuizAppProps) {
 
           {mode !== 'simulacro' && (
             <>
-              <label id="topic-label">{topicFilterLabel}</label>
-              <div className="count-grid" role="group" aria-labelledby="topic-label">
-                <button
-                  type="button"
-                  className="quiz-choice"
-                  aria-pressed={topic == null}
-                  onClick={() => setTopic(null)}
-                >
-                  {topicFilterLabel.toLowerCase().includes('familia')
-                    ? 'Todas las familias'
-                    : 'Todos los temas'}
-                </button>
-                {topicOptions.map((item) => (
-                  <button
-                    key={item}
-                    type="button"
-                    className="quiz-choice"
-                    aria-pressed={topic === item}
-                    onClick={() => setTopic(item)}
-                  >
-                    {topicLabel(item)}
-                  </button>
-                ))}
-              </div>
+              <label className="pv-filter">
+                {topicFilterLabel}
+                <select value={topic ?? ''} onChange={(event) => setTopic(event.target.value || null)}>
+                  <option value="">{topicFilterLabel.toLowerCase().includes('familia')
+                    ? 'Todas las familias' : 'Todos los temas'}</option>
+                  {topicOptions.map((item) => (
+                    <option key={item} value={item}>{topicLabel(item)}</option>
+                  ))}
+                </select>
+              </label>
             </>
           )}
 
@@ -1081,7 +1067,7 @@ export default function QuizApp(props: QuizAppProps) {
 
           <fieldset className="quiz-options">
             <legend>Elegí una opción</legend>
-            {current.options.map((option) => {
+            {current.options.map((option, index) => {
               const isSelected = selected === option.id;
               let state: 'correct' | 'incorrect' | undefined;
               if (isLearn && learnSubmitted) {
@@ -1103,7 +1089,7 @@ export default function QuizApp(props: QuizAppProps) {
                     else savePracticeAnswer(option.id);
                   }}
                 >
-                  <span className="quiz-option__marker" aria-hidden="true" />
+                  <span className="pv-letter" aria-hidden="true">{String.fromCharCode(65 + index)}</span>
                   <span>{option.text}</span>
                 </button>
               );
@@ -1352,6 +1338,9 @@ export default function QuizApp(props: QuizAppProps) {
             </div>
           )}
 
+          <div className="pv-score" aria-hidden="true">
+            <span style={{ width: `${summary.percentage}%` }} />
+          </div>
           <dl>
             <dt>Aciertos</dt>
             <dd>

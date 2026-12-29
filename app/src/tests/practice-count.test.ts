@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { getPracticeModesForJurisdiction, getSiteConfig } from '../lib/content';
+import { getBank, getPracticeModesForJurisdiction, getSiteConfig } from '../lib/content';
 import {
   defaultQuestionCount,
   fallbackQuestionCount,
@@ -49,4 +49,20 @@ describe('cantidades iniciales por banco (config real)', () => {
     expect(senalesModes).toHaveLength(1);
     expect(defaultQuestionCount(senalesModes[0].questionCounts)).toBe(25);
   });
+});
+
+it('limita la práctica libre al banco sin recortar el perfil de simulacro', () => {
+  for (const jurisdiction of getSiteConfig().jurisdictions) {
+    const size = getBank(jurisdiction.bankId).questions.length;
+    const modes = getPracticeModesForJurisdiction(jurisdiction);
+    for (const mode of modes) {
+      if (mode.id === 'simulacro') {
+        const config = jurisdiction.practiceModes ?? getSiteConfig().practiceModes;
+        expect(mode.questionCounts).toEqual(config.find(m => m.id === mode.id)?.questionCounts);
+      } else {
+        expect(Math.max(...mode.questionCounts)).toBeLessThanOrEqual(size);
+        if (jurisdiction.slug === 'caba') expect(mode.questionCounts).toContain(size);
+      }
+    }
+  }
 });

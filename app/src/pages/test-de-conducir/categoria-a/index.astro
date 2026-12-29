@@ -1,4 +1,5 @@
 ---
+import StudyFilter from '../../../components/StudyFilter.astro';
 import PageShell from '../../../components/categoria-a/PageShell.astro';
 import Breadcrumbs from '../../../components/Breadcrumbs.astro';
 import FactCards from '../../../components/FactCards.astro';
@@ -285,6 +286,7 @@ const jsonLd = {
 
   <section id="banco-completo" class="section" aria-labelledby="banco-moto-titulo">
     <h2 id="banco-moto-titulo">{total} preguntas del test de moto con respuestas</h2>
+    <StudyFilter />
     <p class="muted">Cada pregunta incluye la respuesta correcta, la explicación y la fuente.</p>
     {
       grupos.map((grupo) => (

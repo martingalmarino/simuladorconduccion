@@ -202,9 +202,16 @@ export function resolveQuestionSources(question: Question): ResolvedSource[] {
 export function getPracticeModesForJurisdiction(
   jurisdiction: JurisdictionConfig,
 ): SiteConfig['practiceModes'] {
-  return jurisdiction.practiceModes?.length
+  const modes = jurisdiction.practiceModes?.length
     ? jurisdiction.practiceModes
     : getSiteConfig().practiceModes;
+  const size = getBank(jurisdiction.bankId).questions.length;
+  return modes.map((mode) =>
+    mode.id === 'simulacro' ? mode : {
+      ...mode,
+      questionCounts: [...new Set(mode.questionCounts.map((n) => Math.min(n, size)))],
+    },
+  );
 }
 
 export function toSessionQuestion(

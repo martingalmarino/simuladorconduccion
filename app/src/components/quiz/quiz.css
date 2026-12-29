@@ -65,14 +65,14 @@
 
 .quiz-progress__bar {
   height: 8px;
-  background: #f1ebe2;
+  background: #e0e7f3;
   border-radius: 999px;
   overflow: hidden;
 }
 
 .quiz-progress__fill {
   height: 100%;
-  background: #f26b1d;
+  background: var(--td-blue);
   border-radius: 999px;
 }
 

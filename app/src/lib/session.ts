@@ -1,3 +1,4 @@
+import { ERROR_QUEUE_KEY, ERROR_QUEUE_LEGACY_KEY } from './errorQueue';
 import type {
   PracticeHistoryEntry,
   PracticeSession,
@@ -158,4 +159,21 @@ export function clearHistory(): StorageResult<true> {
 
 export function emptyAnswers(questionIds: readonly string[]): SessionAnswerMap {
   return Object.fromEntries(questionIds.map((id) => [id, null]));
+}
+
+/** Only remove practice data, including sessions from older releases. */
+export function clearPracticeData(): StorageResult<true> {
+  try {
+    const storage = window.localStorage;
+    const prefixes = [SESSION_PREFIX, ...SESSION_LEGACY_PREFIXES];
+    const keys = [HISTORY_KEY, ERROR_QUEUE_KEY, ERROR_QUEUE_LEGACY_KEY];
+    for (let i = 0; i < storage.length; i++) {
+      const key = storage.key(i);
+      if (key && prefixes.some(prefix => key.startsWith(prefix))) keys.push(key);
+    }
+    for (const key of keys) storage.removeItem(key);
+    return { ok: true, value: true };
+  } catch {
+    return { ok: false, reason: 'unavailable' };
+  }
 }

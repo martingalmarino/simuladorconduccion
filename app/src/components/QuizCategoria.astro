@@ -65,6 +65,7 @@ const datos = JSON.stringify(
 <script is:inline type="application/json" id="quiz-categoria-a-data" set:html={datos} />
 
 <script>
+  import { requestRestart, requestDeletion, watchPracticeDeletion } from '../lib/practiceActions';
   import { recallCue } from '../lib/lesson';
   import { appendHistory } from '../lib/session';
   import { loadErrorQueue, removeAnsweredFromQueue, saveErrorQueue, upsertMissedQuestions } from '../lib/errorQueue';
@@ -107,6 +108,20 @@ const datos = JSON.stringify(
       }
       return node;
     };
+
+    const onClear = () => window.location.reload();
+    watchPracticeDeletion(onClear);
+    const actions = () => el('div', { className: 'pv-actions' }, [
+      el('button', {type:'button',className:'pv-restart',onClick:() => {
+        const restart = () => {
+          reiniciar(true, !!repaso);
+          stage.querySelector('.quiz-card')?.scrollIntoView({block:'start'});
+        };
+        if (fase === 'resultado') restart();
+        else requestRestart(restart);
+      }}, [el('span',{'aria-hidden':'true'},['↻']), ' Reiniciar']),
+      el('button',{type:'button',className:'pv-delete',onClick:()=>requestDeletion(onClear)},['Borrar datos']),
+    ]);
 
     const barajar = (lista) => {
       const next = lista.slice();
@@ -158,6 +173,7 @@ const datos = JSON.stringify(
       ]);
       const section = el('section', { className: 'card results-summary', 'aria-labelledby': 'quiz-resultado' }, [
         heading,
+        actions(),
         el('p', {}, [`Acertaste ${aciertos} de ${total} (${Math.round(100 * aciertos / total)} %).`]),
         el('p',{},[el('a',{href:'/repaso/#progreso'},['Ver mi progreso'])]),
         flags.size > 0 && el('details',{},[
@@ -172,11 +188,11 @@ const datos = JSON.stringify(
           } },
           [`Repasar errores (${pendientes.length})`],
         ),
-        el('div', { className: 'quiz-nav' }, [
+        repaso && el('div', { className: 'quiz-nav' }, [
           el(
             'button',
             { type: 'button', className: 'btn btn--primary', onClick: () => reiniciar(true) },
-            [repaso ? 'Volver al test original' : 'Reiniciar'],
+            ['Volver al test original'],
           ),
         ]),
       ]);
@@ -271,6 +287,7 @@ const datos = JSON.stringify(
 
       const section = el('section', { className: 'card quiz-card', 'aria-labelledby': 'quiz-pregunta' }, [
         el('div', { className: 'quiz-progress' }, [
+          actions(),
           el('p', { className: 'muted' }, [`Pregunta ${numero} de ${total}`]),
           el(
             'div',

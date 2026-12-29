@@ -482,3 +482,59 @@
 .pv-lesson .pv-key { background: #e2f6eb; color: #0b513b; }
 .pv-lesson .pv-cue { background: #eaf1ff; color: #153978; }
 .quiz-app .quiz-feedback--err:has(.pv-lesson) { background: #fff; border-left: 4px solid #c44939; }
+
+.pv-actions {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:6px;
+  margin-bottom:12px;
+}
+.pv-actions button {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:5px;
+  min-height:44px;
+  padding:8px 13px;
+  line-height:1.2;
+  font-family:inherit;
+  font-size:15px;
+  font-weight:700;
+  cursor:pointer;
+  border:1px solid #cbd8e6;
+  border-radius:11px;
+  background:white;
+  color:#354b65;
+}
+.pv-actions .pv-restart { color:#123fc1; background:#eaf1ff; border-color:#aac3ff; }
+.pv-restart span { font-size:22px; line-height:1; }
+.pv-actions .pv-delete { margin-left:auto; }
+.pv-actions .pv-restart:hover { background:#dbe7ff; }
+.pv-actions .pv-delete:hover { color:#a32325; background:#fff4f3; border-color:#ebaba5; }
+.pv-actions button:focus-visible,.pv-confirm button:focus-visible { outline:3px solid #2454de; outline-offset:2px; }
+.pv-confirm {
+  width:min(440px,calc(100% - 28px));
+  margin:auto;
+  padding:clamp(18px,5vw,28px);
+  border:0;
+  border-radius:20px;
+  color:#132e4d;
+  background:#fff;
+  box-shadow:0 18px 64px #001a3a36;
+}
+.pv-confirm::backdrop { background:rgb(9 29 54 / 55%); }
+.pv-confirm h2 { font-size:1.4rem; margin:0; line-height:1.2; }
+.pv-confirm p { line-height:1.55; margin:12px 0 20px; }
+.pv-confirm [role=alert]:empty { display:none; }
+.pv-confirm > div { display:flex; flex-wrap:wrap; gap:10px; }
+.pv-confirm .btn { flex:1 1 115px; min-height:46px; padding:10px; white-space:normal; }
+.pv-confirm .btn--ghost { flex-basis:100%; }
+.pv-confirm .pv-destructive { color:white; background:#b6242c; }
+@media(max-width:374px) {
+  .pv-actions button { font-size:14px; padding-inline:9px; }
+  .pv-confirm .btn { flex-basis:100%; }
+}
+@media(max-height:560px) {
+  .quiz-card[data-active-test] .quiz-progress { position:static; }
+}

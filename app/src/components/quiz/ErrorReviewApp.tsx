@@ -1,3 +1,5 @@
+import PracticeActions from './PracticeActions';
+import { watchPracticeDeletion } from '../../lib/practiceActions';
 import Lesson from './Lesson';
 import ProgressPanel from './ProgressPanel';
 import { practiceList } from '../../lib/progress';
@@ -27,6 +29,8 @@ interface Props {
 type Phase = 'empty' | 'active' | 'done';
 
 export default function ErrorReviewApp({ questions }: Props) {
+  const afterDeletion = () => window.location.reload();
+  useEffect(() => watchPracticeDeletion(afterDeletion), []);
   const [queueItems, setQueueItems] = useState<ErrorQueueItem[]>([]);
   const [storageMessage, setStorageMessage] = useState<string | null>(null);
   const [completed, setCompleted] = useState(false);
@@ -157,6 +161,7 @@ export default function ErrorReviewApp({ questions }: Props) {
 
   return (
     <div className="quiz-app">
+      <PracticeActions onClear={afterDeletion} />
       <ProgressPanel items={available} start={start} />
       {selection && <button type="button" className="btn btn--secondary" onClick={()=>start(null)}>
         Volver a todos los errores ({available.length})

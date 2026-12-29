@@ -1,3 +1,5 @@
+import PracticeActions from './PracticeActions';
+import { watchPracticeDeletion } from '../../lib/practiceActions';
 import Lesson from './Lesson';
 import Readiness from './Readiness';
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
@@ -77,7 +79,7 @@ export interface QuizAppProps {
   showTopicContinueLink?: boolean;
 }
 
-type Phase = 'setup' | 'active' | 'results';
+type Phase = 'setup' | 'active' | 'results' | 'cleared';
 
 function resultFromSession(session: PracticeSession): AttemptResult {
   const correctById = new Map(
@@ -605,6 +607,7 @@ export default function QuizApp(props: QuizAppProps) {
   useEffect(() => {
     if (phase !== 'active') return;
     const onKey = (event: KeyboardEvent) => {
+      if (document.querySelector('dialog[open]')) return;
       const currentSession = sessionRef.current;
       if (!currentSession) return;
       if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
@@ -699,8 +702,30 @@ export default function QuizApp(props: QuizAppProps) {
     setAnnounce('Listo para un nuevo intento.');
   };
 
+  const onClear = () => {
+    didAutostart.current = true;
+    sessionRef.current = null;
+    finishingRef.current = true;
+    setSession(null);
+    setSelected(null);
+    setHistory([]);
+    setErrorQueueCount(0);
+    setPhase('cleared');
+    requestAnimationFrame(() => document.getElementById(headingId)?.focus());
+  };
+  useEffect(() => watchPracticeDeletion(onClear), []);
+
+  const restart = () => {
+    if (!session || sessionRef.current?.attemptId !== session.attemptId) return;
+    startNew({ mode: session.mode, count: session.questionCount, topic: session.topicFilter });
+  };
+
   const onClearHistory = () => {
-    clearHistory();
+    if (!window.confirm('¿Borrar solo el historial y las estadísticas de todos los tests? Conservás los intentos y errores guardados.')) return;
+    if (!clearHistory().ok) {
+      setStorageMessage('No se pudo borrar el historial.');
+      return;
+    }
     setHistory([]);
   };
 
@@ -733,6 +758,18 @@ export default function QuizApp(props: QuizAppProps) {
         onClick={() => setLoadAttempt(previous => previous + 1)}>
         Reintentar carga
       </button>
+    </div>
+  );
+
+  if (phase === 'cleared') return (
+    <div className="quiz-app">
+      <section className="card quiz-setup">
+        <h2 id={headingId} tabIndex={-1}>Datos de práctica borrados</h2>
+        <p>Ya podés empezar de cero en este navegador.</p>
+        <button type="button" className="btn btn--primary" onClick={() => window.location.reload()}>
+          Volver a empezar
+        </button>
+      </section>
     </div>
   );
 
@@ -786,6 +823,7 @@ export default function QuizApp(props: QuizAppProps) {
               Configurá tu práctica
             </h1>
           )}
+          <PracticeActions onClear={onClear} />
           {!embedded && <IndependenceNote />}
           {(embedded || !notice.startsWith("Práctica independiente del teórico.")) && <p className="muted">{notice}</p>}
           {loadError}
@@ -1014,6 +1052,8 @@ export default function QuizApp(props: QuizAppProps) {
       {phase === 'active' && session && current && (
         <section className="card quiz-card" data-active-test aria-labelledby={headingId}>
           <div className="quiz-progress">
+            <PracticeActions restart={questions?.length ? restart : undefined}
+              configure={autostart ? undefined : resetAttempt} onClear={onClear} />
             <div className="quiz-progress__row">
               <p className="muted" style={{ margin: '0 0 0.4rem' }}>
                 Pregunta {session.currentIndex + 1} de {session.questionCount} ·{' '}
@@ -1319,6 +1359,7 @@ export default function QuizApp(props: QuizAppProps) {
           >
             {isSimulacro ? 'Resultado del simulacro' : 'Resultado de la práctica'}
           </h1>
+          <PracticeActions restart={questions?.length ? restart : undefined} finished onClear={onClear} />
           <IndependenceNote />
           {session.formatDisclaimer ? (
             <FormatDisclaimerNote text={session.formatDisclaimer} />

@@ -168,6 +168,7 @@ export default function QuizApp(props: QuizAppProps) {
   const [compositionSources, setCompositionSources] = useState<
     ReadonlyMap<string, readonly PreparedQuestion[]>
   >(new Map());
+  const [loadAttempt, setLoadAttempt] = useState(0);
   const [questionsError, setQuestionsError] = useState<string | null>(null);
 
   const topicOptions = useMemo(() => {
@@ -249,6 +250,8 @@ export default function QuizApp(props: QuizAppProps) {
       })
       .then((data) => {
         if (cancelled) return;
+        const bank = Array.isArray(data) ? data : data.questions;
+        if (!Array.isArray(bank) || !bank.length) throw new Error('Banco vacío');
         if (Array.isArray(data)) {
           setQuestions(data);
           setCompositionSources(new Map());
@@ -269,7 +272,7 @@ export default function QuizApp(props: QuizAppProps) {
     return () => {
       cancelled = true;
     };
-  }, [questionsUrl]);
+  }, [questionsUrl, loadAttempt]);
 
   useEffect(() => {
     if (autostart) return;
@@ -721,6 +724,16 @@ export default function QuizApp(props: QuizAppProps) {
     if (ok) finish(true, false);
   };
 
+  const loadError = questionsError && (
+    <div role="alert" className="storage-note">
+      <p>{questionsError}</p>
+      <button className="btn btn--secondary" type="button"
+        onClick={() => setLoadAttempt(previous => previous + 1)}>
+        Reintentar carga
+      </button>
+    </div>
+  );
+
   const reserveExamSpace = autostart && initialMode === 'simulacro';
 
   return (
@@ -773,7 +786,7 @@ export default function QuizApp(props: QuizAppProps) {
           )}
           {!embedded && <IndependenceNote />}
           {(embedded || !notice.startsWith("Práctica independiente del teórico.")) && <p className="muted">{notice}</p>}
-          {questionsError && <p className="storage-note">{questionsError}</p>}
+          {loadError}
           <p className="muted" role="status">
             {questions
               ? `Banco de ${questions.length} preguntas.`
@@ -791,6 +804,7 @@ export default function QuizApp(props: QuizAppProps) {
                     key={item.id}
                     type="button"
                     className="quiz-choice"
+                    disabled={!questions?.length}
                     aria-pressed={mode === item.id}
                     onClick={() => {
                       setMode(item.id);
@@ -817,7 +831,7 @@ export default function QuizApp(props: QuizAppProps) {
             <>
               <label className="pv-filter">
                 {topicFilterLabel}
-                <select value={topic ?? ''} onChange={(event) => setTopic(event.target.value || null)}>
+                <select disabled={!questions?.length} value={topic ?? ''} onChange={(event) => setTopic(event.target.value || null)}>
                   <option value="">{topicFilterLabel.toLowerCase().includes('familia')
                     ? 'Todas las familias' : 'Todos los temas'}</option>
                   {topicOptions.map((item) => (
@@ -837,6 +851,7 @@ export default function QuizApp(props: QuizAppProps) {
                     key={n}
                     type="button"
                     className="quiz-choice"
+                    disabled={!questions?.length}
                     aria-pressed={count === n}
                     onClick={() => setCount(n)}
                   >
@@ -904,7 +919,7 @@ export default function QuizApp(props: QuizAppProps) {
               disabled={!questions?.length}
             >
               {!questions
-                ? 'Cargando…'
+                ? questionsError ? 'Preguntas no disponibles' : 'Cargando…'
                 : mode === 'simulacro'
                   ? 'Empezar simulacro'
                   : 'Empezar a practicar'}
@@ -983,9 +998,7 @@ export default function QuizApp(props: QuizAppProps) {
               <h1 id={headingId} style={{ maxWidth: 'none', fontSize: '1.6rem' }}>
                 {questionsError ? 'No se pudo iniciar' : 'Preparando práctica…'}
               </h1>
-              {questionsError ? (
-                <p className="storage-note">{questionsError}</p>
-              ) : (
+              {questionsError ? loadError : (
                 <p className="muted" role="status">
                   Cargando preguntas…
                 </p>

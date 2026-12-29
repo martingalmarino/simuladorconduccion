@@ -17,6 +17,8 @@ export function markSessionFinished(
 
 export type FinishedAttemptSummary = {
   topicPerformance?: PracticeHistoryEntry['topicPerformance'];
+  outcome?: 'pass' | 'fail' | 'none';
+  failedEliminatoryIds?: string[];
   correct: number;
   unanswered: number;
   percentage: number;
@@ -36,6 +38,18 @@ export function persistFinishedAttempt(
 } {
   const historyEntry: PracticeHistoryEntry = {
     attemptId: finished.attemptId,
+    exam: finished.mode === 'simulacro' && finished.usesOfficialThreshold &&
+      finished.passMark != null && (summary.outcome === 'pass' || summary.outcome === 'fail')
+      ? {
+          profile: finished.examProfileId,
+          minimum: finished.passMark,
+          passed: summary.outcome === 'pass',
+          failedEliminatory: summary.failedEliminatoryIds?.length ?? 0,
+          eliminatoryRule: finished.eliminatoriaRule,
+          timedOut: finished.timedOut,
+          timeLimit: finished.timeLimitSeconds,
+        }
+      : undefined,
     bankId: finished.bankId,
     jurisdictionLabel: finished.jurisdictionLabel,
     mode: finished.mode,

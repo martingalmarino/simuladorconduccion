@@ -1,3 +1,5 @@
+import Lesson from './Lesson';
+import Readiness from './Readiness';
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
 import type {
   JurisdictionConfig,
@@ -389,12 +391,7 @@ export default function QuizApp(props: QuizAppProps) {
     setSession(finished);
     const summary = resultFromSession(finished);
     persistMisses(finished, summary);
-    const committed = persistFinishedAttempt(finished, {
-      correct: summary.correct,
-      unanswered: summary.unanswered,
-      topicPerformance: summary.topicPerformance,
-      percentage: summary.percentage,
-    });
+    const committed = persistFinishedAttempt(finished, summary);
     if (!committed.save.ok && !storageMessage) {
       setStorageMessage(
         'No se pudo guardar el resultado en este dispositivo. Al refrescar puede perderse.',
@@ -1191,7 +1188,9 @@ export default function QuizApp(props: QuizAppProps) {
                     : 'Incorrecto'}
                 </strong>
               </p>
-              <p>{current.explanation}</p>
+              {gradeAnswer(selected,current.correctOptionId)
+                ? <p>{current.explanation}</p>
+                : <Lesson question={current} answer={selected} />}
               {current.scopeNote ? (
                 <p className="muted" style={{ fontSize: '0.92rem' }}>
                   {current.scopeNote}
@@ -1475,6 +1474,9 @@ export default function QuizApp(props: QuizAppProps) {
             ) : null}
           </div>
 
+          {isSimulacro && (history.some(h => h.attemptId === session.attemptId && h.exam)
+            ? <Readiness entries={history} bank={session.bankId} />
+            : <p className="muted">Este intento no tiene un resultado de aprobación guardado para estimar tu preparación.</p>)}
           {summary.topicPerformance.length > 0 && (
             <div style={{ marginTop: '1.25rem' }}>
               <h2 style={{ fontSize: '1.1rem' }}>Desempeño por tema</h2>
@@ -1534,14 +1536,9 @@ export default function QuizApp(props: QuizAppProps) {
                     )}
                     {!correct && (
                       <>
-                        {!unanswered && (
-                          <p><strong>Tu respuesta:</strong> {q.options.find(o => o.id === answered)?.text}</p>
-                        )}
-                        <p>
-                          <strong>Correcta:</strong>{' '}
-                          {q.options.find((o) => o.id === q.correctOptionId)?.text}
-                        </p>
-                        <p>{q.explanation}</p>
+                        <Lesson question={q} answer={answered} />
+                        {q.scopeNote && <p className="muted">{q.scopeNote}</p>}
+                        {q.nota_contradiccion && <p className="callout callout--warning">{q.nota_contradiccion}</p>}
                         <ul className="source-list">
                           {q.sources.map((source) => (
                             <li key={`${source.sourceId}-${source.locator}`}>

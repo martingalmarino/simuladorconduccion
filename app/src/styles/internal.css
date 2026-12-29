@@ -1,5 +1,5 @@
 body.site-internal {
-  --azul: #1e4fd8;
+  --azul: #154ee1;
   --azul-osc: #163a9e;
   --azul-suave: #eaf0ff;
   --naranja: #f26b1d;
@@ -11,14 +11,14 @@ body.site-internal {
   --verde-suave: #ddf4ea;
   --rojo: #d93a2f;
   --rojo-suave: #fde8e6;
-  --crema: #fff8ee;
-  --arena: #fbefdd;
-  --tinta: #1b2333;
-  --gris: #5b6474;
-  --linea: #eadfcf;
+  --crema: #fafbf9;
+  --arena: #eff4fa;
+  --tinta: #10284b;
+  --gris: #465b73;
+  --linea: #d7e0e9;
   --linea-input: #e4e8f0;
   --sombra: 0 1px 2px rgba(27, 35, 51, 0.06), 0 8px 24px rgba(27, 35, 51, 0.07);
-  --max: 1152px;
+  --max: 1140px;
   --read: 760px;
   --td-bg: var(--crema);
   --td-bg-soft: var(--arena);
@@ -41,7 +41,7 @@ body.site-internal {
   --td-max: var(--max);
   --td-read: var(--read);
   --td-focus: 0 0 0 3px rgba(30, 79, 216, 0.35);
-  --td-font: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --td-font: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
   background: var(--crema);
   color: var(--tinta);
   font-family: var(--td-font);
@@ -102,7 +102,7 @@ body.site-internal .kicker::before {
 }
 
 body.site-internal .site-header {
-  background: rgba(255, 248, 238, 0.92);
+  background: #fff;
   border-bottom-color: var(--linea);
 }
 
@@ -137,18 +137,18 @@ body.site-internal a.btn--primary,
 body.site-internal a.btn--primary:link,
 body.site-internal a.btn--primary:visited,
 body.site-internal button.btn--primary {
-  background: var(--naranja);
+  background: var(--azul);
   color: #fff;
   -webkit-text-fill-color: #fff;
   border-radius: 999px;
-  box-shadow: 0 6px 16px rgba(242, 107, 29, 0.3);
+  box-shadow: none;
 }
 
 body.site-internal a.btn--primary:hover,
 body.site-internal a.btn--primary:focus-visible,
 body.site-internal button.btn--primary:hover,
 body.site-internal button.btn--primary:focus-visible {
-  background: var(--naranja-osc);
+  background: var(--azul-osc);
   color: #fff;
   -webkit-text-fill-color: #fff;
 }
@@ -242,7 +242,7 @@ body.site-internal .jurisdiction-card::before {
 
 body.site-internal .jurisdiction-card--caba::before { background: var(--amarillo); }
 body.site-internal .jurisdiction-card--santa-fe::before { background: var(--verde); }
-body.site-internal .jurisdiction-card--buenos-aires::before { background: var(--naranja); }
+body.site-internal .jurisdiction-card--buenos-aires::before { background: var(--azul); }
 body.site-internal .jurisdiction-card--santa-fe-rosario::before { background: var(--azul); }
 body.site-internal .jurisdiction-card--buenos-aires::before,
 body.site-internal .jurisdiction-card--buenos-aires-mar-del-plata::before,
@@ -250,17 +250,17 @@ body.site-internal .jurisdiction-card--buenos-aires-san-isidro::before,
 body.site-internal .jurisdiction-card--buenos-aires-moron::before,
 body.site-internal .jurisdiction-card--buenos-aires-quilmes::before,
 body.site-internal .jurisdiction-card--buenos-aires-lomas-de-zamora::before,
-body.site-internal .jurisdiction-card--buenos-aires-lanus::before { background: var(--naranja); }
-body.site-internal .jurisdiction-card--categoria-a::before { background: var(--naranja); }
+body.site-internal .jurisdiction-card--buenos-aires-lanus::before { background: var(--azul); }
+body.site-internal .jurisdiction-card--categoria-a::before { background: var(--azul); }
 body.site-internal .jurisdiction-card--mendoza::before { background: var(--verde); }
 body.site-internal .jurisdiction-card--salta::before { background: var(--amarillo); }
 body.site-internal .jurisdiction-card--neuquen::before { background: var(--azul); }
-body.site-internal .jurisdiction-card--tucuman::before { background: var(--naranja); }
+body.site-internal .jurisdiction-card--tucuman::before { background: var(--azul); }
 body.site-internal .jurisdiction-card--corrientes::before { background: var(--azul-osc); }
 body.site-internal .jurisdiction-card--catamarca::before { background: var(--amarillo); }
 body.site-internal .jurisdiction-card--chaco::before { background: var(--verde); }
 body.site-internal .jurisdiction-card--formosa::before { background: var(--azul); }
-body.site-internal .jurisdiction-card--jujuy::before { background: var(--naranja); }
+body.site-internal .jurisdiction-card--jujuy::before { background: var(--azul); }
 body.site-internal .jurisdiction-card--santiago-del-estero::before { background: var(--azul-osc); }
 
 body.site-internal .jurisdiction-card .topic-chips {
@@ -563,7 +563,7 @@ body.site-internal .subclass-table td:first-child {
 }
 
 body.site-internal .site-footer {
-  background: #1b2333;
+  background: #10284b;
   color: #c9cfda;
   border-top: 0;
 }

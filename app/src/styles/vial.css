@@ -1,0 +1,26 @@
+[hidden]{display:none!important}
+html{scroll-padding-top:90px}
+.pv-logo{display:inline-flex;align-items:center;gap:9px;font-size:24px;letter-spacing:-1.2px;font-weight:730;color:#10284b}
+.pv-logo span span{color:#154ee1}
+body .site-header{background:white;border-bottom:1px solid #d7e0e9}
+body .site-header .brand{text-decoration:none}
+.site-header .pv-launch{order:2}
+.site-header .nav-toggle{order:3}
+body .site-header .nav a:not(.btn){font-size:15px;font-weight:700;letter-spacing:normal;text-transform:none;color:#10284b}
+body .site-header .nav a:not(.btn):is(:hover,[aria-current]){color:#154ee1}
+body .btn,body.site-internal .btn:is(a,button):any-link,body.site-internal button.btn{border-radius:11px;font-weight:700;text-transform:none;letter-spacing:normal}
+body .site-header .btn,body .pv-home .btn,body .pv-hero .btn{background:#154ee1;color:white;text-decoration:none;border:none;box-shadow:none}
+body .site-header .btn:hover,body .pv-home .btn:hover,body .pv-hero .btn:hover{background:#103bb2}
+body .site-header .pv-launch{font-size:15px;padding:11px 19px}
+body .site-footer .pv-logo{color:white}
+body .site-footer .pv-logo span span{color:#96c3ff}
+body .site-footer,body.site-internal .site-footer{background:#10284b;color:#fff}
+body .site-footer :is(p,h3,a){color:white}
+@media(max-width:940px){
+ .site-header .nav{gap:12px}
+ .pv-logo{font-size:20px;gap:6px}
+ .pv-logo svg{width:32px}
+ body .site-header .pv-launch{font-size:13px;padding:10px;margin-left:auto}
+ .pv-launch span{display:none}
+}
+@media(max-width:359px){.site-header .pv-launch{display:none}}

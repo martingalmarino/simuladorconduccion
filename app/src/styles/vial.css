@@ -296,7 +296,7 @@ body.site-internal .quiz-app .quiz-card h2 {
 body.site-internal .quiz-app .card {
   padding: clamp(16px, 3vw, 30px);
 }
-body.site-internal:has(.quiz-card)
+body.site-internal:has([data-active-test])
   :is(.site-header .nav, .pv-launch, .nav-toggle) {
   display: none;
 }

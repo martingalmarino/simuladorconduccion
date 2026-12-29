@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { getBank, getSiteConfig, getTopicBankBySlug } from '../lib/content';
+import { getAllPreparedQuestionsForClient, getBank, getSiteConfig, getTopicBankBySlug } from '../lib/content';
 import { INDEXABLE_PATHS } from '../lib/sitemapPaths';
 
 describe('test de señales de tránsito', () => {
@@ -65,4 +65,12 @@ describe('test de señales de tránsito', () => {
     });
     expect(modes.some((m) => m.id === 'practice' || m.id === 'simulacro')).toBe(false);
   });
+});
+
+it('incluye las señales con sus imágenes en el repaso de errores', () => {
+  const review = getAllPreparedQuestionsForClient();
+  const signals = review.filter(q => q.bankId === 'senales-b1');
+  expect(signals.map(q => q.id)).toEqual(getBank('senales-b1').questions.map(q => q.id));
+  expect(signals.every(q => q.image)).toBe(true);
+  expect(new Set(review.map(q => q.id)).size).toBe(review.length);
 });

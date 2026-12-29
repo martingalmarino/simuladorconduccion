@@ -276,7 +276,11 @@ export function groupQuestionsByTopic(questions: Question[]): {
 
 export function getAllPreparedQuestionsForClient() {
   const config = getSiteConfig();
-  return config.jurisdictions.flatMap((jurisdiction) => {
+  const banks = [
+    ...config.jurisdictions,
+    ...(config.topicBanks ?? []).map(({ slug }) => topicBankAsJurisdiction(slug)),
+  ];
+  return banks.flatMap((jurisdiction) => {
     const prepared = prepareQuestionsForClient(getBank(jurisdiction.bankId).questions);
     return prepared.map((question) => ({
       ...question,

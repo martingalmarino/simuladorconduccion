@@ -35,13 +35,16 @@ fuentes:
   - nombre: "Seguridad Vial PBA: Licencias de conducir"
     url: "https://gba.gob.ar/seguridadvial/licencias_de_conducir"
     fecha_consulta: "2026-12-27"
+  - nombre: "Disposición ANSV 202/2026 (CENAT)"
+    url: "https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto"
+    fecha_consulta: "2026-12-27"
 faq:
   - pregunta: "¿Cómo saco turno para la licencia en Morón?"
     respuesta: "El turno se saca en el portal de Licencias de Conducir del municipio (apps.moron.gob.ar/licwebv2/). Tocás Solicitar Turno, completás tus datos, elegís fecha y hora, y confirmás. El turno se asigna automáticamente y te llega un aviso por email. Desde el mismo portal podés consultar o anular el turno con tu tipo y número de documento."
   - pregunta: "¿Dónde se tramita la licencia en Morón?"
     respuesta: "En la Dirección de Licencias de Conducir, en Rivadavia 17399 esquina Saavedra, Morón. El municipio no publica el horario de atención."
   - pregunta: "¿Cuánto cuesta la licencia original en Morón?"
-    respuesta: "El original particular por 5 años es de $49.228,50: total publicado por el municipio, valores 2026, vigentes desde el 01/10/2026 (Municipalidad de Morón, consultado el 27/12/2026). Se compone de la tasa municipal ($33.331), el CENAT ($10.150) y la tasa provincial con CEPAT de 2026. Al 02/01/2027, Morón todavía no publicó los valores de 2027."
+    respuesta: "El original particular por 5 años es de $49.228,50: total publicado por el municipio, valores 2026, vigentes desde el 01/10/2026 (Municipalidad de Morón, consultado el 27/12/2026). Se compone de la tasa municipal ($33.331), el CENAT ($10.150, según la Disposición ANSV 202/2026, vigente desde el 07/07/2026) y la tasa provincial con CEPAT de 2026. Al 02/01/2027, Morón todavía no publicó los valores de 2027."
   - pregunta: "¿Cuánto tiempo tenés para completar el trámite en Morón?"
     respuesta: "Todas las etapas del trámite tienen que cumplirse dentro de 30 días corridos. Si no, el trámite se anula."
   - pregunta: "¿Cómo es el curso de Educación Vial en Morón?"
@@ -118,7 +121,7 @@ Cada importe de la tabla es el total publicado por el municipio, valores 2026, v
 | Duplicado por 1 año o fracción | Monto publicado por la [Municipalidad de Morón](https://apps.moron.gob.ar/licwebv2/PlanillaValores) al 27/12/2026: $20.370,50 |
 | Certificado de legalidad | Monto publicado por la [Municipalidad de Morón](https://apps.moron.gob.ar/licwebv2/PlanillaValores) al 27/12/2026: $13.917 |
 
-El original por 5 años, $49.228,50 (total publicado por el municipio, valores 2026), se compone de la tasa municipal ($33.331), el CENAT ($10.150) y la tasa provincial con CEPAT de ese período.
+El original por 5 años, $49.228,50 (total publicado por el municipio, valores 2026), se compone de la tasa municipal ($33.331), el CENAT ($10.150, según la [Disposición ANSV 202/2026](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto), vigente desde el 07/07/2026) y la tasa provincial con CEPAT de ese período.
 
 Desde el 01/01/2027, la tasa provincial y el CEPAT se rigen por la [Ley 15.762](https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327), la Ley Impositiva 2027 (promulgada y publicada el 30/12/2026), que fija la Unidad Tributaria (UT) en $360 (art. 54) y aplica el Título VI de la Ley 15.558, salvo los arts. 56, 60 y 66. Según el art. 61, el original, la renovación o el reemplazo equivalen a 12,80 UT, los duplicados a 21,60 UT y el CEPAT a 8,10 UT. La Provincia todavía no publicó los importes 2027 en pesos.
 
@@ -174,7 +177,7 @@ En la Dirección de Licencias de Conducir, en Rivadavia 17399 esquina Saavedra, 
 
 ### ¿Cuánto cuesta la licencia original en Morón?
 
-El original particular por 5 años es de $49.228,50: total publicado por el municipio, valores 2026, vigentes desde el 01/10/2026 (Municipalidad de Morón, consultado el 27/12/2026). Se compone de la tasa municipal ($33.331), el CENAT ($10.150) y la tasa provincial con CEPAT de 2026. Al 02/01/2027, Morón todavía no publicó los valores de 2027.
+El original particular por 5 años es de $49.228,50: total publicado por el municipio, valores 2026, vigentes desde el 01/10/2026 (Municipalidad de Morón, consultado el 27/12/2026). Se compone de la tasa municipal ($33.331), el CENAT ($10.150, según la Disposición ANSV 202/2026, vigente desde el 07/07/2026) y la tasa provincial con CEPAT de 2026. Al 02/01/2027, Morón todavía no publicó los valores de 2027.
 
 ### ¿Cuánto tiempo tenés para completar el trámite en Morón?
 
@@ -207,3 +210,4 @@ No. Según el portal municipal, los días de lluvia no hay examen práctico.
 - [Boletín Especial N° 4, septiembre 2026 (Decreto 1855/2026)](https://www.moron.gob.ar/wp-content/uploads/Boletin-Especial-N%C2%B0-4-Septiembre-2026.pdf). Consultado el 27/12/2026.
 - [Ley 15.762: Ley Impositiva 2027, art. 54 (UT $360) y Título VI de la Ley 15.558](https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327). Consultado el 02/01/2027.
 - [Seguridad Vial PBA: Licencias de conducir](https://gba.gob.ar/seguridadvial/licencias_de_conducir). Consultado el 27/12/2026.
+- [Disposición ANSV 202/2026 (CENAT)](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto). Consultado el 27/12/2026.

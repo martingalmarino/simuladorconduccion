@@ -41,13 +41,16 @@ fuentes:
   - nombre: "Seguridad Vial PBA: Licencias de conducir"
     url: "https://gba.gob.ar/seguridadvial/licencias_de_conducir"
     fecha_consulta: "2026-12-27"
+  - nombre: "Disposición ANSV 202/2026 (CENAT)"
+    url: "https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto"
+    fecha_consulta: "2026-12-27"
 faq:
   - pregunta: "¿Cómo saco turno para la licencia en Lomas de Zamora?"
     respuesta: "El turno se pide únicamente por internet, a través de Comunidad Lomas, que requiere una cuenta con documento y contraseña. Desde la página de licencias del municipio, usás el enlace para solicitar turno, iniciás sesión o te registrás, y sacás el turno. No hace falta llevar el comprobante impreso."
   - pregunta: "¿Dónde se tramita la licencia en Lomas de Zamora?"
     respuesta: "En el Polo Vial, sede de la Dirección de Licencias de Conducir, en Las Heras 2200, Lomas de Zamora. Los sábados se atiende de 8:00 a 15:00. El curso de Seguridad Vial se hace en el Teatro Municipal, Manuel Castro 262."
   - pregunta: "¿Cuánto cuesta la licencia original en Lomas de Zamora?"
-    respuesta: "La licencia original por 5 años es de $68.457,50: total publicado por el municipio, valores 2026 (Municipalidad de Lomas de Zamora, consultado el 27/12/2026). Se compone de la tasa municipal ($52.560), el CENAT ($10.150) y la tasa provincial con CEPAT de 2026. Al 02/01/2027, Lomas de Zamora todavía no publicó los valores de 2027."
+    respuesta: "La licencia original por 5 años es de $68.457,50: total publicado por el municipio, valores 2026 (Municipalidad de Lomas de Zamora, consultado el 27/12/2026). Se compone de la tasa municipal ($52.560), el CENAT ($10.150, según la Disposición ANSV 202/2026, vigente desde el 07/07/2026) y la tasa provincial con CEPAT de 2026. Al 02/01/2027, Lomas de Zamora todavía no publicó los valores de 2027."
   - pregunta: "¿Dónde se hace el curso de Seguridad Vial en Lomas de Zamora?"
     respuesta: "Es presencial, en el Teatro Municipal, Manuel Castro 262. El día y el horario se informan al tramitar la licencia. Al terminar recibís un certificado de asistencia, que presentás al retirar la licencia."
   - pregunta: "¿Cómo es el examen teórico en Lomas de Zamora?"
@@ -108,7 +111,7 @@ Cada importe de la tabla es el total publicado por el municipio, valores 2026. A
 | Renovación por 5 años | Monto publicado por la [Municipalidad de Lomas de Zamora](https://lomasdezamora.eregulations.org/procedure/print/333/168/step/0?showRecourses=true&showCertification=false&l=es) al 27/12/2026: $55.609,50 |
 | Duplicado por 5 años | Monto publicado por la [Municipalidad de Lomas de Zamora](https://lomasdezamora.eregulations.org/procedure/print/332/167/step/0?showRecourses=true&showCertification=false&l=es) al 27/12/2026: $58.029,50 |
 
-El original por 5 años (total publicado por el municipio, valores 2026) se compone de la tasa municipal ($52.560), el CENAT ($10.150) y la tasa provincial con CEPAT de 2026. La guía de trámites advierte que los costos pueden modificarse.
+El original por 5 años (total publicado por el municipio, valores 2026) se compone de la tasa municipal ($52.560), el CENAT ($10.150, según la [Disposición ANSV 202/2026](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto), vigente desde el 07/07/2026) y la tasa provincial con CEPAT de 2026. La guía de trámites advierte que los costos pueden modificarse.
 
 Desde el 01/01/2027, la tasa provincial y el CEPAT se rigen por la [Ley 15.762](https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327), la Ley Impositiva 2027 (promulgada y publicada el 30/12/2026), que fija la Unidad Tributaria (UT) en $360 (art. 54) y aplica el Título VI de la Ley 15.558, salvo los arts. 56, 60 y 66. Según el art. 61, el original, la renovación o el reemplazo equivalen a 12,80 UT, los duplicados a 21,60 UT y el CEPAT a 8,10 UT. La Provincia todavía no publicó los importes 2027 en pesos.
 
@@ -170,7 +173,7 @@ En el Polo Vial, sede de la Dirección de Licencias de Conducir, en Las Heras 22
 
 ### ¿Cuánto cuesta la licencia original en Lomas de Zamora?
 
-La licencia original por 5 años es de $68.457,50: total publicado por el municipio, valores 2026 (Municipalidad de Lomas de Zamora, consultado el 27/12/2026). Se compone de la tasa municipal ($52.560), el CENAT ($10.150) y la tasa provincial con CEPAT de 2026. Al 02/01/2027, Lomas de Zamora todavía no publicó los valores de 2027.
+La licencia original por 5 años es de $68.457,50: total publicado por el municipio, valores 2026 (Municipalidad de Lomas de Zamora, consultado el 27/12/2026). Se compone de la tasa municipal ($52.560), el CENAT ($10.150, según la Disposición ANSV 202/2026, vigente desde el 07/07/2026) y la tasa provincial con CEPAT de 2026. Al 02/01/2027, Lomas de Zamora todavía no publicó los valores de 2027.
 
 ### ¿Dónde se hace el curso de Seguridad Vial en Lomas de Zamora?
 
@@ -205,3 +208,4 @@ Por la demora de insumos, a las 48 horas del trámite se entrega una constancia 
 - [Lomas de Zamora: Ordenanza Impositiva 2026 (Ord. 19.467)](https://formularios.lomasdezamora.gov.ar/descargas/tasas/Ordenanza-Impositiva-2026.pdf). Consultado el 27/12/2026.
 - [Ley 15.762: Ley Impositiva 2027, art. 54 (UT $360) y Título VI de la Ley 15.558](https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327). Consultado el 02/01/2027.
 - [Seguridad Vial PBA: Licencias de conducir](https://gba.gob.ar/seguridadvial/licencias_de_conducir). Consultado el 27/12/2026.
+- [Disposición ANSV 202/2026 (CENAT)](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto). Consultado el 27/12/2026.

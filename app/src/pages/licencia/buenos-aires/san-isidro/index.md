@@ -50,13 +50,16 @@ fuentes:
   - nombre: "Ley provincial 15.402: alcohol cero"
     url: "https://normas.gba.gob.ar/ar-b/ley/2023/15402/334888"
     fecha_consulta: "2026-12-27"
+  - nombre: "Disposición ANSV 202/2026 (CENAT)"
+    url: "https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto"
+    fecha_consulta: "2026-12-27"
 faq:
   - pregunta: "¿Cómo saco turno para la licencia en San Isidro?"
     respuesta: "El turno se saca en TESI, el tramitador electrónico de San Isidro, y es prepago. Iniciás el trámite en Trámites, Licencias de Conducir, cargás los requisitos y la declaración jurada de salud, y esperás la verificación. Después pagás el arancel municipal con el link que te llega por mail, y recién ahí se habilita la agenda para elegir día y horario."
   - pregunta: "¿Dónde se tramita la licencia en San Isidro?"
     respuesta: "En la Oficina de Licencias de Conducir de la Subsecretaría de Movilidad, en Dardo Rocha 3444, Martínez. El municipio no publica el horario de atención. El examen práctico se toma en el Hipódromo de San Isidro, aunque la ubicación puede modificarse."
   - pregunta: "¿Cuánto cuesta la primera licencia en San Isidro?"
-    respuesta: "Para personas de 16 a 70 años, el importe de la primera licencia es de $59.307,50: total publicado por el municipio, valores 2026 (Municipalidad de San Isidro, consultado el 27/12/2026). Se compone de la tasa municipal ($43.400), la provincial con CEPAT de 2026 y el CENAT ($10.150). Al 02/01/2027, San Isidro todavía no publicó las tarifas de 2027."
+    respuesta: "Para personas de 16 a 70 años, el importe de la primera licencia es de $59.307,50: total publicado por el municipio, valores 2026 (Municipalidad de San Isidro, consultado el 27/12/2026). Se compone de la tasa municipal ($43.400), la provincial con CEPAT de 2026 y el CENAT ($10.150, según la Disposición ANSV 202/2026, vigente desde el 07/07/2026). Al 02/01/2027, San Isidro todavía no publicó las tarifas de 2027."
   - pregunta: "¿Cuánto tiempo tenés para aprobar los exámenes en San Isidro?"
     respuesta: "Tenés 30 días para rendir y aprobar todos los exámenes, contados desde el día del turno."
   - pregunta: "¿Cuántos días hay que esperar para volver a rendir en San Isidro?"
@@ -114,7 +117,7 @@ Cada importe de la tabla es el total publicado por el municipio, valores 2026. A
 | Duplicado, de 16 a 70 años | Monto publicado por la [Municipalidad de San Isidro](https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/duplicado-perdida-robo-deterioro) al 27/12/2026: $42.707,50 |
 | Certificado de legalidad | Monto publicado por la [Municipalidad de San Isidro](https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/certificado-legalidad) al 27/12/2026: $31.852,50 |
 
-Los $59.307,50 (total publicado por el municipio, valores 2026) se componen de la tasa municipal ($43.400), la provincial con CEPAT de 2026 y el CENAT ($10.150).
+Los $59.307,50 (total publicado por el municipio, valores 2026) se componen de la tasa municipal ($43.400), la provincial con CEPAT de 2026 y el CENAT ($10.150, según la [Disposición ANSV 202/2026](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto), vigente desde el 07/07/2026).
 
 Desde el 01/01/2027, la tasa provincial y el CEPAT se rigen por la [Ley 15.762](https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327), la Ley Impositiva 2027 (promulgada y publicada el 30/12/2026), que fija la Unidad Tributaria (UT) en $360 (art. 54) y aplica el Título VI de la Ley 15.558, salvo los arts. 56, 60 y 66. Según el art. 61, el original, la renovación o el reemplazo equivalen a 12,80 UT, los duplicados a 21,60 UT y el CEPAT a 8,10 UT. La Provincia todavía no publicó los importes 2027 en pesos.
 
@@ -172,7 +175,7 @@ En la Oficina de Licencias de Conducir de la Subsecretaría de Movilidad, en Dar
 
 ### ¿Cuánto cuesta la primera licencia en San Isidro?
 
-Para personas de 16 a 70 años, el importe de la primera licencia es de $59.307,50: total publicado por el municipio, valores 2026 (Municipalidad de San Isidro, consultado el 27/12/2026). Se compone de la tasa municipal ($43.400), la provincial con CEPAT de 2026 y el CENAT ($10.150). Al 02/01/2027, San Isidro todavía no publicó las tarifas de 2027.
+Para personas de 16 a 70 años, el importe de la primera licencia es de $59.307,50: total publicado por el municipio, valores 2026 (Municipalidad de San Isidro, consultado el 27/12/2026). Se compone de la tasa municipal ($43.400), la provincial con CEPAT de 2026 y el CENAT ($10.150, según la Disposición ANSV 202/2026, vigente desde el 07/07/2026). Al 02/01/2027, San Isidro todavía no publicó las tarifas de 2027.
 
 ### ¿Cuánto tiempo tenés para aprobar los exámenes en San Isidro?
 
@@ -210,3 +213,4 @@ La página de primera vez pide el certificado de aprobación del curso de Educac
 - [Ley 15.762: Ley Impositiva 2027, art. 54 (UT $360) y Título VI de la Ley 15.558](https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327). Consultado el 02/01/2027.
 - [Seguridad Vial PBA: Licencias de conducir](https://gba.gob.ar/seguridadvial/licencias_de_conducir). Consultado el 27/12/2026.
 - [Ley provincial 15.402: alcohol cero](https://normas.gba.gob.ar/ar-b/ley/2023/15402/334888). Consultado el 27/12/2026.
+- [Disposición ANSV 202/2026 (CENAT)](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto). Consultado el 27/12/2026.

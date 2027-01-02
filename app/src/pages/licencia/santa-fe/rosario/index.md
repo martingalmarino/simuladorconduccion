@@ -202,7 +202,7 @@ El práctico se rinde con un vehículo de la clase que pedís, que tiene que lle
 
 ## ¿Cuánto cuesta la licencia en Rosario?
 
-Los importes de la tabla son los que figuran en la [página oficial de la Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular), consultados el 02/01/2027. La página no indica desde qué fecha rigen. Los importes municipales de la tabla son (sin fecha publicada). El sellado municipal **no incluye el CENAT**: al sellado se le suma el CENAT, que se paga aparte. Para las licencias particulares, el sellado ya incluye el Colegio de Médicos.
+Los importes de la tabla son los que figuran en la [página oficial de la Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular), consultados el 02/01/2027. La página no indica desde qué fecha rigen. Los importes municipales de la tabla figuran sin fecha publicada. El sellado municipal **no incluye el CENAT**: al sellado se le suma el CENAT, que se paga aparte. Para las licencias particulares, el sellado ya incluye el Colegio de Médicos.
 
 | Trámite | Importe |
 |---|---|

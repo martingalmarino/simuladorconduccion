@@ -12,7 +12,7 @@ keywords_secundarias:
   - "costo licencia de conducir bariloche"
   - "turno licencia de conducir bariloche"
 url: "/licencia/rio-negro/"
-fecha_actualizacion: "2026-12-27"
+fecha_actualizacion: "2027-01-02"
 scopeNote: "Marco normativo de la provincia de Río Negro. La licencia la emiten los municipios. Los requisitos, sedes y costos municipales son de Viedma (capital) y de San Carlos de Bariloche, y no valen para el resto de la provincia. Los costos en módulos fiscales son de Bariloche; los de Viedma no están publicados."
 fuentes:
   - nombre: "Municipalidad de Viedma: Licencia de conducir"
@@ -42,6 +42,12 @@ fuentes:
   - nombre: "Ordenanza 3496-CM-25 (Bariloche), Anexo I"
     url: "https://www.bariloche.gov.ar/archivos_boletin/file/bo483/O-25-3496%20anexo%20I.pdf"
     fecha_consulta: "2026-12-27"
+  - nombre: "Concejo Municipal de Bariloche: aprobación de la fiscal y tarifaria 2027"
+    url: "https://concejobariloche.gov.ar/index.php/informacion-institucional/novedades-del-concejo-municipal-de-bariloche/20832-aprobacion-fiscal-tarifaria-2027"
+    fecha_consulta: "2027-01-02"
+  - nombre: "Municipalidad de Bariloche: valor del módulo fiscal"
+    url: "https://www.bariloche.gov.ar/gobiernoabierto/informacion-financiera/modulofiscal/"
+    fecha_consulta: "2027-01-02"
   - nombre: "Ley provincial 5263 (adhesión a la Ley 24.449)"
     url: "https://www.argentina.gob.ar/normativa/provincial/ley-5263-123456789-0abc-defg-362-5001rvorpyel"
     fecha_consulta: "2026-12-27"
@@ -62,7 +68,7 @@ faq:
   - pregunta: "¿Cómo es el examen teórico en Río Negro?"
     respuesta: "En Bariloche, el teórico es de opción múltiple y se aprueba con el 90 %. Bariloche no publica la cantidad de preguntas ni el tiempo. En Viedma, el teórico se rinde con un pulsador individual y las preguntas aparecen en una pantalla; el formato y el porcentaje de aprobación no están publicados."
   - pregunta: "¿Cuánto cuesta la licencia en Río Negro?"
-    respuesta: "En Bariloche, la ordenanza tarifaria fija los derechos en módulos fiscales: 150 módulos la licencia original de principiante y 100 la renovación particular. La Municipalidad no publica esos montos en pesos. Los costos de Viedma no están publicados al 27/12/2026. El CENAT se paga aparte y cuesta $10.150."
+    respuesta: "En Bariloche, la ordenanza tarifaria fija los derechos en módulos fiscales: 150 módulos la licencia original de principiante y 100 la renovación particular. La Municipalidad no publica esos montos en pesos. Los costos de Viedma no están publicados al 27/12/2026. En 2027, el módulo fiscal de Bariloche vale $460 hasta el 30/06/2027 y $490 desde el 01/07/2027. El CENAT se paga aparte y cuesta $10.150."
   - pregunta: "¿Qué pasa si desapruebo el examen en Bariloche?"
     respuesta: "Las guías de Bariloche no coinciden: la de principiantes y la de la clase A1.1 dicen que hay que esperar al menos 15 días, y la de B1 con licencia vencida o caducada dice al menos 30 días. Confirmalo en la Dirección de Tránsito."
   - pregunta: "¿Rige alcohol cero en Río Negro?"
@@ -149,6 +155,8 @@ Los costos en módulos fiscales son de San Carlos de Bariloche, según el Anexo 
 | Bariloche, mayores de 70 años, nueva licencia | 36 módulos fiscales. La Municipalidad no publica el monto en pesos |
 | CENAT | $10.150, vigente desde el 07/07/2026 ([Disposición ANSV 202/2026](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto)) |
 
+Para 2027, el módulo fiscal de Bariloche vale $460 del 01/01 al 30/06/2027 y $490 del 01/07 al 31/12/2027, según lo informado por el [Concejo Municipal de Bariloche](https://concejobariloche.gov.ar/index.php/informacion-institucional/novedades-del-concejo-municipal-de-bariloche/20832-aprobacion-fiscal-tarifaria-2027) sobre la fiscal y tarifaria 2027, que rige desde el 01/01/2027. La Municipalidad no publica los montos en pesos de la licencia, así que no calculamos el total. Al 02/01/2027, la [página municipal del módulo fiscal](https://www.bariloche.gov.ar/gobiernoabierto/informacion-financiera/modulofiscal/) todavía muestra otro valor: "Valor actual del MF: $373,00".
+
 El CENAT se paga aparte y no está incluido en los módulos. En Bariloche no se acepta pago en efectivo: se paga con débito, crédito o QR. Costos de la licencia en Viedma: no publicados por la Municipalidad al 27/12/2026.
 
 ## Edades y vigencias
@@ -200,7 +208,7 @@ En Bariloche, el teórico es de opción múltiple y se aprueba con el 90 %. Bari
 
 ### ¿Cuánto cuesta la licencia en Río Negro?
 
-En Bariloche, la ordenanza tarifaria fija los derechos en módulos fiscales: 150 módulos la licencia original de principiante y 100 la renovación particular. La Municipalidad no publica esos montos en pesos. Los costos de Viedma no están publicados al 27/12/2026. El CENAT se paga aparte y cuesta $10.150.
+En Bariloche, la ordenanza tarifaria fija los derechos en módulos fiscales: 150 módulos la licencia original de principiante y 100 la renovación particular. La Municipalidad no publica esos montos en pesos. Los costos de Viedma no están publicados al 27/12/2026. En 2027, el módulo fiscal de Bariloche vale $460 hasta el 30/06/2027 y $490 desde el 01/07/2027. El CENAT se paga aparte y cuesta $10.150.
 
 ### ¿Qué pasa si desapruebo el examen en Bariloche?
 
@@ -226,6 +234,8 @@ La Ley provincial 5259 prohíbe conducir con una alcoholemia superior a cero (0)
 - [Municipalidad de Bariloche: Guía B1, licencia vencida o caducada](https://www.bariloche.gov.ar/wp-content/uploads/2025/11/GUIA-PARA-CLASE-B1-LICENCIA-VENCIDA-CADUCADA.pdf). Consultado el 27/12/2026.
 - [Municipalidad de Bariloche: Turnos de trámites municipales](https://www.bariloche.gov.ar/turnos_tramites_municipales/). Consultado el 27/12/2026.
 - [Ordenanza 3496-CM-25 (Bariloche), Anexo I](https://www.bariloche.gov.ar/archivos_boletin/file/bo483/O-25-3496%20anexo%20I.pdf). Consultado el 27/12/2026.
+- [Concejo Municipal de Bariloche: aprobación de la fiscal y tarifaria 2027](https://concejobariloche.gov.ar/index.php/informacion-institucional/novedades-del-concejo-municipal-de-bariloche/20832-aprobacion-fiscal-tarifaria-2027). Consultado el 02/01/2027.
+- [Municipalidad de Bariloche: valor del módulo fiscal](https://www.bariloche.gov.ar/gobiernoabierto/informacion-financiera/modulofiscal/). Consultado el 02/01/2027.
 - [Ley provincial 5263 (adhesión a la Ley 24.449)](https://www.argentina.gob.ar/normativa/provincial/ley-5263-123456789-0abc-defg-362-5001rvorpyel). Consultado el 27/12/2026.
 - [Ley provincial 5259 (alcohol)](https://web.legisrn.gov.ar/legislativa/legislacion/documento?id=9751). Consultado el 27/12/2026.
 - [Argentina.gob.ar: Alcohol cero al volante](https://www.argentina.gob.ar/clone-consumo-de-alcohol/alcohol-cero-al-volante). Consultado el 27/12/2026.

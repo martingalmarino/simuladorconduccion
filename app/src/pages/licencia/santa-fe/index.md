@@ -13,7 +13,7 @@ keywords_secundarias:
   - "renovar licencia santa fe"
   - "APSV licencia"
 url: "/licencia/santa-fe/"
-fecha_actualizacion: "2026-12-27"
+fecha_actualizacion: "2027-01-02"
 fuentes:
   - nombre: "Gestiones Ciudadanas Santa Fe: Licencia de Conducir, obtención en Centro de Habilitación de Conductores"
     url: "https://www.santafe.gob.ar/gestionesciudadanas/tramite/691c72c1ef16502286e1ad74"
@@ -195,12 +195,12 @@ Según [Gestiones Ciudadanas](https://www.santafe.gob.ar/gestionesciudadanas/tra
 
 | Lugar y trámite | Monto |
 |---|---|
-| CENAT | Monto publicado por [Rafaela](https://www.rafaela.gob.ar/tramitesenlinea/Tramite.aspx?c=89&t=29) y [Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular) al 27/12/2026: $10.150 |
+| CENAT | $10.150, vigente desde el 07/07/2026 ([Disposición ANSV 202/2026](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto)) |
 | Santa Fe capital, licencia nueva de 21 a 65 años | Monto publicado por [Santa Fe capital](https://santafeciudad.gov.ar/licencia-de-conducir/) al 27/12/2026: $63.400 (tasa administrativa $19.000 + tasa médica $44.400), más el CENAT |
 | Santa Fe capital, renovación de 21 a 65 años | Monto publicado por [Santa Fe capital](https://santafeciudad.gov.ar/licencia-de-conducir/) al 27/12/2026: $64.400, más el CENAT |
 | Rafaela, licencia de 5 años | Monto publicado por [Rafaela](https://www.rafaela.gob.ar/tramitesenlinea/Tramite.aspx?c=89&t=29) al 27/12/2026: $70.179,23, con CENAT |
 | Funes, hasta 5 años de vigencia | Monto publicado por [Funes](https://funes.gob.ar/views/assets/instructivos/licencias/instructivo_licencias_11_2026.pdf) al 27/12/2026: $50.000, más el CENAT, que se paga aparte |
-| Rosario, licencia particular de 21 a 64 años | Monto publicado por [Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular) al 27/12/2026: $78.742,60; $88.892,60 con el CENAT |
+| Rosario, licencia particular de 21 a 64 años | Importe publicado por [Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular), consultado el 02/01/2027: $80.742,60 de sellado municipal, más el CENAT, de $10.150, vigente desde el 07/07/2026 ([Disposición ANSV 202/2026](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto)) |
 
 Consultá el valor de tu localidad en el centro emisor que te corresponde.
 

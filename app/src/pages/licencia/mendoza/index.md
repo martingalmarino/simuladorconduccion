@@ -12,7 +12,7 @@ keywords_secundarias:
   - "ley 9747 mendoza"
   - "renovar licencia mendoza"
 url: "/licencia/mendoza/"
-fecha_actualizacion: "2026-12-27"
+fecha_actualizacion: "2027-01-02"
 scopeNote: "Marco normativo de la provincia de Mendoza. Los costos, sedes, turnos y requisitos municipales son de la Ciudad de Mendoza y no valen para el resto de la provincia."
 fuentes:
   - nombre: "Ciudad de Mendoza: Información y Requisitos"
@@ -48,11 +48,11 @@ faq:
   - pregunta: "¿Cómo saco turno para la licencia en la Ciudad de Mendoza?"
     respuesta: "Podés pedir turno por teléfono al 147 o al 0800-222-248323, de lunes a viernes de 8 a 20 h, en forma presencial en los Centros de Atención Municipal o por el chatbot. Los turnos son personales y no pueden gestionarlos terceros."
   - pregunta: "¿Cuánto cuesta la licencia en la Ciudad de Mendoza?"
-    respuesta: "La tasa municipal general para original, renovación, ampliación o duplicado es de $23.000 (200 UTM), monto publicado por la Municipalidad de la Ciudad de Mendoza al 27/12/2026, sin fecha publicada. El CENAT se paga aparte y cuesta $10.150."
+    respuesta: "La tasa municipal general para original, renovación, ampliación o duplicado es de $23.000 (200 UTM), importe publicado por la Municipalidad de la Ciudad de Mendoza, consultado el 27/12/2026: es uno de los importes que mostraba la página oficial, sin fecha de vigencia. Al 02/01/2027, la Municipalidad todavía no publicó valores de 2027. El CENAT se paga aparte y cuesta $10.150."
   - pregunta: "¿Cómo es el examen teórico en Mendoza?"
     respuesta: "Ninguna fuente oficial de la Ciudad de Mendoza ni norma provincial publica la cantidad de preguntas, el porcentaje para aprobar, el tiempo ni los reintentos del examen teórico. Confirmá el formato en el centro emisor antes de rendir."
   - pregunta: "¿Desde qué edad se puede sacar la licencia en Mendoza?"
-    respuesta: "Hoy rige el mínimo de 18 años, y la página municipal pide ser mayor de 18. La Ley 9747, publicada el 23/12/2026, crea una licencia graduada desde los 17 años, pero al 27/12/2026 todavía no está vigente y falta su reglamentación."
+    respuesta: "Hoy rige el mínimo de 18 años, y la página municipal pide ser mayor de 18. La Ley 9747, publicada el 23/12/2026, crea una licencia graduada desde los 17 años, pero al 02/01/2027 todavía no está vigente y falta su reglamentación."
   - pregunta: "¿Qué curso hay que hacer para la primera licencia en la Ciudad de Mendoza?"
     respuesta: "Para la primera licencia, el curso presencial de Educación Vial es obligatorio. Para la licencia original y las ampliaciones, se puede hacer online en el Curso Nacional de Seguridad Vial Digital de la ANSV o presencial."
   - pregunta: "¿Rige alcohol cero en Mendoza?"
@@ -114,15 +114,17 @@ Contacto del Centro Emisor: 147 o 0800-222-248323, y el correo licencia.conducir
 
 Estos costos son los de la Ciudad de Mendoza. Cada municipio de la provincia fija sus propias tasas.
 
+Los montos municipales de la tabla son los importes que mostraba la página oficial, sin fecha de vigencia. Al 02/01/2027, la Municipalidad todavía no publicó valores de 2027.
+
 | Concepto | Monto |
 |---|---|
-| Tasa municipal general (original, renovación, ampliación, duplicado) | Monto publicado por la [Municipalidad de la Ciudad de Mendoza](https://ciudaddemendoza.gob.ar/informacion-y-requisitos/) al 27/12/2026: $23.000 (200 UTM) (sin fecha publicada) |
-| Tasa municipal, de 66 a 70 años | Monto publicado por la [Municipalidad de la Ciudad de Mendoza](https://ciudaddemendoza.gob.ar/informacion-y-requisitos/) al 27/12/2026: $11.500 (100 UTM) (sin fecha publicada) |
-| Tasa municipal, desde 71 años | Monto publicado por la [Municipalidad de la Ciudad de Mendoza](https://ciudaddemendoza.gob.ar/informacion-y-requisitos/) al 27/12/2026: $5.750 (50 UTM) (sin fecha publicada) |
-| Emisión con carácter de urgencia | Monto publicado por la [Municipalidad de la Ciudad de Mendoza](https://ciudaddemendoza.gob.ar/informacion-y-requisitos/) al 27/12/2026: $34.500 (300 UTM) (sin fecha publicada) |
+| Tasa municipal general (original, renovación, ampliación, duplicado) | Monto publicado por la [Municipalidad de la Ciudad de Mendoza](https://ciudaddemendoza.gob.ar/informacion-y-requisitos/) al 27/12/2026: $23.000 (200 UTM) |
+| Tasa municipal, de 66 a 70 años | Monto publicado por la [Municipalidad de la Ciudad de Mendoza](https://ciudaddemendoza.gob.ar/informacion-y-requisitos/) al 27/12/2026: $11.500 (100 UTM) |
+| Tasa municipal, desde 71 años | Monto publicado por la [Municipalidad de la Ciudad de Mendoza](https://ciudaddemendoza.gob.ar/informacion-y-requisitos/) al 27/12/2026: $5.750 (50 UTM) |
+| Emisión con carácter de urgencia | Monto publicado por la [Municipalidad de la Ciudad de Mendoza](https://ciudaddemendoza.gob.ar/informacion-y-requisitos/) al 27/12/2026: $34.500 (300 UTM) |
 | CENAT | $10.150, vigente desde el 07/07/2026 ([Disposición ANSV 202/2026](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto)) |
 
-El CENAT se paga aparte de la tasa municipal. La página municipal todavía muestra el CENAT con un monto anterior.
+El CENAT se paga aparte de la tasa municipal. Al 02/01/2027, las páginas municipales todavía muestran otros valores para el CENAT: $8.840 en [Información y requisitos](https://ciudaddemendoza.gob.ar/informacion-y-requisitos/) y $6.800 en la [guía de emisión de licencias](https://ciudaddemendoza.gob.ar/tramites/emision-de-licencias-de-conducir-nacional-particular/). Ninguno coincide con el valor nacional vigente de $10.150.
 
 ## Edades y vigencias
 
@@ -157,7 +159,7 @@ La [Ley 9747](https://boe.mendoza.gov.ar/default/public/publico/verpdf/32743), p
 - Quienes la tengan no pueden conducir entre las 23 y las 6, salvo acompañados por un adulto responsable con licencia vigente, y tienen tolerancia cero de alcohol y estupefacientes.
 - Al cumplir 18 sin infracciones, se accede automáticamente a la licencia definitiva.
 
-La ley también fija las clases C y G desde los 18 años y reserva las clases D y E a mayores de 21. **Al 27/12/2026 la Ley 9747 todavía no rige**, no fija su propia fecha de vigencia y su aplicación depende de la reglamentación de la Unidad Ejecutiva de Seguridad Vial. Mientras tanto, sigue vigente el mínimo de 18 años.
+La ley también fija las clases C y G desde los 18 años y reserva las clases D y E a mayores de 21. **Al 02/01/2027 la Ley 9747 todavía no rige**, no fija su propia fecha de vigencia y su aplicación depende de la reglamentación de la Unidad Ejecutiva de Seguridad Vial. Mientras tanto, sigue vigente el mínimo de 18 años.
 
 ## Cómo es el examen teórico en Mendoza
 
@@ -198,7 +200,7 @@ Podés pedir turno por teléfono al 147 o al 0800-222-248323, de lunes a viernes
 
 ### ¿Cuánto cuesta la licencia en la Ciudad de Mendoza?
 
-La tasa municipal general para original, renovación, ampliación o duplicado es de $23.000 (200 UTM), monto publicado por la Municipalidad de la Ciudad de Mendoza al 27/12/2026, sin fecha publicada. El CENAT se paga aparte y cuesta $10.150.
+La tasa municipal general para original, renovación, ampliación o duplicado es de $23.000 (200 UTM), importe publicado por la Municipalidad de la Ciudad de Mendoza, consultado el 27/12/2026: es uno de los importes que mostraba la página oficial, sin fecha de vigencia. Al 02/01/2027, la Municipalidad todavía no publicó valores de 2027. El CENAT se paga aparte y cuesta $10.150.
 
 ### ¿Cómo es el examen teórico en Mendoza?
 
@@ -206,7 +208,7 @@ Ninguna fuente oficial de la Ciudad de Mendoza ni norma provincial publica la ca
 
 ### ¿Desde qué edad se puede sacar la licencia en Mendoza?
 
-Hoy rige el mínimo de 18 años, y la página municipal pide ser mayor de 18. La Ley 9747, publicada el 23/12/2026, crea una licencia graduada desde los 17 años, pero al 27/12/2026 todavía no está vigente y falta su reglamentación.
+Hoy rige el mínimo de 18 años, y la página municipal pide ser mayor de 18. La Ley 9747, publicada el 23/12/2026, crea una licencia graduada desde los 17 años, pero al 02/01/2027 todavía no está vigente y falta su reglamentación.
 
 ### ¿Qué curso hay que hacer para la primera licencia en la Ciudad de Mendoza?
 

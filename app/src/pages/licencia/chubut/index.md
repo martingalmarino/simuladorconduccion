@@ -12,7 +12,7 @@ keywords_secundarias:
   - "examen teórico licencia trelew"
   - "costo licencia de conducir chubut"
 url: "/licencia/chubut/"
-fecha_actualizacion: "2026-12-27"
+fecha_actualizacion: "2027-01-02"
 scopeNote: "Marco normativo de la provincia del Chubut. La licencia la emiten los municipios. Los requisitos, sedes, turnos y costos municipales son de Rawson (capital), Trelew, Puerto Madryn, Comodoro Rivadavia y Esquel, y no valen para el resto de la provincia. El formato del examen teórico publicado es solo el de Trelew."
 fuentes:
   - nombre: "Municipalidad de Rawson: Dirección de Tránsito"
@@ -63,7 +63,7 @@ faq:
   - pregunta: "¿Cómo es el examen teórico en Chubut?"
     respuesta: "No hay un formato provincial publicado. Trelew publica el suyo: 25 preguntas para B.1 y A.1.2, con hasta 4 errores, y 68 preguntas en el examen general, con hasta 8 errores. El de 25 preguntas corresponde a las categorías B.1 y A.1.2; la Municipalidad de Trelew no especifica a qué caso corresponde el examen general, así que confirmalo en el centro emisor. Ese formato es solo de Trelew. Rawson, Comodoro Rivadavia, Puerto Madryn y Esquel no publican cantidad de preguntas, aprobación ni tiempo."
   - pregunta: "¿Cuánto cuesta la licencia en Chubut?"
-    respuesta: "Depende del municipio. En Trelew, la licencia por 5 años cuesta $39.000, según el cuadro vigente del 1 de julio al 31 de diciembre de 2026. En Esquel, la B1/B2 por 5 años cuesta $69.300, sin fecha publicada. Los costos de Rawson y Comodoro Rivadavia no están publicados, y Puerto Madryn no publica montos. El CENAT se paga aparte y cuesta $10.150."
+    respuesta: "Depende del municipio. En Trelew, la licencia por 5 años costaba $39.000 según el cuadro de 2026, vigente del 1 de julio al 31 de diciembre de 2026. Al 02/01/2027, Trelew todavía no publicó el cuadro de 2027. En Esquel, la B1/B2 por 5 años cuesta $69.300, sin fecha publicada. Los costos de Rawson y Comodoro Rivadavia no están publicados, y Puerto Madryn no publica montos. El CENAT se paga aparte y cuesta $10.150."
   - pregunta: "¿Cómo saco turno para la licencia en Chubut?"
     respuesta: "En Puerto Madryn, en turnos.madryn.gob.ar. En Comodoro Rivadavia, las renovaciones se piden por el turnero de la Oficina Virtual. En Rawson, los turnos se piden en la Administración de Tránsito. En Trelew, se asigna turno para el curso y el examen."
   - pregunta: "¿Desde qué edad se puede sacar la licencia en Chubut?"
@@ -161,7 +161,7 @@ Los costos son de Trelew y de Esquel. Trelew publica un cuadro tarifario vigente
 | Esquel, psicofísico | Monto publicado por la [Municipalidad de Esquel](https://esquel.gob.ar/licencias-de-conducir/) al 27/12/2026: $40.000, no aplica obra social (sin fecha publicada) |
 | CENAT | $10.150, vigente desde el 07/07/2026 ([Disposición ANSV 202/2026](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto)) |
 
-En Trelew, el duplicado cuesta el 50 % de la licencia original. Los valores de Trelew rigen hasta el 31 de diciembre de 2026 y pueden cambiar desde enero de 2027. El CENAT se paga aparte.
+En Trelew, el duplicado cuesta el 50 % de la licencia original. Los valores de Trelew son del cuadro de 2026, que regía del 1 de julio al 31 de diciembre de 2026. Al 02/01/2027, la [página de Trelew](https://trelew.gob.ar/transito/licencia/) sigue mostrando ese cuadro, rotulado "Vigente", y todavía no publicó el cuadro de 2027. El CENAT se paga aparte.
 
 Costos de la licencia en Rawson y en Comodoro Rivadavia: no publicados por las municipalidades al 27/12/2026. Montos en Puerto Madryn: no publicados por la Municipalidad al 27/12/2026; la página dice que el costo depende del tipo de trámite y que están exentos los mayores de 65 años con haber mínimo.
 
@@ -247,7 +247,7 @@ No hay un formato provincial publicado. Trelew publica el suyo: 25 preguntas par
 
 ### ¿Cuánto cuesta la licencia en Chubut?
 
-Depende del municipio. En Trelew, la licencia por 5 años cuesta $39.000, según el cuadro vigente del 1 de julio al 31 de diciembre de 2026. En Esquel, la B1/B2 por 5 años cuesta $69.300, sin fecha publicada. Los costos de Rawson y Comodoro Rivadavia no están publicados, y Puerto Madryn no publica montos. El CENAT se paga aparte y cuesta $10.150.
+Depende del municipio. En Trelew, la licencia por 5 años costaba $39.000 según el cuadro de 2026, vigente del 1 de julio al 31 de diciembre de 2026. Al 02/01/2027, Trelew todavía no publicó el cuadro de 2027. En Esquel, la B1/B2 por 5 años cuesta $69.300, sin fecha publicada. Los costos de Rawson y Comodoro Rivadavia no están publicados, y Puerto Madryn no publica montos. El CENAT se paga aparte y cuesta $10.150.
 
 ### ¿Cómo saco turno para la licencia en Chubut?
 

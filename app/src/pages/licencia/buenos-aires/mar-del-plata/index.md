@@ -12,7 +12,7 @@ keywords_secundarias:
   - "sedes licencia de conducir mar del plata"
   - "renovar licencia mar del plata"
 url: "/licencia/buenos-aires/mar-del-plata/"
-fecha_actualizacion: "2026-12-27"
+fecha_actualizacion: "2027-01-02"
 fuentes:
   - nombre: "Municipalidad de General Pueyrredon: Mi primera licencia"
     url: "https://www.mardelplata.gob.ar/licencias/primera"
@@ -41,9 +41,12 @@ fuentes:
   - nombre: "Concejo Deliberante de General Pueyrredon: Ordenanza Impositiva 2026 (Ord. 26.899)"
     url: "https://www.concejomdp.gov.ar/biblioteca/dec/d322-26.pdf"
     fecha_consulta: "2026-12-27"
-  - nombre: "Ley 15.558: Ley Impositiva 2026, arts. 53 y 61"
-    url: "https://normas.gba.gob.ar/documentos/Bd5moXfD.html"
-    fecha_consulta: "2026-12-27"
+  - nombre: "Municipalidad de General Pueyrredon: Ordenanza Impositiva 2027 (Ord. 27.123)"
+    url: "https://storage.mardelplata.gov.ar/index.php/s/iaioYBMMWy4mrJj"
+    fecha_consulta: "2027-01-02"
+  - nombre: "Ley 15.762: Ley Impositiva 2027, art. 54 (UT $360) y Título VI de la Ley 15.558"
+    url: "https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327"
+    fecha_consulta: "2027-01-02"
   - nombre: "Seguridad Vial PBA: Licencias de conducir"
     url: "https://gba.gob.ar/seguridadvial/licencias_de_conducir"
     fecha_consulta: "2026-12-27"
@@ -56,7 +59,7 @@ faq:
   - pregunta: "¿Dónde se tramita la licencia en Mar del Plata?"
     respuesta: "No hay una sede principal: la sede se elige en MDQ Digital entre las disponibles. El último listado oficial, del 19/09/2025, tiene 7 sedes, entre ellas el Distrito Descentralizado El Gaucho (Juan B. Justo 5665), Las Palmeras (Constitución 6690) y las delegaciones de Batán y del Puerto."
   - pregunta: "¿Cuánto cuesta la primera licencia en Mar del Plata?"
-    respuesta: "El total de la primera licencia es de $40.297,50, monto publicado por la Municipalidad de General Pueyrredon al 27/12/2026. Incluye la tasa provincial con CEPAT ($5.747,50), el CENAT ($10.150) y la tasa municipal ($24.400 según el sitio municipal)."
+    respuesta: "En 2027, la tasa municipal de Mar del Plata es de $25.960 para original, renovación o ampliación, según la Ordenanza Impositiva 2027 (Ord. 27.123). A eso se suman la tasa provincial con CEPAT, que desde 2027 se fija en UT, y el CENAT, de $10.150. La página municipal todavía muestra otro valor."
   - pregunta: "¿Qué charlas hay que hacer en Mar del Plata?"
     respuesta: "Para la primera licencia y para el original no principiante hay dos charlas obligatorias de educación vial, por Zoom o presenciales, con turno por los mismos canales. Se hacen antes del examen teórico."
   - pregunta: "¿Cómo es el examen teórico en Mar del Plata?"
@@ -66,7 +69,7 @@ faq:
   - pregunta: "¿Desde qué edad se puede sacar la licencia en Mar del Plata?"
     respuesta: "Desde los 16 años para moto de 50 cc y desde los 17 para moto y auto. Los menores necesitan autorización notarial de ambos padres."
 ---
-Para sacar la licencia de conducir en Mar del Plata pedís turno en MDQ Digital y elegís una de las sedes disponibles. Pagás las tres boletas, hacés dos charlas obligatorias de educación vial y rendís el teórico y el práctico. La primera licencia cuesta $40.297,50 en total, monto publicado por la Municipalidad al 27/12/2026.
+Para sacar la licencia de conducir en Mar del Plata pedís turno en MDQ Digital y elegís una de las sedes disponibles. Pagás las tres boletas, hacés dos charlas obligatorias de educación vial y rendís el teórico y el práctico. En 2027, la tasa municipal para original, renovación o ampliación es de $25.960, según la Ordenanza Impositiva 2027 (Ord. 27.123), más la parte provincial y el CENAT.
 
 En Mar del Plata, cabecera del Partido de General Pueyrredon, la licencia la otorga la Municipalidad como Centro Emisor de Licencias delegado por la Provincia. El marco general, con el CEPAT, el CENAT y el formato del examen, está en la guía de [licencia de conducir en la Provincia de Buenos Aires](/licencia/buenos-aires/).
 
@@ -113,18 +116,21 @@ No hay horarios de atención publicados para 2026. Algunas direcciones cambiaron
 
 ## ¿Cuánto cuesta la licencia en Mar del Plata?
 
-| Trámite | Total |
+Estos costos son de Mar del Plata, cabecera del Partido de General Pueyrredon. La tasa municipal 2027 surge de la [Ordenanza Impositiva 2027 (Ordenanza 27.123)](https://storage.mardelplata.gov.ar/index.php/s/iaioYBMMWy4mrJj), para el ejercicio fiscal 2027:
+
+| Concepto | Tasa municipal 2027 |
 |---|---|
-| Original, primera licencia, ampliación o renovación | Monto publicado por la [Municipalidad de General Pueyrredon](https://www.mardelplata.gob.ar/licencias/primera) al 27/12/2026: $40.297,50 |
-| Renovación por un año | Monto publicado por la [Municipalidad de General Pueyrredon](https://www.mardelplata.gob.ar/licencias/renovacion) al 27/12/2026: $27.897,50 |
-| Reválida por cambio de datos | Monto publicado por la [Municipalidad de General Pueyrredon](https://www.mardelplata.gob.ar/licencias/revalida) al 27/12/2026: $27.897,50 |
-| Duplicado | Monto publicado por la [Municipalidad de General Pueyrredon](https://www.mardelplata.gob.ar/licencias/duplicado) al 27/12/2026: $30.317,50 |
+| Original, renovación o ampliación | Monto publicado por la [Municipalidad de General Pueyrredon](https://storage.mardelplata.gov.ar/index.php/s/iaioYBMMWy4mrJj) al 02/01/2027: $25.960 |
+| Duplicado o renovación por hasta un año | Monto publicado por la [Municipalidad de General Pueyrredon](https://storage.mardelplata.gov.ar/index.php/s/iaioYBMMWy4mrJj) al 02/01/2027: $12.760 |
+| Certificado de legalidad | Monto publicado por la [Municipalidad de General Pueyrredon](https://storage.mardelplata.gov.ar/index.php/s/iaioYBMMWy4mrJj) al 02/01/2027: $14.090 |
+| CENAT | $10.150, vigente desde el 07/07/2026 ([Disposición ANSV 202/2026](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto)) |
+| Tasa provincial con CEPAT | Desde el 01/01/2027: 12,80 UT por el original, la renovación o el reemplazo, más 8,10 UT del CEPAT, con la UT en $360 ([Ley 15.762](https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327)) |
 
-El total de $40.297,50 se compone de la tasa provincial con CEPAT ($5.747,50), el CENAT ($10.150) y la tasa municipal ($24.400).
+A la tasa municipal se suman la tasa provincial con CEPAT y el CENAT. No publicamos un total porque la Provincia todavía no publicó los importes provinciales 2027 en pesos.
 
-La tasa provincial y el CEPAT surgen de la [Ley 15.558](https://normas.gba.gob.ar/documentos/Bd5moXfD.html), la Ley Impositiva 2026 (art. 61).
+Desde el 01/01/2027, la tasa provincial y el CEPAT se rigen por la [Ley 15.762](https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327), la Ley Impositiva 2027 (promulgada y publicada el 30/12/2026), que fija la Unidad Tributaria (UT) en $360 (art. 54) y aplica el Título VI de la Ley 15.558, salvo los arts. 56, 60 y 66. Según el art. 61, el original, la renovación o el reemplazo equivalen a 12,80 UT, los duplicados a 21,60 UT y el CEPAT a 8,10 UT. La Provincia todavía no publicó los importes 2027 en pesos.
 
-**Dos valores para la tasa municipal:** el [sitio municipal](https://www.mardelplata.gob.ar/licencias/primera) publica $24.400 para original, renovación o ampliación. La [Ordenanza Impositiva 2026 (Ordenanza 26.899)](https://www.concejomdp.gov.ar/biblioteca/dec/d322-26.pdf) fija $19.430,00 para esos mismos trámites. Para duplicado o renovación por hasta un año, el sitio publica $12.000 y la ordenanza, $9.580,00. Antes de pagar, revisá el monto de la boleta que te emite el municipio.
+Al 02/01/2027, la [página municipal de licencias](https://www.mardelplata.gob.ar/licencias/primera) todavía muestra otro valor: los totales y la tasa municipal de 2026.
 
 La Ordenanza Fiscal 2026 (Ordenanza 26.898) incluye los trámites de licencia entre los que tienen control de deudas.
 
@@ -185,7 +191,7 @@ No hay una sede principal: la sede se elige en MDQ Digital entre las disponibles
 
 ### ¿Cuánto cuesta la primera licencia en Mar del Plata?
 
-El total de la primera licencia es de $40.297,50, monto publicado por la Municipalidad de General Pueyrredon al 27/12/2026. Incluye la tasa provincial con CEPAT ($5.747,50), el CENAT ($10.150) y la tasa municipal ($24.400 según el sitio municipal).
+En 2027, la tasa municipal de Mar del Plata es de $25.960 para original, renovación o ampliación, según la Ordenanza Impositiva 2027 (Ord. 27.123). A eso se suman la tasa provincial con CEPAT, que desde 2027 se fija en UT, y el CENAT, de $10.150. La página municipal todavía muestra otro valor.
 
 ### ¿Qué charlas hay que hacer en Mar del Plata?
 
@@ -220,6 +226,7 @@ Desde los 16 años para moto de 50 cc y desde los 17 para moto y auto. Los menor
 - [Municipalidad de General Pueyrredon: listado de sedes (19/09/2025)](https://www.mardelplata.gob.ar/Noticias/licencias-de-conducir-el-municipio-agiliza-el-tr%C3%A1mite-para-obtener-renovar-o-ampliar-el). Consultado el 27/12/2026.
 - [Municipalidad de General Pueyrredon: Material de estudio](https://www.mardelplata.gob.ar/licencias/manuales). Consultado el 27/12/2026.
 - [Concejo Deliberante de General Pueyrredon: Ordenanza Impositiva 2026 (Ord. 26.899)](https://www.concejomdp.gov.ar/biblioteca/dec/d322-26.pdf). Consultado el 27/12/2026.
-- [Ley 15.558: Ley Impositiva 2026, arts. 53 y 61](https://normas.gba.gob.ar/documentos/Bd5moXfD.html). Consultado el 27/12/2026.
+- [Municipalidad de General Pueyrredon: Ordenanza Impositiva 2027 (Ord. 27.123)](https://storage.mardelplata.gov.ar/index.php/s/iaioYBMMWy4mrJj). Consultado el 02/01/2027.
+- [Ley 15.762: Ley Impositiva 2027, art. 54 (UT $360) y Título VI de la Ley 15.558](https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327). Consultado el 02/01/2027.
 - [Seguridad Vial PBA: Licencias de conducir](https://gba.gob.ar/seguridadvial/licencias_de_conducir). Consultado el 27/12/2026.
 - [Ley provincial 15.402: alcohol cero](https://normas.gba.gob.ar/ar-b/ley/2023/15402/334888). Consultado el 27/12/2026.

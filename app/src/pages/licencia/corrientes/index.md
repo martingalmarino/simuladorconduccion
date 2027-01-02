@@ -12,7 +12,7 @@ keywords_secundarias:
   - "costo licencia de conducir corrientes"
   - "renovar licencia corrientes"
 url: "/licencia/corrientes/"
-fecha_actualizacion: "2026-12-27"
+fecha_actualizacion: "2027-01-02"
 scopeNote: "Marco normativo de la provincia de Corrientes. Los costos, la sede, los turnos y los requisitos municipales son de la Ciudad de Corrientes y no valen para el resto de la provincia."
 fuentes:
   - nombre: "Municipalidad de Corrientes: Licencia de conducir para particulares"
@@ -47,7 +47,7 @@ faq:
   - pregunta: "¿El curso de Seguridad Vial de Corrientes es obligatorio?"
     respuesta: "Sí, es obligatorio para obtener la licencia. Es gratuito y se puede hacer virtual, con 12 módulos en video, o presencial en el CEL. El certificado es válido por un año calendario."
   - pregunta: "¿Cuánto cuesta la licencia en la Ciudad de Corrientes?"
-    respuesta: "La licencia para automóvil cuesta $20.394 y la foto y el plastificado $7.216, montos vigentes a diciembre de 2026, según la Municipalidad de Corrientes. Pueden cambiar desde enero de 2027. El CENAT se paga aparte y cuesta $10.150."
+    respuesta: "La licencia para automóvil cuesta $20.394 y la foto y el plastificado $7.216, valores de 2026, rotulados «vigentes a diciembre de 2026» por la Municipalidad de Corrientes. Al 02/01/2027, la Municipalidad todavía no publicó los valores de 2027. El CENAT se paga aparte y cuesta $10.150."
   - pregunta: "¿Cómo es el examen teórico en Corrientes?"
     respuesta: "Ninguna fuente oficial publica la cantidad de preguntas, el porcentaje para aprobar ni el tiempo del examen teórico. Se rinde en forma presencial en el CEL el día del turno, y el material de estudio se entrega allí. Confirmá el formato en el CEL."
   - pregunta: "¿Desde qué edad se puede sacar la licencia en la Ciudad de Corrientes?"
@@ -106,9 +106,9 @@ La Municipalidad anuncia un 50 % de descuento en las tasas por iniciar el trámi
 
 Estos costos son los de la Ciudad de Corrientes. Cada municipio de la provincia fija sus propias tasas.
 
-Montos vigentes a diciembre de 2026, según la [Municipalidad de Corrientes](https://ciudaddecorrientes.gov.ar/tramites/licencia-de-conducir/licencia-de-conducir-para-particulares). Pueden cambiar desde enero de 2027.
+Los montos de la tabla son valores de 2026: la [Municipalidad de Corrientes](https://ciudaddecorrientes.gov.ar/tramites/licencia-de-conducir/licencia-de-conducir-para-particulares) los rotula "Costos vigentes a diciembre de 2026". Al 02/01/2027, la página sigue igual y la Municipalidad todavía no publicó los valores de 2027.
 
-| Concepto | Monto |
+| Concepto | Monto 2026 |
 |---|---|
 | Licencia para automóvil | Monto publicado por la [Municipalidad de Corrientes](https://ciudaddecorrientes.gov.ar/tramites/licencia-de-conducir/licencia-de-conducir-para-particulares) al 27/12/2026: $20.394 |
 | Licencia para motocicleta | Monto publicado por la [Municipalidad de Corrientes](https://ciudaddecorrientes.gov.ar/tramites/licencia-de-conducir/licencia-de-conducir-para-particulares) al 27/12/2026: $10.982 |
@@ -116,7 +116,7 @@ Montos vigentes a diciembre de 2026, según la [Municipalidad de Corrientes](htt
 | Certificado libre de deuda de infracciones, si se saca en el CEL | Monto publicado por la [Municipalidad de Corrientes](https://ciudaddecorrientes.gov.ar/tramites/licencia-de-conducir/licencia-de-conducir-para-particulares) al 27/12/2026: $11.609 |
 | CENAT | $10.150, vigente desde el 07/07/2026 ([Disposición ANSV 202/2026](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto)) |
 
-El CENAT se paga aparte. La página municipal todavía muestra el CENAT con un monto anterior. El certificado libre de deuda es gratis si lo sacás online o por WhatsApp.
+El CENAT se paga aparte. Al 02/01/2027, la [página municipal](https://ciudaddecorrientes.gov.ar/tramites/licencia-de-conducir/licencia-de-conducir-para-particulares) todavía muestra el CENAT a $8.840, un monto anterior que no coincide con el valor nacional vigente de $10.150. El certificado libre de deuda es gratis si lo sacás online o por WhatsApp.
 
 ## Edades y vigencia
 
@@ -163,7 +163,7 @@ Sí, es obligatorio para obtener la licencia. Es gratuito y se puede hacer virtu
 
 ### ¿Cuánto cuesta la licencia en la Ciudad de Corrientes?
 
-La licencia para automóvil cuesta $20.394 y la foto y el plastificado $7.216, montos vigentes a diciembre de 2026, según la Municipalidad de Corrientes. Pueden cambiar desde enero de 2027. El CENAT se paga aparte y cuesta $10.150.
+La licencia para automóvil cuesta $20.394 y la foto y el plastificado $7.216, valores de 2026, rotulados «vigentes a diciembre de 2026» por la Municipalidad de Corrientes. Al 02/01/2027, la Municipalidad todavía no publicó los valores de 2027. El CENAT se paga aparte y cuesta $10.150.
 
 ### ¿Cómo es el examen teórico en Corrientes?
 

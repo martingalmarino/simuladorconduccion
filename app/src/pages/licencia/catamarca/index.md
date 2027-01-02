@@ -1,7 +1,7 @@
 ---
 layout: ../../../layouts/LicenseGuideLayout.astro
 title: "Licencia de conducir Catamarca: requisitos, turnos y costos"
-description: "Cómo sacar la licencia en San Fernando del Valle de Catamarca: cursos solo presenciales, turnos del CEL, requisitos, costos 2026 y renovación."
+description: "Cómo sacar la licencia en San Fernando del Valle de Catamarca: cursos solo presenciales, turnos del CEL, requisitos, costos 2027 y renovación."
 h1: "Licencia de conducir en Catamarca: cómo tramitarla paso a paso"
 keyword: "licencia de conducir catamarca"
 keywords_secundarias:
@@ -12,7 +12,7 @@ keywords_secundarias:
   - "curso presencial licencia catamarca"
   - "renovar licencia catamarca"
 url: "/licencia/catamarca/"
-fecha_actualizacion: "2026-12-27"
+fecha_actualizacion: "2027-01-02"
 scopeNote: "Marco normativo de la provincia de Catamarca. Los costos, la sede, los turnos y los requisitos municipales son de San Fernando del Valle de Catamarca y no valen para el resto de la provincia."
 fuentes:
   - nombre: "Municipalidad de SFVC: Centro de Emisión de Licencias"
@@ -33,6 +33,12 @@ fuentes:
   - nombre: "Concejo Deliberante de SFVC: Ordenanza 8849/25"
     url: "https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/8849.pdf"
     fecha_consulta: "2026-12-27"
+  - nombre: "Concejo Deliberante de SFVC: Ordenanza 8951, Impositiva 2027, arts. 24 y 44"
+    url: "https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/8951.pdf"
+    fecha_consulta: "2027-01-02"
+  - nombre: "Digesto del Concejo Deliberante de SFVC: listado de ordenanzas"
+    url: "https://digesto.concejosfvcatamarca.gob.ar/digesto.php"
+    fecha_consulta: "2027-01-02"
   - nombre: "Digesto de Catamarca: Ley 4909"
     url: "https://digesto.catamarca.gob.ar/digesto/crearpdf/ley/693"
     fecha_consulta: "2026-12-27"
@@ -59,7 +65,7 @@ faq:
   - pregunta: "¿Cómo saco turno para la licencia en la capital de Catamarca?"
     respuesta: "En el turnero web del CEL. Por la mañana se atiende por orden de llegada; por la tarde, solo con turno digital previo."
   - pregunta: "¿Cuánto cuesta la licencia en San Fernando del Valle de Catamarca?"
-    respuesta: "La licencia B1 y B2 cuesta $45.000 por el mayor plazo de duración posible, monto publicado por la Municipalidad de San Fernando del Valle de Catamarca en la Ordenanza 8849/25, vigente desde el 01/01/2026. El CENAT se paga aparte y cuesta $10.150."
+    respuesta: "Desde el 01/01/2027, la licencia B1 y B2 cuesta $59.000 por el plazo de 5 años, según la Ordenanza 8951 (Impositiva 2027, art. 24) de San Fernando del Valle de Catamarca. En el digesto del Concejo, esa ordenanza figura sin promulgar al 02/01/2027. El CENAT se paga aparte y cuesta $10.150."
   - pregunta: "¿Cómo es el examen teórico en Catamarca?"
     respuesta: "Formato del examen teórico: no publicado por la Municipalidad de San Fernando del Valle de Catamarca al 27/12/2026. Se rinde al finalizar el curso de educación vial. Confirmá el formato en el CEL."
   - pregunta: "¿Cuánto tiempo tengo para renovar la licencia en la capital de Catamarca?"
@@ -128,18 +134,18 @@ Estos costos son los de San Fernando del Valle de Catamarca. Cada municipio de l
 
 | Concepto | Monto |
 |---|---|
-| Clases A1.1 a A1.4 (motos y ciclomotores) | Monto publicado por la [Municipalidad de San Fernando del Valle de Catamarca](https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/8849.pdf) al 27/12/2026: $34.000, vigente desde el 01/01/2026 |
-| Clases A2.1, A2.2 y A3 | Monto publicado por la [Municipalidad de San Fernando del Valle de Catamarca](https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/8849.pdf) al 27/12/2026: $38.000, vigente desde el 01/01/2026 |
-| Clases B1 y B2 | Monto publicado por la [Municipalidad de San Fernando del Valle de Catamarca](https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/8849.pdf) al 27/12/2026: $45.000, vigente desde el 01/01/2026 |
-| Clase D1 | Monto publicado por la [Municipalidad de San Fernando del Valle de Catamarca](https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/8849.pdf) al 27/12/2026: $45.000, vigente desde el 01/01/2026 |
-| Clases C, D2, D3, D4, E1 y E2 | Monto publicado por la [Municipalidad de San Fernando del Valle de Catamarca](https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/8849.pdf) al 27/12/2026: $139.000, vigente desde el 01/01/2026 |
-| Clases G1, G2 y G3 | Monto publicado por la [Municipalidad de San Fernando del Valle de Catamarca](https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/8849.pdf) al 27/12/2026: $49.000, vigente desde el 01/01/2026 |
+| Clases A1.1 a A1.4 (motos y ciclomotores) | Monto publicado por el [Concejo Deliberante de San Fernando del Valle de Catamarca](https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/8951.pdf) al 02/01/2027: $44.000, vigente desde el 01/01/2027 |
+| Clases A2.1, A2.2 y A3 | Monto publicado por el [Concejo Deliberante de San Fernando del Valle de Catamarca](https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/8951.pdf) al 02/01/2027: $49.000, vigente desde el 01/01/2027 |
+| Clases B1 y B2 | Monto publicado por el [Concejo Deliberante de San Fernando del Valle de Catamarca](https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/8951.pdf) al 02/01/2027: $59.000, vigente desde el 01/01/2027 |
+| Clase D1 | Monto publicado por el [Concejo Deliberante de San Fernando del Valle de Catamarca](https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/8951.pdf) al 02/01/2027: $59.000, vigente desde el 01/01/2027 |
+| Clases C, D2, D3, D4, E1 y E2 | Monto publicado por el [Concejo Deliberante de San Fernando del Valle de Catamarca](https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/8951.pdf) al 02/01/2027: $180.000, vigente desde el 01/01/2027 |
+| Clases G1, G2 y G3 | Monto publicado por el [Concejo Deliberante de San Fernando del Valle de Catamarca](https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/8951.pdf) al 02/01/2027: $64.000, vigente desde el 01/01/2027 |
 | Duplicado | 50 % del importe de la categoría |
 | CENAT | $10.150, vigente desde el 07/07/2026 ([Disposición ANSV 202/2026](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto)) |
 
-Los importes son por el mayor plazo de duración posible y proporcionales a la duración específica. Si pedís distintas categorías, se suma el monto de cada una. El CENAT se paga aparte.
+Estos costos son de San Fernando del Valle de Catamarca y surgen de la [Ordenanza 8951](https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/8951.pdf), la Ordenanza Impositiva para el ejercicio fiscal 2027 (art. 24), sancionada el 28/12/2026 y vigente desde el 01/01/2027 (art. 44). Los importes son por el plazo de 5 años y proporcionales a la duración específica. Si pedís distintas categorías, se suma el monto de cada una. El CENAT se paga aparte.
 
-La Ordenanza 8849/25 rige desde el 01/01/2026 y mientras no se sancione una nueva ordenanza tributaria. La ordenanza tributaria 2027 no estaba sancionada al 27/12/2026. La página del CEL todavía muestra costos anteriores.
+Al 02/01/2027, el [digesto del Concejo Deliberante](https://digesto.concejosfvcatamarca.gob.ar/digesto.php) indica que la Ordenanza 8951 está "Aun sin promulgar" y figura con vigencia "No", igual que otras ordenanzas recientes del mismo listado. La página del CEL todavía muestra costos anteriores.
 
 Hay un descuento del 35 % para licencias profesionales de conductores de vehículos de la Policía de Catamarca y de la Municipalidad, y una exención para egresados de escuelas secundarias municipales del programa "Mi primera licencia de conducir" y para la clase F.
 
@@ -183,7 +189,7 @@ En el turnero web del CEL. Por la mañana se atiende por orden de llegada; por l
 
 ### ¿Cuánto cuesta la licencia en San Fernando del Valle de Catamarca?
 
-La licencia B1 y B2 cuesta $45.000 por el mayor plazo de duración posible, monto publicado por la Municipalidad de San Fernando del Valle de Catamarca en la Ordenanza 8849/25, vigente desde el 01/01/2026. El CENAT se paga aparte y cuesta $10.150.
+Desde el 01/01/2027, la licencia B1 y B2 cuesta $59.000 por el plazo de 5 años, según la Ordenanza 8951 (Impositiva 2027, art. 24) de San Fernando del Valle de Catamarca. En el digesto del Concejo, esa ordenanza figura sin promulgar al 02/01/2027. El CENAT se paga aparte y cuesta $10.150.
 
 ### ¿Cómo es el examen teórico en Catamarca?
 
@@ -210,6 +216,8 @@ Sí. Catamarca adhirió a la Ley nacional 27.714 de alcohol cero por la Ley prov
 - [Municipalidad de SFVC: horarios de atención del CEL (22/09/2026)](https://www.catamarcaciudad.gob.ar/el-centro-de-emision-de-licencias-informa-los-horarios-de-atencion/). Consultado el 27/12/2026.
 - [Municipalidad de SFVC: gran demanda de la licencia (2020)](https://www.catamarcaciudad.gob.ar/gran-demanda-de-la-licencia-de-conducir/). Consultado el 27/12/2026.
 - [Concejo Deliberante de SFVC: Ordenanza 8849/25](https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/8849.pdf). Consultado el 27/12/2026.
+- [Concejo Deliberante de SFVC: Ordenanza 8951, Impositiva 2027, arts. 24 y 44](https://digesto.concejosfvcatamarca.gob.ar/digesto/digesto/archivos/8951.pdf). Consultado el 02/01/2027.
+- [Digesto del Concejo Deliberante de SFVC: listado de ordenanzas](https://digesto.concejosfvcatamarca.gob.ar/digesto.php). Consultado el 02/01/2027.
 - [Digesto de Catamarca: Ley 4909](https://digesto.catamarca.gob.ar/digesto/crearpdf/ley/693). Consultado el 27/12/2026.
 - [Digesto de Catamarca: Ley 5810](https://digesto.catamarca.gob.ar/ley/ley_detail/4468). Consultado el 27/12/2026.
 - [Argentina.gob.ar: Alcohol cero al volante](https://www.argentina.gob.ar/clone-consumo-de-alcohol/alcohol-cero-al-volante). Consultado el 27/12/2026.

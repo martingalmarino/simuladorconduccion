@@ -16,7 +16,7 @@ export const LICENSE_HUB = {
   description: "Cómo sacar la licencia de conducir en Argentina: quién la otorga, requisitos, CENAT y qué cambia en CABA, Buenos Aires, Santa Fe y Rosario.",
   h1: "Licencia de conducir en Argentina: requisitos y guías por jurisdicción",
   pathname: "/licencia/",
-  dateModified: "2026-12-27",
+  dateModified: "2027-01-02",
   keyword: "licencia de conducir argentina",
   faq: [
     { pregunta: "¿Qué es la Licencia Nacional de Conducir?", respuesta: "Es la licencia de conducir nacional, regulada por la Ley 24.449 y la Ley 26.363. La Agencia Nacional de Seguridad Vial (ANSV) fija sus características y los procedimientos de otorgamiento, y autoriza a provincias, municipios y a la Ciudad de Buenos Aires a otorgarla (Ley 26.363, art. 4). La emiten los centros emisores de cada jurisdicción." },

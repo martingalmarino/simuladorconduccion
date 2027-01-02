@@ -12,7 +12,7 @@ keywords_secundarias:
   - "cipe 4.0 licencia de conducir"
   - "renovar licencia san luis"
 url: "/licencia/san-luis/"
-fecha_actualizacion: "2026-12-27"
+fecha_actualizacion: "2027-01-02"
 scopeNote: "Marco de la provincia de San Luis: la licencia la emite la CIPE 4.0 en centros de distintas localidades. Los derechos de carnet en U.M.M. son de la Ciudad de San Luis; el derecho de carnet de Villa Mercedes no está publicado."
 fuentes:
   - nombre: "CIPE 4.0: Requisitos para solicitar la licencia de conducir"
@@ -130,7 +130,7 @@ El CIPE no publica el orden exacto de las etapas; esta lista se arma con sus req
 
 ## ¿Cuánto cuesta la licencia en San Luis?
 
-El CIPE pide el pago del derecho de carnet, que cobra cada municipio. Estos son los cánones de la Ciudad de San Luis según la [Ordenanza tarifaria III-1082-2025](https://hcdsanluis.gob.ar/ordenanza/ordenanza-n-iii-1082-2025-3777-2025/) (arts. 57 y 58). Están fijados en U.M.M. y la Municipalidad no publica el monto en pesos.
+El CIPE pide el pago del derecho de carnet, que cobra cada municipio. Estos son los cánones de la Ciudad de San Luis para 2027 según la [Ordenanza tarifaria III-1096-2026](https://hcdsanluis.gob.ar/ordenanza/ordenanza-noiii-1096-2026-3791-2026/) (arts. 57 y 58), vigente desde el 01/01/2027. Están fijados en U.M.M. (unidad municipal de medida) y la Municipalidad no publica el monto en pesos.
 
 | Concepto | Valor |
 |---|---|
@@ -142,7 +142,7 @@ El CIPE pide el pago del derecho de carnet, que cobra cada municipio. Estos son 
 | Sellado provincial por emisión de licencia (duplicado CIPE/LC nacional y profesionales interjurisdiccionales C, D y E) | Monto publicado por el [CIPE](https://cipe.sanluis.gob.ar/CIPEAsp/paginas/pagina.asp?PaginaID=16) al 27/12/2026: $18.000 (sin fecha publicada) |
 | CENAT | $10.150, vigente desde el 07/07/2026 ([Disposición ANSV 202/2026](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto)) |
 
-La [Ordenanza tarifaria III-1096-2026](https://hcdsanluis.gob.ar/ordenanza/ordenanza-noiii-1096-2026-3791-2026/), del ejercicio 2027, mantiene los mismos cánones en U.M.M. Del sellado provincial están exentas las personas con CUD, con pase libre por discapacidad y los excombatientes de Malvinas. Derecho de carnet en Villa Mercedes: no publicado por la Municipalidad al 27/12/2026.
+La U.M.M. vale $155,57 del 01/01/2027 al 31/03/2027, según la [Ordenanza tarifaria III-1096-2026](https://hcdsanluis.gob.ar/ordenanza/ordenanza-noiii-1096-2026-3791-2026/) (art. 2). La Municipalidad no publica los montos en pesos, así que no calculamos el total. Del sellado provincial están exentas las personas con CUD, con pase libre por discapacidad y los excombatientes de Malvinas. Derecho de carnet en Villa Mercedes: no publicado por la Municipalidad al 27/12/2026.
 
 ## Edades y vigencias
 

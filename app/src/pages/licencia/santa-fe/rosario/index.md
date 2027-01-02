@@ -14,7 +14,7 @@ keywords_secundarias:
   - "curso de educación vial rosario"
   - "dirección general de tránsito rosario"
 url: "/licencia/santa-fe/rosario/"
-fecha_actualizacion: "2026-12-27"
+fecha_actualizacion: "2027-01-02"
 fuentes:
   - nombre: "Municipalidad de Rosario: Licencia de conducir particular"
     url: "https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular"
@@ -75,7 +75,7 @@ faq:
   - pregunta: "¿Cuántas preguntas tiene el examen teórico en Rosario?"
     respuesta: "Son 20 preguntas aleatorias y se aprueba con hasta 2 errores, es decir, con al menos 18 de 20 correctas. La Municipalidad no publica cuánto tiempo dura el examen."
   - pregunta: "¿Cuánto cuesta la licencia en Rosario?"
-    respuesta: "Para una licencia particular de 21 a 64 años, el sellado municipal es de $78.742,60, monto publicado por la Municipalidad de Rosario al 27/12/2026. El sellado no incluye el CENAT, que cuesta $10.150 y se paga aparte, así que el total es de $88.892,60."
+    respuesta: "Para una licencia particular de 21 a 64 años, el sellado municipal es de $80.742,60 (sin fecha publicada), importe que figura en la página oficial de la Municipalidad de Rosario, consultado el 02/01/2027. El sellado no incluye el CENAT, que cuesta $10.150 según la Disposición ANSV 202/2026 y se paga aparte: al sellado se le suma el CENAT."
   - pregunta: "¿Dónde se rinde en Rosario?"
     respuesta: "El psicofísico se rinde en el Centro Municipal de Distrito correspondiente, que te indica el mail del turno. Si elegís rendir el teórico y el práctico el mismo día, moto rinde en el Distrito Sudoeste (Av. Francia 4435) y auto en el Distrito Noroeste (Av. Provincias Unidas 150 bis). El teórico profesional se rinde en la Dirección General de Tránsito, Moreno 2510."
   - pregunta: "¿Cuánto tiempo tenés para completar el trámite?"
@@ -202,17 +202,17 @@ El práctico se rinde con un vehículo de la clase que pedís, que tiene que lle
 
 ## ¿Cuánto cuesta la licencia en Rosario?
 
-El sellado municipal **no incluye el CENAT**, que se paga aparte. Para las licencias particulares, el sellado ya incluye el Colegio de Médicos.
+Los importes de la tabla son los que figuran en la [página oficial de la Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular), consultados el 02/01/2027. La página no indica desde qué fecha rigen. Los importes municipales de la tabla figuran sin fecha publicada. El sellado municipal **no incluye el CENAT**: al sellado se le suma el CENAT, que se paga aparte. Para las licencias particulares, el sellado ya incluye el Colegio de Médicos.
 
-| Trámite | Sellado municipal | Total con CENAT |
-|---|---|---|
-| Particular, 18 a 20 años (1 año) | Monto publicado por la [Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular) al 27/12/2026: $54.742,60 | $64.892,60 |
-| Particular, "Menor de 21 años" (3 años) | Monto publicado por la [Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular) al 27/12/2026: $66.742,60 | $76.892,60 |
-| Particular, 21 a 64 años (5 años) | Monto publicado por la [Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular) al 27/12/2026: $78.742,60 | $88.892,60 |
-| Particular, 65 a 70 años (3 años) | Monto publicado por la [Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular) al 27/12/2026: $51.192,00 | $61.342,00 |
-| Particular, desde 71 años (1 año) | Monto publicado por la [Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular) al 27/12/2026: $25.384,50 | $35.534,50 |
-| Duplicado particular, menos de 1 año desde el psicofísico | Monto publicado por la [Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular) al 27/12/2026: $9.941,40 | $20.091,40 |
-| CENAT | $10.150, vigente desde el 07/07/2026 ([Disposición ANSV 202/2026](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto)) | — |
+| Trámite | Importe |
+|---|---|
+| Particular, 18 a 20 años (1 año) | Importe publicado por la [Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular), consultado el 02/01/2027: $56.742,60 (sin fecha publicada) |
+| Particular, "Menor de 21 años" (3 años) | Importe publicado por la [Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular), consultado el 02/01/2027: $68.742,60 (sin fecha publicada) |
+| Particular, 21 a 64 años (5 años) | Importe publicado por la [Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular), consultado el 02/01/2027: $80.742,60 (sin fecha publicada) |
+| Particular, 65 a 70 años (3 años) | Importe publicado por la [Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular), consultado el 02/01/2027: $41.046 (sin fecha publicada) |
+| Particular, desde 71 años (1 año) | Importe publicado por la [Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular), consultado el 02/01/2027: $23.523 (sin fecha publicada) |
+| Duplicado particular, menos de 1 año desde el psicofísico | Importe publicado por la [Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-particular), consultado el 02/01/2027: $9.941,40 (sin fecha publicada) |
+| CENAT | $10.150, vigente desde el 07/07/2026 ([Disposición ANSV 202/2026](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto)) |
 
 La fila "Menor de 21 años" figura así en la tabla oficial y corresponde a la licencia de 3 años que sigue a la primera licencia de 18 a 20 años.
 
@@ -220,7 +220,7 @@ La tabla de costos municipal rotula las franjas como "21 a 64 años" y "65 a 70 
 
 **Base normativa de los aranceles:** la tasa la fija la [Ordenanza 10.722/2024](https://www.rosario.gob.ar/normativa/ver/visualExterna.do?accion=verNormativa&idNormativa=239324), publicada en el Boletín Oficial Municipal el 30/12/2024, en módulos tributarios (MT): 62 MT por la licencia particular válida hasta 5 años, 40 MT "a partir de 65 años" y 15 MT para mayores de 70 años. El MT vale $526 desde el 01/10/2026 ([Resolución 300/2026](https://www.rosario.gob.ar/normativa/verArchivo?tipo=pdf&id=268309&modo=attachment)). Los montos en pesos publicados incluyen el psicofísico.
 
-**Licencias profesionales:** el sellado municipal es de $34.242,60, monto publicado por la [Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-profesional) al 27/12/2026, más el CENAT. En la profesional jurisdiccional se suma el Colegio de Médicos según la vigencia: $20.500 (1 año), $26.500 (2 años), $32.500 (3 años) o $44.500 (5 años). En la interjurisdiccional se suman los costos de los prestadores privados.
+**Licencias profesionales:** el sellado municipal es de $34.242,60 (sin fecha publicada), importe publicado por la [Municipalidad de Rosario](https://www.rosario.gob.ar/inicio/licencia-de-conducir-profesional), consultado el 02/01/2027, más el CENAT, de $10.150, vigente desde el 07/07/2026 ([Disposición ANSV 202/2026](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto)). En la profesional jurisdiccional se suma el Colegio de Médicos según la vigencia: $22.500 (1 año), $28.500 (2 años), $34.500 (3 años) o $46.500 (5 años) (sin fecha publicada), importes publicados en la [página oficial de licencia profesional](https://www.rosario.gob.ar/inicio/licencia-de-conducir-profesional), consultados el 02/01/2027. En la interjurisdiccional se suman los costos de los prestadores privados.
 
 ## Clases, edades y vigencias en Rosario
 
@@ -297,7 +297,7 @@ Son 20 preguntas aleatorias y se aprueba con hasta 2 errores, es decir, con al m
 
 ### ¿Cuánto cuesta la licencia en Rosario?
 
-Para una licencia particular de 21 a 64 años, el sellado municipal es de $78.742,60, monto publicado por la Municipalidad de Rosario al 27/12/2026. El sellado no incluye el CENAT, que cuesta $10.150 y se paga aparte, así que el total es de $88.892,60.
+Para una licencia particular de 21 a 64 años, el sellado municipal es de $80.742,60 (sin fecha publicada), importe que figura en la página oficial de la Municipalidad de Rosario, consultado el 02/01/2027. El sellado no incluye el CENAT, que cuesta $10.150 según la Disposición ANSV 202/2026 y se paga aparte: al sellado se le suma el CENAT.
 
 ### ¿Dónde se rinde en Rosario?
 

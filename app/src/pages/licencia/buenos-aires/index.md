@@ -14,14 +14,14 @@ keywords_secundarias:
   - "renovar licencia provincia de buenos aires"
   - "licencia de conducir municipio"
 url: "/licencia/buenos-aires/"
-fecha_actualizacion: "2026-12-27"
+fecha_actualizacion: "2027-01-02"
 fuentes:
   - nombre: "Seguridad Vial PBA: Licencias de conducir"
     url: "https://gba.gob.ar/seguridadvial/licencias_de_conducir"
     fecha_consulta: "2026-12-27"
-  - nombre: "Ley 15.558: Ley Impositiva 2026, arts. 53 y 61"
-    url: "https://normas.gba.gob.ar/documentos/Bd5moXfD.html"
-    fecha_consulta: "2026-12-27"
+  - nombre: "Ley 15.762: Ley Impositiva 2027, art. 54 (UT $360) y Título VI de la Ley 15.558"
+    url: "https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327"
+    fecha_consulta: "2027-01-02"
   - nombre: "Ley 13.927: Código de Tránsito de la Provincia de Buenos Aires, texto actualizado"
     url: "https://normas.gba.gob.ar/documentos/0YqDnfd0.html"
     fecha_consulta: "2026-12-27"
@@ -72,7 +72,7 @@ faq:
   - pregunta: "¿Cuántas horas dura el curso de Educación Vial?"
     respuesta: "Si es tu primera licencia, el curso de Educación Vial es obligatorio y presencial en el municipio, con un mínimo de 5 horas."
   - pregunta: "¿Cuánto cuesta la licencia en la Provincia de Buenos Aires?"
-    respuesta: "El costo provincial total (tasa provincial más CEPAT) para original, renovación o reemplazo es de $5.747,50, monto publicado por Seguridad Vial PBA al 27/12/2026. Para duplicados, el total provincial es de $8.167,50. Esos montos surgen de la Ley 15.558, la Ley Impositiva 2026 (art. 61), con la UT 2026 en $275. A eso se suman el CENAT, de $10.150 desde el 07/07/2026, y la tasa municipal, que fija cada municipio."
+    respuesta: "Desde el 01/01/2027, la parte provincial se fija en unidades tributarias (UT): 12,80 UT por el original, la renovación o el reemplazo, más 8,10 UT del CEPAT, y 21,60 UT por los duplicados, más el CEPAT. La Ley 15.762 (Impositiva 2027) fija la UT en $360. La Provincia todavía no publicó los importes 2027 en pesos. A eso se suman el CENAT, de $10.150 desde el 07/07/2026, y la tasa municipal, que fija cada municipio."
   - pregunta: "¿Hasta cuándo podés renovar la licencia?"
     respuesta: "Podés renovar desde 30 días antes del vencimiento y hasta 90 días corridos después. Ese plazo no te autoriza a conducir con la licencia vencida. Si pasaron más de 90 días, el trámite se hace como original y tenés que rendir todos los exámenes."
 ---
@@ -154,25 +154,23 @@ Para repasar la señalización, mirá la [guía de señales de tránsito argenti
 
 ## ¿Cuánto cuesta la licencia en la Provincia?
 
-| Concepto | Monto |
+| Concepto | Valor desde el 01/01/2027 |
 |---|---|
-| Tasa provincial (original, renovación o reemplazo) | Monto publicado por [Seguridad Vial PBA](https://gba.gob.ar/seguridadvial/licencias_de_conducir) al 27/12/2026: $3.520 |
-| CEPAT (original, renovación o reemplazo) | Monto publicado por [Seguridad Vial PBA](https://gba.gob.ar/seguridadvial/licencias_de_conducir) al 27/12/2026: $2.227,50 |
-| Costo provincial total, tasa provincial + CEPAT | Monto publicado por [Seguridad Vial PBA](https://gba.gob.ar/seguridadvial/licencias_de_conducir) al 27/12/2026: $5.747,50 |
-| Tasa provincial, duplicados y siguientes | Monto publicado por [Seguridad Vial PBA](https://gba.gob.ar/seguridadvial/licencias_de_conducir) al 27/12/2026: $5.940 |
-| Costo provincial total, duplicados y siguientes | Monto publicado por [Seguridad Vial PBA](https://gba.gob.ar/seguridadvial/licencias_de_conducir) al 27/12/2026: $8.167,50 |
+| Tasa provincial (original, renovación o reemplazo) | 12,80 UT |
+| CEPAT (original, renovación o reemplazo) | 8,10 UT |
+| Tasa provincial, duplicados y siguientes | 21,60 UT |
 | CENAT (nacional) | $10.150, vigente desde el 07/07/2026 ([Disposición ANSV 202/2026](https://www.boletinoficial.gob.ar/detalleAviso/primera/344130/20260707)) |
 | Tasa municipal | La fija cada municipio |
 
-**Base legal:** la tasa provincial y el CEPAT surgen de la [Ley 15.558](https://normas.gba.gob.ar/documentos/Bd5moXfD.html), la Ley Impositiva 2026, vigente desde el 01/01/2026. El art. 53 fija la Unidad Tributaria (UT) 2026 en $275, y el art. 61 fija estos valores:
+**Base legal:** desde el 01/01/2027 rige la [Ley 15.762](https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327), la Ley Impositiva 2027, promulgada y publicada el 30/12/2026 (Boletín Oficial 30389) y vigente desde el 01/01/2027 (art. 137). El art. 54 fija la Unidad Tributaria (UT) en $360 y aplica el Título VI de la Ley 15.558, salvo los arts. 56, 60 y 66. El art. 61 fija estos valores:
 
-- Original, renovación o sustitución por cambio de datos: 12,80 UT, es decir, $3.520.
-- Duplicados, triplicados y siguientes: 21,60 UT, es decir, $5.940.
-- Certificado de antecedentes del trámite, que la página oficial llama CEPAT: 8,10 UT, es decir, $2.227,50.
+- Original, renovación o sustitución por cambio de datos: 12,80 UT.
+- Duplicados, triplicados y siguientes: 21,60 UT.
+- Certificado de antecedentes del trámite, que la página oficial llama CEPAT: 8,10 UT.
 
-Así, la parte provincial suma $5.747,50 para el original o la renovación y $8.167,50 para los duplicados. La Ley Impositiva 2027 todavía no está publicada, así que estos montos provinciales corresponden a 2026.
+La Provincia todavía no publicó los importes 2027 en pesos, así que mostramos la parte provincial en UT y no calculamos el total. Al 02/01/2027, la [página provincial de licencias](https://gba.gob.ar/seguridadvial/licencias_de_conducir) sigue mostrando los importes en pesos de 2026.
 
-Por ejemplo, Lomas de Zamora publica una tasa municipal de $52.560 para la licencia original y un total de $68.457,50 (municipal, nacional y provincial). Monto publicado por [Lomas de Zamora](https://lomasdezamora.eregulations.org/procedure/print/331/32/step/0?showRecourses=true&showCertification=false&l=es) al 27/12/2026.
+Por ejemplo, Lomas de Zamora publica una tasa municipal de $52.560 para la licencia original y $68.457,50, total publicado por el municipio, valores 2026 (municipal, nacional y provincial). Monto publicado por [Lomas de Zamora](https://lomasdezamora.eregulations.org/procedure/print/331/32/step/0?showRecourses=true&showCertification=false&l=es) al 27/12/2026. Al 02/01/2027, Lomas de Zamora todavía no publicó los valores de 2027.
 
 ## Clases de licencia en la Provincia
 
@@ -266,7 +264,7 @@ Si es tu primera licencia, el curso de Educación Vial es obligatorio y presenci
 
 ### ¿Cuánto cuesta la licencia en la Provincia de Buenos Aires?
 
-El costo provincial total (tasa provincial más CEPAT) para original, renovación o reemplazo es de $5.747,50, monto publicado por Seguridad Vial PBA al 27/12/2026. Para duplicados, el total provincial es de $8.167,50. Esos montos surgen de la Ley 15.558, la Ley Impositiva 2026 (art. 61), con la UT 2026 en $275. A eso se suman el CENAT, de $10.150 desde el 07/07/2026, y la tasa municipal, que fija cada municipio.
+Desde el 01/01/2027, la parte provincial se fija en unidades tributarias (UT): 12,80 UT por el original, la renovación o el reemplazo, más 8,10 UT del CEPAT, y 21,60 UT por los duplicados, más el CEPAT. La Ley 15.762 (Impositiva 2027) fija la UT en $360. La Provincia todavía no publicó los importes 2027 en pesos. A eso se suman el CENAT, de $10.150 desde el 07/07/2026, y la tasa municipal, que fija cada municipio.
 
 ### ¿Hasta cuándo podés renovar la licencia?
 
@@ -287,7 +285,7 @@ Podés renovar desde 30 días antes del vencimiento y hasta 90 días corridos de
 ## Fuentes oficiales consultadas
 
 - [Seguridad Vial PBA: Licencias de conducir](https://gba.gob.ar/seguridadvial/licencias_de_conducir). Consultado el 27/12/2026.
-- [Ley 15.558: Ley Impositiva 2026, arts. 53 y 61](https://normas.gba.gob.ar/documentos/Bd5moXfD.html). Consultado el 27/12/2026.
+- [Ley 15.762: Ley Impositiva 2027, art. 54 (UT $360) y Título VI de la Ley 15.558](https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327). Consultado el 02/01/2027.
 - [Ley 13.927, texto actualizado](https://normas.gba.gob.ar/documentos/0YqDnfd0.html). Consultado el 27/12/2026.
 - [Decreto 532/09, texto actualizado](https://normas.gba.gob.ar/documentos/B3yPzhj0.html). Consultado el 27/12/2026.
 - [Manual para la Emisión y Tramitación de Licencias de Conducir](https://www.gba.gob.ar/static/seguridadvial/docs/manual_tramitacion.pdf). Consultado el 27/12/2026.

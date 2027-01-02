@@ -12,7 +12,7 @@ keywords_secundarias:
   - "dardo rocha 3444"
   - "renovar licencia san isidro"
 url: "/licencia/buenos-aires/san-isidro/"
-fecha_actualizacion: "2026-12-27"
+fecha_actualizacion: "2027-01-02"
 fuentes:
   - nombre: "San Isidro: licencias de conducir, primera vez"
     url: "https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/licencias-conducir-primera-vez"
@@ -41,14 +41,17 @@ fuentes:
   - nombre: "San Isidro: Se moderniza el trámite de licencias"
     url: "https://www.sanisidro.gob.ar/novedades/se-moderniza-tramite-licencias-se-reduce-espera-hora"
     fecha_consulta: "2026-12-27"
-  - nombre: "Ley 15.558: Ley Impositiva 2026, arts. 53 y 61"
-    url: "https://normas.gba.gob.ar/documentos/Bd5moXfD.html"
-    fecha_consulta: "2026-12-27"
+  - nombre: "Ley 15.762: Ley Impositiva 2027, art. 54 (UT $360) y Título VI de la Ley 15.558"
+    url: "https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327"
+    fecha_consulta: "2027-01-02"
   - nombre: "Seguridad Vial PBA: Licencias de conducir"
     url: "https://gba.gob.ar/seguridadvial/licencias_de_conducir"
     fecha_consulta: "2026-12-27"
   - nombre: "Ley provincial 15.402: alcohol cero"
     url: "https://normas.gba.gob.ar/ar-b/ley/2023/15402/334888"
+    fecha_consulta: "2026-12-27"
+  - nombre: "Disposición ANSV 202/2026 (CENAT)"
+    url: "https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto"
     fecha_consulta: "2026-12-27"
 faq:
   - pregunta: "¿Cómo saco turno para la licencia en San Isidro?"
@@ -56,7 +59,7 @@ faq:
   - pregunta: "¿Dónde se tramita la licencia en San Isidro?"
     respuesta: "En la Oficina de Licencias de Conducir de la Subsecretaría de Movilidad, en Dardo Rocha 3444, Martínez. El municipio no publica el horario de atención. El examen práctico se toma en el Hipódromo de San Isidro, aunque la ubicación puede modificarse."
   - pregunta: "¿Cuánto cuesta la primera licencia en San Isidro?"
-    respuesta: "Para personas de 16 a 70 años, el total de la primera licencia es de $59.307,50, monto publicado por la Municipalidad de San Isidro al 27/12/2026. Se compone de la tasa municipal ($43.400), la provincial con CEPAT ($5.747,50) y el CENAT ($10.150)."
+    respuesta: "Para personas de 16 a 70 años, el importe de la primera licencia es de $59.307,50: total publicado por el municipio, valores 2026 (Municipalidad de San Isidro, consultado el 27/12/2026). Se compone de la tasa municipal ($43.400), la provincial con CEPAT de 2026 y el CENAT ($10.150, según la Disposición ANSV 202/2026, vigente desde el 07/07/2026). Al 02/01/2027, San Isidro todavía no publicó las tarifas de 2027."
   - pregunta: "¿Cuánto tiempo tenés para aprobar los exámenes en San Isidro?"
     respuesta: "Tenés 30 días para rendir y aprobar todos los exámenes, contados desde el día del turno."
   - pregunta: "¿Cuántos días hay que esperar para volver a rendir en San Isidro?"
@@ -66,7 +69,7 @@ faq:
   - pregunta: "¿Qué curso hay que hacer para la primera licencia en San Isidro?"
     respuesta: "La página de primera vez pide el certificado de aprobación del curso de Educación Vial, y el enlace para realizarlo lleva al Curso Nacional de Seguridad Vial de la ANSV, que es online."
 ---
-Para sacar la licencia de conducir en San Isidro iniciás el trámite en TESI, pagás el arancel municipal y recién después elegís el turno. Te presentás en Dardo Rocha 3444, Martínez, y rendís el psicofísico, el teórico y el práctico, que se toma en el Hipódromo. La primera licencia de 16 a 70 años cuesta $59.307,50 en total.
+Para sacar la licencia de conducir en San Isidro iniciás el trámite en TESI, pagás el arancel municipal y recién después elegís el turno. Te presentás en Dardo Rocha 3444, Martínez, y rendís el psicofísico, el teórico y el práctico, que se toma en el Hipódromo. La primera licencia de 16 a 70 años es de $59.307,50: total publicado por el municipio, valores 2026. Al 02/01/2027, los importes de 2027 todavía no se publicaron.
 
 En San Isidro la licencia la otorga la Municipalidad, a través de la Subsecretaría de Movilidad, como Centro Emisor de Licencias delegado por la Provincia. El marco general está en la guía de [licencia de conducir en la Provincia de Buenos Aires](/licencia/buenos-aires/).
 
@@ -105,16 +108,18 @@ El municipio no publica el horario de atención de Dardo Rocha 3444. Para consul
 
 ## ¿Cuánto cuesta la licencia en San Isidro?
 
-| Trámite | Total |
+Cada importe de la tabla es el total publicado por el municipio, valores 2026. Al 02/01/2027, los importes de 2027 todavía no se publicaron en una fuente oficial accesible de San Isidro.
+
+| Trámite | Total publicado por el municipio, valores 2026 |
 |---|---|
 | Primera vez, original, renovación, ampliación o reemplazo, de 16 a 70 años | Monto publicado por la [Municipalidad de San Isidro](https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/licencias-conducir-primera-vez) al 27/12/2026: $59.307,50 |
 | Renovación de mayores de 71 años | Monto publicado por la [Municipalidad de San Isidro](https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/renovacion-mayores-71-anos) al 27/12/2026: $38.697,50 |
 | Duplicado, de 16 a 70 años | Monto publicado por la [Municipalidad de San Isidro](https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/duplicado-perdida-robo-deterioro) al 27/12/2026: $42.707,50 |
 | Certificado de legalidad | Monto publicado por la [Municipalidad de San Isidro](https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/certificado-legalidad) al 27/12/2026: $31.852,50 |
 
-El total de $59.307,50 se compone de la tasa municipal ($43.400), la provincial con CEPAT ($5.747,50) y el CENAT ($10.150).
+Los $59.307,50 (total publicado por el municipio, valores 2026) se componen de la tasa municipal ($43.400), la provincial con CEPAT de 2026 y el CENAT ($10.150, según la [Disposición ANSV 202/2026](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto), vigente desde el 07/07/2026).
 
-La tasa provincial y el CEPAT surgen de la [Ley 15.558](https://normas.gba.gob.ar/documentos/Bd5moXfD.html), la Ley Impositiva 2026 (art. 61).
+Desde el 01/01/2027, la tasa provincial y el CEPAT se rigen por la [Ley 15.762](https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327), la Ley Impositiva 2027 (promulgada y publicada el 30/12/2026), que fija la Unidad Tributaria (UT) en $360 (art. 54) y aplica el Título VI de la Ley 15.558, salvo los arts. 56, 60 y 66. Según el art. 61, el original, la renovación o el reemplazo equivalen a 12,80 UT, los duplicados a 21,60 UT y el CEPAT a 8,10 UT. La Provincia todavía no publicó los importes 2027 en pesos.
 
 **Exenciones en la renovación:** solo en la renovación, el arancel municipal está exento para personas con discapacidad (CUD), excombatientes de Malvinas y jubilados con haber mínimo.
 
@@ -170,7 +175,7 @@ En la Oficina de Licencias de Conducir de la Subsecretaría de Movilidad, en Dar
 
 ### ¿Cuánto cuesta la primera licencia en San Isidro?
 
-Para personas de 16 a 70 años, el total de la primera licencia es de $59.307,50, monto publicado por la Municipalidad de San Isidro al 27/12/2026. Se compone de la tasa municipal ($43.400), la provincial con CEPAT ($5.747,50) y el CENAT ($10.150).
+Para personas de 16 a 70 años, el importe de la primera licencia es de $59.307,50: total publicado por el municipio, valores 2026 (Municipalidad de San Isidro, consultado el 27/12/2026). Se compone de la tasa municipal ($43.400), la provincial con CEPAT de 2026 y el CENAT ($10.150, según la Disposición ANSV 202/2026, vigente desde el 07/07/2026). Al 02/01/2027, San Isidro todavía no publicó las tarifas de 2027.
 
 ### ¿Cuánto tiempo tenés para aprobar los exámenes en San Isidro?
 
@@ -205,6 +210,7 @@ La página de primera vez pide el certificado de aprobación del curso de Educac
 - [San Isidro: reemplazo](https://sanisidro.gob.ar/tramites/movilidad-licencias/licencias-conducir/reemplazo). Consultado el 27/12/2026.
 - [San Isidro: Manual de Educación Vial (marzo 2026)](https://sanisidro.gob.ar/sites/default/files/documentos/2026/08/manual_educacion_vial.pdf). Consultado el 27/12/2026.
 - [San Isidro: Se moderniza el trámite de licencias](https://www.sanisidro.gob.ar/novedades/se-moderniza-tramite-licencias-se-reduce-espera-hora). Consultado el 27/12/2026.
-- [Ley 15.558: Ley Impositiva 2026, arts. 53 y 61](https://normas.gba.gob.ar/documentos/Bd5moXfD.html). Consultado el 27/12/2026.
+- [Ley 15.762: Ley Impositiva 2027, art. 54 (UT $360) y Título VI de la Ley 15.558](https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327). Consultado el 02/01/2027.
 - [Seguridad Vial PBA: Licencias de conducir](https://gba.gob.ar/seguridadvial/licencias_de_conducir). Consultado el 27/12/2026.
 - [Ley provincial 15.402: alcohol cero](https://normas.gba.gob.ar/ar-b/ley/2023/15402/334888). Consultado el 27/12/2026.
+- [Disposición ANSV 202/2026 (CENAT)](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto). Consultado el 27/12/2026.

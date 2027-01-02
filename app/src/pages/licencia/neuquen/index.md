@@ -12,7 +12,7 @@ keywords_secundarias:
   - "mi primera licencia neuquén"
   - "delegaciones licencia neuquén"
 url: "/licencia/neuquen/"
-fecha_actualizacion: "2026-12-27"
+fecha_actualizacion: "2027-01-02"
 scopeNote: "Marco normativo de la provincia del Neuquén. Los costos, sedes, turnos, requisitos municipales y el formato del examen teórico son de Neuquén Capital y no valen para el resto de la provincia."
 fuentes:
   - nombre: "Municipalidad de Neuquén: Licencia de conducir"
@@ -53,7 +53,7 @@ faq:
   - pregunta: "¿Desde qué edad se puede sacar la licencia en Neuquén Capital?"
     respuesta: "Según la página Mi Primera Licencia, desde los 16 años para la A1.1, desde los 17 para la A1.2 y la B1, y desde los 21 para la A1.3."
   - pregunta: "¿Cuánto cuesta la licencia en Neuquén Capital en 2027?"
-    respuesta: "Desde el 01/01/2027, el arancel de gestión es de $4.897 y la B1 suma $11.221 por cada año de vigencia, montos publicados por la Municipalidad de Neuquén en la tarifaria 2027. El CENAT se paga aparte y cuesta $10.150."
+    respuesta: "Desde el 01/01/2027, el arancel de gestión es de $4.897 y la B1 y la B2 suman $11.221 por cada año de vigencia, montos publicados por la Municipalidad de Neuquén en la tarifaria 2027. El CENAT se paga aparte y cuesta $10.150."
   - pregunta: "¿La primera licencia es gratis en Neuquén?"
     respuesta: "Desde el 01/01/2027, la primera habilitación B1 de personas de 17 a 25 años está exenta del arancel municipal si hacen el curso presencial Mi Primera Licencia y aprueban el teórico-práctico en primera instancia. El CENAT y los estudios médicos se pagan aparte."
   - pregunta: "¿Rige alcohol cero en Neuquén?"
@@ -132,21 +132,21 @@ La Municipalidad no publica los horarios de las delegaciones.
 
 Estos costos son los de Neuquén Capital. Cada municipio de la provincia fija sus propias tasas.
 
-La [tarifaria 2027](https://www.neuquencapital.gov.ar/boletin-oficial/wp-content/uploads/sites/7/2026/12/ED.ESPECIAL-N%C2%B0-152-1.pdf) rige desde el 01/01/2027:
+La tarifaria 2027 (Ordenanza 15273, art. 276), publicada en el [Boletín Oficial Municipal, edición especial N° 152](https://www.neuquencapital.gov.ar/boletin-oficial/wp-content/uploads/sites/7/2026/12/ED.ESPECIAL-N%C2%B0-152-1.pdf) del 15/12/2026, rige desde el 01/01/2027. Los montos siguen publicados así al 02/01/2027:
 
 | Concepto | Monto |
 |---|---|
-| Arancel general por gestión (todas las clases) | Monto publicado por la [Municipalidad de Neuquén](https://www.neuquencapital.gov.ar/boletin-oficial/wp-content/uploads/sites/7/2026/12/ED.ESPECIAL-N%C2%B0-152-1.pdf) al 27/12/2026: $4.897, vigente desde el 01/01/2027 |
-| B1, por cada año de vigencia | Monto publicado por la [Municipalidad de Neuquén](https://www.neuquencapital.gov.ar/boletin-oficial/wp-content/uploads/sites/7/2026/12/ED.ESPECIAL-N%C2%B0-152-1.pdf) al 27/12/2026: $11.221, vigente desde el 01/01/2027 |
-| A1.1, por cada año de vigencia | Monto publicado por la [Municipalidad de Neuquén](https://www.neuquencapital.gov.ar/boletin-oficial/wp-content/uploads/sites/7/2026/12/ED.ESPECIAL-N%C2%B0-152-1.pdf) al 27/12/2026: $5.304, vigente desde el 01/01/2027 |
-| A1.2, por cada año de vigencia | Monto publicado por la [Municipalidad de Neuquén](https://www.neuquencapital.gov.ar/boletin-oficial/wp-content/uploads/sites/7/2026/12/ED.ESPECIAL-N%C2%B0-152-1.pdf) al 27/12/2026: $8.160, vigente desde el 01/01/2027 |
-| A1.3, por cada año de vigencia | Monto publicado por la [Municipalidad de Neuquén](https://www.neuquencapital.gov.ar/boletin-oficial/wp-content/uploads/sites/7/2026/12/ED.ESPECIAL-N%C2%B0-152-1.pdf) al 27/12/2026: $9.181, vigente desde el 01/01/2027 |
-| A1.4, por cada año de vigencia | Monto publicado por la [Municipalidad de Neuquén](https://www.neuquencapital.gov.ar/boletin-oficial/wp-content/uploads/sites/7/2026/12/ED.ESPECIAL-N%C2%B0-152-1.pdf) al 27/12/2026: $9.384, vigente desde el 01/01/2027 |
+| Arancel general por gestión (todas las clases) | Monto publicado por la [Municipalidad de Neuquén](https://www.neuquencapital.gov.ar/boletin-oficial/wp-content/uploads/sites/7/2026/12/ED.ESPECIAL-N%C2%B0-152-1.pdf) al 02/01/2027: $4.897, vigente desde el 01/01/2027 |
+| B1 y B2, por cada año de vigencia | Monto publicado por la [Municipalidad de Neuquén](https://www.neuquencapital.gov.ar/boletin-oficial/wp-content/uploads/sites/7/2026/12/ED.ESPECIAL-N%C2%B0-152-1.pdf) al 02/01/2027: $11.221, vigente desde el 01/01/2027 |
+| A1.1, por cada año de vigencia | Monto publicado por la [Municipalidad de Neuquén](https://www.neuquencapital.gov.ar/boletin-oficial/wp-content/uploads/sites/7/2026/12/ED.ESPECIAL-N%C2%B0-152-1.pdf) al 02/01/2027: $5.304, vigente desde el 01/01/2027 |
+| A1.2, por cada año de vigencia | Monto publicado por la [Municipalidad de Neuquén](https://www.neuquencapital.gov.ar/boletin-oficial/wp-content/uploads/sites/7/2026/12/ED.ESPECIAL-N%C2%B0-152-1.pdf) al 02/01/2027: $8.160, vigente desde el 01/01/2027 |
+| A1.3, por cada año de vigencia | Monto publicado por la [Municipalidad de Neuquén](https://www.neuquencapital.gov.ar/boletin-oficial/wp-content/uploads/sites/7/2026/12/ED.ESPECIAL-N%C2%B0-152-1.pdf) al 02/01/2027: $9.181, vigente desde el 01/01/2027 |
+| A1.4, por cada año de vigencia | Monto publicado por la [Municipalidad de Neuquén](https://www.neuquencapital.gov.ar/boletin-oficial/wp-content/uploads/sites/7/2026/12/ED.ESPECIAL-N%C2%B0-152-1.pdf) al 02/01/2027: $9.384, vigente desde el 01/01/2027 |
 | CENAT | $10.150, vigente desde el 07/07/2026 ([Disposición ANSV 202/2026](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto)) |
 | Examen psicofísico en centros habilitados | Monto publicado por la [Municipalidad de Neuquén](https://www.neuquencapital.gov.ar/licencia-de-conducir/) al 27/12/2026: $22.500 (sin fecha publicada) |
 | Psicológico, electroencefalograma o electrocardiograma (cada uno) | Monto publicado por la [Municipalidad de Neuquén](https://www.neuquencapital.gov.ar/licencia-de-conducir/) al 27/12/2026: $25.000 (sin fecha publicada) |
 
-El CENAT se paga aparte. La página municipal todavía muestra el CENAT con un monto anterior.
+El CENAT se paga aparte. Al 02/01/2027, la [página municipal de licencia de conducir](https://www.neuquencapital.gov.ar/licencia-de-conducir/) todavía muestra el CENAT a $8.840, un monto anterior que no coincide con el valor nacional vigente de $10.150.
 
 **Exención de la primera B1:** desde el 01/01/2027, la primera habilitación B1 de personas de 17 a 25 años está exenta del arancel de gestión y del arancel por año si hacen el curso presencial Mi Primera Licencia y aprueban el teórico-práctico en primera instancia. El CENAT y los estudios médicos se pagan aparte.
 
@@ -199,7 +199,7 @@ Según la página Mi Primera Licencia, desde los 16 años para la A1.1, desde lo
 
 ### ¿Cuánto cuesta la licencia en Neuquén Capital en 2027?
 
-Desde el 01/01/2027, el arancel de gestión es de $4.897 y la B1 suma $11.221 por cada año de vigencia, montos publicados por la Municipalidad de Neuquén en la tarifaria 2027. El CENAT se paga aparte y cuesta $10.150.
+Desde el 01/01/2027, el arancel de gestión es de $4.897 y la B1 y la B2 suman $11.221 por cada año de vigencia, montos publicados por la Municipalidad de Neuquén en la tarifaria 2027. El CENAT se paga aparte y cuesta $10.150.
 
 ### ¿La primera licencia es gratis en Neuquén?
 

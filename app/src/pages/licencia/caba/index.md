@@ -17,7 +17,7 @@ keywords_secundarias:
   - "curso de educación vial caba"
   - "vigencia licencia caba"
 url: "/licencia/caba/"
-fecha_actualizacion: "2026-12-27"
+fecha_actualizacion: "2027-01-02"
 fuentes:
   - nombre: "GCBA: Otorgamiento de licencia de conducir"
     url: "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir"
@@ -52,6 +52,9 @@ fuentes:
   - nombre: "Ley 7021 (CABA): Ley Arancelaria 2027, Anexo I, art. 21"
     url: "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/891840"
     fecha_consulta: "2026-12-27"
+  - nombre: "Instituto de Estadística y Censos de la Ciudad: unidad fija (UF)"
+    url: "https://www.estadisticaciudad.gob.ar/eyc/unidad-fija-uf/"
+    fecha_consulta: "2027-01-02"
   - nombre: "Ley 2148: Código de Tránsito y Transporte de CABA, texto actualizado"
     url: "https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion"
     fecha_consulta: "2026-12-27"
@@ -67,7 +70,7 @@ faq:
   - pregunta: "¿Cuánto dura la licencia en CABA?"
     respuesta: "Para las clases particulares A, B y G, dura 10 años entre los 16 y los 39, 6 años entre los 40 y los 49, 4 años entre los 50 y los 69 y 2 años desde los 70. Para las profesionales C, D y E, dura 5 años entre los 21 y los 45, 4 años entre los 46 y los 59, 3 años entre los 60 y los 69 y 2 años desde los 70."
   - pregunta: "¿Cuánto cuesta sacar la licencia en CABA desde 2027?"
-    respuesta: "Desde el 01/01/2027, el otorgamiento, la renovación, la ampliación y el canje de la licencia en CABA cuestan 36 UF, y el duplicado y la modificación de datos, 20 UF, según la Ley 7021 (art. 21). El CENAT se paga aparte: $10.150, monto publicado por el GCBA al 27/12/2026."
+    respuesta: "Desde el 01/01/2027, el otorgamiento, la renovación, la ampliación y el canje de la licencia en CABA cuestan 36 UF, y el duplicado y la modificación de datos, 20 UF, según la Ley 7021 (art. 21). La UF vale $1.173,08 del 02/09/2026 al 01/03/2027, y el GCBA todavía no publicó los montos 2027 en pesos. El CENAT se paga aparte: $10.150, según la Disposición ANSV 202/2026."
   - pregunta: "¿Cuánto tiempo tenés para terminar el trámite?"
     respuesta: "Tenés 180 días corridos para finalizar el trámite de otorgamiento."
 ---
@@ -146,7 +149,7 @@ Para repasar la señalización, mirá la [guía de señales de tránsito argenti
 
 ## ¿Cuánto cuesta la licencia en CABA?
 
-Desde el 01/01/2027, la [Ley 7021, art. 21](https://boletinoficial.buenosaires.gob.ar/normativaba/norma/891840) fija los aranceles de las licencias de conducir de CABA en unidades fijas (UF). La unidad fija es el equivalente al precio promedio en la Ciudad de medio litro de la nafta de mayor octanaje, y su valor se determina cada semestre ([Instituto de Estadística y Censos de la Ciudad](https://www.estadisticaciudad.gob.ar/eyc/unidad-fija-uf/)). Para saber cuánto es en pesos, consultá la [página de aranceles del GCBA](https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/licencias-de-conducir/aranceles).
+Desde el 01/01/2027, la [Ley 7021, art. 21](https://boletinoficial.buenosaires.gob.ar/normativaba/norma/891840) fija los aranceles de las licencias de conducir de CABA en unidades fijas (UF). La unidad fija es el equivalente al precio promedio en la Ciudad de medio litro de la nafta de mayor octanaje, y su valor se determina cada semestre ([Instituto de Estadística y Censos de la Ciudad](https://www.estadisticaciudad.gob.ar/eyc/unidad-fija-uf/)). Según el [Instituto de Estadística y Censos de la Ciudad](https://www.estadisticaciudad.gob.ar/eyc/unidad-fija-uf/), la UF vale $1.173,08 del 02/09/2026 al 01/03/2027. Al 02/01/2027, el GCBA todavía no publicó los aranceles 2027 en pesos. La [página de aranceles del GCBA](https://buenosaires.gob.ar/gobierno-y-vinculo-ciudadano/licencias-de-conducir/aranceles) muestra $42.230 y $23.460 sin indicar a qué ejercicio corresponden.
 
 | Concepto | Arancel desde el 01/01/2027 |
 |---|---|
@@ -157,7 +160,7 @@ Desde el 01/01/2027, la [Ley 7021, art. 21](https://boletinoficial.buenosaires.g
 | Estudios complementarios | Sin cargo |
 | Reconsideración de aptitud psicofísica | Sin cargo |
 | Reevaluación del examen teórico o práctico | Gratuita |
-| CENAT (se paga aparte; vale 60 días) | Monto publicado por el GCBA al 27/12/2026: $10.150 |
+| CENAT (se paga aparte; vale 60 días) | $10.150, vigente desde el 07/07/2026 ([Disposición ANSV 202/2026](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto)) |
 
 Exentos de la BUI (excepto duplicado y cambio de datos): jubilados o pensionados, cursantes del ISSP, veteranos de Malvinas, personas carentes de recursos y personas con CUD vigente.
 
@@ -268,7 +271,7 @@ Para las clases particulares A, B y G, dura 10 años entre los 16 y los 39, 6 a�
 
 ### ¿Cuánto cuesta sacar la licencia en CABA desde 2027?
 
-Desde el 01/01/2027, el otorgamiento, la renovación, la ampliación y el canje de la licencia en CABA cuestan 36 UF, y el duplicado y la modificación de datos, 20 UF, según la Ley 7021 (art. 21). El CENAT se paga aparte: $10.150, monto publicado por el GCBA al 27/12/2026.
+Desde el 01/01/2027, el otorgamiento, la renovación, la ampliación y el canje de la licencia en CABA cuestan 36 UF, y el duplicado y la modificación de datos, 20 UF, según la Ley 7021 (art. 21). La UF vale $1.173,08 del 02/09/2026 al 01/03/2027, y el GCBA todavía no publicó los montos 2027 en pesos. El CENAT se paga aparte: $10.150, según la Disposición ANSV 202/2026.
 
 ### ¿Cuánto tiempo tenés para terminar el trámite?
 
@@ -293,4 +296,5 @@ Tenés 180 días corridos para finalizar el trámite de otorgamiento.
 - [GCBA: Reevaluación del examen práctico o teórico](https://buenosaires.gob.ar/tramites/reevaluacion-del-examen-practico-o-teorico). Consultado el 27/12/2026.
 - [Disposición 562/DGHC/2025, anexo: Manual de Procedimientos (formato del examen teórico, págs. 95-97)](https://upload.wikimedia.org/wikipedia/commons/6/68/PE-DIS-SECGVC-DGHC-562-25-ANX-Manual_de_Procedimientos.pdf). Consultado el 27/12/2026.
 - [Ley 7021 (CABA): Ley Arancelaria 2027, Anexo I, art. 21](https://boletinoficial.buenosaires.gob.ar/normativaba/norma/891840). Consultado el 27/12/2026.
+- [Instituto de Estadística y Censos de la Ciudad: unidad fija (UF)](https://www.estadisticaciudad.gob.ar/eyc/unidad-fija-uf/). Consultado el 02/01/2027.
 - [Ley 2148: Código de Tránsito y Transporte de CABA, texto actualizado](https://www.argentina.gob.ar/normativa/provincial/ley-2148-123456789-0abc-defg-841-2000xvorpyel/actualizacion). Consultado el 27/12/2026.

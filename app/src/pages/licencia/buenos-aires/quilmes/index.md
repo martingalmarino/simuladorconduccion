@@ -12,7 +12,7 @@ keywords_secundarias:
   - "calchaqui 3049 licencias"
   - "renovar licencia quilmes"
 url: "/licencia/buenos-aires/quilmes/"
-fecha_actualizacion: "2026-12-27"
+fecha_actualizacion: "2027-01-02"
 fuentes:
   - nombre: "Quilmes: Licencia de conducir, información general"
     url: "https://www.quilmes.gov.ar/servicios/licencia-de-conducir-general.php"
@@ -32,9 +32,12 @@ fuentes:
   - nombre: "Ordenanza 14.427/2025: Código Tributario de Quilmes 2026"
     url: "https://sibom.slyt.gba.gob.ar/bulletins/14123/contents/2326096"
     fecha_consulta: "2026-12-27"
-  - nombre: "Ley 15.558: Ley Impositiva 2026, arts. 53 y 61"
-    url: "https://normas.gba.gob.ar/documentos/Bd5moXfD.html"
-    fecha_consulta: "2026-12-27"
+  - nombre: "Ordenanza 14.693/2026: Código Tributario y Fiscal de Quilmes 2027, art. 295 inc. 5 (SIBOM)"
+    url: "https://sibom.slyt.gba.gob.ar/bulletins/16303/contents/2489567/download_annex?annex_id=72704"
+    fecha_consulta: "2027-01-02"
+  - nombre: "Ley 15.762: Ley Impositiva 2027, art. 54 (UT $360) y Título VI de la Ley 15.558"
+    url: "https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327"
+    fecha_consulta: "2027-01-02"
   - nombre: "Seguridad Vial PBA: Licencias de conducir"
     url: "https://gba.gob.ar/seguridadvial/licencias_de_conducir"
     fecha_consulta: "2026-12-27"
@@ -47,7 +50,7 @@ faq:
   - pregunta: "¿Dónde se tramita la licencia en Quilmes?"
     respuesta: "En la Dirección General de Licencias de Conducir, en Av. Calchaquí 3049, Centro Único de Monitoreo, Quilmes Oeste. Ahí se hacen todos los trámites, el curso de Educación Vial y los exámenes."
   - pregunta: "¿Cuánto cuesta la licencia original en Quilmes?"
-    respuesta: "El original B1 por 5 años cuesta $45.595,50 en total, monto publicado por la Municipalidad de Quilmes al 27/12/2026. Se compone de la tasa municipal ($29.698), la provincial con CEPAT ($5.747,50) y el CENAT ($10.150)."
+    respuesta: "En 2027, la tasa municipal de Quilmes para el otorgamiento o la renovación de la licencia es de hasta $35.637, según el Código Tributario 2027 (Ord. 14.693/2026, art. 295 inc. 5). A eso se suman la tasa provincial con CEPAT, que desde 2027 se fija en UT, y el CENAT, de $10.150. La página de trámites todavía muestra otro valor."
   - pregunta: "¿Cómo es el curso de Educación Vial en Quilmes?"
     respuesta: "Es presencial, en Av. Calchaquí 3049: una única charla de 2 horas, de lunes a sábados a las 9:00, con cupos por orden de llegada. Se ingresa por Informes entre las 8:30 y las 8:45 con el DNI. Para la primera licencia hay que hacerlo al menos un día antes del trámite."
   - pregunta: "¿Cómo es el examen teórico en Quilmes?"
@@ -57,7 +60,7 @@ faq:
   - pregunta: "¿Cuánto tiempo hay para retirar la licencia en Quilmes?"
     respuesta: "Tenés 90 días para retirar la licencia. Si no la retirás, caduca."
 ---
-Para sacar la licencia de conducir en Quilmes pedís turno en Mi Quilmes Digital y vas a la Dirección General de Licencias, en Av. Calchaquí 3049, Quilmes Oeste. Si es tu primera licencia, antes hacés el curso presencial de 2 horas. Después rendís psicofísico, teórico, oral de señales y práctico. El original B1 por 5 años cuesta $45.595,50.
+Para sacar la licencia de conducir en Quilmes pedís turno en Mi Quilmes Digital y vas a la Dirección General de Licencias, en Av. Calchaquí 3049, Quilmes Oeste. Si es tu primera licencia, antes hacés el curso presencial de 2 horas. Después rendís psicofísico, teórico, oral de señales y práctico. En 2027, la tasa municipal para el otorgamiento o la renovación es de hasta $35.637, según el Código Tributario 2027 (Ord. 14.693/2026), más la parte provincial y el CENAT.
 
 En Quilmes la licencia la otorga la Municipalidad, a través de la Dirección General de Licencias de Conducir, como Centro Emisor de Licencias delegado por la Provincia. El marco general está en la guía de [licencia de conducir en la Provincia de Buenos Aires](/licencia/buenos-aires/).
 
@@ -110,23 +113,24 @@ El municipio publica manuales del curso para [auto](https://www.quilmes.gov.ar/s
 
 ## ¿Cuánto cuesta la licencia en Quilmes?
 
-| Trámite | Total |
+Estos costos son de Quilmes. La tasa municipal 2027 surge del [Código Tributario y Fiscal 2027 (Ordenanza 14.693/2026)](https://sibom.slyt.gba.gob.ar/bulletins/16303/contents/2489567/download_annex?annex_id=72704), art. 295 inc. 5, publicado en el SIBOM (boletín 580) el 29/12/2026. Los importes de la ordenanza son topes ("hasta"):
+
+| Concepto | Tasa municipal 2027 |
 |---|---|
-| Original, renovación o ampliación B1-B2 por 5 años | Monto publicado por la [Municipalidad de Quilmes](https://mi.quilmes.gov.ar/tramites/372/licencia-de-conducir-renovacion) al 27/12/2026: $45.595,50 |
-| Original, renovación o ampliación por 5 años con categoría A (moto) | Monto publicado por la [Municipalidad de Quilmes](https://mi.quilmes.gov.ar/tramites/372/licencia-de-conducir-renovacion) al 27/12/2026: $60.444,50 |
-| Original, renovación o ampliación por 3 años | Monto publicado por la [Municipalidad de Quilmes](https://mi.quilmes.gov.ar/tramites/372/licencia-de-conducir-renovacion) al 27/12/2026: $42.625,70 |
-| Original, renovación o ampliación por 2 años | Monto publicado por la [Municipalidad de Quilmes](https://mi.quilmes.gov.ar/tramites/372/licencia-de-conducir-renovacion) al 27/12/2026: $39.655,90 |
-| Original, renovación o ampliación por 1 año | Monto publicado por la [Municipalidad de Quilmes](https://mi.quilmes.gov.ar/tramites/372/licencia-de-conducir-renovacion) al 27/12/2026: $36.686,10 |
-| Mayores de 70 años, bomberos y policías de la Provincia con domicilio en Quilmes | Monto publicado por la [Municipalidad de Quilmes](https://mi.quilmes.gov.ar/tramites/372/licencia-de-conducir-renovacion) al 27/12/2026: $15.897,50 |
-| Duplicado | Monto publicado por la [Municipalidad de Quilmes](https://mi.quilmes.gov.ar/tramites/372/licencia-de-conducir-renovacion) al 27/12/2026: $33.150,50 |
-| Reemplazo | Monto publicado por la [Municipalidad de Quilmes](https://mi.quilmes.gov.ar/tramites/372/licencia-de-conducir-renovacion) al 27/12/2026: $30.730,50 |
+| Otorgamiento o renovación de licencia | Monto publicado por la [Municipalidad de Quilmes](https://sibom.slyt.gba.gob.ar/bulletins/16303/contents/2489567/download_annex?annex_id=72704) al 02/01/2027: hasta $35.637 |
+| Duplicado | Monto publicado por la [Municipalidad de Quilmes](https://sibom.slyt.gba.gob.ar/bulletins/16303/contents/2489567/download_annex?annex_id=72704) al 02/01/2027: hasta $17.799 |
+| Licencia de trámite urgente | Monto publicado por la [Municipalidad de Quilmes](https://sibom.slyt.gba.gob.ar/bulletins/16303/contents/2489567/download_annex?annex_id=72704) al 02/01/2027: hasta $71.278 |
+| Certificado de legalidad | Monto publicado por la [Municipalidad de Quilmes](https://sibom.slyt.gba.gob.ar/bulletins/16303/contents/2489567/download_annex?annex_id=72704) al 02/01/2027: hasta $9.511 |
+| CENAT | $10.150, vigente desde el 07/07/2026 ([Disposición ANSV 202/2026](https://www.argentina.gob.ar/normativa/nacional/norma-427473/texto)) |
+| Tasa provincial con CEPAT | Desde el 01/01/2027: 12,80 UT por el original, la renovación o el reemplazo, más 8,10 UT del CEPAT, con la UT en $360 ([Ley 15.762](https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327)) |
 
-El total de $45.595,50 se compone de la tasa municipal ($29.698), la provincial con CEPAT ($5.747,50) y el CENAT ($10.150).
+Estos importes son solo la tasa municipal: no incluyen la tasa provincial ni el CENAT. Según la ordenanza, las motos de clase A tienen un incremento del 30 %, y las vigencias menores a 5 años pagan menos: 10 % menos por 3 años, 20 % menos por 2 años y 30 % menos por 1 año.
 
-La tasa provincial y el CEPAT surgen de la [Ley 15.558](https://normas.gba.gob.ar/documentos/Bd5moXfD.html), la Ley Impositiva 2026 (art. 61).
+Desde el 01/01/2027, la tasa provincial y el CEPAT se rigen por la [Ley 15.762](https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327), la Ley Impositiva 2027 (promulgada y publicada el 30/12/2026), que fija la Unidad Tributaria (UT) en $360 (art. 54) y aplica el Título VI de la Ley 15.558, salvo los arts. 56, 60 y 66. Según el art. 61, el original, la renovación o el reemplazo equivalen a 12,80 UT, los duplicados a 21,60 UT y el CEPAT a 8,10 UT. La Provincia todavía no publicó los importes 2027 en pesos.
+
+Al 02/01/2027, la [página de trámites de Mi Quilmes Digital](https://mi.quilmes.gov.ar/tramites/372/licencia-de-conducir-renovacion) todavía muestra otro valor: los totales de 2026, con "Última actualización: 04/12/2026".
 
 - **Exenciones:** según la Ordenanza 14.427/2025, están exentas de la tasa municipal las personas de 70 años en adelante, los bomberos voluntarios de Quilmes y el personal de las Policías de la Provincia con domicilio en Quilmes. Por eso pagan solo la parte provincial y el CENAT.
-- **Moto:** la ordenanza dice que la clase A incrementa la tasa un 30 %, pero el total con moto publicado en Mi Quilmes Digital no coincide con ese porcentaje. Tomá como referencia el total publicado.
 - **Medios de pago:** según la página general, solo efectivo y débito del Banco Provincia.
 
 ## Cómo es el examen en Quilmes
@@ -172,7 +176,7 @@ En la Dirección General de Licencias de Conducir, en Av. Calchaquí 3049, Centr
 
 ### ¿Cuánto cuesta la licencia original en Quilmes?
 
-El original B1 por 5 años cuesta $45.595,50 en total, monto publicado por la Municipalidad de Quilmes al 27/12/2026. Se compone de la tasa municipal ($29.698), la provincial con CEPAT ($5.747,50) y el CENAT ($10.150).
+En 2027, la tasa municipal de Quilmes para el otorgamiento o la renovación de la licencia es de hasta $35.637, según el Código Tributario 2027 (Ord. 14.693/2026, art. 295 inc. 5). A eso se suman la tasa provincial con CEPAT, que desde 2027 se fija en UT, y el CENAT, de $10.150. La página de trámites todavía muestra otro valor.
 
 ### ¿Cómo es el curso de Educación Vial en Quilmes?
 
@@ -204,6 +208,7 @@ Tenés 90 días para retirar la licencia. Si no la retirás, caduca.
 - [Quilmes: Duplicado](https://www.quilmes.gov.ar/servicios/licencia-de-conducir-duplicado.php). Consultado el 27/12/2026.
 - [Quilmes: Ampliación](https://www.quilmes.gov.ar/servicios/licencia-de-conducir-ampliacion.php). Consultado el 27/12/2026.
 - [Ordenanza 14.427/2025: Código Tributario de Quilmes 2026](https://sibom.slyt.gba.gob.ar/bulletins/14123/contents/2326096). Consultado el 27/12/2026.
-- [Ley 15.558: Ley Impositiva 2026, arts. 53 y 61](https://normas.gba.gob.ar/documentos/Bd5moXfD.html). Consultado el 27/12/2026.
+- [Ordenanza 14.693/2026: Código Tributario y Fiscal de Quilmes 2027, art. 295 inc. 5 (SIBOM)](https://sibom.slyt.gba.gob.ar/bulletins/16303/contents/2489567/download_annex?annex_id=72704). Consultado el 02/01/2027.
+- [Ley 15.762: Ley Impositiva 2027, art. 54 (UT $360) y Título VI de la Ley 15.558](https://normas.gba.gob.ar/ar-b/ley/2026/15762/644327). Consultado el 02/01/2027.
 - [Seguridad Vial PBA: Licencias de conducir](https://gba.gob.ar/seguridadvial/licencias_de_conducir). Consultado el 27/12/2026.
 - [Ley provincial 15.402: alcohol cero](https://normas.gba.gob.ar/ar-b/ley/2023/15402/334888). Consultado el 27/12/2026.

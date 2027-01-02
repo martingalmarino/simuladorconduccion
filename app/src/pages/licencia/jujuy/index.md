@@ -12,7 +12,7 @@ keywords_secundarias:
   - "carnet de conducir jujuy"
   - "renovar licencia jujuy"
 url: "/licencia/jujuy/"
-fecha_actualizacion: "2026-12-27"
+fecha_actualizacion: "2027-01-02"
 scopeNote: "Marco normativo de la provincia de Jujuy. Los costos, los turnos y los requisitos municipales son de San Salvador de Jujuy y no valen para el resto de la provincia. Se incluye además lo que publica Libertador General San Martín."
 fuentes:
   - nombre: "San Salvador de Jujuy: Trámites y servicios, carnet de conducir"
@@ -60,7 +60,7 @@ faq:
   - pregunta: "¿Qué cursos hay que hacer para la primera licencia en San Salvador de Jujuy?"
     respuesta: "El curso de seguridad vial virtual obligatorio, con los certificados de auto/moto, género y Estrella Amarilla, y la charla presencial obligatoria Responsabilidad al volante, los lunes y miércoles de 8:00 a 10:00 h en el Centro Cultural Jorge Accame."
   - pregunta: "¿Cuánto cuesta la licencia en San Salvador de Jujuy?"
-    respuesta: "La clase B1 por 5 años cuesta $68.400, monto publicado por la Municipalidad de San Salvador de Jujuy, vigente desde el 01/07/2026. El CENAT se paga aparte y cuesta $10.150. Desde el 01/01/2027 rige la Ordenanza Impositiva 2027, que fija el carnet en unidades tributarias."
+    respuesta: "En 2026, la clase B1 por 5 años costaba $68.400, monto publicado por la Municipalidad de San Salvador de Jujuy, vigente desde el 01/07/2026. Desde el 01/01/2027 rige la Ordenanza Impositiva 2027: la B1 por 5 años equivale a 620 U.T., con la U.T. a $170. El municipio todavía no publicó el importe 2027 en pesos. El CENAT se paga aparte y cuesta $10.150."
   - pregunta: "¿Cómo es el examen teórico en Jujuy?"
     respuesta: "Formato del examen teórico: no publicado por la Municipalidad de San Salvador de Jujuy al 27/12/2026. Confirmá el formato en el Centro Emisor."
   - pregunta: "¿Desde qué edad se puede sacar la licencia en San Salvador de Jujuy?"
@@ -120,7 +120,7 @@ Estos lugares son de San Salvador de Jujuy, no de toda la provincia.
 
 Estos costos son los de San Salvador de Jujuy. Cada municipio de la provincia fija sus propias tasas.
 
-| Concepto | Monto |
+| Concepto | Monto 2026 |
 |---|---|
 | Clase B1, 5 años | Monto publicado por la [Municipalidad de San Salvador de Jujuy](https://www.sansalvadordejujuy.gob.ar/rigen-los-nuevos-valores-para-la-licencia-nacional-de-conducir/) al 27/12/2026: $68.400, vigente desde el 01/07/2026 |
 | Clase B1, 1 año | Monto publicado por la [Municipalidad de San Salvador de Jujuy](https://www.sansalvadordejujuy.gob.ar/rigen-los-nuevos-valores-para-la-licencia-nacional-de-conducir/) al 27/12/2026: $27.900, vigente desde el 01/07/2026 |
@@ -132,7 +132,9 @@ Estos costos son los de San Salvador de Jujuy. Cada municipio de la provincia fi
 
 El CENAT se paga aparte. La página de trámites todavía muestra importes de 2025.
 
-**Desde el 01/01/2027:** la [Ordenanza Impositiva 2027](http://boletinoficial.jujuy.gob.ar/wp-content/uploads/2016/Boletines/2026/150-2026.pdf) fija el carnet en unidades tributarias (U.T.) y el valor de la U.T. en $170 desde el 01/01/2027. La clase B1 por 5 años figura en 620 U.T. El municipio no publica el monto en pesos para 2027, así que confirmalo cuando entre en vigencia.
+Los montos en pesos de la tabla son valores de **2026**, vigentes desde el 01/07/2026.
+
+**Desde el 01/01/2027:** la [Ordenanza Impositiva 2027 (Ordenanza 8372/2026)](http://boletinoficial.jujuy.gob.ar/wp-content/uploads/2016/Boletines/2026/150-2026.pdf), publicada en el Boletín Oficial de Jujuy N° 150 del 18/12/2026, fija el carnet en unidades tributarias (U.T.). La clase B1 por 5 años equivale a 620 U.T. La U.T. vale $170 desde el 01/01/2027 y $186 desde el 01/07/2027 (arts. 85 y 106). Al 02/01/2027, el municipio todavía no publicó el importe 2027 en pesos, así que no calculamos el total.
 
 ## Edades y vigencias
 
@@ -184,7 +186,7 @@ El curso de seguridad vial virtual obligatorio, con los certificados de auto/mot
 
 ### ¿Cuánto cuesta la licencia en San Salvador de Jujuy?
 
-La clase B1 por 5 años cuesta $68.400, monto publicado por la Municipalidad de San Salvador de Jujuy, vigente desde el 01/07/2026. El CENAT se paga aparte y cuesta $10.150. Desde el 01/01/2027 rige la Ordenanza Impositiva 2027, que fija el carnet en unidades tributarias.
+En 2026, la clase B1 por 5 años costaba $68.400, monto publicado por la Municipalidad de San Salvador de Jujuy, vigente desde el 01/07/2026. Desde el 01/01/2027 rige la Ordenanza Impositiva 2027: la B1 por 5 años equivale a 620 U.T., con la U.T. a $170. El municipio todavía no publicó el importe 2027 en pesos. El CENAT se paga aparte y cuesta $10.150.
 
 ### ¿Cómo es el examen teórico en Jujuy?
 
